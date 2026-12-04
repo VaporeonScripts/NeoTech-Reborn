@@ -1,0 +1,8 @@
+#When joining a multiplayer server without Unrestricted, show a chat line saying that chat on that server can still be reported.
+warnOnReportableServer = false
+#Hide the "chat messages can't be verified" toast shown when joining.
+hideWarningToast = false
+#Hide the grey bar next to system messages. The server sends player chat as system messages, so most chat would carry it.
+hideSystemMessageIndicators = true
+#Hide the "Not Secure" indicator on other players' messages. The server strips signatures, so every player message would carry it.
+hideInsecureMessageIndicators = true

@@ -118,3 +118,5 @@
 	fixDeathProtectionEvents = true
 	#Send Nightmare Stalker and Missionary invasion warnings as translatable components instead of server-pre-flattened strings / 修复梦魇潜行者与传教士警告在服务端提前硬转字符串导致专用服务端输出原始翻译键及无法按客户端语言本地化的问题
 	fixWarningMessageLocalization = true
+	#Restore Staff of Blindness getDestroySpeed from 0.0F back to vanilla default 1.0F so players can break blocks while holding it / 修复失明法杖因 getDestroySpeed 恒定返回 0.0F 导致手持时无法挖碎任何非瞬破方块的缺陷，恢复为原版默认挖掘速度 1.0F
+	fixStaffOfBlindnessDestroySpeed = true

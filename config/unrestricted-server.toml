@@ -1,0 +1,16 @@
+#Send player chat to clients as system messages instead of unsigned player chat. Chat is unreportable either way, since the server strips signatures.
+#On: players without Unrestricted see no "Not Secure" markers, but system messages lose their sender, so hiding a player and sender-based chat mods stop working.
+#Off: chat stays player chat. Players without Unrestricted see it as "Not Secure", or not at all with "Only Show Secure Chat" on, as they chose.
+convertToGameMessage = false
+#Let in players whose client reports a multiplayer ban or name ban on their Microsoft account.
+#Only takes effect on offline-mode servers: on online-mode servers Mojang refuses banned accounts at login.
+allowBannedAccounts = false
+#Let in players whose client reports that multiplayer is turned off for their Microsoft account (usually a parental setting).
+#Only takes effect on offline-mode servers: on online-mode servers Mojang refuses these accounts at login.
+allowMultiplayerDisabledAccounts = false
+#Let players whose Microsoft account has chat turned off use chat and commands on this server; the client blocks both with the same check. Needs Unrestricted on the client.
+allowChatDisabledAccounts = true
+#Disconnect players whose client doesn't have Unrestricted.
+requireUnrestrictedClient = false
+#Disconnect message for players without Unrestricted. Shown as plain text, since their client doesn't have Unrestricted's translations.
+requireUnrestrictedClientMessage = "This server requires the Unrestricted mod on your client."

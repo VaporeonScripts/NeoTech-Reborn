@@ -137,6 +137,14 @@
 		#Makes players able to only push themselves up in water when they deep enough in water up to their chest or next to a ledge
 		water_jump_needs_depth = true
 
+	[misc.smart_pickup_persistence]
+		#Mobs that pick up items stay for a while instead of forever. Tags amendments:persistent_on_pickup (entities) and amendments:keeps_mob_persistent (items) keep the vanilla behavior
+		enabled = false
+		#Seconds a loaded mob can't despawn for after picking something up
+		# Default: 600
+		# Range: 0 ~ 36000
+		timer = 600
+
 [fireball]
 	#Cooldown for fire & dragon charges in ticks
 	# Default: 10

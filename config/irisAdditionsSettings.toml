@@ -1,0 +1,78 @@
+# This file stores configuration options for the IrisAdditions mod
+# Made for version 1.2.0+mc1.21.1-neoforge
+# Thank you for using IrisAdditions - SpacEagle17
+
+[features]
+	# Lets shaders use block textures on Distant Horizons terrain. Needs Distant Horizons 3.3.0 or newer. Changing this needs the shaders to be reloaded.
+	# Default = true
+	distantHorizonsTexturesSupport = true
+
+	# Lets you drop a shader settings file onto the shader pack list, to import it into the active shader pack.
+	# Default = true
+	dropSettingsInSelectionScreen = true
+
+	# Invisibly saves the settings of the active shader pack in the screenshots you take. Dropping such a screenshot onto the shader pack screen imports them again.
+	# Default = true
+	shaderSettingsInScreenshots = true
+
+	# Shows the description of a shader setting after hovering over it for half as long.
+	# Default = true
+	shorterHoverTime = true
+
+	# Lets shaders use 32 colortex's instead of 16. Changing this needs the game to be restarted.
+	# Default = true
+	moreColorBuffers = true
+
+	# Lets shaders use 12 SSBOs instead of 8. Changing this needs the shaders to be reloaded.
+	# Default = true
+	moreStorageBuffers = true
+
+	# Lets the shader settings listed in the realtime.properties of a shaderpack change without reloading the shaders. Changing this needs the shaders to be reloaded.
+	# Default = true
+	realtimeSettings = true
+
+	# Adds shader uniforms of newer Iris versions. Changing this needs the shaders to be reloaded.
+	# Default = true
+	uniformBackports = true
+
+	# Lets shaders recognise more things, such as name tags or the death rays of the Ender Dragon. Changing this needs the shaders to be reloaded.
+	# Default = true
+	entityIdBackports = true
+
+[fixes]
+	# Stops the shader settings from jumping back to the main screen when hiding the GUI after applying changes.
+	# Default = true
+	hideGUIMenuJumpFix = true
+
+	# Fixes the shader attribute at_midBlock breaking at high coordinates. Changing this needs the shaders and chunks to be reloaded.
+	# Default = true
+	atMidBlockHighCoordinatesFix = true
+
+	# Shows the selected shader pack in the middle of the shader pack list when opening it.
+	# Default = true
+	selectedPackCenteredFix = true
+
+	# Stops empty values in the properties files from counting as entries, which spams the log with duplicate warnings in debug mode. Changing this needs the shaders to be reloaded.
+	# Default = true
+	idMapEmptyEntryFix = true
+
+	# Fixes block entities such as chests, signs and banners casting no shadows.
+	# Default = true
+	shadowBlockEntitiesFix = true
+
+	# Checks folder shader packs for their shaders folder right away instead of searching all of their files, which is slow for large ones.
+	# Default = true
+	folderPackCheckFix = true
+
+	# Fixes some shader packs not loading on AMD integrated graphics on Linux, because too little VRAM was detected. Changing this needs the shaders to be reloaded.
+	# Default = true
+	amdVramCheckFix = true
+
+	# Fixes held blocks with a lowered light level in the blockstate, such as light blocks, counting as full brightness in shaders.
+	# Default = true
+	heldLightLevelFix = true
+
+[debug]
+	# Option that enables or disables debug logging. Alternatively, one can also set the JVM argument -DebugIrisAdditions=true/false which takes priority over this setting.
+	# Default = false
+	doDebugLogging = false

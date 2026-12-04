@@ -1,0 +1,114 @@
+[general]
+	enableSingleplayer = true
+	enableMultiplayer = true
+	enableDiveAnimation = false
+	enableCeilingCutaway = true
+	# Default: 14
+	# Range: 4 ~ 48
+	ceilingCutawayOffset = 14
+	# Default: 12
+	# Range: 4 ~ 24
+	captureRadiusChunks = 12
+	# Default: 850
+	# Range: 0 ~ 5000
+	multiplayerMinShowcaseMillis = 850
+	# Default: 36
+	# Range: 4 ~ 144
+	multiplayerTargetChunks = 36
+
+[camera]
+	# Default: 195.0
+	# Range: 64.0 ~ 420.0
+	minOpenCameraY = 195.0
+	# Default: 125.0
+	# Range: 24.0 ~ 260.0
+	openClearanceAboveAnchor = 125.0
+	# Default: 52.0
+	# Range: 12.0 ~ 120.0
+	cutawayClearanceAboveAnchor = 52.0
+	# Default: 76.0
+	# Range: 0.0 ~ 200.0
+	openOrbitRadius = 76.0
+	# Default: 34.0
+	# Range: 0.0 ~ 120.0
+	cutawayOrbitRadius = 34.0
+	# Default: 0.14
+	# Range: -2.0 ~ 2.0
+	orbitSpeedRadPerSec = 0.14
+	# Default: 52.0
+	# Range: 25.0 ~ 110.0
+	orbitFov = 52.0
+	# Default: 1.75
+	# Range: 0.2 ~ 6.0
+	diveDurationSeconds = 1.75
+	# Default: 0.68
+	# Range: 0.1 ~ 0.95
+	handoffFadeStart = 0.68
+
+[rendering]
+	# Default: 16
+	# Range: 1 ~ 64
+	maxDispatchPerFrame = 16
+	# Default: 12
+	# Range: 1 ~ 64
+	maxUploadsPerFrame = 12
+	# Default: 48
+	# Range: 8 ~ 128
+	undergroundDepthMargin = 48
+	# Default: 900.0
+	# Range: 180.0 ~ 2048.0
+	farPlane = 900.0
+	# Default: 240.0
+	# Range: 32.0 ~ 1500.0
+	fogStart = 240.0
+	# Default: 560.0
+	# Range: 64.0 ~ 2048.0
+	fogEnd = 560.0
+	useCustomSkyColor = false
+	customSkyColorHex = "#8FBDF5"
+
+[hud]
+	enabled = true
+	hideDuringDive = true
+	#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+	anchor = "BOTTOM_CENTER"
+	# Default: 0
+	# Range: -2000 ~ 2000
+	offsetX = 0
+	# Default: -18
+	# Range: -2000 ~ 2000
+	offsetY = -18
+	# Default: 280
+	# Range: 160 ~ 640
+	panelWidth = 280
+	# Default: 1.0
+	# Range: 0.5 ~ 2.5
+	scale = 1.0
+	showBackground = true
+	showBorder = true
+	backgroundColorHex = "#C4081822"
+	borderColorHex = "#FF0E8FA8"
+	barBackgroundColorHex = "#FF10252F"
+	barFillColorHex = "#FF00D9AA"
+	primaryTextColorHex = "#FFFFFFFF"
+	secondaryTextColorHex = "#FF8FB8C4"
+	accentTextColorHex = "#FF00D9FF"
+
+[telemetry]
+	customHeader = ""
+	showPhaseLabel = true
+	showProgressBar = true
+	showPercentage = true
+	showChunkCounts = true
+	showChunkRate = true
+	showElapsedTime = true
+	showEta = true
+	showMemoryUsage = true
+	showFps = false
+	showDimension = true
+	showCoordinates = true
+	showTips = false
+	# Default: 5
+	# Range: 1 ~ 60
+	tipIntervalSeconds = 5
+	tips = ["TIP: Never dig straight down or straight up.", "TIP: Sprint jumping on ice is faster than just sprint jumping.", "TIP: A Lava Bucket will smelt 100 blocks "]

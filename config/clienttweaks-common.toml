@@ -13,6 +13,8 @@
 	fragileBlocks = ["minecraft:medium_amethyst_bud", "minecraft:large_amethyst_bud", "minecraft:budding_amethyst", "minecraft:small_amethyst_bud"]
 	#Additional items that count as food for the offhand-torch and -use tweak options.
 	foodItems = ["supplementaries:lunch_basket"]
+	#Additional block IDs allowed for pane building support, even if they're non-standard. Misfit blocks that deviate too far from Vanilla may still be skipped.
+	paneBuildingSupportBlocks = ["oreganized:white_crystal_glass_pane", "oreganized:rose_crystal_glass_pane", "oreganized:indigo_crystal_glass_pane", "oreganized:purple_crystal_glass_pane", "oreganized:orange_crystal_glass_pane", "oreganized:light_gray_crystal_glass_pane", "oreganized:teal_crystal_glass_pane", "oreganized:cyan_crystal_glass_pane", "oreganized:amber_crystal_glass_pane", "oreganized:brown_crystal_glass_pane", "oreganized:coral_crystal_glass_pane", "oreganized:slate_crystal_glass_pane", "oreganized:green_crystal_glass_pane", "oreganized:lime_crystal_glass_pane", "oreganized:light_blue_crystal_glass_pane", "oreganized:black_crystal_glass_pane", "oreganized:beige_crystal_glass_pane", "oreganized:mint_crystal_glass_pane", "oreganized:tan_crystal_glass_pane", "oreganized:red_crystal_glass_pane", "oreganized:ginger_crystal_glass_pane", "oreganized:navy_crystal_glass_pane", "oreganized:aqua_crystal_glass_pane", "oreganized:yellow_crystal_glass_pane", "oreganized:gray_crystal_glass_pane", "oreganized:maroon_crystal_glass_pane", "oreganized:lead_bars", "oreganized:olive_crystal_glass_pane", "oreganized:blue_crystal_glass_pane", "oreganized:forest_crystal_glass_pane", "oreganized:verdant_crystal_glass_pane", "oreganized:magenta_crystal_glass_pane", "oreganized:pink_crystal_glass_pane"]
 
 [mobility]
 	#This option will let you climb ladders automatically by just looking upwards, rather than requiring a key to be held down.
@@ -37,6 +39,8 @@
 	masterVolumeSlider = true
 	#This adds back the music volume slider to the options screen. Saves you a click!
 	musicVolumeSlider = true
+	#This disables the Vanilla feature of double-clicking inventory slots resulting in all matching items being stacked on the cursor.
+	disableDoubleClickStacking = false
 
 [rendering]
 	#This option will hide your shield unless you are holding a weapon.
