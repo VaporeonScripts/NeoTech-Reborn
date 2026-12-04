@@ -3,7 +3,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "hexagon"
 	filename: "00_start_here"
-	group: ""
+	group: "4A1F5E7B2C9D3086"
 	icon: {
 		components: {
 			"ftbquests:icon": "neotechreborn:textures/quests/pack_icon.png"
@@ -256,13 +256,6 @@
 										}
 										{
 											components: {
-												"patchouli:book": "simplyswords:runic_grimoire"
-											}
-											count: 1
-											id: "patchouli:guide_book"
-										}
-										{
-											components: {
 												"patchouli:book": "l2artifacts:artifact_guide"
 											}
 											count: 1
@@ -433,6 +426,82 @@
 			}]
 			x: 7.25d
 			y: 5.0d
+		}
+		{
+			dependencies: ["39116B943AB5A383"]
+			hide_dependency_lines: true
+			id: "64CC94F66CF9D44A"
+			tasks: [{
+				id: "1246B5C5CA89FB99"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["39116B943AB5A383"]
+			hide_dependency_lines: true
+			id: "30A013F1B7E342EF"
+			tasks: [{
+				id: "5E3199396ADB66B5"
+				item: { count: 1, id: "refurbished_furniture:post_box" }
+				type: "item"
+			}]
+			x: 4.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["39116B943AB5A383"]
+			hide_dependency_lines: true
+			id: "3661787038181F37"
+			tasks: [
+				{
+					id: "438269EE5DC263D7"
+					item: { count: 1, id: "magnumtorch:diamond_magnum_torch" }
+					type: "item"
+				}
+				{
+					id: "4B45342766A1F5C2"
+					item: { count: 1, id: "magnumtorch:emerald_magnum_torch" }
+					type: "item"
+				}
+				{
+					id: "67FDF074AEBB2438"
+					item: { count: 1, id: "magnumtorch:amethyst_magnum_torch" }
+					type: "item"
+				}
+			]
+			x: 5.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["39116B943AB5A383"]
+			hide_dependency_lines: true
+			icon: {
+				id: "l2hostility:hostility_detector"
+			}
+			id: "6AA7049B9700E789"
+			tasks: [{
+				id: "62A6352F1750A1A4"
+				type: "checkmark"
+			}]
+			x: 7.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["39116B943AB5A383"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:item_frame"
+			}
+			id: "62B16AF093002317"
+			tasks: [{
+				id: "72F955ACE540759E"
+				type: "checkmark"
+			}]
+			x: 8.75d
+			y: 6.5d
 		}
 	]
 }

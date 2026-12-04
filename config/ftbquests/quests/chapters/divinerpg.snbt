@@ -1,0 +1,8331 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "divinerpg"
+	group: "49288E17E9D90688"
+	icon: {
+		id: "divinerpg:divine_sword"
+	}
+	id: "1A302E5F7A2CF262"
+	images: [{
+		height: 3.8d
+		id: "5E134A19B38B9722"
+		image: "neotechreborn:textures/quests/divinerpg_title.png"
+		rotation: 0.0d
+		width: 14.8d
+		x: -9.0d
+		y: -13.3d
+	}]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "divinerpg:divine_sword"
+			}
+			id: "6709A2A415F3C9C2"
+			rewards: [{
+				id: "63F8C7C9ED9E02DA"
+				type: "xp"
+				xp: 28
+			}]
+			tasks: [{
+				advancement: "divinerpg:divine/root"
+				criterion: ""
+				id: "27EDDDE7D858D0E5"
+				type: "advancement"
+			}]
+			x: -53.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["6709A2A415F3C9C2"]
+			icon: {
+				id: "divinerpg:realmite_ingot"
+			}
+			id: "5F59C3BF4D36221E"
+			rewards: [{
+				id: "7A7C1FA522221D7F"
+				type: "xp"
+				xp: 38
+			}]
+			tasks: [
+				{
+					id: "2A4A6D8C4B4E069A"
+					item: { count: 1, id: "divinerpg:realmite_ore" }
+					type: "item"
+				}
+				{
+					id: "306C02F14FFC6E1E"
+					item: { count: 1, id: "divinerpg:realmite_ingot" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/the_real_stuff"
+					criterion: ""
+					id: "2B81E871FD513F20"
+					type: "advancement"
+				}
+			]
+			x: -53.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["5F59C3BF4D36221E"]
+			id: "2D203ED624113371"
+			rewards: [{
+				id: "57D7BC27C9B5733F"
+				type: "xp"
+				xp: 46
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7EDEC0189D3A352B"
+					item: { count: 1, id: "divinerpg:realmite_sword" }
+					type: "item"
+				}
+				{
+					id: "053826721931B291"
+					item: { count: 1, id: "divinerpg:realmite_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "1508251912BEAEEF"
+					item: { count: 1, id: "divinerpg:realmite_helmet" }
+					type: "item"
+				}
+				{
+					id: "491A672201EAB5AE"
+					item: { count: 1, id: "divinerpg:realmite_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6A397DF8E5BA7ADB"
+					item: { count: 1, id: "divinerpg:realmite_leggings" }
+					type: "item"
+				}
+				{
+					id: "76DCE03B14FFA23B"
+					item: { count: 1, id: "divinerpg:realmite_boots" }
+					type: "item"
+				}
+			]
+			x: -51.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["2D203ED624113371"]
+			icon: {
+				id: "divinerpg:realmite_maul"
+			}
+			id: "1F93CF3A4E1CEDED"
+			rewards: [
+				{
+					id: "336197314C5B2972"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "3D28C399A0008E85"
+					type: "xp"
+					xp: 38
+				}
+			]
+			tasks: [
+				{
+					id: "318F559C029C90D0"
+					item: { count: 1, id: "divinerpg:realmite_maul" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/smashin"
+					criterion: ""
+					id: "4CCF8BC6133CA103"
+					type: "advancement"
+				}
+			]
+			x: -47.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1F93CF3A4E1CEDED"]
+			icon: {
+				id: "divinerpg:arlemite_ingot"
+			}
+			id: "134D58116AA73096"
+			rewards: [
+				{
+					id: "5F798DFAE3634426"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "256B30A9C499A233"
+					type: "xp"
+					xp: 49
+				}
+			]
+			tasks: [
+				{
+					id: "41A6BC3888703449"
+					item: { count: 1, id: "divinerpg:arlemite_ore" }
+					type: "item"
+				}
+				{
+					id: "43ADA937E4BD8039"
+					item: { count: 1, id: "divinerpg:arlemite_ingot" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/kinetic_metal"
+					criterion: ""
+					id: "6DFADA27067CE7EA"
+					type: "advancement"
+				}
+			]
+			x: -45.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["134D58116AA73096"]
+			id: "000A64A46E1FF1F4"
+			rewards: [{
+				id: "71FBC95F9068764D"
+				type: "xp"
+				xp: 31
+			}]
+			tasks: [
+				{
+					id: "23553CB1C2E1F8D9"
+					item: { count: 1, id: "divinerpg:arlemite_stabber" }
+					type: "item"
+				}
+				{
+					id: "39C18793E6A7FC14"
+					item: { count: 1, id: "divinerpg:arlemite_shickaxe" }
+					type: "item"
+				}
+				{
+					id: "2DAA1D9A5E4DDF2E"
+					item: { count: 1, id: "divinerpg:arlemite_shield" }
+					type: "item"
+				}
+				{
+					id: "20FF2876201CF066"
+					item: { count: 1, id: "divinerpg:arlemite_helmet" }
+					type: "item"
+				}
+				{
+					id: "096D94BD593338A5"
+					item: { count: 1, id: "divinerpg:arlemite_chestplate" }
+					type: "item"
+				}
+				{
+					id: "0BCEBDB0DAAD1BE5"
+					item: { count: 1, id: "divinerpg:arlemite_leggings" }
+					type: "item"
+				}
+				{
+					id: "3365146301FA5AE0"
+					item: { count: 1, id: "divinerpg:arlemite_boots" }
+					type: "item"
+				}
+			]
+			x: -45.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["1F93CF3A4E1CEDED"]
+			icon: {
+				id: "divinerpg:rupee_ingot"
+			}
+			id: "781E5A36AAD1C962"
+			rewards: [
+				{
+					id: "17E2B93741E06CAD"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "59CC0F41E40CF588"
+					type: "xp"
+					xp: 51
+				}
+			]
+			tasks: [
+				{
+					id: "7229E6807E4EAD7A"
+					item: { count: 1, id: "divinerpg:rupee_ore" }
+					type: "item"
+				}
+				{
+					id: "4CADCB7AB41B6ED8"
+					item: { count: 1, id: "divinerpg:rupee_ingot" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/deep_blue"
+					criterion: ""
+					id: "75157B120130331B"
+					type: "advancement"
+				}
+			]
+			x: -43.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["781E5A36AAD1C962"]
+			id: "52CF7ADF0CC89AF8"
+			rewards: [{
+				id: "395894AD06E3CA6F"
+				type: "xp"
+				xp: 36
+			}]
+			tasks: [
+				{
+					id: "702302B850E19DE2"
+					item: { count: 1, id: "divinerpg:rupee_rapier" }
+					type: "item"
+				}
+				{
+					id: "2ACAD842AF898317"
+					item: { count: 1, id: "divinerpg:rupee_shickaxe" }
+					type: "item"
+				}
+				{
+					id: "6673C558E64A6DA3"
+					item: { count: 1, id: "divinerpg:rupee_shield" }
+					type: "item"
+				}
+				{
+					id: "546E811D6C78217E"
+					item: { count: 1, id: "divinerpg:rupee_helmet" }
+					type: "item"
+				}
+				{
+					id: "73FE97B2CC09DBBD"
+					item: { count: 1, id: "divinerpg:rupee_chestplate" }
+					type: "item"
+				}
+				{
+					id: "7F2538C25C385F41"
+					item: { count: 1, id: "divinerpg:rupee_leggings" }
+					type: "item"
+				}
+				{
+					id: "1B6906F73EF7532E"
+					item: { count: 1, id: "divinerpg:rupee_boots" }
+					type: "item"
+				}
+			]
+			x: -43.0d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"134D58116AA73096"
+				"781E5A36AAD1C962"
+			]
+			icon: {
+				id: "divinerpg:shadow_dust"
+			}
+			id: "18988694191E5862"
+			rewards: [
+				{
+					id: "28D2FA16FAC04CA5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "00ECD21999C3CB63"
+					type: "xp"
+					xp: 52
+				}
+			]
+			tasks: [
+				{
+					id: "56F26AB45994B0D6"
+					item: { count: 1, id: "divinerpg:arlemite_dust" }
+					type: "item"
+				}
+				{
+					id: "5C52D876297DA98D"
+					item: { count: 1, id: "divinerpg:rupee_dust" }
+					type: "item"
+				}
+				{
+					id: "09AD706DE942EC04"
+					item: { count: 1, id: "divinerpg:shadow_dust" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/devoid_of_light"
+					criterion: ""
+					id: "07BB1113FE934AE2"
+					type: "advancement"
+				}
+			]
+			x: -41.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5A01BD3AD57537C2"]
+			id: "129AF4BE68FF7E53"
+			rewards: [{
+				id: "0DBBE7FE65A1C8FD"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					id: "02B287A28F0EE9E5"
+					item: { count: 1, id: "divinerpg:shadow_saber" }
+					type: "item"
+				}
+				{
+					id: "5F4EA8F5B1BC86BF"
+					item: { count: 1, id: "divinerpg:shadow_bow" }
+					type: "item"
+				}
+				{
+					id: "595FCC88829E7852"
+					item: { count: 1, id: "divinerpg:shadow_arrow" }
+					type: "item"
+				}
+				{
+					id: "657B7EB3594C9C4D"
+					item: { count: 1, id: "divinerpg:shadow_helmet" }
+					type: "item"
+				}
+				{
+					id: "157D44158634BEDF"
+					item: { count: 1, id: "divinerpg:shadow_chestplate" }
+					type: "item"
+				}
+				{
+					id: "58CD48CDF25E8D3A"
+					item: { count: 1, id: "divinerpg:shadow_leggings" }
+					type: "item"
+				}
+				{
+					id: "2B9D6F142F8CA4E0"
+					item: { count: 1, id: "divinerpg:shadow_boots" }
+					type: "item"
+				}
+			]
+			x: -39.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["129AF4BE68FF7E53"]
+			icon: {
+				id: "divinerpg:shadow_coins"
+			}
+			id: "31ACBC8982932A8D"
+			optional: true
+			rewards: [{
+				id: "64F7AE1C6D36D626"
+				type: "xp"
+				xp: 44
+			}]
+			tasks: [
+				{
+					id: "0C10B9AEC432C246"
+					item: { count: 1, id: "divinerpg:shadow_coins" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/coinage"
+					criterion: ""
+					id: "10B71065061BECD4"
+					type: "advancement"
+				}
+			]
+			x: -39.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["18988694191E5862"]
+			id: "5A01BD3AD57537C2"
+			rewards: [{
+				id: "1D655F265300E1F9"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					id: "386CB3B7E06F4CF5"
+					item: { count: 1, id: "divinerpg:shadow_bar" }
+					type: "item"
+				}
+				{
+					id: "790BFC44796640B1"
+					item: { count: 1, id: "divinerpg:shadow_block" }
+					type: "item"
+				}
+			]
+			x: -39.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["18988694191E5862"]
+			icon: {
+				id: "divinerpg:smoldering_tar_bucket"
+			}
+			id: "0A440E3F6DC59F86"
+			rewards: [{
+				id: "10FFFC9E33FE109D"
+				type: "xp"
+				xp: 36
+			}]
+			tasks: [{
+				id: "04CADEAD2BA7A05E"
+				item: { count: 1, id: "divinerpg:smoldering_tar_bucket" }
+				type: "item"
+			}]
+			x: -39.0d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"5A01BD3AD57537C2"
+				"0A440E3F6DC59F86"
+			]
+			icon: {
+				id: "divinerpg:shadow_stone"
+			}
+			id: "13FDC3D664759A4C"
+			rewards: [
+				{
+					id: "119018AE53F3FC61"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0F09F99B796382AB"
+					type: "xp"
+					xp: 57
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4ED638AA1D309203"
+					item: { count: 1, id: "divinerpg:shadow_stone" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/crystallization"
+					criterion: ""
+					id: "1DD2415DB125FFCF"
+					type: "advancement"
+				}
+			]
+			x: -37.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["13FDC3D664759A4C"]
+			icon: {
+				id: "divinerpg:bedrock_chunk"
+			}
+			id: "06942C59645E20B2"
+			rewards: [{
+				id: "1FABDED917A3F59A"
+				type: "xp"
+				xp: 46
+			}]
+			tasks: [
+				{
+					id: "7A522DE2F53501CD"
+					item: { count: 1, id: "divinerpg:bedrock_chunk" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/borderline"
+					criterion: ""
+					id: "6145E0A7E7AA3356"
+					type: "advancement"
+				}
+			]
+			x: -37.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2D203ED624113371"]
+			id: "6DA5E61C4C338CF3"
+			rewards: [
+				{
+					id: "761596E50472F516"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "5B25FF965D1B866D"
+					type: "xp"
+					xp: 48
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:cave_crawler"
+					id: "0D3945990E160608"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:caveclops"
+					id: "118472314A956601"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:rotatick"
+					id: "514BA10490149493"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:the_eye"
+					id: "5539A6D2526454B2"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:the_grue"
+					id: "49555EC7E7E47427"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -49.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6DA5E61C4C338CF3"]
+			id: "2F710A0C25F23CD3"
+			rewards: [{
+				id: "77549013D7EEF3D5"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [
+				{
+					id: "3BED649DDDB941AF"
+					item: { count: 1, id: "divinerpg:corrupted_shards" }
+					type: "item"
+				}
+				{
+					id: "08AC4FC0F9FE1280"
+					item: { count: 1, id: "divinerpg:corrupted_stone" }
+					type: "item"
+				}
+			]
+			x: -49.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["2F710A0C25F23CD3"]
+			id: "558A9733F683F58D"
+			rewards: [{
+				id: "784DF21D6CE5436D"
+				type: "xp"
+				xp: 42
+			}]
+			tasks: [
+				{
+					id: "5759FCF23FA1BE3F"
+					item: { count: 1, id: "divinerpg:corrupted_maul" }
+					type: "item"
+				}
+				{
+					id: "76A469373089F956"
+					item: { count: 1, id: "divinerpg:corrupted_cannon" }
+					type: "item"
+				}
+				{
+					id: "377F9A079F3B503B"
+					item: { count: 1, id: "divinerpg:corrupted_bullet" }
+					type: "item"
+				}
+				{
+					id: "7DA8D50D4F6A8D20"
+					item: { count: 1, id: "divinerpg:corrupted_helmet" }
+					type: "item"
+				}
+				{
+					id: "1C1575BA6BBD7E1F"
+					item: { count: 1, id: "divinerpg:corrupted_chestplate" }
+					type: "item"
+				}
+				{
+					id: "1EF402310DFEA97F"
+					item: { count: 1, id: "divinerpg:corrupted_leggings" }
+					type: "item"
+				}
+				{
+					id: "0786103824701948"
+					item: { count: 1, id: "divinerpg:corrupted_boots" }
+					type: "item"
+				}
+			]
+			x: -49.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["558A9733F683F58D"]
+			icon: {
+				id: "divinerpg:altar_of_corruption"
+			}
+			id: "664B84090A08FE16"
+			rewards: [{
+				id: "4EB1100FE526CA1A"
+				type: "xp"
+				xp: 46
+			}]
+			tasks: [
+				{
+					id: "44F945DC5F2659AB"
+					item: { count: 1, id: "divinerpg:altar_of_corruption" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:story/perfectly_corrupted"
+					criterion: ""
+					id: "0B20159CA2187EE2"
+					type: "advancement"
+				}
+				{
+					advancement: "divinerpg:story/studying_magic"
+					criterion: ""
+					id: "4D0238734DB5BB9B"
+					type: "advancement"
+				}
+			]
+			x: -47.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["6DA5E61C4C338CF3"]
+			id: "2C619FA56A3E9C80"
+			rewards: [
+				{
+					id: "17150A81F0441576"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "6D14A8601955037A"
+					type: "xp"
+					xp: 46
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:arid_warrior"
+					id: "32639B257BF791C2"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:desert_crawler"
+					id: "17262BB4F943BCC8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:saguaro_worm"
+					id: "664FD0A15D6B2515"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "2E913626D53E9FD7"
+					item: { count: 1, id: "divinerpg:terran_shards" }
+					type: "item"
+				}
+			]
+			x: -47.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["2C619FA56A3E9C80"]
+			icon: {
+				id: "divinerpg:terran_stone"
+			}
+			id: "5FDB83A96285E51D"
+			rewards: [{
+				id: "4F64702B11B71306"
+				type: "xp"
+				xp: 43
+			}]
+			tasks: [
+				{
+					id: "26A06976BE9E338E"
+					item: { count: 1, id: "divinerpg:terran_stone" }
+					type: "item"
+				}
+				{
+					id: "3001AD61FEE4138F"
+					item: { count: 1, id: "divinerpg:terran_maul" }
+					type: "item"
+				}
+				{
+					id: "106F7EA5F96D0153"
+					item: { count: 1, id: "divinerpg:terran_knife" }
+					type: "item"
+				}
+				{
+					id: "5F909722D0558ED7"
+					item: { count: 1, id: "divinerpg:terran_shifter" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:adventure/earthbound"
+					criterion: ""
+					id: "5894745E3600AA07"
+					type: "advancement"
+				}
+				{
+					advancement: "divinerpg:adventure/groud_dweller"
+					criterion: ""
+					id: "1E5D78E9916B0036"
+					type: "advancement"
+				}
+			]
+			x: -47.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2C619FA56A3E9C80"]
+			icon: {
+				id: "divinerpg:jungle_shards"
+			}
+			id: "10FCA9ADFEBD4BD1"
+			rewards: [
+				{
+					id: "3978B60B4AF6E473"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "3E1F2CDC4494D8EA"
+					type: "xp"
+					xp: 51
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:jungle_dramcryx"
+					id: "62525319219D70B4"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:jungle_bat"
+					id: "7C04A4972CEE1886"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:jungle_spider"
+					id: "35BF87A0C48BA503"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "17D9555A8B4035BD"
+					item: { count: 1, id: "divinerpg:jungle_shards" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:adventure/jungle_stegosaurus_slayer"
+					criterion: ""
+					id: "29CDFF35DD769137"
+					type: "advancement"
+				}
+			]
+			x: -45.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["10FCA9ADFEBD4BD1"]
+			icon: {
+				id: "divinerpg:jungle_hook"
+			}
+			id: "4B3BD3D05A660AD4"
+			rewards: [{
+				id: "7AC181BAA4A1E848"
+				type: "xp"
+				xp: 48
+			}]
+			tasks: [
+				{
+					id: "5B9FB74D31FA0955"
+					item: { count: 1, id: "divinerpg:jungle_stone" }
+					type: "item"
+				}
+				{
+					id: "57B934F0F7558EB9"
+					item: { count: 1, id: "divinerpg:jungle_hook" }
+					type: "item"
+				}
+				{
+					id: "21A8540DC1E758A7"
+					item: { count: 1, id: "divinerpg:jungle_rapier" }
+					type: "item"
+				}
+				{
+					id: "3555DDB212FBF2B5"
+					item: { count: 1, id: "divinerpg:jungle_knife" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:adventure/making_tarzan_proud"
+					criterion: ""
+					id: "53C71E7769B2FEBE"
+					type: "advancement"
+				}
+			]
+			x: -45.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["10FCA9ADFEBD4BD1"]
+			id: "6DDC7C73BE11B648"
+			rewards: [
+				{
+					id: "165DAFAC9FF24FC4"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "3EBD89ED3F68FF46"
+					type: "xp"
+					xp: 56
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:cyclops"
+					id: "338517BFFDEAD9FA"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:pumpkin_spider"
+					id: "5304945EFC94E2F4"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:jack_o_man"
+					id: "10E3E6D8C790D75D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "02469590A276486E"
+					item: { count: 1, id: "divinerpg:cyclops_eye" }
+					type: "item"
+				}
+			]
+			x: -43.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["6DDC7C73BE11B648"]
+			id: "56274B911A6376E5"
+			rewards: [{
+				id: "4EAE819BE71AA1C8"
+				type: "xp"
+				xp: 43
+			}]
+			tasks: [
+				{
+					id: "13282D8F59154E76"
+					item: { count: 1, id: "divinerpg:cyclops_eye_shards" }
+					type: "item"
+				}
+				{
+					id: "03D111CA5A5C2A53"
+					item: { count: 1, id: "divinerpg:cyclopsian_sword" }
+					type: "item"
+				}
+				{
+					id: "1DD67FC81BE5579F"
+					item: { count: 1, id: "divinerpg:cyclopsian_staff" }
+					type: "item"
+				}
+			]
+			x: -43.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["56274B911A6376E5"]
+			icon: {
+				id: "divinerpg:scythe"
+			}
+			id: "02BE62F96BD7A3C3"
+			rewards: [
+				{
+					id: "52991B0C5BCD9741"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0EB5D532CF1AC784"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3ADD493F516B7BD3"
+					item: { count: 1, id: "divinerpg:scythe" }
+					type: "item"
+				}
+				{
+					id: "00C45D332C25E096"
+					item: { count: 1, id: "divinerpg:skeleman_helmet" }
+					type: "item"
+				}
+				{
+					id: "1145129B6E5D502D"
+					item: { count: 1, id: "divinerpg:jack_o_man_helmet" }
+					type: "item"
+				}
+				{
+					id: "60D5CF9A5C4CFA4B"
+					item: { count: 1, id: "divinerpg:wither_reaper_helmet" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:adventure/halloween_spirit"
+					criterion: ""
+					id: "43C8429C31D9D046"
+					type: "advancement"
+				}
+			]
+			x: -45.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["6DDC7C73BE11B648"]
+			icon: {
+				id: "divinerpg:shark_fin"
+			}
+			id: "050E3E5646ADAD0F"
+			rewards: [
+				{
+					id: "49B68D81F0E80D8A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "171BDBBC7B254FDA"
+					type: "xp"
+					xp: 62
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "divinerpg:shark"
+					id: "25D39D0849022288"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:crab"
+					id: "2FDE44029CC3B45A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:king_crab"
+					id: "4C122A073618DC3A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:aequorea"
+					id: "69756BD60B5BAC98"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:whale"
+					id: "3441B3F0C38DA0F7"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "divinerpg:adventure/feeding_on_the_fish"
+					criterion: ""
+					id: "3057CF9B275EEBFB"
+					type: "advancement"
+				}
+			]
+			x: -41.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["050E3E5646ADAD0F"]
+			id: "54E17E228C104C42"
+			optional: true
+			rewards: [{
+				id: "76826FD69A653C26"
+				type: "xp"
+				xp: 53
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:liopleurodon"
+					id: "797E199AA2D9BE05"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "2187BAABF873BCCA"
+					item: { count: 1, id: "divinerpg:liopleurodon_teeth" }
+					type: "item"
+				}
+				{
+					id: "136DAB0C5F774D45"
+					item: { count: 1, id: "divinerpg:liopleurodon_anchor" }
+					type: "item"
+				}
+			]
+			x: -39.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["050E3E5646ADAD0F"]
+			id: "12A672FC7976F216"
+			rewards: [
+				{
+					id: "1B0E88E036CC2CC0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "53C4BA6AFF81E8BA"
+					type: "xp"
+					xp: 49
+				}
+			]
+			tasks: [
+				{
+					id: "57C55D64A6A0D217"
+					item: { count: 1, id: "divinerpg:divine_log" }
+					type: "item"
+				}
+				{
+					id: "73293508711D762E"
+					item: { count: 1, id: "divinerpg:divine_sapling" }
+					type: "item"
+				}
+				{
+					id: "0567F22E79106672"
+					item: { count: 1, id: "divinerpg:divine_planks" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:kobblin"
+					id: "23C3D97C48962EAB"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -41.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["2D203ED624113371"]
+			icon: {
+				id: "divinerpg:bedrock_minibricks"
+			}
+			id: "7A8B83EC82A9446C"
+			rewards: [{
+				id: "2AFADD7BD084CF5B"
+				type: "xp"
+				xp: 43
+			}]
+			tasks: [
+				{
+					id: "1C0A45EE65085CF2"
+					structure: "divinerpg:ancient_tomb"
+					type: "structure"
+				}
+				{
+					id: "43344ACD51DA6EB5"
+					item: { count: 1, id: "divinerpg:arlemite_shield" }
+					type: "item"
+				}
+				{
+					id: "71CEE531FAD7E5A0"
+					item: { count: 1, id: "divinerpg:corrupted_shards" }
+					type: "item"
+				}
+			]
+			x: -51.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["7A8B83EC82A9446C"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "6D0FF20AD1F455A9"
+			rewards: [{
+				id: "3EB17C22527D91D5"
+				type: "xp"
+				xp: 43
+			}]
+			tasks: [
+				{
+					id: "55AEEBAEC7D82650"
+					structure: "divinerpg:amethyst_house"
+					type: "structure"
+				}
+				{
+					id: "7FB4D57A3F6CD97A"
+					item: { count: 1, id: "minecraft:amethyst_shard" }
+					type: "item"
+				}
+			]
+			x: -51.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["6D0FF20AD1F455A9"]
+			icon: {
+				id: "minecraft:snow_block"
+			}
+			id: "3AA8769DF4350F2F"
+			rewards: [{
+				id: "7F0CA542C06BEA16"
+				type: "xp"
+				xp: 41
+			}]
+			tasks: [{
+				id: "5AC7734B7752C431"
+				structure: "divinerpg:igloo"
+				type: "structure"
+			}]
+			x: -49.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["3AA8769DF4350F2F"]
+			icon: {
+				id: "divinerpg:ehu_spawn_egg"
+			}
+			id: "298DACE37B696D1A"
+			rewards: [
+				{
+					id: "72D2DD79B3EA0FAC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "072EA1D253C46B04"
+					type: "xp"
+					xp: 55
+				}
+			]
+			tasks: [
+				{
+					id: "50096A865609F761"
+					structure: "divinerpg:livestock_merchant_hut"
+					type: "structure"
+				}
+				{
+					id: "1F4951A2F377E073"
+					item: { count: 1, id: "divinerpg:ehu_spawn_egg" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:adventure/they_wont_bite"
+					criterion: ""
+					id: "4B9779A1D6BF56F7"
+					type: "advancement"
+				}
+				{
+					advancement: "divinerpg:adventure/lonely_guy"
+					criterion: ""
+					id: "1FAB5BE085ADB6A7"
+					type: "advancement"
+				}
+			]
+			x: -47.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["298DACE37B696D1A"]
+			id: "0D48609E6B4E6C20"
+			optional: true
+			rewards: [{
+				id: "5F19C68D1CDE1DEC"
+				type: "xp"
+				xp: 38
+			}]
+			tasks: [
+				{
+					id: "01E971A29C44AC5D"
+					item: { count: 1, id: "divinerpg:husk_spawn_egg" }
+					type: "item"
+				}
+				{
+					id: "648165633FF35BA5"
+					item: { count: 1, id: "divinerpg:stone_golem_spawn_egg" }
+					type: "item"
+				}
+				{
+					id: "23E83F980DC3C050"
+					item: { count: 1, id: "divinerpg:smelter_spawn_egg" }
+					type: "item"
+				}
+				{
+					id: "201C67EB74D1EC13"
+					item: { count: 1, id: "divinerpg:snapper_spawn_egg" }
+					type: "item"
+				}
+				{
+					id: "50663B1ADAC89251"
+					item: { count: 1, id: "divinerpg:white_grizzle_spawn_egg" }
+					type: "item"
+				}
+				{
+					id: "0CBF9B1D8BC38B56"
+					item: { count: 1, id: "divinerpg:brown_grizzle_spawn_egg" }
+					type: "item"
+				}
+			]
+			x: -47.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["298DACE37B696D1A"]
+			icon: {
+				id: "divinerpg:chicken_dinner"
+			}
+			id: "10D5E1C38CF51660"
+			optional: true
+			rewards: [{
+				id: "17F92E1E2EF874D8"
+				type: "xp"
+				xp: 42
+			}]
+			tasks: [
+				{
+					id: "123689EE53809F84"
+					item: { count: 1, id: "divinerpg:chicken_dinner" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:husbandry/a_meal_to_remember"
+					criterion: ""
+					id: "33ED0D8B0C10866D"
+					type: "advancement"
+				}
+			]
+			x: -47.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["2D203ED624113371"]
+			icon: {
+				id: "divinerpg:palavence"
+			}
+			id: "110EDFDF47E5420C"
+			optional: true
+			rewards: [{
+				id: "7CB00AE092522C40"
+				type: "xp"
+				xp: 26
+			}]
+			tasks: [{
+				id: "2AF69F88F571D334"
+				item: { count: 1, id: "divinerpg:palavence" }
+				type: "item"
+			}]
+			x: -53.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["110EDFDF47E5420C"]
+			id: "0DFD7847A98BF8AB"
+			optional: true
+			rewards: [{
+				id: "7ACA232A772A48BE"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "52320815F2CC4D0B"
+				item: { count: 1, id: "divinerpg:elite_realmite_boots" }
+				type: "item"
+			}]
+			x: -53.0d
+			y: -5.1d
+		}
+		{
+			dependencies: ["0DFD7847A98BF8AB"]
+			id: "480A1447A1338C98"
+			optional: true
+			rewards: [{
+				id: "0CA43CD44758E76C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "071FCB2C3FD41E0C"
+				item: { count: 1, id: "divinerpg:elite_realmite_chestplate" }
+				type: "item"
+			}]
+			x: -53.5d
+			y: -5.6d
+		}
+		{
+			dependencies: ["0DFD7847A98BF8AB"]
+			id: "01CD702D84514C98"
+			optional: true
+			rewards: [{
+				id: "13FC62113820E82D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "44C0387275E80C45"
+				item: { count: 1, id: "divinerpg:elite_realmite_leggings" }
+				type: "item"
+			}]
+			x: -52.5d
+			y: -5.6d
+		}
+		{
+			dependencies: [
+				"480A1447A1338C98"
+				"01CD702D84514C98"
+			]
+			id: "3CF234E10EA71353"
+			optional: true
+			rewards: [{
+				id: "4672934B2FDE73B1"
+				type: "xp"
+				xp: 29
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "14B80785EA9D49E0"
+				item: { count: 1, id: "divinerpg:elite_realmite_helmet" }
+				type: "item"
+			}]
+			x: -53.0d
+			y: -6.1d
+		}
+		{
+			dependencies: ["2D203ED624113371"]
+			icon: {
+				id: "divinerpg:slime_sword"
+			}
+			id: "6803ACAF8F1B096D"
+			optional: true
+			rewards: [{
+				id: "31515A96FF63EE86"
+				type: "xp"
+				xp: 22
+			}]
+			tasks: [{
+				id: "04FAB6484A05BC68"
+				item: { count: 1, id: "divinerpg:slime_sword" }
+				type: "item"
+			}]
+			x: -51.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["050E3E5646ADAD0F"]
+			id: "637FED6BB025A220"
+			rewards: [{
+				id: "1475BBC972B2AB96"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "685FB8EAAA03E136"
+					item: { count: 1, id: "divinerpg:aquatic_pellets" }
+					type: "item"
+				}
+				{
+					id: "03D758FFF2924919"
+					item: { count: 1, id: "divinerpg:crab_claw" }
+					type: "item"
+				}
+			]
+			x: -41.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["637FED6BB025A220"]
+			id: "7C15EAD9FCCE54AA"
+			rewards: [{
+				id: "138CF94411A517EC"
+				type: "xp"
+				xp: 43
+			}]
+			tasks: [
+				{
+					id: "043D195EA81B5240"
+					item: { count: 1, id: "divinerpg:pure_aquatic_pellets" }
+					type: "item"
+				}
+				{
+					id: "4BC4BE680C63D15D"
+					item: { count: 1, id: "divinerpg:aquatic_ingot" }
+					type: "item"
+				}
+			]
+			x: -41.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["7C15EAD9FCCE54AA"]
+			id: "5198C41D74F62FF9"
+			optional: true
+			rewards: [{
+				id: "3E4CE19D77D7AC27"
+				type: "xp"
+				xp: 43
+			}]
+			tasks: [
+				{
+					id: "4F16CB17DDD7F1E7"
+					item: { count: 1, id: "divinerpg:whale_fin" }
+					type: "item"
+				}
+				{
+					id: "025F949FEE07712A"
+					item: { count: 1, id: "divinerpg:bowhead_anchor" }
+					type: "item"
+				}
+			]
+			x: -41.0d
+			y: -13.6d
+		}
+		{
+			dependencies: ["1C58E92FEAEA4F2D"]
+			id: "35ECC08167F30F94"
+			rewards: [{
+				id: "67810EDDBEBB6AC7"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					id: "184E9BCD926DADC7"
+					item: { count: 1, id: "divinerpg:bloodgem_ore" }
+					type: "item"
+				}
+				{
+					id: "64BD6FF15B345DCC"
+					item: { count: 1, id: "divinerpg:bloodgem" }
+					type: "item"
+				}
+				{
+					id: "0FAAD72BE9938517"
+					item: { count: 1, id: "divinerpg:bloodgem_sword" }
+					type: "item"
+				}
+			]
+			x: -25.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["35ECC08167F30F94"]
+			icon: {
+				id: "divinerpg:torridite_ingot"
+			}
+			id: "725C77DC8FA4CEDD"
+			rewards: [
+				{
+					id: "1F04359EB59DD1EE"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "24E83DDAB006659A"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "37333F3B8F9BFBD5"
+					item: { count: 1, id: "divinerpg:torridite_ore" }
+					type: "item"
+				}
+				{
+					id: "52411F58DDDE1AE1"
+					item: { count: 1, id: "divinerpg:torridite_ingot" }
+					type: "item"
+				}
+				{
+					id: "6A2FACFA68C73DE6"
+					item: { count: 1, id: "divinerpg:torridite_chunk" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:nether/the_original"
+					criterion: ""
+					id: "45F650736B68582B"
+					type: "advancement"
+				}
+			]
+			x: -23.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["725C77DC8FA4CEDD"]
+			id: "59EFD53C437F40CE"
+			rewards: [{
+				id: "774A1F8C5574BF98"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "25FB84645B97FC74"
+				item: { count: 1, id: "divinerpg:torridite_boots" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: -0.3d
+		}
+		{
+			dependencies: ["59EFD53C437F40CE"]
+			id: "79EE285ED5098F14"
+			rewards: [{
+				id: "54493C822028EC1B"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "562D85A5993AFCFF"
+				item: { count: 1, id: "divinerpg:torridite_chestplate" }
+				type: "item"
+			}]
+			x: -23.5d
+			y: -0.8d
+		}
+		{
+			dependencies: ["59EFD53C437F40CE"]
+			id: "27004B41AF443801"
+			rewards: [{
+				id: "3F4418D9ACD3C6BF"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "540291E6B74FC5F9"
+				item: { count: 1, id: "divinerpg:torridite_leggings" }
+				type: "item"
+			}]
+			x: -22.5d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"79EE285ED5098F14"
+				"27004B41AF443801"
+			]
+			id: "067E7F88129D7903"
+			rewards: [{
+				id: "645BC5D0FC300C6B"
+				type: "xp"
+				xp: 61
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "224B6C61A31A6296"
+				item: { count: 1, id: "divinerpg:torridite_helmet" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["725C77DC8FA4CEDD"]
+			icon: {
+				id: "divinerpg:hellfire"
+			}
+			id: "6294E7BD3CC336F8"
+			rewards: [{
+				id: "0CD90CA4B8A781A8"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					advancement: "divinerpg:nether/tormented_souls"
+					criterion: ""
+					id: "36EB342F866D532E"
+					type: "advancement"
+				}
+				{
+					id: "3F66A4FF794B6FF4"
+					item: { count: 1, id: "divinerpg:hellfire_sponge" }
+					type: "item"
+				}
+			]
+			x: -19.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["6294E7BD3CC336F8"]
+			icon: {
+				id: "divinerpg:hellstone_ingot"
+			}
+			id: "1C46F33F382AA256"
+			rewards: [
+				{
+					id: "27AE46FD57ADB7B5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0A6D0A0060C36BC1"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "28FD609F5CCE8492"
+					item: { count: 1, id: "divinerpg:hellstone_ingot" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:nether/pain_in_the_bar"
+					criterion: ""
+					id: "3AA0B6780F8E544E"
+					type: "advancement"
+				}
+			]
+			x: -15.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["067E7F88129D7903"]
+			id: "5F0ADE202FD93846"
+			rewards: [
+				{
+					id: "4CC260625B3C4C5A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "06B1E7362A90EAC4"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "3FE5DFA3EAD00824"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "divinerpg:hell_pig"
+					id: "20D8F6010FE7BAA0"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:hell_spider"
+					id: "38C31DB8BE77E920"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:wildfire"
+					id: "3FC73E456B3C37C5"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "1905FC13D13585DD"
+					item: { count: 1, id: "divinerpg:molten_shards" }
+					type: "item"
+				}
+			]
+			x: -25.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5F0ADE202FD93846"]
+			icon: {
+				id: "divinerpg:molten_stone"
+			}
+			id: "02691D5A2738352B"
+			rewards: [{
+				id: "533C792B5576E23E"
+				type: "xp"
+				xp: 48
+			}]
+			tasks: [{
+				id: "3FAE6F87862D083D"
+				item: { count: 1, id: "divinerpg:molten_stone" }
+				type: "item"
+			}]
+			x: -25.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5F0ADE202FD93846"]
+			icon: {
+				id: "divinerpg:sound_of_music"
+			}
+			id: "35FA9E057F1A09D5"
+			optional: true
+			rewards: [{
+				id: "10875066CD490AC2"
+				type: "xp"
+				xp: 56
+			}]
+			tasks: [
+				{
+					id: "204E7E57C1B5929E"
+					item: { count: 1, id: "divinerpg:sound_of_music" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:nether/off_key"
+					criterion: ""
+					id: "6B55CD091A564F80"
+					type: "advancement"
+				}
+			]
+			x: -25.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["35ECC08167F30F94"]
+			icon: {
+				id: "divinerpg:purple_blaze"
+			}
+			id: "1490AF27FC5DD700"
+			rewards: [
+				{
+					id: "308CA8AA5D9A91D5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "5A8B5CC0E22E7C39"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "3E1395355F9B80DE"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					entity: "divinerpg:scorcher"
+					id: "5BB88E5E9E0796E5"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "1760A1998009F005"
+					item: { count: 1, id: "divinerpg:purple_blaze" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:nether/scorching"
+					criterion: ""
+					id: "270B5D317327820F"
+					type: "advancement"
+				}
+			]
+			x: -21.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["1490AF27FC5DD700"]
+			id: "7E27FC3E4C7138BE"
+			rewards: [{
+				id: "0001B460A7490017"
+				type: "xp"
+				xp: 56
+			}]
+			tasks: [
+				{
+					id: "59A1D1815EFF37F0"
+					item: { count: 1, id: "divinerpg:inferno_sword" }
+					type: "item"
+				}
+				{
+					id: "006162F233053D33"
+					item: { count: 1, id: "divinerpg:infernal_flame" }
+					type: "item"
+				}
+			]
+			x: -19.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["7E27FC3E4C7138BE"]
+			icon: {
+				id: "divinerpg:king_of_scorchers_statue"
+			}
+			id: "32D5493E7CE42BB8"
+			rewards: [
+				{
+					id: "01B9B39D73D5BA5F"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "61BAFBC6D79AD769"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "73EA6F5979AE6BC6"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "25E89B04F25E353C"
+					item: { count: 1, id: "divinerpg:soulfire_stone" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:king_of_scorchers"
+					id: "33DBD32B97AF7C98"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "3CB7B4985E7676B2"
+					item: { count: 1, id: "divinerpg:fury_fire" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:nether/eternal_flame"
+					criterion: ""
+					id: "6858F09BB95C0E57"
+					type: "advancement"
+				}
+			]
+			x: -17.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["32D5493E7CE42BB8"]
+			id: "150025E4C3B19834"
+			optional: true
+			rewards: [{
+				id: "2525AEED866B50DE"
+				type: "xp"
+				xp: 56
+			}]
+			tasks: [
+				{
+					id: "06D77AAE9E02BAA4"
+					item: { count: 1, id: "divinerpg:soulfire_sword" }
+					type: "item"
+				}
+				{
+					id: "3323A283DE60660A"
+					item: { count: 1, id: "divinerpg:soulfire_bow" }
+					type: "item"
+				}
+				{
+					id: "0AD6370D03847D12"
+					item: { count: 1, id: "divinerpg:soulfire_arrow" }
+					type: "item"
+				}
+				{
+					id: "6D353ED6BCE9B04C"
+					item: { count: 1, id: "divinerpg:soulfire_lamp" }
+					type: "item"
+				}
+			]
+			x: -17.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["5F0ADE202FD93846"]
+			id: "3EBB7425B902B21B"
+			rewards: [{
+				id: "1465684498F36BED"
+				type: "xp"
+				xp: 73
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:ender_scrounge"
+					id: "2DD8B95BC576AABB"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:ender_spider"
+					id: "56F71F06D2F84949"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:ender_watcher"
+					id: "4B1464D0781B2753"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7AF91D933F5C827B"
+					item: { count: 1, id: "divinerpg:ender_shards" }
+					type: "item"
+				}
+				{
+					id: "698C38B658CACEB8"
+					item: { count: 1, id: "divinerpg:watching_eye" }
+					type: "item"
+				}
+			]
+			x: -23.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["3EBB7425B902B21B"]
+			id: "24CD42AA4B2770AE"
+			rewards: [{
+				id: "6A6FE93CB504103A"
+				type: "xp"
+				xp: 69
+			}]
+			tasks: [
+				{
+					id: "0E98C5C6734758D2"
+					item: { count: 1, id: "divinerpg:ender_stone" }
+					type: "item"
+				}
+				{
+					id: "43A11917B0E673B2"
+					item: { count: 1, id: "divinerpg:ender_sword" }
+					type: "item"
+				}
+				{
+					id: "404374E3AD069999"
+					item: { count: 1, id: "divinerpg:ender_scepter" }
+					type: "item"
+				}
+			]
+			x: -21.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["24CD42AA4B2770AE"]
+			id: "22899DB7AAF992FE"
+			optional: true
+			rewards: [{
+				id: "7966E4C2DB6FFBFA"
+				type: "xp"
+				xp: 52
+			}]
+			tasks: [
+				{
+					id: "4943CA1F4551CECC"
+					item: { count: 1, id: "divinerpg:ender_helmet" }
+					type: "item"
+				}
+				{
+					id: "5CDB19CE839BC224"
+					item: { count: 1, id: "divinerpg:ender_chestplate" }
+					type: "item"
+				}
+				{
+					id: "39C716CF037D720B"
+					item: { count: 1, id: "divinerpg:ender_leggings" }
+					type: "item"
+				}
+				{
+					id: "4E198F567105EAB6"
+					item: { count: 1, id: "divinerpg:ender_boots" }
+					type: "item"
+				}
+				{
+					id: "467A33CCFAEFFA33"
+					item: { count: 1, id: "divinerpg:ender_bow" }
+					type: "item"
+				}
+				{
+					id: "2A0975A59B3DE398"
+					item: { count: 1, id: "divinerpg:ender_arrow" }
+					type: "item"
+				}
+			]
+			x: -21.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["24CD42AA4B2770AE"]
+			icon: {
+				id: "divinerpg:ender_triplets_spawn_egg"
+			}
+			id: "112588AFA9F998AD"
+			rewards: [{
+				id: "0A518BD224A5F751"
+				type: "xp"
+				xp: 67
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:ender_triplets"
+					id: "5E284CED0156C865"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "divinerpg:end/triple_the_danger"
+					criterion: ""
+					id: "261C345F4378092B"
+					type: "advancement"
+				}
+			]
+			x: -19.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["112588AFA9F998AD"]
+			icon: {
+				id: "divinerpg:angelic_chestplate"
+			}
+			id: "1489FBE67F71A668"
+			optional: true
+			rewards: [
+				{
+					id: "115401F3BC830050"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "216D7722B4D2F866"
+					type: "xp"
+					xp: 63
+				}
+			]
+			tasks: [
+				{
+					id: "7D016D36E01E3530"
+					item: { count: 1, id: "divinerpg:angelic_helmet" }
+					type: "item"
+				}
+				{
+					id: "01020E8C72A61F78"
+					item: { count: 1, id: "divinerpg:angelic_chestplate" }
+					type: "item"
+				}
+				{
+					id: "41AC8354A852CAEC"
+					item: { count: 1, id: "divinerpg:angelic_leggings" }
+					type: "item"
+				}
+				{
+					id: "2CD32F9129E9B32F"
+					item: { count: 1, id: "divinerpg:angelic_boots" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:end/when_pigs_fly"
+					criterion: ""
+					id: "72BDA41CB6A1E9E4"
+					type: "advancement"
+				}
+			]
+			x: -19.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1C46F33F382AA256"]
+			icon: {
+				id: "divinerpg:the_watcher_statue"
+			}
+			id: "37D7EEAA175010F3"
+			rewards: [
+				{
+					id: "5B91B618EEAB28CC"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "44DD9082F18D764A"
+					type: "xp"
+					xp: 67
+				}
+			]
+			tasks: [
+				{
+					id: "3758AFD6030855B1"
+					item: { count: 1, id: "divinerpg:call_of_the_watcher" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:the_watcher"
+					id: "1BD5BD61D92C205E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "3E5B41C1D518EBBE"
+					item: { count: 1, id: "divinerpg:divine_shards" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:nether/overseeing_eye"
+					criterion: ""
+					id: "413EAC82ABE37B80"
+					type: "advancement"
+				}
+			]
+			x: -13.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["1C46F33F382AA256"]
+			icon: {
+				id: "divinerpg:ancient_entity_statue"
+			}
+			id: "02F044CCB54685E4"
+			rewards: [
+				{
+					id: "73FCE31E89C58759"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "52AE9C3198C6CA69"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "1DF5D8D84BBE4197"
+					type: "xp"
+					xp: 69
+				}
+			]
+			tasks: [
+				{
+					id: "3309602539BEE867"
+					item: { count: 1, id: "divinerpg:mysterious_clock" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:ancient_entity"
+					id: "78E9460A9D518D01"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "divinerpg:divine/towering_guardian"
+					criterion: ""
+					id: "15C596D66D744BE1"
+					type: "advancement"
+				}
+			]
+			x: -13.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1C46F33F382AA256"]
+			icon: {
+				id: "divinerpg:ayeraco_statue"
+			}
+			id: "7A794D5D7F0767ED"
+			rewards: [
+				{
+					id: "5678DAC854FB333A"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "693A0242EA4C0A2C"
+					type: "xp"
+					xp: 69
+				}
+			]
+			tasks: [
+				{
+					id: "0DF3A00D58A2C6BD"
+					item: { count: 1, id: "divinerpg:horde_horn" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:end/blown_away"
+					criterion: ""
+					id: "6324B225C23EA697"
+					type: "advancement"
+				}
+				{
+					entity: "divinerpg:red_ayeraco"
+					id: "1345E53914B89DE4"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:green_ayeraco"
+					id: "27BF604A413B7D82"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:blue_ayeraco"
+					id: "6E72F8D106FBCD09"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:yellow_ayeraco"
+					id: "562A31D6D5BA50AE"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:purple_ayeraco"
+					id: "2CE226CC3CF1144A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:pink_ayeraco"
+					id: "5D655B92A0E5ACFE"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -13.0d
+			y: 0.8d
+		}
+		{
+			dependencies: [
+				"37D7EEAA175010F3"
+				"02F044CCB54685E4"
+				"7A794D5D7F0767ED"
+			]
+			id: "49528506BF09A88D"
+			rewards: [{
+				id: "59958E3F7B86C5BD"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					id: "629DDEA3EE32065F"
+					item: { count: 1, id: "divinerpg:divine_shards" }
+					type: "item"
+				}
+				{
+					id: "5AEE9F06EBDF920E"
+					item: { count: 1, id: "divinerpg:divine_stone" }
+					type: "item"
+				}
+			]
+			x: -11.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["49528506BF09A88D"]
+			icon: {
+				id: "divinerpg:divine_chestplate"
+			}
+			id: "6336286EC8422F0E"
+			rewards: [{
+				id: "2008DDEAA4935191"
+				type: "xp"
+				xp: 69
+			}]
+			tasks: [
+				{
+					id: "3CBE7F0593040D19"
+					item: { count: 1, id: "divinerpg:divine_sword" }
+					type: "item"
+				}
+				{
+					id: "69802091EFA5EC7F"
+					item: { count: 1, id: "divinerpg:divine_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "2B4FC60F242EC3F7"
+					item: { count: 1, id: "divinerpg:divine_helmet" }
+					type: "item"
+				}
+				{
+					id: "34591C5A3A7FD468"
+					item: { count: 1, id: "divinerpg:divine_chestplate" }
+					type: "item"
+				}
+				{
+					id: "4B66D169E3D6733B"
+					item: { count: 1, id: "divinerpg:divine_leggings" }
+					type: "item"
+				}
+				{
+					id: "3A192DD6584F5421"
+					item: { count: 1, id: "divinerpg:divine_boots" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/a_divine_plan"
+					criterion: ""
+					id: "70FA93B78CA48517"
+					type: "advancement"
+				}
+				{
+					advancement: "divinerpg:divine/attempt_at_ascension"
+					criterion: ""
+					id: "326A9B695B53E892"
+					type: "advancement"
+				}
+			]
+			x: -11.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1490AF27FC5DD700"]
+			icon: {
+				id: "divinerpg:scorching_sword"
+			}
+			id: "559D2A91EAE71D8B"
+			optional: true
+			rewards: [{
+				id: "4F766429A0B809AB"
+				type: "xp"
+				xp: 48
+			}]
+			tasks: [{
+				id: "6B5DA96B85E3D459"
+				item: { count: 1, id: "divinerpg:scorching_sword" }
+				type: "item"
+			}]
+			x: -21.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1490AF27FC5DD700"]
+			id: "6B702F8FF1C08296"
+			optional: true
+			rewards: [{
+				id: "71B1C4FF79DD8C04"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [
+				{
+					id: "5DCDECBA70E1B477"
+					item: { count: 1, id: "divinerpg:healing_stone" }
+					type: "item"
+				}
+				{
+					id: "300CF813470C2D70"
+					item: { count: 1, id: "divinerpg:serenade_of_health" }
+					type: "item"
+				}
+			]
+			x: -19.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["6336286EC8422F0E"]
+			icon: {
+				id: "divinerpg:divine_rock"
+			}
+			id: "425542381477F021"
+			optional: true
+			rewards: [{
+				id: "1D75C9AF3402FAFF"
+				type: "xp"
+				xp: 47
+			}]
+			tasks: [{
+				id: "7FD323A1E616FFE0"
+				item: { count: 1, id: "divinerpg:divine_rock" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["13FDC3D664759A4C"]
+			icon: {
+				id: "divinerpg:snow_globe"
+			}
+			id: "2BE972D73D17034E"
+			rewards: [{
+				id: "1EFBE52621AF166C"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					id: "7FCF3E5EE6661C8E"
+					item: { count: 1, id: "divinerpg:snow_globe" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/observing_the_cold"
+					criterion: ""
+					id: "155E3E70443276E6"
+					type: "advancement"
+				}
+			]
+			x: -37.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["13FDC3D664759A4C"]
+			id: "735B640B983BDC85"
+			rewards: [{
+				id: "683A95D4FD630ADF"
+				type: "xp"
+				xp: 61
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:frost"
+					id: "0E35841D4836BD53"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "6967965E9AF5A597"
+					item: { count: 1, id: "divinerpg:ice_shards" }
+					type: "item"
+				}
+				{
+					id: "5EB77E7AF5F7FF3A"
+					item: { count: 1, id: "divinerpg:ice_stone" }
+					type: "item"
+				}
+			]
+			x: -35.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["735B640B983BDC85"]
+			icon: {
+				id: "divinerpg:icy_fire"
+			}
+			id: "2A9060EAFF34ED79"
+			rewards: [
+				{
+					id: "0EF4E3EC3572E3F6"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "278CFE7779751932"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "5037BC12ED8859ED"
+					type: "xp"
+					xp: 69
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "divinerpg:divine/freezing_fire"
+					criterion: ""
+					id: "70EDD5B7A707D572"
+					type: "advancement"
+				}
+				{
+					id: "0288ABEFBFBB569D"
+					item: { count: 1, id: "divinerpg:frozen_stone" }
+					type: "item"
+				}
+				{
+					id: "783469D2F73B9751"
+					item: { count: 1, id: "divinerpg:frosted_glass" }
+					type: "item"
+				}
+			]
+			x: -31.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["2A9060EAFF34ED79"]
+			icon: {
+				id: "divinerpg:frozen_clock"
+			}
+			id: "1C58E92FEAEA4F2D"
+			rewards: [{
+				id: "1A00E1929DFF6838"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [
+				{
+					id: "44049F31FAE78ECB"
+					item: { count: 1, id: "divinerpg:frozen_clock" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/temporal_recalibration"
+					criterion: ""
+					id: "5B8D3BA90ADB66C5"
+					type: "advancement"
+				}
+			]
+			x: -27.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["2A9060EAFF34ED79"]
+			icon: {
+				id: "divinerpg:iceika_portal"
+			}
+			id: "2586D0EC8C8EF70C"
+			rewards: [
+				{
+					id: "0079817D1BF9DFF5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "75F3C0AD95A35792"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "2EE20F58299A14C6"
+					type: "xp"
+					xp: 72
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "458EA4E7F14FCB69"
+					item: { count: 1, id: "divinerpg:snow_globe" }
+					type: "item"
+				}
+				{
+					dimension: "divinerpg:iceika"
+					id: "20C8B621E763915F"
+					type: "dimension"
+				}
+				{
+					advancement: "divinerpg:iceika/root"
+					criterion: ""
+					id: "073564BDFEA44949"
+					type: "advancement"
+				}
+			]
+			x: -29.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["2586D0EC8C8EF70C"]
+			icon: {
+				id: "divinerpg:frozen_grass"
+			}
+			id: "627BF3D61E7FC82E"
+			rewards: [{
+				id: "12889D2CDDED9FA5"
+				type: "xp"
+				xp: 70
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					biome: "divinerpg:iceika/tundra"
+					id: "24C9FFA727B808F8"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/chill_passage"
+					id: "69D3D19A6FE642C6"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/snowy_peaks"
+					id: "15C5A7E546DDC20C"
+					type: "biome"
+				}
+			]
+			x: -25.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["627BF3D61E7FC82E"]
+			icon: {
+				id: "divinerpg:ice_stone"
+			}
+			id: "04A9DBEBB01ADFC4"
+			rewards: [
+				{
+					id: "5111894641823D26"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "39712A983A2EE225"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					biome: "divinerpg:iceika/frozen_peaks"
+					id: "4A98B9FCBCBBE45B"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/ice_spikes"
+					id: "2E8B4D732F8DB751"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/geyser_plateau"
+					id: "508034F061C385E1"
+					type: "biome"
+				}
+			]
+			x: -23.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["04A9DBEBB01ADFC4"]
+			icon: {
+				id: "divinerpg:cozybark_log"
+			}
+			id: "461DCFB2F9C9767E"
+			rewards: [{
+				id: "22CA66D6E7D043E3"
+				type: "xp"
+				xp: 69
+			}]
+			tasks: [
+				{
+					biome: "divinerpg:iceika/shiverspine_forest"
+					id: "7F016ABDEBD1BAFA"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/cozybark_forest"
+					id: "3CE0B9F3976DDBC3"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/fractal_forest"
+					id: "06DC5A114620CDEC"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/borealis_steeps"
+					id: "325B20D6E33BE5AC"
+					type: "biome"
+				}
+			]
+			x: -19.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["461DCFB2F9C9767E"]
+			icon: {
+				id: "divinerpg:gravestone"
+			}
+			id: "31D46F49BBA04C4D"
+			rewards: [{
+				id: "2DD6F94222CEFE75"
+				type: "xp"
+				xp: 64
+			}]
+			tasks: [
+				{
+					biome: "divinerpg:iceika/morgue_marsh"
+					id: "2C7C0ADE1244486F"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/snow_bog"
+					id: "1969E02CE122CC20"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/boneyard"
+					id: "52BE58B681DD8B22"
+					type: "biome"
+				}
+			]
+			x: -15.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["31D46F49BBA04C4D"]
+			icon: {
+				id: "divinerpg:whale_fin"
+			}
+			id: "7D4D6CDACFD6F26B"
+			rewards: [{
+				id: "11DE0820712D637D"
+				type: "xp"
+				xp: 68
+			}]
+			tasks: [
+				{
+					biome: "divinerpg:iceika/ice_sheet"
+					id: "3EC17BE64BBA1F19"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/frozen_ocean"
+					id: "3483F0AA1CF3D597"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/deep_frozen_ocean"
+					id: "65A7D7309C60E4C4"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/thermal_vents"
+					id: "7B3CCE655F1CEF4E"
+					type: "biome"
+				}
+			]
+			x: -13.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["7D4D6CDACFD6F26B"]
+			icon: {
+				id: "divinerpg:olivine"
+			}
+			id: "691BF17FB58DEAEE"
+			rewards: [{
+				id: "476B6EEAAD4D1BFA"
+				type: "xp"
+				xp: 69
+			}]
+			tasks: [
+				{
+					biome: "divinerpg:iceika/chilly_cavern"
+					id: "528CB6B7CB64DF94"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/glowing_deep"
+					id: "242890A6BEDB58B2"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/sheltered_garden"
+					id: "26C7472F88F905CC"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:iceika/frozen_menagerie"
+					id: "2B17A8CDE45FC16E"
+					type: "biome"
+				}
+			]
+			x: -11.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["627BF3D61E7FC82E"]
+			id: "7A5225697255A558"
+			rewards: [{
+				id: "521F62287BCDA90E"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:mamoth"
+					id: "0AC5CF13AAEADDB7"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:sabear"
+					id: "2DCE376E12FF7DFF"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:seng"
+					id: "7DBA2C6B3F1DB025"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:robbin"
+					id: "47AE47A7406B11F3"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:rollum"
+					id: "3CF18EEFDD6EEE72"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:wolpertinger"
+					id: "038DF4DAED376F69"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:snow_skipper"
+					id: "62C22DBD9F6F0ACA"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:blubbertusk"
+					id: "03B0987DF3A88309"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:dolossal"
+					id: "3F1A0E6C3AB4689E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -25.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["7A5225697255A558"]
+			icon: {
+				id: "divinerpg:seng_fur_chestplate"
+			}
+			id: "38DF0D10FAEC9365"
+			rewards: [{
+				id: "435DC0E9C3822B52"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					id: "6B2D1D4F8D35C55B"
+					item: { count: 1, id: "divinerpg:seng_fur" }
+					type: "item"
+				}
+				{
+					id: "65D27553EF091025"
+					item: { count: 1, id: "divinerpg:seng_fur_helmet" }
+					type: "item"
+				}
+				{
+					id: "12A828F603D9F7DD"
+					item: { count: 1, id: "divinerpg:seng_fur_chestplate" }
+					type: "item"
+				}
+				{
+					id: "3A98718F23E890CC"
+					item: { count: 1, id: "divinerpg:seng_fur_leggings" }
+					type: "item"
+				}
+				{
+					id: "17FFACDBE5014F08"
+					item: { count: 1, id: "divinerpg:seng_fur_boots" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:iceika/sapphire_beast"
+					criterion: ""
+					id: "16E28F19FC81F21A"
+					type: "advancement"
+				}
+				{
+					advancement: "divinerpg:iceika/what_makes_you_beautiful"
+					criterion: ""
+					id: "33DE1649209B424E"
+					type: "advancement"
+				}
+			]
+			x: -25.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["5497585DFB8296F6"]
+			icon: {
+				id: "divinerpg:capacitor"
+			}
+			id: "3C539A31097A6E1A"
+			rewards: [{
+				id: "35DC5DC86C50A3D3"
+				type: "xp"
+				xp: 73
+			}]
+			tasks: [
+				{
+					id: "35AB75E29DFC5AEB"
+					item: { count: 1, id: "divinerpg:blubber" }
+					type: "item"
+				}
+				{
+					id: "47E93B47A63D2132"
+					item: { count: 1, id: "divinerpg:capacitor" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:iceika/advanced_technology"
+					criterion: ""
+					id: "7D114799ACFD698C"
+					type: "advancement"
+				}
+			]
+			x: -31.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["04A9DBEBB01ADFC4"]
+			id: "654F618409EBA2CA"
+			rewards: [{
+				id: "58328E58D10979B2"
+				type: "xp"
+				xp: 66
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:fractite"
+					id: "32ED45B19D4FFFED"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:glacide"
+					id: "1A028A51E1603A49"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:glacon"
+					id: "07B600580D0A540C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:alicanto"
+					id: "49939E52EB1C960B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:pale_archer"
+					id: "3989AD146DF894E1"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:frozen_flesh"
+					id: "37848CAB07093D44"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:hastreus"
+					id: "16FC60AA094B91BD"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:pink_ghost_glider"
+					id: "74DEA4A266CFF46B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -21.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["461DCFB2F9C9767E"]
+			id: "140B813B60FE87C5"
+			rewards: [{
+				id: "197F27E2B275FA06"
+				type: "xp"
+				xp: 54
+			}]
+			tasks: [
+				{
+					id: "228FDC628C9FEF4B"
+					item: { count: 1, id: "divinerpg:shiverspine_log" }
+					type: "item"
+				}
+				{
+					id: "0F691655ACA9FA8E"
+					item: { count: 1, id: "divinerpg:cozybark_log" }
+					type: "item"
+				}
+				{
+					id: "2A20600297E01AFD"
+					item: { count: 1, id: "divinerpg:auroraoak_log" }
+					type: "item"
+				}
+				{
+					id: "0963547DBD272EE1"
+					item: { count: 1, id: "divinerpg:streamleaf_log" }
+					type: "item"
+				}
+			]
+			x: -19.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["31D46F49BBA04C4D"]
+			id: "58200F035A8BF3C8"
+			rewards: [{
+				id: "15E1A1594E1160CC"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					id: "6001FA87DCE3CAA6"
+					item: { count: 1, id: "divinerpg:winterbloom" }
+					type: "item"
+				}
+				{
+					id: "10E5EBF40F147CAD"
+					item: { count: 1, id: "divinerpg:crimpetal" }
+					type: "item"
+				}
+				{
+					id: "377468AC1B99874C"
+					item: { count: 1, id: "divinerpg:thermoliage" }
+					type: "item"
+				}
+				{
+					id: "6BB4B7575BECC6D5"
+					item: { count: 1, id: "divinerpg:wisp_leaf" }
+					type: "item"
+				}
+				{
+					id: "1723B1836B0FB09C"
+					item: { count: 1, id: "divinerpg:globebrush" }
+					type: "item"
+				}
+				{
+					id: "48F0D8C9261E4039"
+					item: { count: 1, id: "divinerpg:gravestone" }
+					type: "item"
+				}
+			]
+			x: -17.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["7D4D6CDACFD6F26B"]
+			id: "4C3A7EA8BF2B0751"
+			rewards: [
+				{
+					id: "733F0E6E5F4149C9"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "4E755C4A39415EB0"
+					type: "xp"
+					xp: 72
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:whale"
+					id: "2250E31196AC0F6E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:aequorea"
+					id: "5AA7A274E609FA95"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:cauldron_fish"
+					id: "543370E037305F03"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:liopleurodon"
+					id: "23C2A2D3D987B148"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -13.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["4C3A7EA8BF2B0751"]
+			id: "6D6D9AF084BC2316"
+			rewards: [{
+				id: "6FB54398D9BBE41A"
+				type: "xp"
+				xp: 57
+			}]
+			tasks: [
+				{
+					id: "5EA071661E20907E"
+					item: { count: 1, id: "divinerpg:whale_fin" }
+					type: "item"
+				}
+				{
+					id: "3D33C759F8552A35"
+					item: { count: 1, id: "divinerpg:liopleurodon_teeth" }
+					type: "item"
+				}
+				{
+					id: "0F12F69D7E8F2596"
+					item: { count: 1, id: "divinerpg:liopleurodon_skull" }
+					type: "item"
+				}
+			]
+			x: -13.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["691BF17FB58DEAEE"]
+			icon: {
+				id: "divinerpg:glowsprout"
+			}
+			id: "7254D36ADC892CBA"
+			rewards: [{
+				id: "13B97F959804134E"
+				type: "xp"
+				xp: 69
+			}]
+			tasks: [
+				{
+					id: "545EB8132AAAFF97"
+					item: { count: 1, id: "divinerpg:glowsprout" }
+					type: "item"
+				}
+				{
+					id: "686B5B8200950B4E"
+					item: { count: 1, id: "divinerpg:lowsprout" }
+					type: "item"
+				}
+				{
+					id: "51B6C51366CB1AA6"
+					item: { count: 1, id: "divinerpg:slowsprout" }
+					type: "item"
+				}
+				{
+					id: "2D9D05E7BE300541"
+					item: { count: 1, id: "divinerpg:brittle_grass" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:iceika/feed_them_brittle_glass"
+					criterion: ""
+					id: "33DBF561494F094A"
+					type: "advancement"
+				}
+			]
+			x: -9.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["7254D36ADC892CBA"]
+			id: "44ED6164A453A58D"
+			rewards: [{
+				id: "233ED26C79A9990C"
+				type: "xp"
+				xp: 57
+			}]
+			tasks: [
+				{
+					id: "644691FAD48D1D6C"
+					item: { count: 1, id: "divinerpg:olivine" }
+					type: "item"
+				}
+				{
+					id: "0D44E3D9CB1F605D"
+					item: { count: 1, id: "divinerpg:olivine_cluster" }
+					type: "item"
+				}
+				{
+					id: "06619FDE970871C3"
+					item: { count: 1, id: "divinerpg:budding_olivine" }
+					type: "item"
+				}
+				{
+					id: "14EF40727B3B1A52"
+					item: { count: 1, id: "divinerpg:glaciline" }
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["627BF3D61E7FC82E"]
+			icon: {
+				id: "divinerpg:frozen_bricks"
+			}
+			id: "3D14126BCB17C5EF"
+			rewards: [{
+				id: "7F423E19299D9C5A"
+				type: "xp"
+				xp: 68
+			}]
+			tasks: [{
+				id: "4908648D683748FD"
+				structure: "divinerpg:iceika/village"
+				type: "structure"
+			}]
+			x: -23.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["3D14126BCB17C5EF"]
+			icon: {
+				id: "divinerpg:oxdrite_lamp"
+			}
+			id: "014463FD44BB60B8"
+			rewards: [{
+				id: "184A94A51A2750DC"
+				type: "xp"
+				xp: 65
+			}]
+			tasks: [{
+				id: "4DE86B7DBD2006E4"
+				structure: "divinerpg:iceika/surface_workshop"
+				type: "structure"
+			}]
+			x: -21.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["014463FD44BB60B8"]
+			icon: {
+				id: "divinerpg:snowflake"
+			}
+			id: "7BF49C9B92D3337F"
+			rewards: [{
+				id: "186B2AD077F8BBB4"
+				type: "xp"
+				xp: 69
+			}]
+			tasks: [
+				{
+					advancement: "divinerpg:iceika/a_lil_gift"
+					criterion: ""
+					id: "666AB0591446D369"
+					type: "advancement"
+				}
+				{
+					id: "2043FF6FE359F228"
+					item: { count: 1, id: "divinerpg:snowflake" }
+					type: "item"
+				}
+			]
+			x: -19.0d
+			y: 10.4d
+		}
+		{
+			dependencies: ["7BF49C9B92D3337F"]
+			icon: {
+				id: "divinerpg:frostking_sword"
+			}
+			id: "446175AD5E43882F"
+			rewards: [{
+				id: "2096134EB704FF76"
+				type: "xp"
+				xp: 58
+			}]
+			tasks: [
+				{
+					id: "524C79BE72B40BD7"
+					item: { count: 1, id: "divinerpg:frostking_sword" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:iceika/a_lil_tinkering"
+					criterion: ""
+					id: "6A51F1CC06CF74BF"
+					type: "advancement"
+				}
+			]
+			x: -17.0d
+			y: 10.4d
+		}
+		{
+			dependencies: ["7BF49C9B92D3337F"]
+			id: "0EA587B396BB0BF1"
+			optional: true
+			rewards: [{
+				id: "11F8F584F04065DC"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					id: "28FF3845CE251D80"
+					item: { count: 1, id: "divinerpg:chocolate_log" }
+					type: "item"
+				}
+				{
+					id: "0A9AB3326A89CD8D"
+					item: { count: 1, id: "divinerpg:egg_nog" }
+					type: "item"
+				}
+				{
+					id: "74C1DB5FE54AD2E3"
+					item: { count: 1, id: "divinerpg:fruit_cake" }
+					type: "item"
+				}
+				{
+					id: "3F6EA0585D5BE456"
+					item: { count: 1, id: "divinerpg:peppermints" }
+					type: "item"
+				}
+				{
+					id: "1220EBD51658AFBE"
+					item: { count: 1, id: "divinerpg:snow_cones" }
+					type: "item"
+				}
+				{
+					id: "12389EBBD5046B71"
+					item: { count: 1, id: "divinerpg:sound_of_carols" }
+					type: "item"
+				}
+			]
+			x: -19.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0EA587B396BB0BF1"]
+			icon: {
+				id: "divinerpg:santa_helmet"
+			}
+			id: "070FCCA08F5FC9EF"
+			optional: true
+			rewards: [
+				{
+					id: "08F0DD57CB1DDB4B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "51E7D7F2CDF01670"
+					type: "xp"
+					xp: 58
+				}
+			]
+			tasks: [
+				{
+					id: "015FF07DD5DBC010"
+					item: { count: 1, id: "divinerpg:santa_helmet" }
+					type: "item"
+				}
+				{
+					id: "16739BDEBC4433EB"
+					item: { count: 1, id: "divinerpg:santa_chestplate" }
+					type: "item"
+				}
+				{
+					id: "0D3997314F59DFE7"
+					item: { count: 1, id: "divinerpg:santa_leggings" }
+					type: "item"
+				}
+				{
+					id: "5AFFA1E5FF012F45"
+					item: { count: 1, id: "divinerpg:santa_boots" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:iceika/merry_xmas"
+					criterion: ""
+					id: "6C4FCCFF5C51D829"
+					type: "advancement"
+				}
+			]
+			x: -19.0d
+			y: 13.6d
+		}
+		{
+			dependencies: ["3D14126BCB17C5EF"]
+			icon: {
+				id: "divinerpg:sabear_sabre"
+			}
+			id: "2B653B3D9C75C010"
+			rewards: [{
+				id: "70238B3AD52834E1"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					id: "4211F3C6E8B9102F"
+					structure: "divinerpg:iceika/groglin_village"
+					type: "structure"
+				}
+				{
+					id: "2A3BAC454BF74FDC"
+					item: { count: 1, id: "divinerpg:sabear_sabre" }
+					type: "item"
+				}
+			]
+			x: -23.0d
+			y: 10.4d
+		}
+		{
+			dependencies: ["2B653B3D9C75C010"]
+			icon: {
+				id: "divinerpg:frost_sword"
+			}
+			id: "41A2A24B6DC5E5DE"
+			rewards: [{
+				id: "19A2748B1F300C11"
+				type: "xp"
+				xp: 62
+			}]
+			tasks: [
+				{
+					id: "1CBCA4AEA1BBC682"
+					structure: "divinerpg:iceika/gruzzorlug_village"
+					type: "structure"
+				}
+				{
+					id: "6D345E3905D027DB"
+					item: { count: 1, id: "divinerpg:frost_sword" }
+					type: "item"
+				}
+			]
+			x: -23.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["41A2A24B6DC5E5DE"]
+			icon: {
+				id: "divinerpg:anthracite"
+			}
+			id: "1E57DB1113BF30B6"
+			rewards: [{
+				id: "014E17AC1FE360DF"
+				type: "xp"
+				xp: 58
+			}]
+			tasks: [
+				{
+					id: "758268B02AF04F6A"
+					structure: "divinerpg:iceika/surface_gruzzorlug"
+					type: "structure"
+				}
+				{
+					id: "253726991E2F0AE6"
+					item: { count: 1, id: "divinerpg:anthracite" }
+					type: "item"
+				}
+			]
+			x: -21.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["58200F035A8BF3C8"]
+			icon: {
+				id: "minecraft:bone_block"
+			}
+			id: "630ECAA9A63B10B4"
+			rewards: [{
+				id: "20909E394E46699B"
+				type: "xp"
+				xp: 58
+			}]
+			tasks: [
+				{
+					id: "42B7EB462C89ADBE"
+					structure: "divinerpg:iceika/whale_skull"
+					type: "structure"
+				}
+				{
+					advancement: "divinerpg:iceika/boneyard"
+					criterion: ""
+					id: "397742B0215F84CC"
+					type: "advancement"
+				}
+			]
+			x: -17.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["4C3A7EA8BF2B0751"]
+			icon: {
+				id: "divinerpg:kitra_statue"
+			}
+			id: "5844D986834B9C3E"
+			rewards: [
+				{
+					id: "261F48E3F355B3C4"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "3AA44E6ABEEBFB75"
+					type: "xp"
+					xp: 58
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:kitra"
+					id: "504EA2909CD7C47F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "77FF7AE54325CE2D"
+					item: { count: 1, id: "divinerpg:calcified_brain" }
+					type: "item"
+				}
+				{
+					id: "16ECEAA3DCD91811"
+					item: { count: 1, id: "divinerpg:icicle_dagger" }
+					type: "item"
+				}
+				{
+					id: "227F6F843F01FB81"
+					item: { count: 1, id: "divinerpg:sound_of_whales" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:iceika/kill_kitra"
+					criterion: ""
+					id: "76C92E1E9626A4CF"
+					type: "advancement"
+				}
+			]
+			x: -15.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["2586D0EC8C8EF70C"]
+			icon: {
+				id: "divinerpg:icy_bricks"
+			}
+			id: "1764332A15649D4A"
+			rewards: [{
+				id: "0EC0F23D37613682"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [
+				{
+					id: "1B721FB59D4432DB"
+					structure: "divinerpg:iceika/dungeon"
+					type: "structure"
+				}
+				{
+					advancement: "divinerpg:iceika/icy_catacombs"
+					criterion: ""
+					id: "4B454C078EBC21F5"
+					type: "advancement"
+				}
+			]
+			x: -29.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["1764332A15649D4A"]
+			id: "2EF971A15E8EC10A"
+			rewards: [{
+				id: "572BE03AF79A6FDA"
+				type: "xp"
+				xp: 54
+			}]
+			tasks: [
+				{
+					id: "6543D7BF13CC849E"
+					item: { count: 1, id: "divinerpg:frost_cannon" }
+					type: "item"
+				}
+				{
+					id: "3787414A88B124E9"
+					item: { count: 1, id: "divinerpg:glacial_blade" }
+					type: "item"
+				}
+				{
+					id: "035F895EB00CDFC8"
+					item: { count: 1, id: "divinerpg:icicle_bane" }
+					type: "item"
+				}
+				{
+					id: "0BC8B8942F03415D"
+					item: { count: 1, id: "divinerpg:frossivence" }
+					type: "item"
+				}
+				{
+					id: "1E76B2C02FE87C56"
+					item: { count: 1, id: "divinerpg:frozen_helmet" }
+					type: "item"
+				}
+				{
+					id: "6693A43D92A44E80"
+					item: { count: 1, id: "divinerpg:frozen_chestplate" }
+					type: "item"
+				}
+			]
+			x: -29.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["2586D0EC8C8EF70C"]
+			icon: {
+				id: "divinerpg:oxdrite_ingot"
+			}
+			id: "5497585DFB8296F6"
+			rewards: [{
+				id: "146D478B55658DD8"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [
+				{
+					id: "7E636804DF50BA62"
+					item: { count: 1, id: "divinerpg:oxdrite_ore" }
+					type: "item"
+				}
+				{
+					id: "37550FCF5310DF70"
+					item: { count: 1, id: "divinerpg:oxdrite_ingot" }
+					type: "item"
+				}
+				{
+					id: "733EAA328403C434"
+					item: { count: 1, id: "divinerpg:oxdrite_pickaxe" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:iceika/chocolate_ore"
+					criterion: ""
+					id: "2CECFAAE57E07AE6"
+					type: "advancement"
+				}
+			]
+			x: -29.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["3C539A31097A6E1A"]
+			id: "461BB6218FA5CEB1"
+			rewards: [{
+				id: "2F8C176589728397"
+				type: "xp"
+				xp: 58
+			}]
+			tasks: [
+				{
+					id: "0C13FC9EE9623852"
+					item: { count: 1, id: "divinerpg:anthracite_ore" }
+					type: "item"
+				}
+				{
+					id: "3B9BE32376EC9F0F"
+					item: { count: 1, id: "divinerpg:anthracite" }
+					type: "item"
+				}
+				{
+					id: "600C8C454701FB38"
+					item: { count: 1, id: "divinerpg:coalstone" }
+					type: "item"
+				}
+				{
+					id: "3E0BF4E4DA6DB53E"
+					item: { count: 1, id: "divinerpg:coalstone_furnace" }
+					type: "item"
+				}
+			]
+			x: -33.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["461BB6218FA5CEB1"]
+			icon: {
+				id: "divinerpg:frosted_chest"
+			}
+			id: "0F02D3879F76336D"
+			rewards: [{
+				id: "13D19D6E63E23C95"
+				type: "xp"
+				xp: 56
+			}]
+			tasks: [
+				{
+					id: "1A152BA481749217"
+					item: { count: 1, id: "divinerpg:frosted_chest" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:iceika/frozen_goods"
+					criterion: ""
+					id: "24EBB21B1DD960E1"
+					type: "advancement"
+				}
+			]
+			x: -33.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["691BF17FB58DEAEE"]
+			icon: {
+				id: "divinerpg:frozen_grass"
+			}
+			id: "4E3E106A3A19A039"
+			rewards: [{
+				id: "431F84E57E7567B9"
+				type: "xp"
+				xp: 57
+			}]
+			tasks: [{
+				advancement: "divinerpg:iceika/explore_iceika"
+				criterion: ""
+				id: "76AE3E0B42D21353"
+				type: "advancement"
+			}]
+			x: -11.0d
+			y: 10.4d
+		}
+		{
+			dependencies: ["2A9060EAFF34ED79"]
+			icon: {
+				id: "divinerpg:teleportation_crystal"
+			}
+			id: "3EF7BFE77486E411"
+			optional: true
+			rewards: [{
+				id: "6E047B139C6E6538"
+				type: "xp"
+				xp: 47
+			}]
+			tasks: [{
+				id: "675FA576019CEEC7"
+				item: { count: 1, id: "divinerpg:teleportation_crystal" }
+				type: "item"
+			}]
+			x: -33.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["3EF7BFE77486E411"]
+			icon: {
+				id: "divinerpg:teleportation_star"
+			}
+			id: "295BB1E09AD3AB19"
+			optional: true
+			rewards: [{
+				id: "7BB6C61AB5A71FB4"
+				type: "xp"
+				xp: 44
+			}]
+			tasks: [{
+				id: "76D21BC3C4B5F1EC"
+				item: { count: 1, id: "divinerpg:teleportation_star" }
+				type: "item"
+			}]
+			x: -33.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["49528506BF09A88D"]
+			icon: {
+				id: "divinerpg:eden_portal"
+			}
+			id: "52020B19D9F14A18"
+			rewards: [
+				{
+					id: "70AA7DE0CA485AF9"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "695EAE9200E7544C"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "6EC618D2294B1EC1"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3249793439EFAFD7"
+					item: { count: 1, id: "divinerpg:divine_stone" }
+					type: "item"
+				}
+				{
+					id: "0483BB2F5EDCD18A"
+					item: { count: 1, id: "divinerpg:frozen_clock" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/the_link"
+					criterion: ""
+					id: "0802CE76DBF6360E"
+					type: "advancement"
+				}
+				{
+					dimension: "divinerpg:eden"
+					id: "63A0CE2C9E20610D"
+					type: "dimension"
+				}
+				{
+					advancement: "divinerpg:twilight/1001_possibilities"
+					criterion: ""
+					id: "5DE305EF62040D51"
+					type: "advancement"
+				}
+				{
+					advancement: "divinerpg:twilight/root"
+					criterion: ""
+					id: "7A82D05EA77CC5E7"
+					type: "advancement"
+				}
+			]
+			x: -5.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["52020B19D9F14A18"]
+			icon: {
+				id: "divinerpg:shining_obsidian"
+			}
+			id: "7B86DDE936703879"
+			rewards: [{
+				id: "0EFD116A45E8254E"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [
+				{
+					id: "01F60A9D292B3CB1"
+					item: { count: 1, id: "divinerpg:shining_obsidian" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:divine/ripple_space_time"
+					criterion: ""
+					id: "2B6D021A08848008"
+					type: "advancement"
+				}
+			]
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["52020B19D9F14A18"]
+			icon: {
+				id: "divinerpg:eden_brush"
+			}
+			id: "3FAD4D5E24787B84"
+			rewards: [{
+				id: "51288D6DE02AB487"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					biome: "divinerpg:eden/plains"
+					id: "2E38CF83867C573C"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:eden/forest"
+					id: "56E55BBF122654F0"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:eden/golden_peaks"
+					id: "223C830D15C44FF7"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:eden/magnetic_isles"
+					id: "5BB12EBED29A829E"
+					type: "biome"
+				}
+			]
+			x: -7.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["3FAD4D5E24787B84"]
+			id: "521F62CBECA431C5"
+			rewards: [{
+				id: "319EDB1D7A89717E"
+				type: "xp"
+				xp: 54
+			}]
+			tasks: [
+				{
+					id: "22D9F7089A46D6CB"
+					item: { count: 1, id: "divinerpg:eden_log" }
+					type: "item"
+				}
+				{
+					id: "27052E1E14C1FE40"
+					item: { count: 1, id: "divinerpg:eden_leaves" }
+					type: "item"
+				}
+				{
+					id: "0F6DFA910565AD82"
+					item: { count: 1, id: "divinerpg:eden_sapling" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["3FAD4D5E24787B84"]
+			icon: {
+				id: "divinerpg:eden_chest"
+			}
+			id: "61CBAB6EF80F9664"
+			rewards: [{
+				id: "514280D405915D47"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "31A3CFCD714671B4"
+				structure: "divinerpg:eden_structures"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["61CBAB6EF80F9664"]
+			id: "7D222622F9181019"
+			rewards: [{
+				id: "679982E45EEAB38F"
+				type: "xp"
+				xp: 53
+			}]
+			tasks: [
+				{
+					id: "4CFEA9272DD8FBD2"
+					item: { count: 1, id: "divinerpg:eden_axe" }
+					type: "item"
+				}
+				{
+					id: "774F41E7927AAD78"
+					item: { count: 1, id: "divinerpg:eden_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "03932BE7F20F84FC"
+					item: { count: 1, id: "divinerpg:eden_torch" }
+					type: "item"
+				}
+				{
+					id: "65CA2A0CB7150F8F"
+					item: { count: 1, id: "divinerpg:raw_empowered_meat" }
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["3FAD4D5E24787B84"]
+			icon: {
+				id: "divinerpg:budding_dravite"
+			}
+			id: "6B2A72AC82FFC316"
+			rewards: [{
+				id: "36764A126A7F6ECC"
+				type: "xp"
+				xp: 53
+			}]
+			tasks: [
+				{
+					biome: "divinerpg:eden/dravite_hills"
+					id: "5EC140272245A2BE"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:eden/dravite_caves"
+					id: "2ED809E998F5C229"
+					type: "biome"
+				}
+			]
+			x: -7.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["6B2A72AC82FFC316"]
+			id: "65D86DE34B8DF7FE"
+			rewards: [{
+				id: "2A372A94B5C788A8"
+				type: "xp"
+				xp: 46
+			}]
+			tasks: [
+				{
+					id: "1D22AEAB1B8A5007"
+					item: { count: 1, id: "divinerpg:lushroom" }
+					type: "item"
+				}
+				{
+					id: "24DF1929340C390E"
+					item: { count: 1, id: "divinerpg:budding_dravite" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["52020B19D9F14A18"]
+			id: "18BBB10334AE8E4F"
+			rewards: [
+				{
+					id: "1293AD1AC561F3A5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "18C6C0E719816914"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "147011297B312A13"
+					item: { count: 1, id: "divinerpg:twilight_eden_ore" }
+					type: "item"
+				}
+				{
+					id: "35DB237BB96AD315"
+					item: { count: 1, id: "divinerpg:eden_fragments" }
+					type: "item"
+				}
+				{
+					id: "343041B716BEE87A"
+					item: { count: 1, id: "divinerpg:eden_gem" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["18BBB10334AE8E4F"]
+			id: "5905D929FD5F07F2"
+			rewards: [{
+				id: "51B23A5A97CEEB70"
+				type: "xp"
+				xp: 57
+			}]
+			tasks: [
+				{
+					id: "08E2A7B78239E51B"
+					item: { count: 1, id: "divinerpg:eden_blade" }
+					type: "item"
+				}
+				{
+					id: "628EB00B569CCC34"
+					item: { count: 1, id: "divinerpg:eden_slicer" }
+					type: "item"
+				}
+				{
+					id: "30E4D06E1A2D0937"
+					item: { count: 1, id: "divinerpg:eden_phaser" }
+					type: "item"
+				}
+				{
+					id: "42E479513B2DC0BE"
+					item: { count: 1, id: "divinerpg:eden_bow" }
+					type: "item"
+				}
+				{
+					id: "69D02143BA44A41C"
+					item: { count: 1, id: "divinerpg:eden_shield" }
+					type: "item"
+				}
+				{
+					id: "3EE2D197C5883746"
+					item: { count: 1, id: "divinerpg:eden_helmet" }
+					type: "item"
+				}
+				{
+					id: "0D64B7BB15CEFB2A"
+					item: { count: 1, id: "divinerpg:eden_chestplate" }
+					type: "item"
+				}
+				{
+					id: "7E79FB4FEFACFDFE"
+					item: { count: 1, id: "divinerpg:eden_leggings" }
+					type: "item"
+				}
+				{
+					id: "4D4C0EA7FE909DBB"
+					item: { count: 1, id: "divinerpg:eden_boots" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["18BBB10334AE8E4F"]
+			icon: {
+				id: "divinerpg:eden_block"
+			}
+			id: "1EB98BA5F9058EFB"
+			rewards: [
+				{
+					id: "1A17B888C5BC901A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "6AC6B2CC309F00EE"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "77B9C79F5A7C9CD5"
+					item: { count: 1, id: "divinerpg:eden_chunk" }
+					type: "item"
+				}
+				{
+					id: "769B8C2E29AAA83F"
+					item: { count: 1, id: "divinerpg:eden_block" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/a_way_home"
+					criterion: ""
+					id: "191F97C57CBAB9F0"
+					type: "advancement"
+				}
+			]
+			x: -1.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["61CBAB6EF80F9664"]
+			id: "715FF46ACD59558E"
+			rewards: [
+				{
+					id: "41EB8B6B8F2BB39E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "1EF160B5DE595BFD"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:eden_cadillion"
+					id: "009C8FE4D2EC3A9E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:eden_tomo"
+					id: "01594174AA495DBA"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:greenfeet"
+					id: "2943E8BB55AE628C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:madivel"
+					id: "4FBD13B380E328A7"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:sun_archer"
+					id: "3E24B9F5002263FF"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:weak_cori"
+					id: "227ECAC5EBD74628"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -5.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["715FF46ACD59558E"]
+			icon: {
+				id: "divinerpg:eden_sparkles"
+			}
+			id: "1FEC48228E525221"
+			rewards: [{
+				id: "1CD27937C4EF6CBB"
+				type: "xp"
+				xp: 67
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:glinthop"
+					id: "7B96DD28388DA020"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "divinerpg:twilight/friend_or_foe"
+					criterion: ""
+					id: "24DF61D494537490"
+					type: "advancement"
+				}
+			]
+			x: -5.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["715FF46ACD59558E"]
+			icon: {
+				id: "divinerpg:eden_soul"
+			}
+			id: "11313D008D5F2984"
+			rewards: [{
+				id: "5E42089AE4C73720"
+				type: "xp"
+				xp: 46
+			}]
+			tasks: [{
+				id: "22EA5BA815DCDEC0"
+				item: { count: 1, id: "divinerpg:eden_soul" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["1FEC48228E525221"]
+			icon: {
+				id: "divinerpg:forbidden_fruit"
+			}
+			id: "1038C4C123AD9385"
+			optional: true
+			rewards: [{
+				id: "23C1281902A57959"
+				type: "xp"
+				xp: 58
+			}]
+			tasks: [
+				{
+					id: "2C86E6B7A4541546"
+					item: { count: 1, id: "divinerpg:forbidden_fruit" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/what_have_you_done"
+					criterion: ""
+					id: "6CD82266221BBAD6"
+					type: "advancement"
+				}
+			]
+			x: -3.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["18BBB10334AE8E4F"]
+			icon: {
+				id: "divinerpg:sunstorm_statue"
+			}
+			id: "74EF9A9D51EAEAAE"
+			rewards: [
+				{
+					id: "6EB5A00AF861E6A4"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "642C0423BAD5D593"
+					type: "xp"
+					xp: 67
+				}
+			]
+			tasks: [
+				{
+					id: "6AE8D610CD65FED0"
+					item: { count: 1, id: "divinerpg:eden_chunk" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:sunstorm"
+					id: "11E7EB0A41603DB9"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "4A8D77DEB10CF90E"
+					item: { count: 1, id: "divinerpg:eden_heart" }
+					type: "item"
+				}
+				{
+					id: "375545A81F553D58"
+					item: { count: 1, id: "divinerpg:eden_blitz" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/champion_of_light"
+					criterion: ""
+					id: "6DEA0C20CC575381"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["74EF9A9D51EAEAAE"]
+			icon: {
+				id: "divinerpg:wildwood_portal"
+			}
+			id: "7B4D66506654D083"
+			rewards: [
+				{
+					id: "0E7B4608B9345165"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "40EA621234E29BAA"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "5606B1C14FEEE9FD"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "446D2DBE9D6A3751"
+					item: { count: 1, id: "divinerpg:eden_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/wilderness_ablaze"
+					criterion: ""
+					id: "335A43DD0F4B4EF9"
+					type: "advancement"
+				}
+				{
+					dimension: "divinerpg:wildwood"
+					id: "2496BAB1FECF783B"
+					type: "dimension"
+				}
+				{
+					biome: "divinerpg:wildwood"
+					id: "1E2E59536EC9C259"
+					type: "biome"
+				}
+				{
+					advancement: "divinerpg:twilight/forest_islands"
+					criterion: ""
+					id: "76EE16BAD8E7E178"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["7B4D66506654D083"]
+			id: "141E9099B313D73C"
+			rewards: [
+				{
+					id: "6EA2AFD8D116E7E0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "204CABACAF3003FE"
+					type: "xp"
+					xp: 71
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3BFE55511F8A1609"
+					item: { count: 1, id: "divinerpg:wildwood_ore" }
+					type: "item"
+				}
+				{
+					id: "1EBC24AEE7904A77"
+					item: { count: 1, id: "divinerpg:wildwood_fragments" }
+					type: "item"
+				}
+				{
+					id: "71A3FD07A2537499"
+					item: { count: 1, id: "divinerpg:wildwood_gem" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["141E9099B313D73C"]
+			id: "45E603B9B749949A"
+			rewards: [{
+				id: "5079C6A0384E9A07"
+				type: "xp"
+				xp: 49
+			}]
+			tasks: [
+				{
+					id: "3A9224ED4F37A89B"
+					item: { count: 1, id: "divinerpg:wildwood_chunk" }
+					type: "item"
+				}
+				{
+					id: "3639385F2BC5B9CD"
+					item: { count: 1, id: "divinerpg:wildwood_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["141E9099B313D73C"]
+			id: "5A0A2B5156B4D1FD"
+			rewards: [{
+				id: "6BCD6128C171A95A"
+				type: "xp"
+				xp: 54
+			}]
+			tasks: [
+				{
+					id: "4A6360B7ECC43240"
+					item: { count: 1, id: "divinerpg:wildwood_blade" }
+					type: "item"
+				}
+				{
+					id: "2CCF53CB5AB1DBF0"
+					item: { count: 1, id: "divinerpg:wildwood_slicer" }
+					type: "item"
+				}
+				{
+					id: "1F12585E01CB4A04"
+					item: { count: 1, id: "divinerpg:wildwood_phaser" }
+					type: "item"
+				}
+				{
+					id: "0C9B12030A1BC0DD"
+					item: { count: 1, id: "divinerpg:wildwood_bow" }
+					type: "item"
+				}
+				{
+					id: "277E07818D51C620"
+					item: { count: 1, id: "divinerpg:wildwood_shield" }
+					type: "item"
+				}
+				{
+					id: "57693754BB0FBDBC"
+					item: { count: 1, id: "divinerpg:wildwood_helmet" }
+					type: "item"
+				}
+				{
+					id: "15CE24FEA1728E5A"
+					item: { count: 1, id: "divinerpg:wildwood_chestplate" }
+					type: "item"
+				}
+				{
+					id: "4F452998F41B8B0E"
+					item: { count: 1, id: "divinerpg:wildwood_leggings" }
+					type: "item"
+				}
+				{
+					id: "3BF6B22F3E6570E7"
+					item: { count: 1, id: "divinerpg:wildwood_boots" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["7B4D66506654D083"]
+			id: "4761BF9536ABE63C"
+			rewards: [{
+				id: "67A9A13F51F9F7F9"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					id: "670DD5B5AA163E03"
+					item: { count: 1, id: "divinerpg:wildwood_log" }
+					type: "item"
+				}
+				{
+					id: "1BCB038E8888AFCC"
+					item: { count: 1, id: "divinerpg:wildwood_grass" }
+					type: "item"
+				}
+				{
+					id: "544FB6A0E63EF90D"
+					item: { count: 1, id: "divinerpg:wildwood_tallgrass" }
+					type: "item"
+				}
+				{
+					id: "5F26B90620B3ACC0"
+					item: { count: 1, id: "divinerpg:moon_bud" }
+					type: "item"
+				}
+				{
+					id: "5A5F0472B2DE4230"
+					item: { count: 1, id: "divinerpg:moonlight_fern" }
+					type: "item"
+				}
+				{
+					id: "54918E63DABA4BE9"
+					item: { count: 1, id: "divinerpg:wildwood_vine" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["4761BF9536ABE63C"]
+			icon: {
+				id: "divinerpg:wildwood_bricks"
+			}
+			id: "438A30BE89CAE21A"
+			rewards: [{
+				id: "10656E9B4FC5B929"
+				type: "xp"
+				xp: 66
+			}]
+			tasks: [{
+				id: "1C7FF7ACC3F3B7A7"
+				structure: "divinerpg:wildwood_structures"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["438A30BE89CAE21A"]
+			id: "6AAF82B589BEFDA9"
+			rewards: [{
+				id: "3710FAB618BEE23B"
+				type: "xp"
+				xp: 68
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:wildwood_cadillion"
+					id: "704F0296EA7721E7"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:wildwood_tomo"
+					id: "351B4327DF429930"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:wildwood_golem"
+					id: "7A8CEF0D11985E19"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:epiphite"
+					id: "3B30193DE1CA0133"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:behemoth"
+					id: "677E08162F81F332"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:verek"
+					id: "1DD13B07A1470E20"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:mage"
+					id: "58E4081BC913B3F8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:moon_wolf"
+					id: "170F0BDB57046540"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:termid"
+					id: "30553E86AFBA749F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 5.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["6AAF82B589BEFDA9"]
+			icon: {
+				id: "divinerpg:wildwood_soul"
+			}
+			id: "5451DE47BC119986"
+			rewards: [{
+				id: "5FF8686B8E48B277"
+				type: "xp"
+				xp: 46
+			}]
+			tasks: [{
+				id: "42648D39E11A426C"
+				item: { count: 1, id: "divinerpg:wildwood_soul" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["141E9099B313D73C"]
+			icon: {
+				id: "divinerpg:termasect_statue"
+			}
+			id: "761C006C9573A3B9"
+			rewards: [
+				{
+					id: "41BA03E762E6EE81"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "30A46F571A400975"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0B81B262BFF95153"
+					type: "xp"
+					xp: 72
+				}
+			]
+			tasks: [
+				{
+					id: "658CEDECF509EFED"
+					item: { count: 1, id: "divinerpg:wildwood_chunk" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:termasect"
+					id: "29BB1963DFDDF0C2"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7BAC6E749F79EF61"
+					item: { count: 1, id: "divinerpg:wildwood_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/forest_scourge"
+					criterion: ""
+					id: "477AFA1554ACD9A0"
+					type: "advancement"
+				}
+			]
+			x: 11.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["7B4D66506654D083"]
+			icon: {
+				id: "divinerpg:seeping_obsidian"
+			}
+			id: "0E9952DED79E6952"
+			rewards: [{
+				id: "508B76E1DEC3AE30"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "073A95CBF865C2E3"
+				item: { count: 1, id: "divinerpg:seeping_obsidian" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["761C006C9573A3B9"]
+			icon: {
+				id: "divinerpg:wildwood_blitz"
+			}
+			id: "21D231E0795A9962"
+			rewards: [{
+				id: "0BD574D992C90F1F"
+				type: "xp"
+				xp: 47
+			}]
+			tasks: [{
+				id: "519D1163AF9E7AF3"
+				item: { count: 1, id: "divinerpg:wildwood_blitz" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["761C006C9573A3B9"]
+			icon: {
+				id: "divinerpg:apalachia_portal"
+			}
+			id: "2413DF45775E3A6C"
+			rewards: [
+				{
+					id: "7A095129D8460FE3"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0013FFE9A79745E5"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "6F89EAB29B80B504"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "33CEA44CF6D965F2"
+					item: { count: 1, id: "divinerpg:wildwood_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/magical_incineration"
+					criterion: ""
+					id: "3F89889F60EFC188"
+					type: "advancement"
+				}
+				{
+					dimension: "divinerpg:apalachia"
+					id: "5E00C69A491E61C2"
+					type: "dimension"
+				}
+				{
+					biome: "divinerpg:apalachia"
+					id: "5CB5191A87B123C2"
+					type: "biome"
+				}
+				{
+					advancement: "divinerpg:twilight/purple_planet"
+					criterion: ""
+					id: "333F5D9C01D739E2"
+					type: "advancement"
+				}
+			]
+			x: 11.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["2413DF45775E3A6C"]
+			id: "6272944F924A93A3"
+			rewards: [{
+				id: "06C841240440FCAE"
+				type: "xp"
+				xp: 73
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5C2CDC4FF29D89C8"
+					item: { count: 1, id: "divinerpg:apalachia_ore" }
+					type: "item"
+				}
+				{
+					id: "4E23120BCDEC7793"
+					item: { count: 1, id: "divinerpg:apalachia_fragments" }
+					type: "item"
+				}
+				{
+					id: "14F9FE076218D6F5"
+					item: { count: 1, id: "divinerpg:apalachia_gem" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["6272944F924A93A3"]
+			id: "069848B41EB0A2DC"
+			rewards: [{
+				id: "0F38C8AF12A13E6E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [
+				{
+					id: "7C96A186460B9D8F"
+					item: { count: 1, id: "divinerpg:apalachia_chunk" }
+					type: "item"
+				}
+				{
+					id: "3C6D06CD57483B65"
+					item: { count: 1, id: "divinerpg:apalachia_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["6272944F924A93A3"]
+			id: "1C0218650F6E7E91"
+			rewards: [{
+				id: "0F2729FAD975E991"
+				type: "xp"
+				xp: 57
+			}]
+			tasks: [
+				{
+					id: "24DC226478CA2250"
+					item: { count: 1, id: "divinerpg:apalachia_blade" }
+					type: "item"
+				}
+				{
+					id: "2F0FAC3AF3335D64"
+					item: { count: 1, id: "divinerpg:apalachia_slicer" }
+					type: "item"
+				}
+				{
+					id: "1942993CF70620F7"
+					item: { count: 1, id: "divinerpg:apalachia_phaser" }
+					type: "item"
+				}
+				{
+					id: "22A3C463FC3D0018"
+					item: { count: 1, id: "divinerpg:apalachia_bow" }
+					type: "item"
+				}
+				{
+					id: "606F2A69B7DBE26C"
+					item: { count: 1, id: "divinerpg:apalachia_shield" }
+					type: "item"
+				}
+				{
+					id: "16B31B58BDBE6A2F"
+					item: { count: 1, id: "divinerpg:apalachia_helmet" }
+					type: "item"
+				}
+				{
+					id: "27E1E0EC3E57B1F9"
+					item: { count: 1, id: "divinerpg:apalachia_chestplate" }
+					type: "item"
+				}
+				{
+					id: "02BE05C9CF27DDBF"
+					item: { count: 1, id: "divinerpg:apalachia_leggings" }
+					type: "item"
+				}
+				{
+					id: "7D97CE35E4953F27"
+					item: { count: 1, id: "divinerpg:apalachia_boots" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["2413DF45775E3A6C"]
+			id: "7143130260F6B83F"
+			rewards: [{
+				id: "42C57A5E08EACD44"
+				type: "xp"
+				xp: 59
+			}]
+			tasks: [
+				{
+					id: "6237A78CC3165C13"
+					item: { count: 1, id: "divinerpg:apalachia_log" }
+					type: "item"
+				}
+				{
+					id: "6EEE705B7FE7EA1E"
+					item: { count: 1, id: "divinerpg:apalachia_grass" }
+					type: "item"
+				}
+				{
+					id: "4A43E219C7E7779D"
+					item: { count: 1, id: "divinerpg:apalachia_tallgrass" }
+					type: "item"
+				}
+				{
+					id: "6EF35418037F932F"
+					item: { count: 1, id: "divinerpg:dusk_bloom" }
+					type: "item"
+				}
+				{
+					id: "090257330B0FD40D"
+					item: { count: 1, id: "divinerpg:dusk_flower" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["7143130260F6B83F"]
+			icon: {
+				id: "divinerpg:apalachia_bricks"
+			}
+			id: "5400570A669B3DB1"
+			rewards: [{
+				id: "44B20AD21C522837"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [{
+				id: "29FE63FA72604270"
+				structure: "divinerpg:apalachia_structures"
+				type: "structure"
+			}]
+			x: 13.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["5400570A669B3DB1"]
+			id: "79C5536B5A44B367"
+			rewards: [{
+				id: "5C3C983B2B91BF89"
+				type: "xp"
+				xp: 71
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:apalachia_cadillion"
+					id: "17789FA2F20AB49B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:apalachia_tomo"
+					id: "5AE7D91624E08FFD"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:apalachia_golem"
+					id: "1420A4A257606BD3"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:enchanted_archer"
+					id: "34AE74049A058144"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:enchanted_warrior"
+					id: "646E25BD75DAC765"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:spellbinder"
+					id: "1DA1B90F012AF5F9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 15.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["79C5536B5A44B367"]
+			icon: {
+				id: "divinerpg:apalachia_soul"
+			}
+			id: "4548C7C6A63B0D12"
+			rewards: [{
+				id: "3BD55411AA2636BC"
+				type: "xp"
+				xp: 47
+			}]
+			tasks: [{
+				id: "54D6A29B00BF31A1"
+				item: { count: 1, id: "divinerpg:apalachia_soul" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["6272944F924A93A3"]
+			icon: {
+				id: "divinerpg:eternal_archer_statue"
+			}
+			id: "2810C6461279876F"
+			rewards: [
+				{
+					id: "3979BE8C40DD28C7"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "613836EB75991809"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "51A0A3A3C0931A88"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "2EFC36A2E7B2805C"
+					item: { count: 1, id: "divinerpg:apalachia_chunk" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:eternal_archer"
+					id: "5EBCA79BACF28360"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "71287D5189F9FF6C"
+					item: { count: 1, id: "divinerpg:apalachia_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/archaic_bowman"
+					criterion: ""
+					id: "683340DBA4FBECF6"
+					type: "advancement"
+				}
+				{
+					id: "66A90775528A41C4"
+					item: { count: 1, id: "divinerpg:apalachia_blitz" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["2413DF45775E3A6C"]
+			icon: {
+				id: "divinerpg:vwooping_obsidian"
+			}
+			id: "52AF2D7F0FBA4DD2"
+			rewards: [{
+				id: "369FC081655AD9DC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7D4A2303870D9E3B"
+				item: { count: 1, id: "divinerpg:vwooping_obsidian" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["2810C6461279876F"]
+			icon: {
+				id: "divinerpg:halite_bow"
+			}
+			id: "2A3BEFE04276CE40"
+			rewards: [{
+				id: "1DD2D57DFF3E4937"
+				type: "xp"
+				xp: 51
+			}]
+			tasks: [{
+				id: "701B5CF0049E72BA"
+				item: { count: 1, id: "divinerpg:halite_bow" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["2810C6461279876F"]
+			icon: {
+				id: "divinerpg:skythern_portal"
+			}
+			id: "1E2B80DDFB1F4A11"
+			rewards: [
+				{
+					id: "08B9D307B36FF364"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "7D7D808275F6A950"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "7A47B72CA5946C9F"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "686B95634428EC7D"
+					item: { count: 1, id: "divinerpg:apalachia_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/sky_fall"
+					criterion: ""
+					id: "00B7237F7C144700"
+					type: "advancement"
+				}
+				{
+					dimension: "divinerpg:skythern"
+					id: "61C00938C80A2E15"
+					type: "dimension"
+				}
+				{
+					biome: "divinerpg:skythern"
+					id: "5C57B975DFD76039"
+					type: "biome"
+				}
+				{
+					advancement: "divinerpg:twilight/colourless_land"
+					criterion: ""
+					id: "5FEFE03B70CE3642"
+					type: "advancement"
+				}
+			]
+			x: 17.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1E2B80DDFB1F4A11"]
+			id: "1350E43DBFDA243D"
+			rewards: [
+				{
+					id: "414193F1BC9FDA43"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "2A7D8E03CA291735"
+					type: "xp"
+					xp: 69
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "33EC21A4810FFE97"
+					item: { count: 1, id: "divinerpg:skythern_ore" }
+					type: "item"
+				}
+				{
+					id: "63F3A26C1F0A7818"
+					item: { count: 1, id: "divinerpg:skythern_fragments" }
+					type: "item"
+				}
+				{
+					id: "196363E55E804391"
+					item: { count: 1, id: "divinerpg:skythern_gem" }
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1350E43DBFDA243D"]
+			id: "4EC8DD3008D6F0FC"
+			rewards: [{
+				id: "6F37C3E25934FF75"
+				type: "xp"
+				xp: 47
+			}]
+			tasks: [
+				{
+					id: "059DE0C2081FFEBA"
+					item: { count: 1, id: "divinerpg:skythern_chunk" }
+					type: "item"
+				}
+				{
+					id: "5D66E1B88EF72838"
+					item: { count: 1, id: "divinerpg:skythern_block" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1350E43DBFDA243D"]
+			id: "7CF7C2051B801499"
+			rewards: [{
+				id: "18A7541B5B7DC99D"
+				type: "xp"
+				xp: 57
+			}]
+			tasks: [
+				{
+					id: "3B5C7D7762B1796C"
+					item: { count: 1, id: "divinerpg:skythern_blade" }
+					type: "item"
+				}
+				{
+					id: "470CE76F3D60204B"
+					item: { count: 1, id: "divinerpg:skythern_slicer" }
+					type: "item"
+				}
+				{
+					id: "375A60CB0FB80B1A"
+					item: { count: 1, id: "divinerpg:skythern_phaser" }
+					type: "item"
+				}
+				{
+					id: "2A696E7BB3614F7D"
+					item: { count: 1, id: "divinerpg:skythern_bow" }
+					type: "item"
+				}
+				{
+					id: "5F71D9850A6E0478"
+					item: { count: 1, id: "divinerpg:skythern_shield" }
+					type: "item"
+				}
+				{
+					id: "71A66C4E4003A081"
+					item: { count: 1, id: "divinerpg:skythern_helmet" }
+					type: "item"
+				}
+				{
+					id: "10EE6869119BE9AC"
+					item: { count: 1, id: "divinerpg:skythern_chestplate" }
+					type: "item"
+				}
+				{
+					id: "51C726FF34258D0D"
+					item: { count: 1, id: "divinerpg:skythern_leggings" }
+					type: "item"
+				}
+				{
+					id: "50DE09FC7C6C8FE1"
+					item: { count: 1, id: "divinerpg:skythern_boots" }
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["1E2B80DDFB1F4A11"]
+			id: "36183B4DCD79ADCC"
+			rewards: [{
+				id: "0689B5B6BCE9277F"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					id: "207690ACE8018DAB"
+					item: { count: 1, id: "divinerpg:skythern_log" }
+					type: "item"
+				}
+				{
+					id: "7319501A9702441E"
+					item: { count: 1, id: "divinerpg:skythern_grass" }
+					type: "item"
+				}
+				{
+					id: "57B048412F042F7B"
+					item: { count: 1, id: "divinerpg:skythern_brush" }
+					type: "item"
+				}
+				{
+					id: "442E22A306C017F7"
+					item: { count: 1, id: "divinerpg:dust_lily" }
+					type: "item"
+				}
+				{
+					id: "1DC1F26710FDBD22"
+					item: { count: 1, id: "divinerpg:dust_brambles" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["36183B4DCD79ADCC"]
+			icon: {
+				id: "divinerpg:skythern_bricks"
+			}
+			id: "551BCA65BE972739"
+			rewards: [{
+				id: "03916EACFE56FC29"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [{
+				id: "06469F08C361E2A4"
+				structure: "divinerpg:skythern_structures"
+				type: "structure"
+			}]
+			x: 23.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["551BCA65BE972739"]
+			id: "5EA1FC4AF4C347C3"
+			rewards: [{
+				id: "1841E4748BE3986A"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:skythern_golem"
+					id: "19FBD01984A35879"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:skythern_archer"
+					id: "72344A4315996071"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:skythern_fiend"
+					id: "08B13025133C102C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:advanced_cori"
+					id: "5306D3DAEA1E6174"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:megalith"
+					id: "69183F70315219DB"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:mystic"
+					id: "45FB012C01AA9898"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:samek"
+					id: "471A54BB7BC3D8B3"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 23.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["5EA1FC4AF4C347C3"]
+			icon: {
+				id: "divinerpg:skythern_soul"
+			}
+			id: "616B066536C05A61"
+			rewards: [{
+				id: "0A946BF073B38D76"
+				type: "xp"
+				xp: 46
+			}]
+			tasks: [{
+				id: "347D69464B9250A2"
+				item: { count: 1, id: "divinerpg:skythern_soul" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["1350E43DBFDA243D"]
+			icon: {
+				id: "divinerpg:experienced_cori_statue"
+			}
+			id: "61A3AD033F77CCBF"
+			rewards: [
+				{
+					id: "147ACB5DCF39F147"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "081F07C27F816D4F"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "541D9634E6CE5EFB"
+					type: "xp"
+					xp: 72
+				}
+			]
+			tasks: [
+				{
+					id: "1313D394819BA692"
+					item: { count: 1, id: "divinerpg:skythern_chunk" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:experienced_cori"
+					id: "11C0A0CE7F4FD74E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "3170EF1A965CEC3B"
+					item: { count: 1, id: "divinerpg:skythern_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/observer_of_the_skies"
+					criterion: ""
+					id: "510E83A44C4B6BDE"
+					type: "advancement"
+				}
+				{
+					id: "68A4DC5E81D4EBF1"
+					item: { count: 1, id: "divinerpg:skythern_blitz" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1E2B80DDFB1F4A11"]
+			icon: {
+				id: "divinerpg:brooding_obsidian"
+			}
+			id: "05EBE3A14B24ACDF"
+			rewards: [{
+				id: "1B52395E8D748B36"
+				type: "xp"
+				xp: 47
+			}]
+			tasks: [{
+				id: "02EF3919B275D5C3"
+				item: { count: 1, id: "divinerpg:brooding_obsidian" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["61A3AD033F77CCBF"]
+			icon: {
+				id: "divinerpg:halite_shield"
+			}
+			id: "69A5B5A215565610"
+			rewards: [{
+				id: "56648892F32E9E58"
+				type: "xp"
+				xp: 47
+			}]
+			tasks: [{
+				id: "5A8490FA55012467"
+				item: { count: 1, id: "divinerpg:halite_shield" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["54FD0D2DE018CAE0"]
+			icon: {
+				id: "divinerpg:bleeding_obsidian"
+			}
+			id: "3779B4EB1C15C904"
+			rewards: [{
+				id: "3158438556F489CB"
+				type: "xp"
+				xp: 48
+			}]
+			tasks: [{
+				id: "475CFF8196A5FBE9"
+				item: { count: 1, id: "divinerpg:bleeding_obsidian" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["61A3AD033F77CCBF"]
+			icon: {
+				id: "divinerpg:mortum_portal"
+			}
+			id: "54FD0D2DE018CAE0"
+			rewards: [
+				{
+					id: "507EDFFBC792973E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "5F34855C7888B40C"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "4C32785609F6BD43"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "61357A0AD6803221"
+					item: { count: 1, id: "divinerpg:skythern_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/glowing_death"
+					criterion: ""
+					id: "706BCC1D5C815556"
+					type: "advancement"
+				}
+				{
+					dimension: "divinerpg:mortum"
+					id: "3991961FA3BADF60"
+					type: "dimension"
+				}
+				{
+					biome: "divinerpg:mortum"
+					id: "1DF525DE8DF85D19"
+					type: "biome"
+				}
+				{
+					advancement: "divinerpg:twilight/dark_another_day"
+					criterion: ""
+					id: "4975E3DB4AF2DF99"
+					type: "advancement"
+				}
+			]
+			x: 23.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["54FD0D2DE018CAE0"]
+			id: "0BC2385A5E9DD184"
+			rewards: [
+				{
+					id: "1D1B2ED656C7A3E3"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "1510EF86A7A94B51"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "6D5C0A5875B7C022"
+					item: { count: 1, id: "divinerpg:mortum_ore" }
+					type: "item"
+				}
+				{
+					id: "0BE4056C8BD4C8C8"
+					item: { count: 1, id: "divinerpg:mortum_fragments" }
+					type: "item"
+				}
+				{
+					id: "45F6574393B0B7DD"
+					item: { count: 1, id: "divinerpg:mortum_gem" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["0BC2385A5E9DD184"]
+			id: "17B4F6D1FB06AE57"
+			rewards: [{
+				id: "5778DAA22C2828A5"
+				type: "xp"
+				xp: 47
+			}]
+			tasks: [
+				{
+					id: "438C2F78C2B60E5A"
+					item: { count: 1, id: "divinerpg:mortum_chunk" }
+					type: "item"
+				}
+				{
+					id: "59A8B36FD148E5F2"
+					item: { count: 1, id: "divinerpg:mortum_block" }
+					type: "item"
+				}
+			]
+			x: 19.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["0BC2385A5E9DD184"]
+			id: "48AE093D89017726"
+			rewards: [{
+				id: "454D5B658D3C0083"
+				type: "xp"
+				xp: 53
+			}]
+			tasks: [
+				{
+					id: "5D56CF44DA27197F"
+					item: { count: 1, id: "divinerpg:mortum_blade" }
+					type: "item"
+				}
+				{
+					id: "5B2F5C0E818A3400"
+					item: { count: 1, id: "divinerpg:mortum_slicer" }
+					type: "item"
+				}
+				{
+					id: "6D0774DF09AE21A2"
+					item: { count: 1, id: "divinerpg:mortum_phaser" }
+					type: "item"
+				}
+				{
+					id: "5B81E4F1CED60F9D"
+					item: { count: 1, id: "divinerpg:mortum_bow" }
+					type: "item"
+				}
+				{
+					id: "6052F2F27289048D"
+					item: { count: 1, id: "divinerpg:mortum_shield" }
+					type: "item"
+				}
+				{
+					id: "5D35F127AE9277EF"
+					item: { count: 1, id: "divinerpg:mortum_helmet" }
+					type: "item"
+				}
+				{
+					id: "2FEF1C15934BB22E"
+					item: { count: 1, id: "divinerpg:mortum_chestplate" }
+					type: "item"
+				}
+				{
+					id: "00B7DBB4B7C98E37"
+					item: { count: 1, id: "divinerpg:mortum_leggings" }
+					type: "item"
+				}
+				{
+					id: "255FEF50062A733E"
+					item: { count: 1, id: "divinerpg:mortum_boots" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["54FD0D2DE018CAE0"]
+			id: "7876CC9CFC307544"
+			rewards: [{
+				id: "66D7178B0012C2D3"
+				type: "xp"
+				xp: 59
+			}]
+			tasks: [
+				{
+					id: "2A3913C13C574145"
+					item: { count: 1, id: "divinerpg:mortum_log" }
+					type: "item"
+				}
+				{
+					id: "4A8C06DB9ECB9DCD"
+					item: { count: 1, id: "divinerpg:mortum_grass" }
+					type: "item"
+				}
+				{
+					id: "36855CB6BAC9B71D"
+					item: { count: 1, id: "divinerpg:mortum_brush" }
+					type: "item"
+				}
+				{
+					id: "336CB486A9829C44"
+					item: { count: 1, id: "divinerpg:eye_plant" }
+					type: "item"
+				}
+				{
+					id: "03894A4B719694AE"
+					item: { count: 1, id: "divinerpg:demon_brambles" }
+					type: "item"
+				}
+			]
+			x: 25.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["7876CC9CFC307544"]
+			icon: {
+				id: "divinerpg:mortum_bricks"
+			}
+			id: "337789D5470A4BCE"
+			rewards: [{
+				id: "5816ACC2B3A83E66"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "5E0FF44E47B90970"
+				structure: "divinerpg:mortum_structures"
+				type: "structure"
+			}]
+			x: 25.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["54FD0D2DE018CAE0"]
+			id: "42D0F6C0B51EECD6"
+			rewards: [{
+				id: "3E2A5DEE88EECE0C"
+				type: "xp"
+				xp: 66
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:mortum_cadillion"
+					id: "7180F29975925273"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:twilight_archer"
+					id: "594A045DCA8F5D53"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:soul_stealer"
+					id: "3EBC3A5243D0E117"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:basilisk"
+					id: "0AF67F5F0580303A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:demon_of_darkness"
+					id: "45F787CE73539CC3"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:sorcerer"
+					id: "064A7891EAF20FED"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 23.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["54FD0D2DE018CAE0"]
+			icon: {
+				id: "divinerpg:mortum_soul"
+			}
+			id: "3EA196C8FCE208F3"
+			rewards: [{
+				id: "0BFBFE15FCA0BD74"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "5DB7A88FB759EF26"
+				item: { count: 1, id: "divinerpg:mortum_soul" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["3EA196C8FCE208F3"]
+			icon: {
+				id: "divinerpg:base_spawn_crystal"
+			}
+			id: "5DB5D488FB54718E"
+			rewards: [{
+				id: "026823C9FC4CABC8"
+				type: "xp"
+				xp: 56
+			}]
+			tasks: [{
+				id: "68731FF95A195635"
+				item: { count: 1, id: "divinerpg:base_spawn_crystal" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5DB5D488FB54718E"]
+			icon: {
+				id: "divinerpg:vamacheron_statue"
+			}
+			id: "0FE053814EE74B84"
+			rewards: [
+				{
+					id: "41C022DBC9378FAB"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "1F8AC9EF84603E2C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0FCA4DA84D3D2655"
+					type: "xp"
+					xp: 71
+				}
+			]
+			tasks: [
+				{
+					id: "59CBCAF83A74053F"
+					item: { count: 1, id: "divinerpg:vamacheron_crystal" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:vamacheron"
+					id: "6F2F6199EC16CD9A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7ED78FC360C543DA"
+					item: { count: 1, id: "divinerpg:mortum_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/bicorn"
+					criterion: ""
+					id: "6E0C889EE64833DB"
+					type: "advancement"
+				}
+				{
+					id: "46BB9317FCC789A4"
+					item: { count: 1, id: "divinerpg:halite_blade" }
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0FE053814EE74B84"]
+			icon: {
+				id: "divinerpg:twilight_demon_statue"
+			}
+			id: "1A783216A812ED1E"
+			rewards: [
+				{
+					id: "48BBE7472117FD99"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "47749EB10414B665"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "5DA56FCD311FAAB2"
+					type: "xp"
+					xp: 64
+				}
+			]
+			tasks: [
+				{
+					id: "395577F9768C72B5"
+					item: { count: 1, id: "divinerpg:twilight_demon_crystal" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:twilight_demon"
+					id: "30842F44EA1848A8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "5B424FA0AB017ED3"
+					item: { count: 1, id: "divinerpg:mortum_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/exorcism"
+					criterion: ""
+					id: "26CA974D11B74E02"
+					type: "advancement"
+				}
+				{
+					id: "044DB3E0B6323403"
+					item: { count: 1, id: "divinerpg:halite_helmet" }
+					type: "item"
+				}
+				{
+					id: "2EE11E78745037D0"
+					item: { count: 1, id: "divinerpg:halite_boots" }
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["1A783216A812ED1E"]
+			icon: {
+				id: "divinerpg:reyvor_statue"
+			}
+			id: "27537761AC082717"
+			rewards: [
+				{
+					id: "21CCD9526C6EFD84"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "2F0C06D5D837880A"
+					type: "xp"
+					xp: 66
+				}
+			]
+			tasks: [
+				{
+					id: "2371176FEEAEBB1F"
+					item: { count: 1, id: "divinerpg:reyvor_crystal" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:reyvor"
+					id: "4E657F1C6807AB95"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "4CCE650FCBC355AE"
+					item: { count: 1, id: "divinerpg:mortum_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/legolas"
+					criterion: ""
+					id: "3F35532DCDC37683"
+					type: "advancement"
+				}
+				{
+					id: "29769E89D886108B"
+					item: { count: 1, id: "divinerpg:halite_leggings" }
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["27537761AC082717"]
+			icon: {
+				id: "divinerpg:karot_statue"
+			}
+			id: "181F0A7AF032D8B0"
+			rewards: [
+				{
+					id: "28B58BA6D7FC01AD"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4DF983EC9F85F662"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "2379FFCD030FFD6F"
+					type: "xp"
+					xp: 66
+				}
+			]
+			tasks: [
+				{
+					id: "71462A5C69DDC9AA"
+					item: { count: 1, id: "divinerpg:karot_crystal" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:karot"
+					id: "26DEEA0248DA4765"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "00BDBE8D2840C556"
+					item: { count: 1, id: "divinerpg:mortum_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/anger_management_problems"
+					criterion: ""
+					id: "106E35A1E28E6886"
+					type: "advancement"
+				}
+				{
+					id: "4F15F0CACF7DA670"
+					item: { count: 1, id: "divinerpg:halite_phaser" }
+					type: "item"
+				}
+				{
+					id: "7473870001866296"
+					item: { count: 1, id: "divinerpg:halite_shickaxe" }
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["181F0A7AF032D8B0"]
+			icon: {
+				id: "divinerpg:densos_statue"
+			}
+			id: "7354A7D1C6A7CC27"
+			rewards: [
+				{
+					id: "5C09DF7FB8A1AC0E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "077FB3DDA5790163"
+					type: "xp"
+					xp: 65
+				}
+			]
+			tasks: [
+				{
+					id: "058E88EE866F1F7F"
+					item: { count: 1, id: "divinerpg:densos_crystal" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:densos"
+					id: "60D1054A2BF70819"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "78E5404FBB87132E"
+					item: { count: 1, id: "divinerpg:mortum_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/five_heads_are_better_than_one"
+					criterion: ""
+					id: "53AAE498DAEBF801"
+					type: "advancement"
+				}
+				{
+					id: "2D227F113C85CB79"
+					item: { count: 1, id: "divinerpg:halite_chestplate" }
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["7354A7D1C6A7CC27"]
+			icon: {
+				id: "divinerpg:soul_fiend_statue"
+			}
+			id: "6CC996B4FB07A672"
+			rewards: [
+				{
+					id: "1EABF1F079E1B24C"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "779B927ED46DE327"
+					type: "xp"
+					xp: 62
+				}
+			]
+			tasks: [
+				{
+					id: "3E8EDE6452DC4573"
+					item: { count: 1, id: "divinerpg:soul_fiend_crystal" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:soul_fiend"
+					id: "57908699A444A58C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "009F8138065E62BE"
+					item: { count: 1, id: "divinerpg:mortum_heart" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:twilight/arachnophobia"
+					criterion: ""
+					id: "5982D2355A163EE7"
+					type: "advancement"
+				}
+				{
+					id: "28B1349B4F285EBF"
+					item: { count: 1, id: "divinerpg:halite_slicer" }
+					type: "item"
+				}
+				{
+					id: "17C74285454711BF"
+					item: { count: 1, id: "divinerpg:halite_blitz" }
+					type: "item"
+				}
+			]
+			x: 29.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["32D5493E7CE42BB8"]
+			icon: {
+				id: "divinerpg:arcana_portal_frame"
+			}
+			id: "00835D38EAA91AAB"
+			rewards: [{
+				id: "4821E577CA29086A"
+				type: "xp"
+				xp: 53
+			}]
+			tasks: [{
+				id: "66D85D038374D250"
+				item: { count: 1, id: "divinerpg:arcana_portal_frame" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["00835D38EAA91AAB"]
+			icon: {
+				id: "divinerpg:arcana_portal"
+			}
+			id: "363C9D142E55A432"
+			rewards: [{
+				id: "344665DCF9902B8B"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [
+				{
+					dimension: "divinerpg:arcana"
+					id: "70D60C7C37EED097"
+					type: "dimension"
+				}
+				{
+					advancement: "divinerpg:arcana/root"
+					criterion: ""
+					id: "3B6577CC08AA90AD"
+					type: "advancement"
+				}
+			]
+			x: -9.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["363C9D142E55A432"]
+			icon: {
+				id: "divinerpg:gem_of_the_dunes"
+			}
+			id: "6C624AA984D57974"
+			rewards: [{
+				id: "79C1E84D86642C04"
+				type: "xp"
+				xp: 52
+			}]
+			tasks: [
+				{
+					biome: "divinerpg:arcana/barren_highlands"
+					id: "54992C5CD90B42A0"
+					type: "biome"
+				}
+				{
+					biome: "divinerpg:arcana/dune_valley"
+					id: "100A04ECFC28810B"
+					type: "biome"
+				}
+			]
+			x: -7.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["6C624AA984D57974"]
+			id: "5D4EF3BBA77812BE"
+			rewards: [{
+				id: "70BBB6E34A5C4EFC"
+				type: "xp"
+				xp: 64
+			}]
+			tasks: [
+				{
+					id: "64DE9FD9519D24D6"
+					item: { count: 1, id: "divinerpg:gem_of_the_dunes" }
+					type: "item"
+				}
+				{
+					id: "0DD40975A941EBF0"
+					item: { count: 1, id: "divinerpg:arcana_bush" }
+					type: "item"
+				}
+				{
+					id: "565E5522D589ED57"
+					item: { count: 1, id: "divinerpg:arcana_brush" }
+					type: "item"
+				}
+				{
+					id: "187FD2E7B33D434A"
+					item: { count: 1, id: "divinerpg:soul_sludge" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["5D4EF3BBA77812BE"]
+			icon: {
+				id: "divinerpg:arcanite_tiles"
+			}
+			id: "63442CD3AD033E26"
+			rewards: [{
+				id: "3D2FB45949720649"
+				type: "xp"
+				xp: 67
+			}]
+			tasks: [{
+				id: "7BE2A8C39141F4D8"
+				structure: "divinerpg:arcana/lord_vatticus_caravan"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["63442CD3AD033E26"]
+			icon: {
+				id: "divinerpg:ancient_bricks"
+			}
+			id: "2BA394C8B2F8D881"
+			rewards: [{
+				id: "07D3FCDAD9AEC914"
+				type: "xp"
+				xp: 62
+			}]
+			tasks: [{
+				id: "173B39D929BBD2D8"
+				structure: "divinerpg:arcana/ruined_portal"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2BA394C8B2F8D881"]
+			id: "64EE17C0882DA4D7"
+			rewards: [{
+				id: "236FFADFC7BE7A19"
+				type: "xp"
+				xp: 62
+			}]
+			tasks: [
+				{
+					id: "4F6C80C63CBC4E92"
+					item: { count: 1, id: "divinerpg:ancient_bricks_breakable" }
+					type: "item"
+				}
+				{
+					id: "6CB0F15CB8FEE615"
+					item: { count: 1, id: "divinerpg:arcanite_tubes" }
+					type: "item"
+				}
+				{
+					id: "3B6E2625550726F1"
+					item: { count: 1, id: "divinerpg:collector" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["64EE17C0882DA4D7"]
+			icon: {
+				id: "divinerpg:elevantium"
+			}
+			id: "3A82EDF8F693FE6F"
+			rewards: [{
+				id: "0B8781FC3138CEA8"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [
+				{
+					id: "449855AA74E68D17"
+					item: { count: 1, id: "divinerpg:heat_trap" }
+					type: "item"
+				}
+				{
+					id: "3688CD23095211F5"
+					item: { count: 1, id: "divinerpg:elevantium" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:arcana/hotter_than_hell"
+					criterion: ""
+					id: "7191F2ECFAE9081D"
+					type: "advancement"
+				}
+				{
+					advancement: "divinerpg:arcana/sky_high"
+					criterion: ""
+					id: "1D33B419DD7744D4"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["5D4EF3BBA77812BE"]
+			id: "7F34CB2370CCF0A5"
+			rewards: [{
+				id: "14D33D8694DFCAE9"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [
+				{
+					id: "4D4173B8D85B5A7C"
+					item: { count: 1, id: "divinerpg:raw_arcanium" }
+					type: "item"
+				}
+				{
+					id: "5C60D42D2E882AE2"
+					item: { count: 1, id: "divinerpg:arcanium" }
+					type: "item"
+				}
+				{
+					id: "7A888377846DD2A8"
+					item: { count: 1, id: "divinerpg:arcanium_block" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["7F34CB2370CCF0A5"]
+			icon: {
+				id: "divinerpg:demon_furnace"
+			}
+			id: "2FD043651FDD30D7"
+			rewards: [{
+				id: "387B890E3EE19AFD"
+				type: "xp"
+				xp: 72
+			}]
+			tasks: [
+				{
+					id: "17B4CA4F9C39E0E3"
+					item: { count: 1, id: "divinerpg:arcanium_extractor" }
+					type: "item"
+				}
+				{
+					id: "5036E748B29B04E4"
+					item: { count: 1, id: "divinerpg:arcanium_attractor" }
+					type: "item"
+				}
+				{
+					id: "5C17A49B225A4154"
+					item: { count: 1, id: "divinerpg:arcanium_reflector" }
+					type: "item"
+				}
+				{
+					id: "7DA6AA0D708A361B"
+					item: { count: 1, id: "divinerpg:arcanium_power" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:arcana/total_demonization"
+					criterion: ""
+					id: "42E3C50855BCAFA2"
+					type: "advancement"
+				}
+			]
+			x: -7.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["2FD043651FDD30D7"]
+			icon: {
+				id: "divinerpg:weak_arcana_potion"
+			}
+			id: "59AE41B6A97A51CD"
+			rewards: [{
+				id: "6612010914F556DE"
+				type: "xp"
+				xp: 64
+			}]
+			tasks: [
+				{
+					id: "5015799BE01BA3D3"
+					item: { count: 1, id: "divinerpg:weak_arcana_potion" }
+					type: "item"
+				}
+				{
+					id: "20858E6D0ADBCE99"
+					item: { count: 1, id: "divinerpg:strong_arcana_potion" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:arcana/disgusting"
+					criterion: ""
+					id: "09EB77468302462E"
+					type: "advancement"
+				}
+			]
+			x: -7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["363C9D142E55A432"]
+			id: "241F302BCD8757EB"
+			rewards: [{
+				id: "55A43E35C7BEC506"
+				type: "xp"
+				xp: 65
+			}]
+			tasks: [
+				{
+					id: "5A364B77FA3AE67F"
+					item: { count: 1, id: "divinerpg:captains_sparkler" }
+					type: "item"
+				}
+				{
+					id: "175107B33E84A16F"
+					item: { count: 1, id: "divinerpg:meriks_missile" }
+					type: "item"
+				}
+				{
+					id: "0FCF18E622026F5F"
+					item: { count: 1, id: "divinerpg:livicia_sword" }
+					type: "item"
+				}
+				{
+					id: "14012D43F870D4E5"
+					item: { count: 1, id: "divinerpg:la_vekor" }
+					type: "item"
+				}
+				{
+					id: "4B73E31F1367C063"
+					item: { count: 1, id: "divinerpg:grenade" }
+					type: "item"
+				}
+				{
+					id: "30B5E76FF4539771"
+					item: { count: 1, id: "divinerpg:firefly" }
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["241F302BCD8757EB"]
+			icon: {
+				id: "divinerpg:storm_sword"
+			}
+			id: "0E4E6C1B47AB731F"
+			rewards: [{
+				id: "0C9DB772041D48C5"
+				type: "xp"
+				xp: 67
+			}]
+			tasks: [
+				{
+					id: "575CA120C2619C8E"
+					item: { count: 1, id: "divinerpg:storm_sword" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:arcana/get_storm_sword"
+					criterion: ""
+					id: "1A6FD8191DC7BA1B"
+					type: "advancement"
+				}
+			]
+			x: -9.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["0E4E6C1B47AB731F"]
+			icon: {
+				id: "divinerpg:seimer_spawn_egg"
+			}
+			id: "792BB436A87FFB27"
+			optional: true
+			rewards: [{
+				id: "244C0027EE8458F7"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [
+				{
+					id: "31F5D81B93510C17"
+					item: { count: 1, id: "divinerpg:seimer_spawn_egg" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:arcana/my_little_creature"
+					criterion: ""
+					id: "3CB3F9554874567B"
+					type: "advancement"
+				}
+			]
+			x: -9.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["241F302BCD8757EB"]
+			icon: {
+				id: "divinerpg:wizards_book"
+			}
+			id: "112FEC427F4BE35C"
+			rewards: [{
+				id: "0E274FD0E9C29829"
+				type: "xp"
+				xp: 61
+			}]
+			tasks: [{
+				id: "026F24B334084991"
+				item: { count: 1, id: "divinerpg:wizards_book" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["112FEC427F4BE35C"]
+			icon: {
+				id: "divinerpg:dramix_statue"
+			}
+			id: "35B7FB815B81F2AB"
+			rewards: [
+				{
+					id: "0DD032ED88A45E4A"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "371CAA324565AFFB"
+					type: "xp"
+					xp: 58
+				}
+			]
+			tasks: [
+				{
+					id: "656E3F6AE99D8DBF"
+					item: { count: 1, id: "divinerpg:dramix_altar" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:dramix"
+					id: "556B020817C1E037"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "1B901D7C587EEA90"
+					item: { count: 1, id: "divinerpg:dungeon_tokens" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:arcana/dungeon_master"
+					criterion: ""
+					id: "25B3DBC068261120"
+					type: "advancement"
+				}
+			]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["112FEC427F4BE35C"]
+			icon: {
+				id: "divinerpg:parasecta_statue"
+			}
+			id: "6DABD24A719CDB94"
+			rewards: [
+				{
+					id: "0B0BF25D5388F1F5"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4A9001D246604F16"
+					type: "xp"
+					xp: 62
+				}
+			]
+			tasks: [
+				{
+					id: "3F4D164819386758"
+					item: { count: 1, id: "divinerpg:parasecta_altar" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:parasecta"
+					id: "1C9C6DEDC136E8DC"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "divinerpg:arcana/evil_disease"
+					criterion: ""
+					id: "3AB4247E51E7CC74"
+					type: "advancement"
+				}
+			]
+			x: -9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0FE053814EE74B84"]
+			icon: {
+				id: "divinerpg:vethea_portal"
+			}
+			id: "1F7F9353FA27FF8E"
+			rewards: [
+				{
+					id: "7ED43A6B3B2BBC14"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "2066CD9C4A9E60CB"
+					type: "xp"
+					xp: 69
+				}
+			]
+			tasks: [
+				{
+					id: "6EAC6EB68A6837B3"
+					item: { count: 1, id: "divinerpg:nightmare_bed" }
+					type: "item"
+				}
+				{
+					dimension: "divinerpg:vethea"
+					id: "7695C3588B233A2C"
+					type: "dimension"
+				}
+				{
+					advancement: "divinerpg:vethea/root"
+					criterion: ""
+					id: "1CD0F471EB08FD8D"
+					type: "advancement"
+				}
+			]
+			x: 35.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["28A15DAE7332E8D7"]
+			icon: {
+				id: "divinerpg:dream_grass"
+			}
+			id: "2542146604F689E8"
+			rewards: [{
+				id: "6A5910D368391C25"
+				type: "xp"
+				xp: 74
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				biome: "divinerpg:vethea/dream_grounds"
+				id: "39912AB8009A0542"
+				type: "biome"
+			}]
+			x: 43.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["2542146604F689E8"]
+			id: "3FAFEE199BC1DD3D"
+			rewards: [{
+				id: "344B873EE6E464A2"
+				type: "xp"
+				xp: 68
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:biphron"
+					id: "70F1C3AE4ACC6D1E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:gorgosion"
+					id: "2368076FE3560F01"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:insect_fourteen"
+					id: "03CF4A592EA79162"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:mandragora"
+					id: "332F0D461D0B816E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:twins"
+					id: "5E04A4EFE9F63AC8"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 43.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["2542146604F689E8"]
+			id: "00BF283543056382"
+			rewards: [{
+				id: "21547E9E0D2BB203"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [
+				{
+					id: "41D79D7C8CF0C61E"
+					item: { count: 1, id: "divinerpg:dreamwood_log" }
+					type: "item"
+				}
+				{
+					id: "75B483180785B234"
+					item: { count: 1, id: "divinerpg:bulbatobe" }
+					type: "item"
+				}
+				{
+					id: "736BDF0A68669C91"
+					item: { count: 1, id: "divinerpg:purple_gemtop" }
+					type: "item"
+				}
+				{
+					id: "0AF14E823BEC3C1B"
+					item: { count: 1, id: "divinerpg:green_dulah" }
+					type: "item"
+				}
+				{
+					id: "0430180B9EB299D9"
+					item: { count: 1, id: "divinerpg:yellow_dulah" }
+					type: "item"
+				}
+				{
+					id: "5A8170BCB0B7005D"
+					item: { count: 1, id: "divinerpg:firelight" }
+					type: "item"
+				}
+			]
+			x: 45.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["2542146604F689E8"]
+			icon: {
+				id: "divinerpg:hyrewood_log"
+			}
+			id: "54975E972FD4CDEF"
+			rewards: [{
+				id: "01804296A96D979B"
+				type: "xp"
+				xp: 74
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				biome: "divinerpg:vethea/hyrelands"
+				id: "187781A6234CCB97"
+				type: "biome"
+			}]
+			x: 45.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["54975E972FD4CDEF"]
+			id: "2122BEB7CC94C459"
+			rewards: [{
+				id: "0D192B63307E70C7"
+				type: "xp"
+				xp: 68
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:bohemite"
+					id: "7DAE4D2A2BDCE544"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:galroid"
+					id: "69A5CE8EF782923B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:kazrotic"
+					id: "31C7DB1365D0F103"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:lheiva"
+					id: "11E7144D70DA772F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:tocaxin"
+					id: "70B0AF0F6F559AED"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:vermenous"
+					id: "400D8CFA287B1580"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:lorga_flight"
+					id: "61D252005B91B97D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 45.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["54975E972FD4CDEF"]
+			id: "0A57B93F0969AD33"
+			rewards: [{
+				id: "79B59314628DEB6C"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [
+				{
+					id: "1956867BF7F970AE"
+					item: { count: 1, id: "divinerpg:hyrewood_log" }
+					type: "item"
+				}
+				{
+					id: "68048D8190087284"
+					item: { count: 1, id: "divinerpg:hyrewood_leaves" }
+					type: "item"
+				}
+			]
+			x: 47.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["54975E972FD4CDEF"]
+			icon: {
+				id: "divinerpg:mintwood_log"
+			}
+			id: "1D5E759988E7CA72"
+			rewards: [{
+				id: "71801C0CC67BC911"
+				type: "xp"
+				xp: 62
+			}]
+			tasks: [{
+				biome: "divinerpg:vethea/scorched_tops"
+				id: "5948BB2A5DBDAFC1"
+				type: "biome"
+			}]
+			x: 43.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["1D5E759988E7CA72"]
+			id: "5707F7605E78BB73"
+			rewards: [{
+				id: "35C5CFB3A5411425"
+				type: "xp"
+				xp: 66
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:dissiment"
+					id: "7B37919F88EAF87E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:helio"
+					id: "4E1ECE8DAAA3BA79"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:vhraak"
+					id: "1EC54247136AFBBD"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:zone"
+					id: "2400C6858369DDD7"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:zoragon"
+					id: "1873C9CE7D4D2477"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 41.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["1D5E759988E7CA72"]
+			id: "53573C65D8041B8E"
+			rewards: [{
+				id: "28D90F63235B24D3"
+				type: "xp"
+				xp: 52
+			}]
+			tasks: [
+				{
+					id: "3AFC202D02B29F6D"
+					item: { count: 1, id: "divinerpg:mintwood_log" }
+					type: "item"
+				}
+				{
+					id: "234846C210E12F02"
+					item: { count: 1, id: "divinerpg:dreamglow" }
+					type: "item"
+				}
+			]
+			x: 43.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["1F7F9353FA27FF8E"]
+			icon: {
+				id: "divinerpg:fire_crystal"
+			}
+			id: "28A15DAE7332E8D7"
+			rewards: [{
+				id: "510C5E370273FCE3"
+				type: "xp"
+				xp: 73
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				biome: "divinerpg:vethea/ember_caverns"
+				id: "03FA6D20F5DD93AA"
+				type: "biome"
+			}]
+			x: 39.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["28A15DAE7332E8D7"]
+			id: "20AEDB6D8AE7D8CC"
+			rewards: [{
+				id: "715AAE4A15F43861"
+				type: "xp"
+				xp: 66
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:acid_hag"
+					id: "29BF424F0E3148D1"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:cymesoid"
+					id: "31B2FBDAE9880D50"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:dreamwrecker"
+					id: "6AACDC0C87C4552C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:duo"
+					id: "2B4C0E9DF27FF711"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:lorga"
+					id: "2A47BFA43262EFEB"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:shadahier"
+					id: "77DF2800F84DD4E3"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 41.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["28A15DAE7332E8D7"]
+			id: "426818BA3A65ECDE"
+			rewards: [{
+				id: "547BB5B0B7F76988"
+				type: "xp"
+				xp: 53
+			}]
+			tasks: [
+				{
+					id: "4BF10350A022ECEA"
+					item: { count: 1, id: "divinerpg:firewood_log" }
+					type: "item"
+				}
+				{
+					id: "75833A909F9A1C21"
+					item: { count: 1, id: "divinerpg:fire_crystal" }
+					type: "item"
+				}
+			]
+			x: 39.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["28A15DAE7332E8D7"]
+			icon: {
+				id: "divinerpg:the_hunger_spawn_egg"
+			}
+			id: "20B14B6289BB285C"
+			rewards: [{
+				id: "0CB68FAE1A747823"
+				type: "xp"
+				xp: 64
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:the_hunger"
+					id: "37AC51ACEB68BDBD"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "1A053C4F963D1C8C"
+					structure: "divinerpg:vethea/hunger_house"
+					type: "structure"
+				}
+			]
+			x: 39.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["20B14B6289BB285C"]
+			id: "1EF191B092273D98"
+			rewards: [{
+				id: "32A5AB44381C06F5"
+				type: "xp"
+				xp: 62
+			}]
+			tasks: [
+				{
+					id: "71BFA54270BDE775"
+					item: { count: 1, id: "divinerpg:dream_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "7D471F2A1DF20E93"
+					item: { count: 1, id: "divinerpg:dream_axe" }
+					type: "item"
+				}
+				{
+					id: "615FA765FAD41B2F"
+					item: { count: 1, id: "divinerpg:dream_shovel" }
+					type: "item"
+				}
+			]
+			x: 37.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["1EF191B092273D98"]
+			icon: {
+				id: "divinerpg:dream_cake"
+			}
+			id: "0261F92BC267EC6C"
+			rewards: [
+				{
+					id: "0FA54A0554517C8F"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "247239159839C29C"
+					type: "xp"
+					xp: 62
+				}
+			]
+			tasks: [
+				{
+					id: "79CCEFB226E3547C"
+					item: { count: 1, id: "divinerpg:dream_cake" }
+					type: "item"
+				}
+				{
+					id: "4443A64A96429667"
+					item: { count: 1, id: "divinerpg:dream_pie" }
+					type: "item"
+				}
+				{
+					id: "4092B231ABCC02AF"
+					item: { count: 1, id: "divinerpg:dream_melon" }
+					type: "item"
+				}
+				{
+					id: "0F6D28EBDF98A6F5"
+					item: { count: 1, id: "divinerpg:dream_carrot" }
+					type: "item"
+				}
+				{
+					id: "4078CFABE9727B69"
+					item: { count: 1, id: "divinerpg:dream_sours" }
+					type: "item"
+				}
+				{
+					id: "278DBE8CF99BF428"
+					item: { count: 1, id: "divinerpg:dream_sweets" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/let_them_eat_cake"
+					criterion: ""
+					id: "4FE9D88A973F4006"
+					type: "advancement"
+				}
+			]
+			x: 37.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["00BF283543056382"]
+			icon: {
+				id: "divinerpg:dream_stone"
+			}
+			id: "193BAC5A4427A3DF"
+			rewards: [
+				{
+					id: "18F669F3D6460854"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "5943AD7AB9AB6EC7"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "066B9D27D0A9679C"
+					structure: "divinerpg:vethea/temple"
+					type: "structure"
+				}
+				{
+					id: "22068E4C12009661"
+					item: { count: 1, id: "divinerpg:cermile_lump" }
+					type: "item"
+				}
+				{
+					id: "230C59DD5342C541"
+					item: { count: 1, id: "divinerpg:darven_lump" }
+					type: "item"
+				}
+			]
+			x: 47.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["193BAC5A4427A3DF"]
+			icon: {
+				id: "divinerpg:shiny_pearls"
+			}
+			id: "6D68C53032A0E4BA"
+			rewards: [{
+				id: "35BD88FE70430ABB"
+				type: "xp"
+				xp: 66
+			}]
+			tasks: [
+				{
+					id: "371FDAF53B471171"
+					item: { count: 1, id: "divinerpg:dirty_pearls" }
+					type: "item"
+				}
+				{
+					id: "79F6BEA71C37D55D"
+					item: { count: 1, id: "divinerpg:clean_pearls" }
+					type: "item"
+				}
+				{
+					id: "48FF70E93146EEB2"
+					item: { count: 1, id: "divinerpg:polished_pearls" }
+					type: "item"
+				}
+				{
+					id: "6CC2285996F8BE2B"
+					item: { count: 1, id: "divinerpg:shiny_pearls" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/for_the_man_who_has_everything"
+					criterion: ""
+					id: "688C5BCEBC315115"
+					type: "advancement"
+				}
+			]
+			x: 45.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3FAFEE199BC1DD3D"]
+			icon: {
+				id: "divinerpg:hive_egg"
+			}
+			id: "2873D6BCFFC3FC62"
+			rewards: [{
+				id: "337690F70BDA313C"
+				type: "xp"
+				xp: 67
+			}]
+			tasks: [
+				{
+					id: "00E34E4C912100DA"
+					structure: "divinerpg:vethea/hive"
+					type: "structure"
+				}
+				{
+					id: "203794B2FF9010B8"
+					item: { count: 1, id: "divinerpg:hive_egg" }
+					type: "item"
+				}
+			]
+			x: 45.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["2873D6BCFFC3FC62"]
+			icon: {
+				id: "divinerpg:honeysuckle"
+			}
+			id: "561E3D164AFC46C2"
+			rewards: [{
+				id: "21122297B957EEC2"
+				type: "xp"
+				xp: 65
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:hive_queen"
+					id: "49EE61369C92D18A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "5641EF44B8439814"
+					item: { count: 1, id: "divinerpg:cermile_lump" }
+					type: "item"
+				}
+				{
+					id: "08A946E701134CF3"
+					item: { count: 1, id: "divinerpg:honeychunk" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/royal_beeswax"
+					criterion: ""
+					id: "0A66590A7F687233"
+					type: "advancement"
+				}
+			]
+			x: 45.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["193BAC5A4427A3DF"]
+			icon: {
+				id: "divinerpg:teaker_lump"
+			}
+			id: "71AB187D618BE7BD"
+			rewards: [{
+				id: "5679DC90BB13069E"
+				type: "xp"
+				xp: 68
+			}]
+			tasks: [
+				{
+					id: "3A8F0BB975B4940C"
+					item: { count: 1, id: "divinerpg:teaker_lump" }
+					type: "item"
+				}
+				{
+					id: "0B27576128BBEC62"
+					item: { count: 1, id: "divinerpg:amthirmis_lump" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/crypt_raider"
+					criterion: ""
+					id: "6EB65367948CF636"
+					type: "advancement"
+				}
+			]
+			x: 47.0d
+			y: -5.6d
+		}
+		{
+			dependencies: ["71AB187D618BE7BD"]
+			icon: {
+				id: "divinerpg:infusion_table"
+			}
+			id: "5FB8C40051EA67C0"
+			rewards: [{
+				id: "12F5CA5F255F4DAD"
+				type: "xp"
+				xp: 58
+			}]
+			tasks: [
+				{
+					id: "071ED35968E4D5DE"
+					item: { count: 1, id: "divinerpg:infusion_table" }
+					type: "item"
+				}
+				{
+					id: "0F00190574489FB8"
+					structure: "divinerpg:vethea/infusion_outpost"
+					type: "structure"
+				}
+			]
+			x: 47.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["2542146604F689E8"]
+			icon: {
+				id: "divinerpg:dreamwood_log"
+			}
+			id: "27DFF840FE9CC42E"
+			rewards: [{
+				id: "488B5255B26BEAAB"
+				type: "xp"
+				xp: 65
+			}]
+			tasks: [
+				{
+					id: "56555360DB994BF9"
+					structure: "divinerpg:vethea/big_dream_tree"
+					type: "structure"
+				}
+				{
+					id: "7C75D3ADF2A48B5F"
+					structure: "divinerpg:vethea/big_hyretree"
+					type: "structure"
+				}
+			]
+			x: 41.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["27DFF840FE9CC42E"]
+			icon: {
+				id: "divinerpg:dreamglow"
+			}
+			id: "731F00DC78BC24D6"
+			rewards: [{
+				id: "0D4779A5FC2A36D4"
+				type: "xp"
+				xp: 63
+			}]
+			tasks: [{
+				id: "662BEF8CA7B52CD2"
+				structure: "divinerpg:vethea/evergarden"
+				type: "structure"
+			}]
+			x: 41.0d
+			y: -7.2d
+		}
+		{
+			dependencies: ["2122BEB7CC94C459"]
+			icon: {
+				id: "divinerpg:band_of_lheiva_hunting"
+			}
+			id: "5D3460EA1D0CE8D5"
+			rewards: [{
+				id: "35149B2940DDD853"
+				type: "xp"
+				xp: 62
+			}]
+			tasks: [
+				{
+					entity: "divinerpg:ent"
+					id: "6A874DC756577441"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:lheiva"
+					id: "0F1EC6424022C051"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "6948521783F943D9"
+					item: { count: 1, id: "divinerpg:band_of_lheiva_hunting" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/an_elm_on_nightmare_street"
+					criterion: ""
+					id: "68AC2E82456399E4"
+					type: "advancement"
+				}
+				{
+					advancement: "divinerpg:vethea/licensed_to_kill"
+					criterion: ""
+					id: "58823DE8CB40B0CD"
+					type: "advancement"
+				}
+			]
+			x: 45.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["0A57B93F0969AD33"]
+			icon: {
+				id: "divinerpg:karos_lump"
+			}
+			id: "6EDE654504C36BD2"
+			rewards: [{
+				id: "2BB4BE3E342AB0DB"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [
+				{
+					id: "75D867572D406487"
+					structure: "divinerpg:vethea/karos_madhouse"
+					type: "structure"
+				}
+				{
+					id: "55FF4EC8DBF5355B"
+					item: { count: 1, id: "divinerpg:dream_flint" }
+					type: "item"
+				}
+				{
+					id: "6976FBE21F3BF896"
+					item: { count: 1, id: "divinerpg:karos_lump" }
+					type: "item"
+				}
+			]
+			x: 49.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["53573C65D8041B8E"]
+			icon: {
+				id: "divinerpg:dream_lamp"
+			}
+			id: "414BB026C02C190A"
+			optional: true
+			rewards: [{
+				id: "4072C1FFD7CD52CC"
+				type: "xp"
+				xp: 56
+			}]
+			tasks: [
+				{
+					id: "1E00011CBD0C5CBB"
+					structure: "divinerpg:vethea/lamp"
+					type: "structure"
+				}
+				{
+					id: "521768C8B6001654"
+					structure: "divinerpg:vethea/floating_items"
+					type: "structure"
+				}
+			]
+			x: 43.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["54975E972FD4CDEF"]
+			icon: {
+				id: "divinerpg:quadrotic_lump"
+			}
+			id: "78B3B9846A727316"
+			rewards: [{
+				id: "2025A8C3CAABCD86"
+				type: "xp"
+				xp: 58
+			}]
+			tasks: [
+				{
+					id: "1C6DD9FE2D1CAD7E"
+					structure: "divinerpg:vethea/quadrotic_post"
+					type: "structure"
+				}
+				{
+					id: "2D86B09F4DFB0FC7"
+					item: { count: 1, id: "divinerpg:quadrotic_lump" }
+					type: "item"
+				}
+			]
+			x: 47.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["6EDE654504C36BD2"]
+			icon: {
+				id: "divinerpg:karos_dispenser"
+			}
+			id: "3568464685AC52D9"
+			rewards: [{
+				id: "0F21D5BD28B1357A"
+				type: "xp"
+				xp: 68
+			}]
+			tasks: [
+				{
+					id: "1B8B08BF147E892C"
+					item: { count: 1, id: "divinerpg:karos_altar" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:karos"
+					id: "26917373D3FA1C13"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "1F0F119FF030F8E3"
+					item: { count: 1, id: "divinerpg:rock_chunks" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/i_am_mad_scientist"
+					criterion: ""
+					id: "02170E0C673BBE89"
+					type: "advancement"
+				}
+			]
+			x: 51.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["3568464685AC52D9"]
+			icon: {
+				id: "divinerpg:karos_rockmaul"
+			}
+			id: "555F9997D6C51DD4"
+			rewards: [{
+				id: "6F97A5CCAA805EFB"
+				type: "xp"
+				xp: 59
+			}]
+			tasks: [
+				{
+					id: "6AD774DEA619AE52"
+					item: { count: 1, id: "divinerpg:karos_rockmaul" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/one_maul_to_rule_them_all"
+					criterion: ""
+					id: "1758E1D146907035"
+					type: "advancement"
+				}
+			]
+			x: 51.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["54975E972FD4CDEF"]
+			icon: {
+				id: "divinerpg:quadrotic_disk"
+			}
+			id: "66BB92664669F042"
+			rewards: [{
+				id: "5059B73C615CFD9F"
+				type: "xp"
+				xp: 71
+			}]
+			tasks: [
+				{
+					id: "00B60B9E3FDD10AC"
+					item: { count: 1, id: "divinerpg:quadrotic_altar" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:quadro"
+					id: "5842418B8C7F9DE9"
+					type: "kill"
+					value: 1L
+				}
+				{
+					advancement: "divinerpg:vethea/getting_out_of_hand"
+					criterion: ""
+					id: "5CA3B5E86F1BADAC"
+					type: "advancement"
+				}
+			]
+			x: 47.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["66BB92664669F042"]
+			icon: {
+				id: "divinerpg:heliosis_lump"
+			}
+			id: "4776D11A79E95AD2"
+			rewards: [{
+				id: "12B682DA55B46EB0"
+				type: "xp"
+				xp: 72
+			}]
+			tasks: [
+				{
+					id: "7E76418BF038697B"
+					structure: "divinerpg:vethea/raglok_chamber"
+					type: "structure"
+				}
+				{
+					id: "0A74CBAF218F11CF"
+					item: { count: 1, id: "divinerpg:raglok_altar" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:raglok"
+					id: "16197A714C7512C9"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "2683A77BDCB2D0D9"
+					item: { count: 1, id: "divinerpg:heliosis_lump" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/swiss_cheese"
+					criterion: ""
+					id: "174261FA43B9604B"
+					type: "advancement"
+				}
+			]
+			x: 49.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["426818BA3A65ECDE"]
+			icon: {
+				id: "divinerpg:dark_dream_bricks"
+			}
+			id: "7E6C18A2A0B4BFC3"
+			rewards: [{
+				id: "78168E1208BF0EDE"
+				type: "xp"
+				xp: 68
+			}]
+			tasks: [
+				{
+					id: "425BF5C87A002703"
+					structure: "divinerpg:vethea/crypt"
+					type: "structure"
+				}
+				{
+					id: "14F5D3BB8A00F9BE"
+					structure: "divinerpg:vethea/crypt2"
+					type: "structure"
+				}
+				{
+					id: "7D031D4AEA909AA3"
+					item: { count: 1, id: "divinerpg:acid" }
+					type: "item"
+				}
+			]
+			x: 37.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["7E6C18A2A0B4BFC3"]
+			icon: {
+				id: "divinerpg:dream_dirt"
+			}
+			id: "11D0160B45B42B97"
+			optional: true
+			rewards: [{
+				id: "1986135D0BEE6C1B"
+				type: "xp"
+				xp: 59
+			}]
+			tasks: [{
+				id: "2B4CA91A3CE3CD11"
+				structure: "divinerpg:vethea/ruined_portal"
+				type: "structure"
+			}]
+			x: 35.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["731F00DC78BC24D6"]
+			icon: {
+				id: "divinerpg:moon_clock"
+			}
+			id: "243A9BED784094E4"
+			rewards: [{
+				id: "58BA1B322E72A3F9"
+				type: "xp"
+				xp: 69
+			}]
+			tasks: [
+				{
+					id: "04CEF4AE6ABFB64B"
+					item: { count: 1, id: "divinerpg:lunic_altar" }
+					type: "item"
+				}
+				{
+					id: "443A225F13DF524A"
+					item: { count: 1, id: "divinerpg:moon_clock" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:lady_luna"
+					id: "7F69FF7A58689606"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "4CC8F3B5143B9302"
+					item: { count: 1, id: "divinerpg:eversight" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/lunar_emissary"
+					criterion: ""
+					id: "660049899DE5AFB3"
+					type: "advancement"
+				}
+			]
+			x: 41.0d
+			y: -8.8d
+		}
+		{
+			dependencies: ["243A9BED784094E4"]
+			icon: {
+				id: "divinerpg:everlight"
+			}
+			id: "24E401DE880BD68C"
+			rewards: [{
+				id: "79558E45DB4B9EF1"
+				type: "xp"
+				xp: 66
+			}]
+			tasks: [
+				{
+					id: "08BB2A631592F9E2"
+					item: { count: 1, id: "divinerpg:everbright" }
+					type: "item"
+				}
+				{
+					id: "1DC6197F4D91A47D"
+					item: { count: 1, id: "divinerpg:everfright" }
+					type: "item"
+				}
+				{
+					id: "75E42CF2527E787B"
+					item: { count: 1, id: "divinerpg:everlight" }
+					type: "item"
+				}
+				{
+					id: "3AFE8FF7BEE3DBCE"
+					item: { count: 1, id: "divinerpg:evernight" }
+					type: "item"
+				}
+				{
+					id: "60B556762C5E23A7"
+					item: { count: 1, id: "divinerpg:eversight" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/everlasting"
+					criterion: ""
+					id: "32927DB5D13BE034"
+					type: "advancement"
+				}
+			]
+			x: 41.0d
+			y: -10.4d
+		}
+		{
+			dependencies: ["4776D11A79E95AD2"]
+			icon: {
+				id: "divinerpg:arksiane_disk"
+			}
+			id: "2335847CDB969E18"
+			rewards: [
+				{
+					id: "43F43324FE0A5ECF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0957E878D46BAE23"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "0D562CEAB741813A"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7507AFDA8570528F"
+					structure: "divinerpg:vethea/wreck_hall"
+					type: "structure"
+				}
+				{
+					id: "447C89AD44B83BD4"
+					item: { count: 1, id: "divinerpg:wreck_altar" }
+					type: "item"
+				}
+				{
+					entity: "divinerpg:wreck"
+					id: "6104D3EA247D34E6"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "5D681F65C27F7EB3"
+					item: { count: 1, id: "divinerpg:arksiane_lump" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/unlimited_power"
+					criterion: ""
+					id: "5EDBEAC9D0A56957"
+					type: "advancement"
+				}
+			]
+			x: 51.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["2335847CDB969E18"]
+			id: "51AC8272264E2BD3"
+			rewards: [{
+				id: "2251CAB77815BEBA"
+				type: "xp"
+				xp: 53
+			}]
+			tasks: [
+				{
+					id: "4EA24A3B00EA1AE4"
+					item: { count: 1, id: "divinerpg:tormented_helmet" }
+					type: "item"
+				}
+				{
+					id: "31656CE388EEC653"
+					item: { count: 1, id: "divinerpg:tormented_chestplate" }
+					type: "item"
+				}
+				{
+					id: "1173240362FF97E8"
+					item: { count: 1, id: "divinerpg:tormented_leggings" }
+					type: "item"
+				}
+				{
+					id: "5B0B904B7A11AD79"
+					item: { count: 1, id: "divinerpg:tormented_boots" }
+					type: "item"
+				}
+				{
+					id: "16DC1B4D66F060EE"
+					item: { count: 1, id: "divinerpg:tormented_mask" }
+					type: "item"
+				}
+				{
+					id: "6BED8D36D6F82BA9"
+					item: { count: 1, id: "divinerpg:tormented_hood" }
+					type: "item"
+				}
+			]
+			x: 51.0d
+			y: 5.6d
+		}
+		{
+			dependencies: ["2335847CDB969E18"]
+			icon: {
+				id: "divinerpg:arksiane_lump"
+			}
+			id: "79721D0D619CD84E"
+			rewards: [{
+				id: "2DA8EEB2934A6E4A"
+				type: "xp"
+				xp: 66
+			}]
+			tasks: [
+				{
+					id: "4BF8C86121688EEA"
+					item: { count: 1, id: "divinerpg:teaker_lump" }
+					type: "item"
+				}
+				{
+					id: "7E90DFC05D8EF6FC"
+					item: { count: 1, id: "divinerpg:amthirmis_lump" }
+					type: "item"
+				}
+				{
+					id: "6FD096E50EEB1330"
+					item: { count: 1, id: "divinerpg:darven_lump" }
+					type: "item"
+				}
+				{
+					id: "6904E9AD389D4D45"
+					item: { count: 1, id: "divinerpg:cermile_lump" }
+					type: "item"
+				}
+				{
+					id: "57ABC17838DECC01"
+					item: { count: 1, id: "divinerpg:pardimal_lump" }
+					type: "item"
+				}
+				{
+					id: "2B737A6610DFD812"
+					item: { count: 1, id: "divinerpg:quadrotic_lump" }
+					type: "item"
+				}
+				{
+					id: "444ADD684BAA27D9"
+					item: { count: 1, id: "divinerpg:karos_lump" }
+					type: "item"
+				}
+				{
+					id: "427E22159F9C7132"
+					item: { count: 1, id: "divinerpg:heliosis_lump" }
+					type: "item"
+				}
+				{
+					id: "27FD6E0639894E61"
+					item: { count: 1, id: "divinerpg:arksiane_lump" }
+					type: "item"
+				}
+				{
+					advancement: "divinerpg:vethea/temple_of_doom"
+					criterion: ""
+					id: "4BCA77F17EE1A603"
+					type: "advancement"
+				}
+			]
+			x: 53.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["2335847CDB969E18"]
+			id: "4896AAC17765AD9C"
+			rewards: [{
+				id: "51392F5882543D68"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [
+				{
+					id: "38FA4965EFF38C52"
+					item: { count: 1, id: "divinerpg:arksiane_backsword" }
+					type: "item"
+				}
+				{
+					id: "0569FA7F034C008D"
+					item: { count: 1, id: "divinerpg:arksiane_hammer" }
+					type: "item"
+				}
+				{
+					id: "73724CD8D3B6E8A6"
+					item: { count: 1, id: "divinerpg:arksiane_bow" }
+					type: "item"
+				}
+				{
+					id: "09DA5D5204107F84"
+					item: { count: 1, id: "divinerpg:arksiane_claw" }
+					type: "item"
+				}
+				{
+					id: "1271AF1ED8B9C0BF"
+					item: { count: 1, id: "divinerpg:arksiane_staff" }
+					type: "item"
+				}
+				{
+					id: "2A585E763D4CDC83"
+					item: { count: 1, id: "divinerpg:arksiane_cannon" }
+					type: "item"
+				}
+				{
+					id: "28977C5CF40D91F1"
+					item: { count: 1, id: "divinerpg:arksiane_disk" }
+					type: "item"
+				}
+				{
+					id: "47173EC00339FBFC"
+					item: { count: 1, id: "divinerpg:arksiane_dissipator" }
+					type: "item"
+				}
+				{
+					id: "63A69E793FC7BF0B"
+					item: { count: 1, id: "divinerpg:infusion_table" }
+					type: "item"
+				}
+			]
+			x: 51.0d
+			y: 8.8d
+		}
+	]
+}

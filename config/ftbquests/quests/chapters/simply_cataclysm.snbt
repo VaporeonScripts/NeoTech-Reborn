@@ -1,0 +1,1148 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "simply_cataclysm"
+	group: "56A66C57DE55E953"
+	icon: {
+		id: "simplycataclysm:ignitium_claymore"
+	}
+	id: "33BB5551D4FF2B42"
+	images: [{
+		height: 5.38d
+		id: "1DAA3D4B45E5FEB6"
+		image: "neotechreborn:textures/quests/simply_cataclysm_title.png"
+		rotation: 0.0d
+		width: 20.0d
+		x: 0.0d
+		y: -10.14d
+	}]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "332C1EE4FE748015"
+			rewards: [{
+				id: "6F73D54791BCAA1B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "73FA04D4DD523FCC"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_chakram" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -6.4d
+		}
+		{
+			id: "552E63F5E6110386"
+			rewards: [{
+				id: "1766104CBA8EB054"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6987EB4CB730F909"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_claymore" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -6.4d
+		}
+		{
+			id: "0E9CB67A4DCEC854"
+			rewards: [{
+				id: "758F54EB62D78CBF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "34B2C1F37D5AF0B7"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_cutlass" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.4d
+		}
+		{
+			id: "227024BB3A842FB1"
+			rewards: [{
+				id: "4E19E03DD7ED7C96"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6808A2530B112CA7"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_glaive" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.4d
+		}
+		{
+			id: "6677A71A5269B3AF"
+			rewards: [{
+				id: "2126AED74472B34E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2C051AC1C00B019C"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_greataxe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.4d
+		}
+		{
+			id: "0D47FF48CA314714"
+			rewards: [{
+				id: "1E98000F70AB8019"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "6408DCB1F253181E"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_greathammer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.4d
+		}
+		{
+			id: "10E0EB568040D683"
+			rewards: [{
+				id: "63610B6B2D2BDE2A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "253DF5613FD7F770"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_halberd" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.4d
+		}
+		{
+			id: "73BB1F364B4B4C7C"
+			rewards: [{
+				id: "2BD904428A7A5EBA"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "050205DE2462CFA8"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_katana" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.4d
+		}
+		{
+			id: "6A2B4A5008AEF251"
+			rewards: [{
+				id: "418EA7794B95A292"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5042B1647C66651A"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_longsword" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.4d
+		}
+		{
+			id: "0CF43DDB545BC14E"
+			rewards: [{
+				id: "663948B05CCC81A3"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "75421918C90009F6"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_rapier" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.8d
+		}
+		{
+			id: "5487864694D41BEE"
+			rewards: [{
+				id: "22E4CAC0EA6F5E19"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "53CD178D7CAF93B4"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_sai" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.8d
+		}
+		{
+			id: "32BD06B297C0E113"
+			rewards: [{
+				id: "05718619B34FFCA7"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "5581280BC0F18FD3"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_scythe" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.8d
+		}
+		{
+			id: "2F15F268AEA1AC09"
+			rewards: [{
+				id: "3BBCCC6FFD497AD6"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "081CA3AE8B7CC246"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_spear" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.8d
+		}
+		{
+			id: "078AA37FFBF45248"
+			rewards: [{
+				id: "209CBE642D1D1E47"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "608F99AA2AD400B9"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_twinblade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.8d
+		}
+		{
+			id: "05B557155860A035"
+			rewards: [{
+				id: "15325EBC94128A93"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "72F6E3E92B7AE6FC"
+				item: { count: 1, id: "simplycataclysm:ancient_metal_warglaive" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.8d
+		}
+		{
+			id: "4D39B8534FCC5989"
+			rewards: [{
+				id: "2A492A548E369CE1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "35809B0D180724AC"
+				item: { count: 1, id: "simplycataclysm:black_steel_chakram" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.8d
+		}
+		{
+			id: "781A31698C185267"
+			rewards: [{
+				id: "49618EBD4F22CB44"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "4CA46EF0485ED4C0"
+				item: { count: 1, id: "simplycataclysm:black_steel_claymore" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.8d
+		}
+		{
+			id: "6127D2440E6C7F9B"
+			rewards: [{
+				id: "3365EC336241484D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "35B262C0D9D480C6"
+				item: { count: 1, id: "simplycataclysm:black_steel_cutlass" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.8d
+		}
+		{
+			id: "6317E7BEC17D55A4"
+			rewards: [{
+				id: "40921C7D3576D956"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "5DBA5A4BC3E00ECF"
+				item: { count: 1, id: "simplycataclysm:black_steel_glaive" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.2d
+		}
+		{
+			id: "647659DAE86B7626"
+			rewards: [{
+				id: "3C8DAB6FC476E4BF"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "45AF9EC42232A35A"
+				item: { count: 1, id: "simplycataclysm:black_steel_greataxe" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.2d
+		}
+		{
+			id: "21DCD636750BBFDE"
+			rewards: [{
+				id: "4B15C1F68122B42D"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "0C4FDBF57347FB1C"
+				item: { count: 1, id: "simplycataclysm:black_steel_greathammer" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.2d
+		}
+		{
+			id: "5CA57710FE42F4D1"
+			rewards: [{
+				id: "4243DD2EC5463234"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "4C5835A4D8040018"
+				item: { count: 1, id: "simplycataclysm:black_steel_halberd" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.2d
+		}
+		{
+			id: "3695BF9F97DFCB80"
+			rewards: [{
+				id: "7C2077E881E56731"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "408EA10A852B8E78"
+				item: { count: 1, id: "simplycataclysm:black_steel_katana" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.2d
+		}
+		{
+			id: "7D6A282D2340AA55"
+			rewards: [{
+				id: "0CCEF8A9AB464DBB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5DE0860D1A5DA1EB"
+				item: { count: 1, id: "simplycataclysm:black_steel_longsword" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.2d
+		}
+		{
+			id: "3F37BB3B8D6E422C"
+			rewards: [{
+				id: "688133ADA762F106"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "26545FE077DFEF22"
+				item: { count: 1, id: "simplycataclysm:black_steel_rapier" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.2d
+		}
+		{
+			id: "726D3B8B7272B225"
+			rewards: [{
+				id: "524CE3F3C51CFB5F"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "17665B3F3B586B0D"
+				item: { count: 1, id: "simplycataclysm:black_steel_sai" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.2d
+		}
+		{
+			id: "1BF48C1534610778"
+			rewards: [{
+				id: "4B73A2EBB549E4B9"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "65FF759F88A268F1"
+				item: { count: 1, id: "simplycataclysm:black_steel_scythe" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.2d
+		}
+		{
+			id: "663CEC7227C925F0"
+			rewards: [{
+				id: "5D93E200A25B299D"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "5790152CA140DF36"
+				item: { count: 1, id: "simplycataclysm:black_steel_spear" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.6d
+		}
+		{
+			id: "0F9F18B05921AD98"
+			rewards: [{
+				id: "1CBCE48013B3BED5"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "60897870EB21026E"
+				item: { count: 1, id: "simplycataclysm:black_steel_twinblade" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.6d
+		}
+		{
+			id: "290F188336F35F46"
+			rewards: [{
+				id: "5501184709FC1434"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "4A0EFCAA76E1BE66"
+				item: { count: 1, id: "simplycataclysm:black_steel_warglaive" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.6d
+		}
+		{
+			id: "0B21157ED2E327C4"
+			rewards: [{
+				id: "30F9950E98179491"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "54D31EF9F7235360"
+				item: { count: 1, id: "simplycataclysm:cursium_chakram" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.6d
+		}
+		{
+			id: "1585F0DA405A2B1A"
+			rewards: [{
+				id: "738E3C389028D258"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1CF37DC609A8EBC0"
+				item: { count: 1, id: "simplycataclysm:cursium_claymore" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			id: "3D79A57044814FF5"
+			rewards: [{
+				id: "4833167D26013414"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "356863467F7A0426"
+				item: { count: 1, id: "simplycataclysm:cursium_cutlass" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.6d
+		}
+		{
+			id: "0D3C743CC9A492C7"
+			rewards: [{
+				id: "5B837EF37A3E22C7"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "492EA1E883D61219"
+				item: { count: 1, id: "simplycataclysm:cursium_glaive" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.6d
+		}
+		{
+			id: "0EE62DEE7DB961AB"
+			rewards: [{
+				id: "65974442815447CC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "56F87F52CAD9487F"
+				item: { count: 1, id: "simplycataclysm:cursium_greataxe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.6d
+		}
+		{
+			id: "44215901C6B7B633"
+			rewards: [{
+				id: "6D963D7C1F5DD2E7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "49DF35E1C2490C8B"
+				item: { count: 1, id: "simplycataclysm:cursium_greathammer" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.6d
+		}
+		{
+			id: "21AF45CCEC2BDB64"
+			rewards: [{
+				id: "0F8BF1156BDB540E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4BEA75DDC7D2BBAD"
+				item: { count: 1, id: "simplycataclysm:cursium_halberd" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "7FCDF23A04D986D9"
+			rewards: [{
+				id: "0DBD978548BFC0EC"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "0E02AA6F48EEB62E"
+				item: { count: 1, id: "simplycataclysm:cursium_katana" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "36706E648F8D2809"
+			rewards: [{
+				id: "0632A8751C446ABF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "448F702925D15766"
+				item: { count: 1, id: "simplycataclysm:cursium_longsword" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "30829FABC67F1CC4"
+			rewards: [{
+				id: "515C5CBE45D4B5B9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "79CB4491E796D756"
+				item: { count: 1, id: "simplycataclysm:cursium_rapier" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "349BD86959B0C177"
+			rewards: [{
+				id: "079F4EB9E35B8242"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "4CA7969D3002F006"
+				item: { count: 1, id: "simplycataclysm:cursium_sai" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "16B23A677A8CCAA9"
+			rewards: [{
+				id: "092960129EFD57E4"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "3269569513D2F569"
+				item: { count: 1, id: "simplycataclysm:cursium_scythe" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "2C8EA170F7E0B229"
+			rewards: [{
+				id: "72D57FB3CCAC6949"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "22F37BEF349B62DC"
+				item: { count: 1, id: "simplycataclysm:cursium_spear" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "429CD7022A18ED09"
+			rewards: [{
+				id: "58EA27BD423D3519"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "59DF28914633C7D5"
+				item: { count: 1, id: "simplycataclysm:cursium_twinblade" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "14BE12C8A5A2B0AC"
+			rewards: [{
+				id: "20770E39DF6AF2A0"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0C746F700ECFF745"
+				item: { count: 1, id: "simplycataclysm:cursium_warglaive" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "67D14E0A15ACD9A1"
+			rewards: [{
+				id: "5573C240273F3105"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "005B3926030A9601"
+				item: { count: 1, id: "simplycataclysm:ignitium_chakram" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.6d
+		}
+		{
+			id: "753A0E6E2E6F8940"
+			rewards: [{
+				id: "7A4D0C9D4B1FDE7B"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "39DDDFB5831DAF58"
+				item: { count: 1, id: "simplycataclysm:ignitium_claymore" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.6d
+		}
+		{
+			id: "52411D393BA0925B"
+			rewards: [{
+				id: "5C9A88F82F8C1843"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "18EDC25A2EC6098E"
+				item: { count: 1, id: "simplycataclysm:ignitium_cutlass" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.6d
+		}
+		{
+			id: "35584DCED979303A"
+			rewards: [{
+				id: "24CD3410BA0EDDB3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "09A5DA403D1C6E94"
+				item: { count: 1, id: "simplycataclysm:ignitium_glaive" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.6d
+		}
+		{
+			id: "0748807840D3CB01"
+			rewards: [{
+				id: "301C19390C07B8E2"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "52388EFC951861EB"
+				item: { count: 1, id: "simplycataclysm:ignitium_greataxe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			id: "40DCF8024DC62696"
+			rewards: [{
+				id: "4E3A7521670959A7"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "7D5E84C3D46CF255"
+				item: { count: 1, id: "simplycataclysm:ignitium_greathammer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.6d
+		}
+		{
+			id: "4638221437D74D82"
+			rewards: [{
+				id: "3DF384003E5CFD86"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "79E020966CCDBC76"
+				item: { count: 1, id: "simplycataclysm:ignitium_halberd" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.6d
+		}
+		{
+			id: "251222DAD81F3FD8"
+			rewards: [{
+				id: "2AD99827ED630F37"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "6FF906AD2BE092C6"
+				item: { count: 1, id: "simplycataclysm:ignitium_katana" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.6d
+		}
+		{
+			id: "6D9CBA9AC06DFF57"
+			rewards: [{
+				id: "2DC911338869CD04"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7297458B9A7025F0"
+				item: { count: 1, id: "simplycataclysm:ignitium_longsword" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.6d
+		}
+		{
+			id: "2CDF2D19FD7EAB87"
+			rewards: [{
+				id: "59772453AD719A71"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "3045E6C31426E82A"
+				item: { count: 1, id: "simplycataclysm:ignitium_rapier" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.2d
+		}
+		{
+			id: "11AF1AAB7B221CC7"
+			rewards: [{
+				id: "1D088E97803CABF1"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6BBF4B45EE1A8C27"
+				item: { count: 1, id: "simplycataclysm:ignitium_sai" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.2d
+		}
+		{
+			id: "2835378DFCCDA0E4"
+			rewards: [{
+				id: "257D5F54C8EA7A6F"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "31234E4DE1850BD6"
+				item: { count: 1, id: "simplycataclysm:ignitium_scythe" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.2d
+		}
+		{
+			id: "66D12E3868DA4FA9"
+			rewards: [{
+				id: "7CC0E2AB37183BCE"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "4934A6444BE04626"
+				item: { count: 1, id: "simplycataclysm:ignitium_spear" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.2d
+		}
+		{
+			id: "60FAE792EB4A6EE8"
+			rewards: [{
+				id: "2EE48452BB2A25C4"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "50574F64EE0A4316"
+				item: { count: 1, id: "simplycataclysm:ignitium_twinblade" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			id: "125E7C574763322C"
+			rewards: [{
+				id: "3AFA5AD3857D5450"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3DB38EFB0377A701"
+				item: { count: 1, id: "simplycataclysm:ignitium_warglaive" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.2d
+		}
+		{
+			id: "0F6A8140887A90E0"
+			rewards: [{
+				id: "26E988C7AAB3B18D"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "09945054B3247FBB"
+				item: { count: 1, id: "simplycataclysm:witherite_chakram" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.2d
+		}
+		{
+			id: "356C8D1A0C6BDF96"
+			rewards: [{
+				id: "5D53B9AC7A0FBD62"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "769831102EEC638B"
+				item: { count: 1, id: "simplycataclysm:witherite_claymore" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.2d
+		}
+		{
+			id: "66F199F25481738D"
+			rewards: [{
+				id: "08FB856209D0D1CC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "03484BFA5B5B27C0"
+				item: { count: 1, id: "simplycataclysm:witherite_cutlass" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.2d
+		}
+		{
+			id: "3E2015C301253ECB"
+			rewards: [{
+				id: "09FAFF9060680FC2"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "004A7F7E198936EE"
+				item: { count: 1, id: "simplycataclysm:witherite_glaive" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.8d
+		}
+		{
+			id: "2B0C5B9C3312CFC0"
+			rewards: [{
+				id: "0E996E46CBB8E16A"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "6C8EE5F3BE643ADB"
+				item: { count: 1, id: "simplycataclysm:witherite_greataxe" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.8d
+		}
+		{
+			id: "0CFADE93F06B89E5"
+			rewards: [{
+				id: "0996EADC078FDC40"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5BD752BC711F2222"
+				item: { count: 1, id: "simplycataclysm:witherite_greathammer" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.8d
+		}
+		{
+			id: "7419BDBC8E919AFD"
+			rewards: [{
+				id: "1EC2048C697AC1B4"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "1FD1051F557CDA61"
+				item: { count: 1, id: "simplycataclysm:witherite_halberd" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.8d
+		}
+		{
+			id: "66043AD6FD7AF3FF"
+			rewards: [{
+				id: "29ABF7A05D7F40ED"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3BDE84A165718369"
+				item: { count: 1, id: "simplycataclysm:witherite_katana" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			id: "3C1B48C9AF779730"
+			rewards: [{
+				id: "4D01E6365EEBEF46"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "06DF26070144BE1F"
+				item: { count: 1, id: "simplycataclysm:witherite_longsword" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.8d
+		}
+		{
+			id: "09E0EABE2ABE64F0"
+			rewards: [{
+				id: "54D87E1B7D725567"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "04BD1CE8094D982A"
+				item: { count: 1, id: "simplycataclysm:witherite_rapier" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.8d
+		}
+		{
+			id: "11F09CB84A1658F7"
+			rewards: [{
+				id: "58577059D06021A4"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6D7C2B0318C53C6E"
+				item: { count: 1, id: "simplycataclysm:witherite_sai" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.8d
+		}
+		{
+			id: "10363FC9D61C6F84"
+			rewards: [{
+				id: "6BB2A8A5DC96525C"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "648FA3769592F76B"
+				item: { count: 1, id: "simplycataclysm:witherite_scythe" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.8d
+		}
+		{
+			id: "1581DE21FF72D825"
+			rewards: [{
+				id: "2C9D39405610F211"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "12E8FC9ED9C9E53F"
+				item: { count: 1, id: "simplycataclysm:witherite_spear" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 6.4d
+		}
+		{
+			id: "2A189E6F771A7FC5"
+			rewards: [{
+				id: "581846869D0EA3AE"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "797EA7B12A8C8BB6"
+				item: { count: 1, id: "simplycataclysm:witherite_twinblade" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.4d
+		}
+		{
+			id: "0F276D3E8F3E79DD"
+			rewards: [{
+				id: "612AAD87460B9387"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3B21B65CD66DC11E"
+				item: { count: 1, id: "simplycataclysm:witherite_warglaive" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.4d
+		}
+	]
+}

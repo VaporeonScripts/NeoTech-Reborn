@@ -1,0 +1,289 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ribbits"
+	group: "3F9A7C21D5B80E46"
+	icon: {
+		id: "ribbits:swamp_lantern"
+	}
+	id: "638B2D5F91281524"
+	images: [{
+		height: 3.8d
+		id: "788361753E900AB7"
+		image: "neotechreborn:textures/quests/ribbits_title.png"
+		rotation: 0.0d
+		width: 12.4d
+		x: -2.0d
+		y: -3.7d
+	}]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3EA1AAC99C63DDEE"]
+			id: "064F2178FE8FD848"
+			rewards: [
+				{
+					count: 3
+					id: "0C9D040A5802CD1F"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "43810F13BDBE4A8A"
+					type: "xp"
+					xp: 28
+				}
+			]
+			tasks: [{
+				id: "6DE4D0A1E0C835C3"
+				structure: "ribbits:ribbit_village"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: -0.8d
+		}
+		{
+			icon: {
+				id: "minecraft:mangrove_propagule"
+			}
+			id: "3EA1AAC99C63DDEE"
+			rewards: [
+				{
+					count: 2
+					id: "586B9FC2BDFD5587"
+					item: {
+						count: 1
+						id: "minecraft:mangrove_propagule"
+					}
+					type: "item"
+				}
+				{
+					id: "6AFC8309A982F821"
+					type: "xp"
+					xp: 13
+				}
+			]
+			tasks: [{
+				biome: "minecraft:mangrove_swamp"
+				id: "76F35FB44C56F154"
+				type: "biome"
+			}]
+			x: -8.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["064F2178FE8FD848"]
+			id: "7371DCF2377EAF26"
+			rewards: [
+				{
+					count: 3
+					id: "72A36AEC81155801"
+					item: {
+						count: 1
+						id: "minecraft:melon_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "509F87FE41F1EF8A"
+					type: "xp"
+					xp: 24
+				}
+			]
+			tasks: [{
+				id: "209A92DFCB40E22E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "ribbits:ribbit"
+				type: "observation"
+			}]
+			x: -4.0d
+			y: -0.8d
+		}
+		{
+			id: "22AF7C9A29E89020"
+			rewards: [{
+				id: "1713BC15DF98FF8D"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "352C5A03C27787BE"
+				item: { count: 1, id: "ribbits:swamp_lantern" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.8d
+		}
+		{
+			id: "3C29282F6DB0360A"
+			rewards: [{
+				id: "2B1E4CA3DCA0F6D3"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6C416936AE23ABA7"
+				item: { count: 1, id: "ribbits:giant_lilypad" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.8d
+		}
+		{
+			id: "5B8D5056C9D79E67"
+			rewards: [{
+				id: "27CC140E2B3BE760"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "0132A96C895C42CF"
+				item: { count: 1, id: "ribbits:swamp_daisy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.8d
+		}
+		{
+			id: "01C57E444CC5927B"
+			rewards: [{
+				id: "08BB7F5623952A6D"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "09FEF6BDFD0D85B8"
+				item: { count: 1, id: "ribbits:toadstool" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.8d
+		}
+		{
+			id: "54E556D6BA3AB728"
+			rewards: [{
+				id: "5CCBF2E65F5F61E0"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "25388A378EAE4A58"
+				item: { count: 1, id: "ribbits:umbrella_leaf" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.8d
+		}
+		{
+			id: "63C578647CC9A4D4"
+			rewards: [{
+				id: "2BF810170F6981E2"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "1ACC4B280815874A"
+				item: { count: 1, id: "ribbits:mossy_oak_planks" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.8d
+		}
+		{
+			id: "51C0D4F6CB1741E3"
+			rewards: [{
+				id: "2CCE5D669E4798A5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "313D1DD8A2E962C1"
+				item: { count: 1, id: "ribbits:mossy_oak_planks_stairs" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.8d
+		}
+		{
+			id: "06CC45EFADAAD856"
+			rewards: [{
+				id: "4261237A9A5E7738"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5175B7E449769F3C"
+				item: { count: 1, id: "ribbits:mossy_oak_planks_slab" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.8d
+		}
+		{
+			id: "25089BFCBF401026"
+			rewards: [{
+				id: "2E5A5041DE5FD596"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7732BEDE788FABC4"
+				item: { count: 1, id: "ribbits:mossy_oak_planks_fence" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.8d
+		}
+		{
+			id: "15B205F79634B449"
+			rewards: [{
+				id: "54809712B1357CF8"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "42F9FDBB87747880"
+				item: { count: 1, id: "ribbits:mossy_oak_planks_fence_gate" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.8d
+		}
+		{
+			id: "1411A543EBAB5A66"
+			rewards: [{
+				id: "7C65EDD7F26266EA"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "29819ED7BD5EED0F"
+				item: { count: 1, id: "ribbits:mossy_oak_door" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.8d
+		}
+		{
+			id: "24A6D7057DE8D00B"
+			rewards: [{
+				id: "7CBBC26D2149842D"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "20FB263C85BD74C4"
+				item: { count: 1, id: "ribbits:maraca" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.8d
+		}
+	]
+}

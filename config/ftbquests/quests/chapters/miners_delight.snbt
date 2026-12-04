@@ -1,0 +1,743 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "miners_delight"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "minersdelight:cave_hamburger"
+	}
+	id: "782087DEF0763A27"
+	images: [{
+		height: 3.65d
+		id: "1E1E2A1D1AEE6008"
+		image: "neotechreborn:textures/quests/miners_delight_title.png"
+		rotation: 0.0d
+		width: 20.0d
+		x: 0.0d
+		y: -6.87d
+	}]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			id: "758A08EDC70DCEAE"
+			rewards: [{
+				id: "17C6161E6BCF75BA"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2062E1D58D356D7B"
+				item: { count: 1, id: "minersdelight:arthropod" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			id: "6D57D13639EF969F"
+			rewards: [{
+				id: "1E39E4B4D653E32C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "12DF34E23B86AB9E"
+				item: { count: 1, id: "minersdelight:baked_cave_carrot" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			id: "4417D82995ADBAB0"
+			rewards: [{
+				id: "1CED5D5565234403"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "793DA4DA08B2C3BA"
+				item: { count: 1, id: "minersdelight:baked_spider_leg" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			id: "2084F8119FFF70C7"
+			rewards: [{
+				id: "78E04A3F1C58C6AF"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "3AB8799F384DC755"
+				item: { count: 1, id: "minersdelight:baked_squid" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			id: "0E9F8E74B407B5A4"
+			rewards: [{
+				id: "378F0C2A0DE2D105"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "40B8FA7062AF87A5"
+				item: { count: 1, id: "minersdelight:baked_tentacles" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "1ACF418BA40884C7"
+			rewards: [{
+				id: "1CB210A859FF17BA"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "7D4E54943586286C"
+				item: { count: 1, id: "minersdelight:bat_wing" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "31C015FD6B049F1F"
+			rewards: [{
+				id: "71B0CFF9BB34A29E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0115E4C949AAAD40"
+				item: { count: 1, id: "minersdelight:bowl_of_stuffed_squid" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "40527CA6D6A8A2ED"
+			rewards: [{
+				id: "05AC566B44E248C1"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "5A0E4FB3C8691A0B"
+				item: { count: 1, id: "minersdelight:cave_carrot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			id: "6D2D05AB74C8EF34"
+			rewards: [{
+				id: "05556F72A53E4F12"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "1961D59C7984C34E"
+				item: { count: 1, id: "minersdelight:cooked_arthropod" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "2DC1DCF55E6423A3"
+			rewards: [{
+				id: "2B98792364C42C1D"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "09BBBDEDF38B641B"
+				item: { count: 1, id: "minersdelight:glow_squid" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.4d
+		}
+		{
+			id: "7196287B839D6AC8"
+			rewards: [{
+				id: "13E703B75EE492D3"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "7E2067FDFD5D47A5"
+				item: { count: 1, id: "minersdelight:gossypium" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.4d
+		}
+		{
+			id: "4B117C8F47FABD8D"
+			rewards: [{
+				id: "2729B7B537457387"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "7E1803E8E0279915"
+				item: { count: 1, id: "minersdelight:plate_of_fake_meatloaf" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.4d
+		}
+		{
+			id: "326240BDA3317D59"
+			rewards: [{
+				id: "44734BE267831CA4"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "742E41D6FF5884D9"
+				item: { count: 1, id: "minersdelight:plate_of_glazed_arachnid_limbs" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.4d
+		}
+		{
+			id: "7C027BECA1A082F2"
+			rewards: [{
+				id: "274BDDD23730CD68"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "458757621FAB1760"
+				item: { count: 1, id: "minersdelight:silverfish_eggs" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.4d
+		}
+		{
+			id: "78B08BF26A9F3629"
+			rewards: [{
+				id: "68D5125C7A9B12C9"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "40C97C4AD1034108"
+				item: { count: 1, id: "minersdelight:smoked_bat_wing" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.4d
+		}
+		{
+			id: "70D9CDEB735CBB26"
+			rewards: [{
+				id: "6BF9B5C4F4702443"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "347A044A09ED3BDB"
+				item: { count: 1, id: "minersdelight:spider_leg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.4d
+		}
+		{
+			id: "12EE0BC249C88FD3"
+			rewards: [{
+				id: "5FEE13B7A7D52B72"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "73ED9F87DD41F7FD"
+				item: { count: 1, id: "minersdelight:squid" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.4d
+		}
+		{
+			id: "7A5F6C08AC5A1710"
+			rewards: [{
+				id: "0D378F7E390EE0E7"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "5ED4D23C7D7F5846"
+				item: { count: 1, id: "minersdelight:tentacles" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.4d
+		}
+		{
+			id: "61F91215A0236DDF"
+			rewards: [{
+				id: "6CB2EEF4CAD8A486"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "39BA538FE8055E9A"
+				item: { count: 1, id: "minersdelight:vegan_patty" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.8d
+		}
+		{
+			id: "4B9B62396F84A7E3"
+			rewards: [{
+				id: "71D778352E66A202"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6C36821E5F783D75"
+				item: { count: 1, id: "minersdelight:bat_cookie" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -0.8d
+		}
+		{
+			id: "7BD359EFA816D980"
+			rewards: [{
+				id: "30BF1C06414DFFDC"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "432E87BF336E199C"
+				item: { count: 1, id: "minersdelight:bat_rolls" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.8d
+		}
+		{
+			id: "19087E1997353E0F"
+			rewards: [{
+				id: "2DEDCA9740501464"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "226B6B4DC89E92CD"
+				item: { count: 1, id: "minersdelight:bat_soup" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.8d
+		}
+		{
+			id: "1C739C293FE7BC32"
+			rewards: [{
+				id: "3AECB9D923F577DF"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "12C27CC062AC4790"
+				item: { count: 1, id: "minersdelight:cave_hamburger" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.8d
+		}
+		{
+			id: "3302BB27A3418122"
+			rewards: [{
+				id: "027C0ADF9492234E"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "5A659C62AE72E41E"
+				item: { count: 1, id: "minersdelight:cave_soup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.8d
+		}
+		{
+			id: "445A6F5325DB2E53"
+			rewards: [{
+				id: "08C0997E0C4DA7EC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "598056988D586380"
+				item: { count: 1, id: "minersdelight:copper_carrot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.8d
+		}
+		{
+			id: "084343894BB8403A"
+			rewards: [{
+				id: "422A37E289FEEDB2"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "144723EFE4D052AB"
+				item: { count: 1, id: "minersdelight:copper_pot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.8d
+		}
+		{
+			id: "36AE1616DCE602BF"
+			rewards: [{
+				id: "6CE9D157E3C83F3D"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "742308EB0A626351"
+				item: { count: 1, id: "minersdelight:crunchy_bar" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.8d
+		}
+		{
+			id: "2970DC297B19B019"
+			rewards: [{
+				id: "163F89457427AF18"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "732024314EA40601"
+				item: { count: 1, id: "minersdelight:fake_meatloaf" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.8d
+		}
+		{
+			id: "74BD342A9918D466"
+			rewards: [{
+				id: "299B2FD281E687B5"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "338614258DC1A917"
+				item: { count: 1, id: "minersdelight:glazed_arachnid_limbs" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.8d
+		}
+		{
+			id: "0C9706BE84E9B097"
+			rewards: [{
+				id: "54B07C6EE577806E"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "12652039686CB3E3"
+				item: { count: 1, id: "minersdelight:glow_ink_pasta" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.8d
+		}
+		{
+			id: "094FCCCFD1AD5F3B"
+			rewards: [{
+				id: "4F635436B191F322"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "290A5EC807BEC0B3"
+				item: { count: 1, id: "minersdelight:golden_nutritional_bar" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.8d
+		}
+		{
+			id: "51EA4054FE37A7E6"
+			rewards: [{
+				id: "7654CABEA2DDF1B5"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6A4971570839DCA2"
+				item: { count: 1, id: "minersdelight:improvised_barbecue_stick" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.8d
+		}
+		{
+			id: "77E6275769C8EA0A"
+			rewards: [{
+				id: "5BB90B7062B05EA3"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "001BAD9F7DE875C0"
+				item: { count: 1, id: "minersdelight:insect_sandwich" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.8d
+		}
+		{
+			id: "62684AA8FA2C1B09"
+			rewards: [{
+				id: "4625C39B240FE4E3"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "6B122FD09B849A30"
+				item: { count: 1, id: "minersdelight:insect_stew" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.8d
+		}
+		{
+			id: "3F6B09CDDF72C544"
+			rewards: [{
+				id: "2128D99851474FD6"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "0F4C4356AF720701"
+				item: { count: 1, id: "minersdelight:insect_wrap" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.8d
+		}
+		{
+			id: "689C02C03C468821"
+			rewards: [{
+				id: "6047C8D766BEE5A0"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "25C6A5A62D1CCCE3"
+				item: { count: 1, id: "minersdelight:nutritional_bar" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.8d
+		}
+		{
+			id: "205EE904D2F78AD2"
+			rewards: [{
+				id: "67187BB021E88E58"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "579731817206A896"
+				item: { count: 1, id: "minersdelight:pasta_with_veggieballs" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.4d
+		}
+		{
+			id: "7C47E66824BC26BC"
+			rewards: [{
+				id: "693275B53AE8E67E"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "2BB627EA43FBBA6F"
+				item: { count: 1, id: "minersdelight:seasoned_arthropods" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.4d
+		}
+		{
+			id: "1390AD2E1F325F2E"
+			rewards: [{
+				id: "3E12966FDCFDD92B"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "5D79EC7DCBE68CCC"
+				item: { count: 1, id: "minersdelight:squid_sandwich" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.4d
+		}
+		{
+			id: "7CBDC2CA64E97EA9"
+			rewards: [{
+				id: "2C983B9A9CA6F7CA"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "05FC6E10AEB0489F"
+				item: { count: 1, id: "minersdelight:sticky_basket" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.4d
+		}
+		{
+			id: "5C336FDD33419E97"
+			rewards: [{
+				id: "37AF39E49E166125"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "129C17F3F82118A5"
+				item: { count: 1, id: "minersdelight:stuffed_squid" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.4d
+		}
+		{
+			id: "569380422DC5A1F4"
+			rewards: [{
+				id: "6ABFE40172C3675C"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6CDF5C00005DFAC8"
+				item: { count: 1, id: "minersdelight:takoyaki" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.4d
+		}
+		{
+			id: "35D7946B38B36CF1"
+			rewards: [{
+				id: "0218966A72438EA5"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "294653967B8BE15D"
+				item: { count: 1, id: "minersdelight:tentacles_on_a_stick" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.4d
+		}
+		{
+			id: "6B7F3CFA395C2625"
+			rewards: [{
+				id: "4C941B3E41F3839A"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "46891866C5DE2955"
+				item: { count: 1, id: "minersdelight:vegan_hamburger" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.4d
+		}
+		{
+			id: "7F329DD851CE6678"
+			rewards: [{
+				id: "452C63446DEF848E"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "04DA38626522909B"
+				item: { count: 1, id: "minersdelight:vegan_steak_and_potatoes" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.4d
+		}
+		{
+			id: "74FC9657CE354346"
+			rewards: [{
+				id: "20F37781CE57494F"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "60C43E2C27139AB5"
+				item: { count: 1, id: "minersdelight:vegan_wrap" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			id: "09FECEA17D09AB96"
+			rewards: [{
+				id: "32CAD5D5674DC7CF"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "0A94F2420F0BB286"
+				item: { count: 1, id: "minersdelight:weird_caviar" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "71783C4849156AB4"
+			rewards: [{
+				id: "6AD1A3BC0F0BA0BD"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "466C7780F9000216"
+				item: { count: 1, id: "minersdelight:copper_cup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+	]
+}

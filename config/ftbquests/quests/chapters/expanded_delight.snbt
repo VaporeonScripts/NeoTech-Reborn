@@ -1,0 +1,1028 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "expanded_delight"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "expandeddelight:sweet_potato_casserole"
+	}
+	id: "4E9CA7B3A790DE3C"
+	images: [{
+		height: 5.6d
+		id: "40DFF883C7C76AD1"
+		image: "neotechreborn:textures/quests/expanded_delight_title.png"
+		rotation: 0.0d
+		width: 15.2d
+		x: 0.0d
+		y: -9.4d
+	}]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "232D26A9F0B2AB48"
+			rewards: [{
+				id: "3BCA7EA1EDEA9B2E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "06D58AF3F6031233"
+				item: { count: 1, id: "expandeddelight:apple_juice" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -5.6d
+		}
+		{
+			id: "7E517519FA263E2E"
+			rewards: [{
+				id: "4A07263A673F5162"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6E849C193F0393F4"
+				item: { count: 1, id: "expandeddelight:asparagus" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.6d
+		}
+		{
+			id: "1B74161ED3F30AE3"
+			rewards: [{
+				id: "7C75CBDF643C8E31"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "484DBF430BE46161"
+				item: { count: 1, id: "expandeddelight:baked_sweet_potato" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.6d
+		}
+		{
+			id: "1D3BBBA007415B0E"
+			rewards: [{
+				id: "11A2D88D15579E49"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "18F0C86C38163EC5"
+				item: { count: 1, id: "expandeddelight:cheese_cask" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.6d
+		}
+		{
+			id: "1A7012A35FF175ED"
+			rewards: [{
+				id: "4E27524B0F04784C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "014CA27FF9E2832B"
+				item: { count: 1, id: "expandeddelight:cheese_slice" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.6d
+		}
+		{
+			id: "0946AD0907B6804B"
+			rewards: [{
+				id: "6C8FD817326DA4DB"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "4E511FFDBAA0B8F2"
+				item: { count: 1, id: "expandeddelight:cheese_wheel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.6d
+		}
+		{
+			id: "6E839C84D047C642"
+			rewards: [{
+				id: "07AAD5D62F2E8A1B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6CFABBB692B30816"
+				item: { count: 1, id: "expandeddelight:chili_pepper" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.6d
+		}
+		{
+			id: "082086C5B4004651"
+			rewards: [{
+				id: "7323BC851A277157"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "64A1299057F7DD7F"
+				item: { count: 1, id: "expandeddelight:cinnamon" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.6d
+		}
+		{
+			id: "3A5B791A0FA37AF8"
+			rewards: [{
+				id: "321DA4D2434BE87E"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "66CBB3224B904A2C"
+				item: { count: 1, id: "expandeddelight:cinnamon_sapling" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.6d
+		}
+		{
+			id: "416AABC4705F6143"
+			rewards: [{
+				id: "6EC651660F021367"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "47B05D72F105343E"
+				item: { count: 1, id: "expandeddelight:cinnamon_stick" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			id: "39858FD2978C312C"
+			rewards: [{
+				id: "4197838DBD79FE8F"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "0434151C2AEEC6F1"
+				item: { count: 1, id: "expandeddelight:cranberry_cobbler_slice" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			id: "1BFAEBD4724771C5"
+			rewards: [{
+				id: "21862D3A7585BF1D"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "525D2C2716E223CA"
+				item: { count: 1, id: "expandeddelight:cranberry_juice" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			id: "170D73FC912B2B79"
+			rewards: [{
+				id: "3319F0E9250ABE87"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5269906037F7EFFA"
+				item: { count: 1, id: "expandeddelight:glow_berry_juice" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			id: "4609B25EF4AB0033"
+			rewards: [{
+				id: "5929CF8416B3F745"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "4C77DB28E3A03836"
+				item: { count: 1, id: "expandeddelight:goat_cheese_cask" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "43BC45E04A88AA23"
+			rewards: [{
+				id: "4CC6C98E646A6DE1"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2D843BD767FD9BC6"
+				item: { count: 1, id: "expandeddelight:goat_cheese_slice" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "1A01153826F2134B"
+			rewards: [{
+				id: "2D2038C373BDF183"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "50B600A7FBDCD98B"
+				item: { count: 1, id: "expandeddelight:goat_cheese_wheel" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "3EF21C61E371B13B"
+			rewards: [{
+				id: "40B76097FE9AADBA"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "1291A1DA0A53582F"
+				item: { count: 1, id: "expandeddelight:goat_milk_bucket" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			id: "55148FD23CEA9E4B"
+			rewards: [{
+				id: "2CB74AA1E5F4FC77"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "18361A54D130214A"
+				item: { count: 1, id: "expandeddelight:goat_milk_cask" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "44C2C0DC7ABB76D5"
+			rewards: [{
+				id: "41D4AE313DD22120"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3A09BCBF6EC70FC4"
+				item: { count: 1, id: "expandeddelight:grilled_cheese" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.4d
+		}
+		{
+			id: "479962361CB71416"
+			rewards: [{
+				id: "142478F7DB48912E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0837BF3C62DAF37F"
+				item: { count: 1, id: "expandeddelight:honeyed_goat_cheese_tart_slice" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.4d
+		}
+		{
+			id: "5F08BB68555AA2A3"
+			rewards: [{
+				id: "1BA6E42928A0013F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "59376C16FC888824"
+				item: { count: 1, id: "expandeddelight:milk_cask" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.4d
+		}
+		{
+			id: "69522616B8D76021"
+			rewards: [{
+				id: "2B360EBD8E056BDF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4AFEFCBFB4A0A17B"
+				item: { count: 1, id: "expandeddelight:peanut" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.4d
+		}
+		{
+			id: "1FEBAC8ADA847C4E"
+			rewards: [{
+				id: "19D911628871BDFD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3B11013955215738"
+				item: { count: 1, id: "expandeddelight:sweet_berry_juice" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.4d
+		}
+		{
+			id: "42AA17FCC19E7698"
+			rewards: [{
+				id: "320EC9E71ABBE06A"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2EB3CB04FCE14B78"
+				item: { count: 1, id: "expandeddelight:sweet_potato" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.4d
+		}
+		{
+			id: "2204CAD853B10770"
+			rewards: [{
+				id: "26F61DF0210AA057"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2F58B00F20AE525A"
+				item: { count: 1, id: "expandeddelight:asparagus_and_bacon_cheesy" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.4d
+		}
+		{
+			id: "23213EBE08996BB2"
+			rewards: [{
+				id: "04D2A60EC54A087E"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3766DB57821A0852"
+				item: { count: 1, id: "expandeddelight:asparagus_frittata" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.4d
+		}
+		{
+			id: "7727C87C1136C6AB"
+			rewards: [{
+				id: "7DBCCEA12D9C070A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "113B9C2C801CADBD"
+				item: { count: 1, id: "expandeddelight:asparagus_mushroom_pasta" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.4d
+		}
+		{
+			id: "7F31081BE9D70BBB"
+			rewards: [{
+				id: "07AD84AEB24E6563"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "1B4ACA3B65A65302"
+				item: { count: 1, id: "expandeddelight:asparagus_seeds" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.8d
+		}
+		{
+			id: "4BE67B4D98BBD782"
+			rewards: [{
+				id: "5B9B0CE8DDC8C819"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "51FF7FA29B82561C"
+				item: { count: 1, id: "expandeddelight:asparagus_soup" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -0.8d
+		}
+		{
+			id: "01FD1EC585C5BE82"
+			rewards: [{
+				id: "19A2F012C169BCA3"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6E7D387B4A7701F1"
+				item: { count: 1, id: "expandeddelight:asparagus_soup_creamy" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.8d
+		}
+		{
+			id: "2821FA0C4B828FAB"
+			rewards: [{
+				id: "6B810A1F5055D314"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "321B6807D215D06D"
+				item: { count: 1, id: "expandeddelight:berry_sweet_roll" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.8d
+		}
+		{
+			id: "764DBE1830402864"
+			rewards: [{
+				id: "760C9BA3775138C9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "018194A503C37F40"
+				item: { count: 1, id: "expandeddelight:cask" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.8d
+		}
+		{
+			id: "2552874AEB32966A"
+			rewards: [{
+				id: "23C8D8DD67E2DA2C"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "46E65F5D7ED0A744"
+				item: { count: 1, id: "expandeddelight:cheese_sandwich" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.8d
+		}
+		{
+			id: "4C82BFB81E6D41E5"
+			rewards: [{
+				id: "31FE1FCA336F8649"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "0AB97E4E4045CD9F"
+				item: { count: 1, id: "expandeddelight:chili_pepper_salmon" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.8d
+		}
+		{
+			id: "735F79EA679B91DA"
+			rewards: [{
+				id: "7667B77D9158CAD5"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "19E3E977CC8375B6"
+				item: { count: 1, id: "expandeddelight:chili_pepper_seeds" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.8d
+		}
+		{
+			id: "43795DFB6B4ED4A7"
+			rewards: [{
+				id: "5BFB427BAA06F5B5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6E38D041C1F13ED1"
+				item: { count: 1, id: "expandeddelight:chocolate_cookie" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.8d
+		}
+		{
+			id: "2F071565E05F845D"
+			rewards: [{
+				id: "1DAE507D862F340E"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "373E9DA184E59925"
+				item: { count: 1, id: "expandeddelight:cinnamon_apples" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.8d
+		}
+		{
+			id: "55D0342DF6ED1CAB"
+			rewards: [{
+				id: "54324E345D2BEEE7"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6989D6A195A4E0EE"
+				item: { count: 1, id: "expandeddelight:cinnamon_rice" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.8d
+		}
+		{
+			id: "5E508815D8FAF813"
+			rewards: [{
+				id: "08D46DBA44EB2006"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "3C6C512433B915F4"
+				item: { count: 1, id: "expandeddelight:cranberries" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.8d
+		}
+		{
+			id: "018B1B0179059F07"
+			rewards: [{
+				id: "2EDBA16C26903D7B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "1E2C8B5BA1E6C827"
+				item: { count: 1, id: "expandeddelight:cranberry_chicken" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.8d
+		}
+		{
+			id: "5B16904368E15E2A"
+			rewards: [{
+				id: "2EB9AA79A93A9DB1"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "7E2F6D44FA3987EE"
+				item: { count: 1, id: "expandeddelight:cranberry_cobbler" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.8d
+		}
+		{
+			id: "034C79B5E5391668"
+			rewards: [{
+				id: "62EBAA5C72F7D4D4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5F2EB2D11D322D34"
+				item: { count: 1, id: "expandeddelight:cranberry_goat_cheese_toast" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.8d
+		}
+		{
+			id: "7975521F21493D87"
+			rewards: [{
+				id: "0906CC4BC4D60131"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "64885D108F03C013"
+				item: { count: 1, id: "expandeddelight:cranberry_jelly" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.8d
+		}
+		{
+			id: "16C23331F190150B"
+			rewards: [{
+				id: "540086AA63A51E52"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "64AA93B79EEEED20"
+				item: { count: 1, id: "expandeddelight:cranberry_jelly_sandwich" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.8d
+		}
+		{
+			id: "27E0F5D6A53E45C1"
+			rewards: [{
+				id: "3A3FCF3C39260198"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0BC174070DD1DE9B"
+				item: { count: 1, id: "expandeddelight:crushing_mallet" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.8d
+		}
+		{
+			id: "533502E1A9489C9D"
+			rewards: [{
+				id: "2AB29D00F77EDF22"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "07E2DAA2A9E24238"
+				item: { count: 1, id: "expandeddelight:glass_jar" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.4d
+		}
+		{
+			id: "498F4511BD4162E2"
+			rewards: [{
+				id: "20680B2D7D8E6A45"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "23FEB191A4ECB579"
+				item: { count: 1, id: "expandeddelight:glow_berry_jelly" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.4d
+		}
+		{
+			id: "24DCE827CF26B096"
+			rewards: [{
+				id: "5BF34CAA7326178E"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "03FE82AB3927D747"
+				item: { count: 1, id: "expandeddelight:glow_berry_jelly_sandwich" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.4d
+		}
+		{
+			id: "129B946E196FB438"
+			rewards: [{
+				id: "5D32106F2385BB20"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2798AB973FCA629B"
+				item: { count: 1, id: "expandeddelight:glow_berry_sweet_roll" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.4d
+		}
+		{
+			id: "40DD7C9D3B01BC56"
+			rewards: [{
+				id: "6E756C3470CD9197"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "29826F7BE0CD4528"
+				item: { count: 1, id: "expandeddelight:goat_cheese_beetroot_salad" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.4d
+		}
+		{
+			id: "3E227E22E50BFC7A"
+			rewards: [{
+				id: "09EAD47324BCF307"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "65DCB1167BAC41AE"
+				item: { count: 1, id: "expandeddelight:goat_milk_bottle" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.4d
+		}
+		{
+			id: "6033F927B4368BC0"
+			rewards: [{
+				id: "5AFCFA32C23817BA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "527C6A96C1DA72D8"
+				item: { count: 1, id: "expandeddelight:honeyed_goat_cheese_tart" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.4d
+		}
+		{
+			id: "7C841A6EE39BB68E"
+			rewards: [{
+				id: "12F5F6985E5A3F52"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "7D5AAA15FB99D640"
+				item: { count: 1, id: "expandeddelight:juicer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.4d
+		}
+		{
+			id: "370607536AD2E293"
+			rewards: [{
+				id: "3F2D1CA410668851"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "33EAB05072568B7C"
+				item: { count: 1, id: "expandeddelight:mac_and_cheese" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.4d
+		}
+		{
+			id: "560B309C42ACF4C0"
+			rewards: [{
+				id: "609D30C27ED019C6"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "226D32AFCA36CDBF"
+				item: { count: 1, id: "expandeddelight:peanut_butter" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			id: "6F2E029DE64D80C1"
+			rewards: [{
+				id: "5206D2B89831CA57"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "14922B7C64D207C3"
+				item: { count: 1, id: "expandeddelight:peanut_butter_honey_sandwich" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			id: "07E1985FBBFB33A1"
+			rewards: [{
+				id: "35C67595DEAF5EC9"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "64DFDBE714A0ABBD"
+				item: { count: 1, id: "expandeddelight:peanut_butter_sandwich" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			id: "5F1A35D78890C612"
+			rewards: [{
+				id: "412CA0A8DF8EA089"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "790058A8FC7A0CBD"
+				item: { count: 1, id: "expandeddelight:peanut_honey_soup" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			id: "252016968049041D"
+			rewards: [{
+				id: "37DCC62E1D53A25C"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "4F0D3985E933180B"
+				item: { count: 1, id: "expandeddelight:peanut_salad" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "45CD36265942B45E"
+			rewards: [{
+				id: "5558FA8FD3FFCEA8"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0FD818DDE572E1E5"
+				item: { count: 1, id: "expandeddelight:peperonata" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "2DB150BB96B1004E"
+			rewards: [{
+				id: "5E13C67461CA5D37"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "604DE38CB730AD69"
+				item: { count: 1, id: "expandeddelight:snickerdoodle" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "276B0D305132CF3C"
+			rewards: [{
+				id: "58A659059847DCD1"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "7C3372CEB9C1AA95"
+				item: { count: 1, id: "expandeddelight:sugar_cookie" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "3A742A45D47D620F"
+			rewards: [{
+				id: "745EB4C7F18AE9DE"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "4665D714F12CBAA9"
+				item: { count: 1, id: "expandeddelight:sweet_berry_jelly" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "2349ECF0BB89373E"
+			rewards: [{
+				id: "16299B12B997314B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "08EEBFDED0616BDB"
+				item: { count: 1, id: "expandeddelight:sweet_berry_jelly_sandwich" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.6d
+		}
+		{
+			id: "340DB2D782052CAF"
+			rewards: [{
+				id: "55763860E54F78AB"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "5616CD23BF5AE897"
+				item: { count: 1, id: "expandeddelight:sweet_potato_casserole" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.6d
+		}
+		{
+			id: "680A3004F8DD8161"
+			rewards: [{
+				id: "7DA67457FE6B5A5C"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "2A523A124C6CCC44"
+				item: { count: 1, id: "expandeddelight:sweet_potato_salad" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.6d
+		}
+		{
+			id: "1DF6DF1B190EEE88"
+			rewards: [{
+				id: "0CE53448D3E2767A"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6D1D61478E5F7F39"
+				item: { count: 1, id: "expandeddelight:sweet_roll" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.6d
+		}
+	]
+}

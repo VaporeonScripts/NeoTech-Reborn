@@ -1,0 +1,183 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "born_in_chaos"
+	group: "6B63167E1B82FEE2"
+	icon: {
+		id: "born_in_chaos_v1:dark_metal_ingot"
+	}
+	id: "03512B96CBC0721F"
+	images: [{
+		height: 5.6d
+		id: "0F890283398C73DA"
+		image: "neotechreborn:textures/quests/born_in_chaos_title.png"
+		rotation: 0.0d
+		width: 13.6d
+		x: 5.05d
+		y: -4.3d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "04698F91CC64DC2E"
+			tasks: [{
+				id: "6794EE3B8D496821"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["04698F91CC64DC2E"]
+			id: "1DD7E7A41A6E05B4"
+			rewards: [{
+				id: "31A7ABF104B2BD7F"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4544F26297E130AB"
+				item: { count: 1, id: "born_in_chaos_v1:dark_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1DD7E7A41A6E05B4"]
+			id: "6102DD7063E8540E"
+			rewards: [{
+				id: "7EC54992C14ABD74"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "1E6A690F228AA34B"
+				item: { count: 1, id: "born_in_chaos_v1:seedof_chaos" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["1DD7E7A41A6E05B4"]
+			id: "490446FF5B9AF6CE"
+			rewards: [{
+				id: "4A3EDC7B0E6068C2"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "029366026250338F"
+				item: { count: 1, id: "born_in_chaos_v1:dark_metal_ingot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["490446FF5B9AF6CE"]
+			id: "549A3A3427AC63AB"
+			rewards: [{
+				id: "235A759EFC692C7E"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "7D3E03269AFA442A"
+				item: { count: 1, id: "born_in_chaos_v1:monster_skin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["549A3A3427AC63AB"]
+			id: "27DD58646ABAB4E9"
+			rewards: [{
+				id: "637624E4853F83D3"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "1B187F63E62B50DD"
+				item: { count: 1, id: "born_in_chaos_v1:armor_plate_from_dark_metal" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27DD58646ABAB4E9"]
+			id: "2172CDD2070F019D"
+			rewards: [{
+				id: "35AE4D13076E5DC4"
+				type: "xp"
+				xp: 16
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "00F9F94B1E4B02D1"
+				item: { count: 1, id: "born_in_chaos_v1:dark_metal_armor_boots" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2172CDD2070F019D"]
+			id: "53231F5652456CBA"
+			rewards: [{
+				id: "3E83ECF4576C1987"
+				type: "xp"
+				xp: 16
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7B5257708F7B4CEA"
+				item: { count: 1, id: "born_in_chaos_v1:dark_metal_armor_chestplate" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2172CDD2070F019D"]
+			id: "317EB30B75DF3268"
+			rewards: [{
+				id: "5679D9238DFFDDBE"
+				type: "xp"
+				xp: 16
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "39A2B27A09529CF3"
+				item: { count: 1, id: "born_in_chaos_v1:dark_metal_armor_leggings" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"53231F5652456CBA"
+				"317EB30B75DF3268"
+			]
+			id: "6D9398DF438A7604"
+			rewards: [{
+				id: "6C1E48F4DC637794"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "60C4E65FBEBF4804"
+				item: { count: 1, id: "born_in_chaos_v1:dark_metal_armor_helmet" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -0.5d
+		}
+	]
+}

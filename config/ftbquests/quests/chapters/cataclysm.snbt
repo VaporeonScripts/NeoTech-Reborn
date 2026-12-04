@@ -1256,7 +1256,7 @@
 				item: { count: 1, id: "cataclysm:coral_chunk" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: -5.0d
 			y: -17.6d
 		}
 		{
@@ -1606,7 +1606,7 @@
 				item: { count: 1, id: "cataclysm:ring_of_grudged" }
 				type: "item"
 			}]
-			x: 9.0d
+			x: -7.0d
 			y: -17.6d
 		}
 		{
@@ -1621,7 +1621,7 @@
 				item: { count: 1, id: "cataclysm:berserker_soul_amulet" }
 				type: "item"
 			}]
-			x: 7.0d
+			x: -9.0d
 			y: -17.6d
 		}
 		{
@@ -1666,8 +1666,53 @@
 				item: { count: 1, id: "cataclysm:abyssal_egg" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: -11.0d
 			y: -17.6d
+		}
+		{
+			id: "07C63816A0E8E43E"
+			rewards: [{
+				id: "6256AAAC04DB5028"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "6A7BB91F1E408271"
+				item: { count: 1, id: "cataclysm:monstrous_eye" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "38CAA73BFF0696EE"
+			rewards: [{
+				id: "48D83192E2943D13"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "583FCBBA55227843"
+				item: { count: 1, id: "cataclysm:void_eye" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.6d
+		}
+		{
+			id: "3E8A3BE362B67D86"
+			rewards: [{
+				id: "5FCB053D49520BAC"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "677B430A09BC4611"
+				item: { count: 1, id: "cataclysm:abyss_eye" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.6d
 		}
 	]
 }

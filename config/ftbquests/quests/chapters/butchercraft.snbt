@@ -1,0 +1,392 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "butchercraft"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "butchercraft:butcher_knife"
+	}
+	id: "77BF9D8A26EC6EAC"
+	images: [{
+		height: 3.8d
+		id: "6BD585BFFCDFC82A"
+		image: "neotechreborn:textures/quests/butchercraft_title.png"
+		rotation: 0.0d
+		width: 18.4d
+		x: -0.36d
+		y: -6.9d
+	}]
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			id: "622B6D8CF178A000"
+			tasks: [{
+				id: "72EF590E32A8A178"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["622B6D8CF178A000"]
+			id: "1EA26F515C481858"
+			rewards: [{
+				id: "0768CD8F57D27F88"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "1CC6FCC19D37CE3B"
+				item: { count: 1, id: "butchercraft:butcher_knife" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1EA26F515C481858"]
+			id: "4D97F5EF148182EF"
+			rewards: [{
+				id: "40F523CF3C78C83B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4DA6201DDF18AC93"
+				item: { count: 1, id: "butchercraft:meat_hook_item" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1EA26F515C481858"]
+			id: "0231557B2EE631DB"
+			rewards: [{
+				id: "283E63CDF0AF24DB"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "70D075FB4667B65E"
+				item: { count: 1, id: "butchercraft:butcher_block_block_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1EA26F515C481858"]
+			id: "57C2AA30AE1BFB64"
+			rewards: [{
+				id: "47E3CA7F5CCFAFBA"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "46DE532C93C5189B"
+				item: { count: 1, id: "butchercraft:grinder_block_item" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57C2AA30AE1BFB64"]
+			id: "73C6360323329E82"
+			rewards: [{
+				id: "211CB6B4BFDA6052"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "56B34FB7E0E6D2B8"
+				item: { count: 1, id: "butchercraft:grinder_tip" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["57C2AA30AE1BFB64"]
+			id: "10510FAB40A8FEE3"
+			rewards: [{
+				id: "19F889329D212C55"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "52A05F34292E6173"
+				item: { count: 1, id: "butchercraft:extruder_tip" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.8d
+		}
+		{
+			id: "5154D2B63A00A875"
+			rewards: [{
+				id: "55C78B14FA3B10D5"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "1B2F3A7DC6BA23C5"
+				item: { count: 1, id: "butchercraft:apron" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			id: "07C3B10D4CF6B24C"
+			rewards: [{
+				id: "6117C7C92E5FA322"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "3CB583E70E61CA67"
+				item: { count: 1, id: "butchercraft:gloves" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			id: "674516FFB95B0709"
+			rewards: [{
+				id: "5E745304513EB7EC"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "5814EF743D876D47"
+				item: { count: 1, id: "butchercraft:boots" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "60B162063774ADA9"
+			rewards: [{
+				id: "082B4D9FDF2E82F2"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "11838D655C81BC1C"
+					item: { count: 1, id: "butchercraft:mask" }
+					type: "item"
+				}
+				{
+					id: "77DF11340F8D1348"
+					item: { count: 1, id: "butchercraft:paper_hat" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0231557B2EE631DB"]
+			id: "0DFBF305E1669910"
+			rewards: [{
+				id: "38C18FBF4A6F399D"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "53B75689833D85B1"
+					item: { count: 1, id: "butchercraft:cow_head_item" }
+					type: "item"
+				}
+				{
+					id: "4FC2C7E73EC03FDC"
+					item: { count: 1, id: "butchercraft:cow_skull_head_item" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 6.4d
+		}
+		{
+			dependencies: ["0231557B2EE631DB"]
+			id: "006027033E5AE202"
+			rewards: [{
+				id: "78D84004CE678217"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "7417DEEA605C4969"
+					item: { count: 1, id: "butchercraft:sheep_head_item" }
+					type: "item"
+				}
+				{
+					id: "456DCDFEC5089EC3"
+					item: { count: 1, id: "butchercraft:sheep_skull_head_item" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 6.4d
+		}
+		{
+			dependencies: ["0231557B2EE631DB"]
+			id: "3C326B4E651C8F3F"
+			rewards: [{
+				id: "795AC0C7CE57994A"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "162D00FD7A127F7C"
+					item: { count: 1, id: "butchercraft:pig_head_item" }
+					type: "item"
+				}
+				{
+					id: "7602F687A2909251"
+					item: { count: 1, id: "butchercraft:pig_skull_head_item" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.4d
+		}
+		{
+			dependencies: ["0231557B2EE631DB"]
+			id: "37E68B957F19D8D0"
+			rewards: [{
+				id: "74344B4C491A8915"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "70FC8FFBDF0B6231"
+					item: { count: 1, id: "butchercraft:goat_head_item" }
+					type: "item"
+				}
+				{
+					id: "209AD32791A76C81"
+					item: { count: 1, id: "butchercraft:goat_skull_head_item" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.4d
+		}
+		{
+			dependencies: ["0231557B2EE631DB"]
+			id: "45E34C4F1ACD61D0"
+			rewards: [{
+				id: "258F7488700F7CC9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "4A50D485D334D0F5"
+					item: { count: 1, id: "butchercraft:chicken_head_item" }
+					type: "item"
+				}
+				{
+					id: "7167CF952EE45D3B"
+					item: { count: 1, id: "butchercraft:chicken_skull_head_item" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.4d
+		}
+		{
+			dependencies: ["0231557B2EE631DB"]
+			id: "292DFDD913E5FA7E"
+			rewards: [{
+				id: "55E1259DE5E53EFB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "30E0E48B5C23A887"
+					item: { count: 1, id: "butchercraft:rabbit_black_head_item" }
+					type: "item"
+				}
+				{
+					id: "0C511B1758F523B7"
+					item: { count: 1, id: "butchercraft:rabbit_brown_head_item" }
+					type: "item"
+				}
+				{
+					id: "7B4A3B04EBA490A2"
+					item: { count: 1, id: "butchercraft:rabbit_gold_head_item" }
+					type: "item"
+				}
+				{
+					id: "5A391B0CB3836EC2"
+					item: { count: 1, id: "butchercraft:rabbit_salt_head_item" }
+					type: "item"
+				}
+				{
+					id: "7A268A1434F40ED2"
+					item: { count: 1, id: "butchercraft:rabbit_splotched_head_item" }
+					type: "item"
+				}
+				{
+					id: "1F0E5121D5C2D166"
+					item: { count: 1, id: "butchercraft:rabbit_white_head_item" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0231557B2EE631DB"]
+			id: "5B12E7D90A7FB2DB"
+			rewards: [{
+				id: "035F06827A98CF75"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "729DB04449B98993"
+				item: { count: 1, id: "butchercraft:rabbit_skull_head_item" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"0DFBF305E1669910"
+				"006027033E5AE202"
+				"3C326B4E651C8F3F"
+				"37E68B957F19D8D0"
+				"45E34C4F1ACD61D0"
+				"292DFDD913E5FA7E"
+				"5B12E7D90A7FB2DB"
+			]
+			id: "2526017A700AF1CE"
+			rewards: [{
+				id: "5C93F81AAD37F73A"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "7CC2324E065EEEC3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 9.8d
+		}
+	]
+}

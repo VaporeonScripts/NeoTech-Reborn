@@ -1,0 +1,1973 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fruits_delight"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "fruitsdelight:pineapple_fried_rice"
+	}
+	id: "0B4C63843EB3AA12"
+	images: [{
+		height: 3.65d
+		id: "7D870296CC0E54E3"
+		image: "neotechreborn:textures/quests/fruits_delight_title.png"
+		rotation: 0.0d
+		width: 20.0d
+		x: 0.0d
+		y: -14.07d
+	}]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			id: "382706C0BB5EACDC"
+			rewards: [{
+				id: "232BB9CE65DDC9B7"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "5C6D86F5A7270473"
+				item: { count: 1, id: "fruitsdelight:apple_sapling" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -11.2d
+		}
+		{
+			id: "717EBB430123AFF4"
+			rewards: [{
+				id: "0398FDC0A19F03A2"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3163E89E40706275"
+				item: { count: 1, id: "fruitsdelight:baked_durian" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -11.2d
+		}
+		{
+			id: "2F9D70FA593DE082"
+			rewards: [{
+				id: "07A924D958AC6630"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "4CD733BEEFD2EA38"
+				item: { count: 1, id: "fruitsdelight:baked_pear" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -11.2d
+		}
+		{
+			id: "797199AAE221F9DD"
+			rewards: [{
+				id: "48B84C264BC9D103"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "14819C8D76A52CD8"
+				item: { count: 1, id: "fruitsdelight:bayberry" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -11.2d
+		}
+		{
+			id: "0663BDF2937A070B"
+			rewards: [{
+				id: "74429AF975F86202"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0197EE6529312CB0"
+				item: { count: 1, id: "fruitsdelight:bayberry_sapling" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -11.2d
+		}
+		{
+			id: "7D4869BCAA14124B"
+			rewards: [{
+				id: "16B58609D5C8FCD7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "04A8A74A8AD79BB9"
+				item: { count: 1, id: "fruitsdelight:blueberry" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -11.2d
+		}
+		{
+			id: "1C38815BAC8516FD"
+			rewards: [{
+				id: "5D2E5082990D321B"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "24BFCA1F9D769356"
+				item: { count: 1, id: "fruitsdelight:bowl_of_pineapple_fried_rice" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -11.2d
+		}
+		{
+			id: "27CEB928CA0CF288"
+			rewards: [{
+				id: "25F3A411DFF6EB71"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "7AF6708CAEA13F12"
+				item: { count: 1, id: "fruitsdelight:cranberry" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -11.2d
+		}
+		{
+			id: "430D0434BD4D988F"
+			rewards: [{
+				id: "3F7BA7F2AD63428C"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "6AFC35FB0160D0C2"
+				item: { count: 1, id: "fruitsdelight:dried_persimmon" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -11.2d
+		}
+		{
+			id: "133A578E88AAB5C4"
+			rewards: [{
+				id: "65611672B98F3501"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2A0E8D7DFFCAD864"
+				item: { count: 1, id: "fruitsdelight:durian" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -9.6d
+		}
+		{
+			id: "607A86ECBB3ED7DD"
+			rewards: [{
+				id: "0125093C764FDAD1"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "695D8C82B60FD686"
+				item: { count: 1, id: "fruitsdelight:durian_flesh" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -9.6d
+		}
+		{
+			id: "0DEDD27C5A08C339"
+			rewards: [{
+				id: "5C767525BC1BCEEA"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "6F76348A732F6D24"
+				item: { count: 1, id: "fruitsdelight:durian_helmet" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -9.6d
+		}
+		{
+			id: "6E49263CA4344F5F"
+			rewards: [{
+				id: "4A6A5CB691E6F012"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "023F3751670D9F3C"
+				item: { count: 1, id: "fruitsdelight:durian_sapling" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -9.6d
+		}
+		{
+			id: "5E031BF604AF938D"
+			rewards: [{
+				id: "24B5CFD49130D98D"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "5B6AFA030902E0E1"
+				item: { count: 1, id: "fruitsdelight:durian_shell" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.6d
+		}
+		{
+			id: "7D888F621F432BAA"
+			rewards: [{
+				id: "7F83DAF12D155EFC"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "4A8D8085BA748F97"
+				item: { count: 1, id: "fruitsdelight:fig" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -9.6d
+		}
+		{
+			id: "790D00738C8A9C0B"
+			rewards: [{
+				id: "6AF6E1A3A89A6170"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1AD4CD9121874868"
+				item: { count: 1, id: "fruitsdelight:fig_pudding_slice" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -9.6d
+		}
+		{
+			id: "3872701DE7496CEB"
+			rewards: [{
+				id: "5A8A31A3C05F31A9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "53D118D1556CCAC7"
+				item: { count: 1, id: "fruitsdelight:fig_sapling" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -9.6d
+		}
+		{
+			id: "2D881CDE6385F675"
+			rewards: [{
+				id: "4B1D7A07C3E5FAE2"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "711CDB612B40FDA1"
+				item: { count: 1, id: "fruitsdelight:hamimelon_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -9.6d
+		}
+		{
+			id: "49DD5BC1BAC9948F"
+			rewards: [{
+				id: "6969BA15EED49B7C"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "45BB528655E21E8B"
+				item: { count: 1, id: "fruitsdelight:hawberry" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			id: "7AAAB1F7C780AC06"
+			rewards: [{
+				id: "374782B886D898F4"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "03C851E3819616A4"
+				item: { count: 1, id: "fruitsdelight:hawberry_roll" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -8.0d
+		}
+		{
+			id: "39206E133B4D8CB8"
+			rewards: [{
+				id: "14D065155E33F1D9"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "499BB2127B8453F7"
+				item: { count: 1, id: "fruitsdelight:hawberry_sapling" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -8.0d
+		}
+		{
+			id: "56C52AA297B13C0B"
+			rewards: [{
+				id: "4068DE031B41CCCF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "331F2376280A3255"
+				item: { count: 1, id: "fruitsdelight:jam_bread" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -8.0d
+		}
+		{
+			id: "0B3FE40F0639423C"
+			rewards: [{
+				id: "1841070A9988C4DF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "63497590AC9314B1"
+				item: { count: 1, id: "fruitsdelight:kiwi" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			id: "1D21DEB0A5327776"
+			rewards: [{
+				id: "4726AB2119B5AC12"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "1938BB8F2D985934"
+				item: { count: 1, id: "fruitsdelight:kiwi_sapling" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -8.0d
+		}
+		{
+			id: "2C5C68E859156314"
+			rewards: [{
+				id: "56E2B2F26D958D2E"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "57B4895DDD2DB335"
+				item: { count: 1, id: "fruitsdelight:lemon" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			id: "2D813C071290F5BE"
+			rewards: [{
+				id: "68DF248FBAE88124"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "0809EC1734545902"
+				item: { count: 1, id: "fruitsdelight:lemon_slice" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -8.0d
+		}
+		{
+			id: "3493C90169CF0FC6"
+			rewards: [{
+				id: "65C9BAB92E78D41B"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "61721DE62F5BE5EB"
+				item: { count: 1, id: "fruitsdelight:lychee" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			id: "76D16BD580B50099"
+			rewards: [{
+				id: "57D49DF5FEEA554B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "231352B473A4BFCF"
+				item: { count: 1, id: "fruitsdelight:lychee_sapling" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -6.4d
+		}
+		{
+			id: "6AF8DE1666E449C9"
+			rewards: [{
+				id: "1B602082765ACD70"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "0EAEB691195E8B7D"
+				item: { count: 1, id: "fruitsdelight:mango" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -6.4d
+		}
+		{
+			id: "2CEBCFF2122F2CF9"
+			rewards: [{
+				id: "60C89BCD5A8C5385"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3BDE3D4A9F65317F"
+				item: { count: 1, id: "fruitsdelight:mango_salad" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.4d
+		}
+		{
+			id: "71B1BC09998B34CE"
+			rewards: [{
+				id: "2ED9494FC07A8D93"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3334BB63480F0ADC"
+				item: { count: 1, id: "fruitsdelight:mango_sapling" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.4d
+		}
+		{
+			id: "62D90C2E6CAA593B"
+			rewards: [{
+				id: "23DAFF796FC98E94"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "0AF8189535CED832"
+				item: { count: 1, id: "fruitsdelight:mangosteen" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.4d
+		}
+		{
+			id: "2038362F693CBE2F"
+			rewards: [{
+				id: "102464BC407B0BD9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "618FAA48EDC9A130"
+				item: { count: 1, id: "fruitsdelight:mangosteen_sapling" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.4d
+		}
+		{
+			id: "6F5F7FED7AB9EB1A"
+			rewards: [{
+				id: "442BEB7B2F36B6C9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "79CD409068C683CB"
+				item: { count: 1, id: "fruitsdelight:orange" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.4d
+		}
+		{
+			id: "40B01D8A00E92CB3"
+			rewards: [{
+				id: "03874FA8CE0F5E19"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "04A6A94983F7706C"
+				item: { count: 1, id: "fruitsdelight:orange_sapling" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.4d
+		}
+		{
+			id: "33A5962111C097B8"
+			rewards: [{
+				id: "36E706635E68DFDD"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6AB91EBAF6490588"
+				item: { count: 1, id: "fruitsdelight:orange_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.4d
+		}
+		{
+			id: "2FA355149053281D"
+			rewards: [{
+				id: "31CC850502946193"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "64EE96B5EE2EB805"
+				item: { count: 1, id: "fruitsdelight:peach" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.8d
+		}
+		{
+			id: "17E2857D41989448"
+			rewards: [{
+				id: "76A8F98B34A02133"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "53CCCA5D1542582C"
+				item: { count: 1, id: "fruitsdelight:peach_sapling" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.8d
+		}
+		{
+			id: "057C1E9AC65EDFA9"
+			rewards: [{
+				id: "36A8FD830F4D953A"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "35598BA45D5939B0"
+				item: { count: 1, id: "fruitsdelight:pear" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.8d
+		}
+		{
+			id: "0AB9A688AE22483D"
+			rewards: [{
+				id: "51DF8E9FB1544C92"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3363848F3A23E1CA"
+				item: { count: 1, id: "fruitsdelight:pear_sapling" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.8d
+		}
+		{
+			id: "1332D4E8EEFC0541"
+			rewards: [{
+				id: "43C821EBC5A04FBE"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "182896B12ED1F4D7"
+				item: { count: 1, id: "fruitsdelight:persimmon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.8d
+		}
+		{
+			id: "665A41265A95FCB7"
+			rewards: [{
+				id: "2FCBF78E7CEAE7BB"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "6B3361A0AE5189F0"
+				item: { count: 1, id: "fruitsdelight:persimmon_sapling" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.8d
+		}
+		{
+			id: "0AED8DFBC148E31A"
+			rewards: [{
+				id: "7053F55C507E39A8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3A27833DAEACC496"
+				item: { count: 1, id: "fruitsdelight:pineapple" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.8d
+		}
+		{
+			id: "43CC24FEEB9E95D4"
+			rewards: [{
+				id: "4FFAF75612873ADB"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "459823D3437FC0E6"
+				item: { count: 1, id: "fruitsdelight:pineapple_sapling" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.8d
+		}
+		{
+			id: "5BE394849B228666"
+			rewards: [{
+				id: "5A40CCE740690780"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "61F28AE60BB462DF"
+				item: { count: 1, id: "fruitsdelight:pineapple_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.8d
+		}
+		{
+			id: "5BD855306B43910B"
+			rewards: [{
+				id: "68F7AAEA6AC3EA99"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "02163770CCAA847F"
+				item: { count: 1, id: "fruitsdelight:apple_jam" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.2d
+		}
+		{
+			id: "31FCDB9AAABF5D8C"
+			rewards: [{
+				id: "68858E162E7442F7"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "294018EB7A29E265"
+				item: { count: 1, id: "fruitsdelight:apple_jello" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.2d
+		}
+		{
+			id: "243CBEFEFC85B270"
+			rewards: [{
+				id: "3A7A31E9028E1723"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6A9FA96E8F5C0FC4"
+				item: { count: 1, id: "fruitsdelight:bayberry_cookie" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.2d
+		}
+		{
+			id: "0F22A49FA63DD482"
+			rewards: [{
+				id: "1188FDF99A573D18"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "1C9D4F853727AE6B"
+				item: { count: 1, id: "fruitsdelight:bayberry_jam" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.2d
+		}
+		{
+			id: "142D8860C02B3025"
+			rewards: [{
+				id: "7DED99CDB63E29F6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3232A060F43DCC5F"
+				item: { count: 1, id: "fruitsdelight:bayberry_jello" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.2d
+		}
+		{
+			id: "2777726342A9C301"
+			rewards: [{
+				id: "5AE6641C6C39E5D5"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "63308445849ADF9C"
+				item: { count: 1, id: "fruitsdelight:bayberry_soup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.2d
+		}
+		{
+			id: "6348AFEB160AE8BE"
+			rewards: [{
+				id: "236F8D7C6FE15BCB"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2768F2DB2F216E6E"
+				item: { count: 1, id: "fruitsdelight:bellini_cocktail" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.2d
+		}
+		{
+			id: "5A5F748BC8648299"
+			rewards: [{
+				id: "059ED8833D4B3299"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "4BD454D5E0E39845"
+				item: { count: 1, id: "fruitsdelight:blueberry_custard" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.2d
+		}
+		{
+			id: "2CF2546CA0405E43"
+			rewards: [{
+				id: "3B69B104314746E5"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "4BBBCCADB91A66B6"
+				item: { count: 1, id: "fruitsdelight:blueberry_jam" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.2d
+		}
+		{
+			id: "080B130819C51C37"
+			rewards: [{
+				id: "21FCC2D15E6DAE46"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "72F2FC412710ABAC"
+				item: { count: 1, id: "fruitsdelight:blueberry_jello" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.6d
+		}
+		{
+			id: "4AB983D099F09006"
+			rewards: [{
+				id: "0B277CAA0DB967DB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7F4C7D49B9409367"
+				item: { count: 1, id: "fruitsdelight:blueberry_muffin" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.6d
+		}
+		{
+			id: "4CA45068DCB5EB95"
+			rewards: [{
+				id: "508F14C44C2D817B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "50118CE2822CBE9B"
+				item: { count: 1, id: "fruitsdelight:chorus_jam" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.6d
+		}
+		{
+			id: "16F829B6BF496CDF"
+			rewards: [{
+				id: "78A30813DEB0741F"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "477A04E7B26F2441"
+				item: { count: 1, id: "fruitsdelight:chorus_jello" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.6d
+		}
+		{
+			id: "702B95309D5593B0"
+			rewards: [{
+				id: "5EC00DEE0211E9DE"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4F41772A53D526DB"
+				item: { count: 1, id: "fruitsdelight:cranberry_cookie" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			id: "7321D0A7A1D51910"
+			rewards: [{
+				id: "54BDF2344DFA3259"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "65CC8BA1FA993CA7"
+				item: { count: 1, id: "fruitsdelight:cranberry_jam" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.6d
+		}
+		{
+			id: "6D6984DFC5A09A27"
+			rewards: [{
+				id: "374C58D5E0A42327"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5067989327A31631"
+				item: { count: 1, id: "fruitsdelight:cranberry_jello" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.6d
+		}
+		{
+			id: "3B344AEFBB0ACB86"
+			rewards: [{
+				id: "591DC71CC6144BA4"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "44F7F1ADCB2B99CF"
+				item: { count: 1, id: "fruitsdelight:cranberry_muffin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.6d
+		}
+		{
+			id: "0CCAA024047239A3"
+			rewards: [{
+				id: "590A824BC140FA5F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6A29A90B30C5ADD5"
+				item: { count: 1, id: "fruitsdelight:durian_jam" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.6d
+		}
+		{
+			id: "3639DE7BDC511962"
+			rewards: [{
+				id: "425C4F96AC710DC5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6002BD10BB482114"
+				item: { count: 1, id: "fruitsdelight:durian_jello" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "2EB3E662758657D1"
+			rewards: [{
+				id: "0738A4479CBE023D"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "444792099D287FA7"
+				item: { count: 1, id: "fruitsdelight:durian_pie" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "7599DC64DFFDF777"
+			rewards: [{
+				id: "74AA848F4AEF9572"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0A537DB89EDAF637"
+				item: { count: 1, id: "fruitsdelight:fig_chicken_stew" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "14189524501AB014"
+			rewards: [{
+				id: "738FAA689E18A301"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3EA810A98A9C0543"
+				item: { count: 1, id: "fruitsdelight:fig_jam" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "0D6C5A8F62824943"
+			rewards: [{
+				id: "28B5FDCBE94547A3"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "1C02950327FA9DA6"
+				item: { count: 1, id: "fruitsdelight:fig_jello" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "31657DF3CAD085DD"
+			rewards: [{
+				id: "217140F76C8F3321"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "262DA536734EA47D"
+				item: { count: 1, id: "fruitsdelight:fig_pudding" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "5A70D1C0711C49E3"
+			rewards: [{
+				id: "6930A643C58E97D7"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "26BBA3E893D41B11"
+				item: { count: 1, id: "fruitsdelight:fig_tart" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "126B5B4A0B9D2B15"
+			rewards: [{
+				id: "1C40D94CA06EFACB"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "35BB79D2248225D6"
+				item: { count: 1, id: "fruitsdelight:glowberry_jam" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "04F55C80DE2BC9C0"
+			rewards: [{
+				id: "472A7A41A1A3E1F4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "05F8B57793894DEA"
+				item: { count: 1, id: "fruitsdelight:glowberry_jello" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "03338F9329E12F4F"
+			rewards: [{
+				id: "6276EC8A7E7365FC"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6A3DAAC1BD94FE26"
+				item: { count: 1, id: "fruitsdelight:hamimelon" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.6d
+		}
+		{
+			id: "2B844B139FC44A0B"
+			rewards: [{
+				id: "399B272FDC7E3020"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "041EBACBA24F818F"
+				item: { count: 1, id: "fruitsdelight:hamimelon_jam" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.6d
+		}
+		{
+			id: "7C57FBBFBE05E441"
+			rewards: [{
+				id: "5D3E75BEB7D0427B"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "5724122F00228FE9"
+				item: { count: 1, id: "fruitsdelight:hamimelon_jello" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.6d
+		}
+		{
+			id: "71C03B1EF4031E51"
+			rewards: [{
+				id: "62648CBB71524F49"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "22C3512D976DCD5F"
+				item: { count: 1, id: "fruitsdelight:hamimelon_juice" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.6d
+		}
+		{
+			id: "4EB5CF398E61E374"
+			rewards: [{
+				id: "233EBCAAC21900EE"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "5A36C58F09ED2EDB"
+				item: { count: 1, id: "fruitsdelight:hamimelon_popsicle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			id: "5B03CAA47D631275"
+			rewards: [{
+				id: "61B4104815A84088"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "128E4D41023B156D"
+				item: { count: 1, id: "fruitsdelight:hamimelon_seeds" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.6d
+		}
+		{
+			id: "5AFE007D71F865BB"
+			rewards: [{
+				id: "0E0D522E7389D45C"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5944557F8F786D4F"
+				item: { count: 1, id: "fruitsdelight:hamimelon_shaved_ice" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.6d
+		}
+		{
+			id: "747237307B8CD3B7"
+			rewards: [{
+				id: "0F91FBF2987F3C64"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "73DE7380E98F1EE5"
+				item: { count: 1, id: "fruitsdelight:hawberry_jam" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.6d
+		}
+		{
+			id: "4B932948E20B91F7"
+			rewards: [{
+				id: "1DEA17CA2F6796E0"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3AD0D02E82C9B24A"
+				item: { count: 1, id: "fruitsdelight:hawberry_jello" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.6d
+		}
+		{
+			id: "4B082D92B882C2B8"
+			rewards: [{
+				id: "6513F64C5F195E34"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "70A19B6EBFAA3568"
+				item: { count: 1, id: "fruitsdelight:hawberry_sheet" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.2d
+		}
+		{
+			id: "0FE42E2D3259ACE6"
+			rewards: [{
+				id: "477FC494FF022125"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2B97DEB4368F18F7"
+				item: { count: 1, id: "fruitsdelight:hawberry_stick" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.2d
+		}
+		{
+			id: "78D17D07ABCAE5C8"
+			rewards: [{
+				id: "6E2393D04B5A2EDE"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "35FB48DC6BEF7D55"
+				item: { count: 1, id: "fruitsdelight:hawberry_tea" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.2d
+		}
+		{
+			id: "1A59882CC78DB6AE"
+			rewards: [{
+				id: "1ADFA57215139A7D"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6AE000B85E29F9F1"
+				item: { count: 1, id: "fruitsdelight:kiwi_jam" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.2d
+		}
+		{
+			id: "17C18AABCBD3EAD3"
+			rewards: [{
+				id: "2B3B11EA1C60C31F"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "7CFD622A091EEDF2"
+				item: { count: 1, id: "fruitsdelight:kiwi_jello" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			id: "271EC4D0B35A9C1D"
+			rewards: [{
+				id: "468237C30DC0422C"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "703DFBE37D054772"
+				item: { count: 1, id: "fruitsdelight:kiwi_juice" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.2d
+		}
+		{
+			id: "3E2F4D2EA4626A6A"
+			rewards: [{
+				id: "579FE013BE294990"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "3D7ABF1EE9E4398A"
+				item: { count: 1, id: "fruitsdelight:kiwi_popsicle" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.2d
+		}
+		{
+			id: "0A5549C40C018F7A"
+			rewards: [{
+				id: "44F175D9B9C621D4"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "1B429CF9BCE7D553"
+				item: { count: 1, id: "fruitsdelight:lemon_cookie" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.2d
+		}
+		{
+			id: "1DFAF6D910242A5E"
+			rewards: [{
+				id: "608FF9052A64D3E0"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "4D0C26348466BA32"
+				item: { count: 1, id: "fruitsdelight:lemon_jam" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.2d
+		}
+		{
+			id: "6F5E11B3487E8E45"
+			rewards: [{
+				id: "6C969DFDF270697D"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "59D9FB90C2303E08"
+				item: { count: 1, id: "fruitsdelight:lemon_jello" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.8d
+		}
+		{
+			id: "1A0DCF74C7D6A5F9"
+			rewards: [{
+				id: "487E562DA2D3EAB9"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "4EF88195509E38D0"
+				item: { count: 1, id: "fruitsdelight:lemon_juice" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.8d
+		}
+		{
+			id: "3816E77AAD11FD41"
+			rewards: [{
+				id: "415C2651CEA45C63"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4E1B6FE3FA629685"
+				item: { count: 1, id: "fruitsdelight:lemon_seeds" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.8d
+		}
+		{
+			id: "7B046EA1DC645FA6"
+			rewards: [{
+				id: "3B42EC9DBBEDF73B"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "2F5B963626E8FC23"
+				item: { count: 1, id: "fruitsdelight:lemon_tart" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.8d
+		}
+		{
+			id: "2CAA6FCA3E74BD9D"
+			rewards: [{
+				id: "7104DC11F5A728B2"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "036D8BBB077B3BB9"
+				item: { count: 1, id: "fruitsdelight:lychee_cherry_tea" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			id: "6D7F463615D81B66"
+			rewards: [{
+				id: "769A776109CEA2CA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "11B58DB648A858E2"
+				item: { count: 1, id: "fruitsdelight:lychee_chicken" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.8d
+		}
+		{
+			id: "58853CCBFE3FD9FB"
+			rewards: [{
+				id: "67525A300073D7BA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2C83C8373411825E"
+				item: { count: 1, id: "fruitsdelight:lychee_jam" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.8d
+		}
+		{
+			id: "39CDB9178D10F929"
+			rewards: [{
+				id: "20B33A8C955BC88E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6005B12BB854D3FA"
+				item: { count: 1, id: "fruitsdelight:lychee_jello" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.8d
+		}
+		{
+			id: "186610D32C58767C"
+			rewards: [{
+				id: "2376D6AE01E8C9E8"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "70AA60B4115D56A9"
+				item: { count: 1, id: "fruitsdelight:mango_jam" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.8d
+		}
+		{
+			id: "373183A2F449F410"
+			rewards: [{
+				id: "0F69282246485B33"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3C7EC1D01C65E7D0"
+				item: { count: 1, id: "fruitsdelight:mango_jello" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 6.4d
+		}
+		{
+			id: "466D7B7EE8C3F5DD"
+			rewards: [{
+				id: "12F640EA29A277A6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3F04BADCF1B0541E"
+				item: { count: 1, id: "fruitsdelight:mango_milkshake" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.4d
+		}
+		{
+			id: "71756664424DE31B"
+			rewards: [{
+				id: "21F503716B2C35EB"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "6F47F1CBBD53A1C6"
+				item: { count: 1, id: "fruitsdelight:mango_tea" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.4d
+		}
+		{
+			id: "5ECF28AA17019135"
+			rewards: [{
+				id: "0A49377CD62D0D14"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "02ED30DAF01BAA8F"
+				item: { count: 1, id: "fruitsdelight:mangosteen_cake" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.4d
+		}
+		{
+			id: "5EA5E4A4B779D313"
+			rewards: [{
+				id: "4209A75D9ECF972D"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "1262FA4A36204D38"
+				item: { count: 1, id: "fruitsdelight:mangosteen_jam" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.4d
+		}
+		{
+			id: "25ABEAA3DDA5F7DF"
+			rewards: [{
+				id: "5F7ED7EB4B8E7CD2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2C8DE86B89F4C581"
+				item: { count: 1, id: "fruitsdelight:mangosteen_jello" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.4d
+		}
+		{
+			id: "62C2D0EDC8B6D62A"
+			rewards: [{
+				id: "3D2871D816D23F90"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4272B4E7C641406D"
+				item: { count: 1, id: "fruitsdelight:mangosteen_tea" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.4d
+		}
+		{
+			id: "2739FEF6D4110D34"
+			rewards: [{
+				id: "4A0022BCDF3B5800"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1899DA01F08F8CAB"
+				item: { count: 1, id: "fruitsdelight:melon_jam" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.4d
+		}
+		{
+			id: "75609421465BD967"
+			rewards: [{
+				id: "3CA51704FE97FEBD"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "3AF61D883C4C0546"
+				item: { count: 1, id: "fruitsdelight:melon_jello" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.4d
+		}
+		{
+			id: "34FFA5C10AAD51FA"
+			rewards: [{
+				id: "3673AD5705A6920A"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "73285FFB1890A3E8"
+				item: { count: 1, id: "fruitsdelight:orange_chicken" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 8.0d
+		}
+		{
+			id: "73937D3BD4A4A748"
+			rewards: [{
+				id: "3D64E8AB46AC7573"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "307E18CA3F42830B"
+				item: { count: 1, id: "fruitsdelight:orange_jam" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			id: "0669E1D136CAA2BD"
+			rewards: [{
+				id: "675F39E97DA7F3E0"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "33DE9E08E7D7FEDC"
+				item: { count: 1, id: "fruitsdelight:orange_jello" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			id: "51CAA77C12F9DC40"
+			rewards: [{
+				id: "47FFC723FDA25A41"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "32DADA12BD849A92"
+				item: { count: 1, id: "fruitsdelight:orange_juice" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			id: "6910B5371EED6C12"
+			rewards: [{
+				id: "3ECA72EBB3B4F9E9"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "779721FBF6A458D6"
+				item: { count: 1, id: "fruitsdelight:orange_marinated_pork" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "06EB6C2B213F8021"
+			rewards: [{
+				id: "6611E82B2D776714"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3B2ED5564B35B4CC"
+				item: { count: 1, id: "fruitsdelight:peach_jam" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			id: "44C35C827FC73ADB"
+			rewards: [{
+				id: "424D85DB86C5A8B0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1E7AE340F5378949"
+				item: { count: 1, id: "fruitsdelight:peach_jello" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "6CB2357FB7C83A9D"
+			rewards: [{
+				id: "737F0B1AA39249F4"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "77879D1AAA37E5BA"
+				item: { count: 1, id: "fruitsdelight:peach_tea" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			id: "2581D4A47904308E"
+			rewards: [{
+				id: "2F56D1A578E18866"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3FC52FE01D80B0AF"
+				item: { count: 1, id: "fruitsdelight:pear_jam" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "75CAE72C6CADF8FE"
+			rewards: [{
+				id: "350FCB280DAC1DEA"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "0C10CA4AEE457FE0"
+				item: { count: 1, id: "fruitsdelight:pear_jello" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 9.6d
+		}
+		{
+			id: "199A2E4ECB4E561C"
+			rewards: [{
+				id: "2209177CD42EAE57"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7129EEBB7D927F00"
+				item: { count: 1, id: "fruitsdelight:pear_juice" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 9.6d
+		}
+		{
+			id: "178419E094B144D5"
+			rewards: [{
+				id: "57F0D2E641AAC8A2"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0730B4D6D171DD91"
+				item: { count: 1, id: "fruitsdelight:pear_with_rock_sugar" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 9.6d
+		}
+		{
+			id: "111B11A22345EFB1"
+			rewards: [{
+				id: "39592865C51912F2"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "2499642DE8D9D28E"
+				item: { count: 1, id: "fruitsdelight:persimmon_cookie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.6d
+		}
+		{
+			id: "1E73F1F4E4ECE2F8"
+			rewards: [{
+				id: "35B44E6CA70070EB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2DB1190C59762893"
+				item: { count: 1, id: "fruitsdelight:persimmon_jam" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.6d
+		}
+		{
+			id: "7E0FDFC1C2A568F8"
+			rewards: [{
+				id: "405E01EC0E04B4BD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3F94EF5E3A1F07F2"
+				item: { count: 1, id: "fruitsdelight:persimmon_jello" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.6d
+		}
+		{
+			id: "13002C3740B5A49A"
+			rewards: [{
+				id: "6ADB06D01A5A551A"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "7189E94144A6175B"
+				item: { count: 1, id: "fruitsdelight:pineapple_fried_rice" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.6d
+		}
+		{
+			id: "009BC96E832AD1FC"
+			rewards: [{
+				id: "17C739E149D5C7CD"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "3768B3BDF75ECF62"
+				item: { count: 1, id: "fruitsdelight:pineapple_jam" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.6d
+		}
+		{
+			id: "0E8DA6FF18A6282D"
+			rewards: [{
+				id: "0CC0696CC5631DAD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "15D33A983D7A3D46"
+				item: { count: 1, id: "fruitsdelight:pineapple_jello" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.6d
+		}
+		{
+			id: "026A2471913FF893"
+			rewards: [{
+				id: "61978D913323A569"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "09FBCFD55A5B79AF"
+				item: { count: 1, id: "fruitsdelight:pineapple_marinated_pork" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 11.2d
+		}
+		{
+			id: "01124B70B28270A1"
+			rewards: [{
+				id: "180EE06E88F3E1B6"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "67099B4798845E32"
+				item: { count: 1, id: "fruitsdelight:pineapple_pie" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 11.2d
+		}
+		{
+			id: "445B6E3D6F254BEC"
+			rewards: [{
+				id: "79B48326371249D2"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6D2BEC37A1261F64"
+				item: { count: 1, id: "fruitsdelight:sweetberry_jam" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 11.2d
+		}
+		{
+			id: "658F50903E4BAD32"
+			rewards: [{
+				id: "790A7E07DD3749AB"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "661E6BB9D6689D0E"
+				item: { count: 1, id: "fruitsdelight:sweetberry_jello" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 11.2d
+		}
+	]
+}

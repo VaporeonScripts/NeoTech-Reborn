@@ -1,0 +1,305 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "end_remastered"
+	group: "49288E17E9D90688"
+	icon: {
+		id: "endrem:black_eye"
+	}
+	id: "2B9394F9032FA180"
+	images: [{
+		height: 5.6d
+		id: "234ECDF3AC0BCC0F"
+		image: "neotechreborn:textures/quests/end_remastered_title.png"
+		rotation: 0.0d
+		width: 17.6d
+		x: -1.28d
+		y: -14.3d
+	}]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "47A3730E13384555"
+			tasks: [{
+				id: "627FAC95776ED2A2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -10.5d
+		}
+		{
+			id: "3BFB43C104E61B8B"
+			rewards: [{
+				id: "4F7EEF6EEDCDA766"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "21ADA01217F92D1B"
+				item: { count: 1, id: "endrem:black_eye" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			id: "2BA9D6F718EE0E2C"
+			rewards: [{
+				id: "2D19541B7D2FDEFA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1268B02B17287FAF"
+				item: { count: 1, id: "endrem:cold_eye" }
+				type: "item"
+			}]
+			x: 2.87d
+			y: -6.93d
+		}
+		{
+			id: "39FA841C487E43A5"
+			rewards: [{
+				id: "5A36F99EE35D4223"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5F593AC6EF8C0F61"
+				item: { count: 1, id: "endrem:corrupted_eye" }
+				type: "item"
+			}]
+			x: 5.3d
+			y: -5.3d
+		}
+		{
+			id: "014AD13428587D3C"
+			rewards: [{
+				id: "7CF1CCAD41B3E487"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "021C97231C44CB09"
+				item: { count: 1, id: "endrem:cryptic_eye" }
+				type: "item"
+			}]
+			x: 6.93d
+			y: -2.87d
+		}
+		{
+			id: "12284FDF743FCDE2"
+			rewards: [{
+				id: "13FFC6F632192B28"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6F162FBF2C07C754"
+				item: { count: 1, id: "endrem:cursed_eye" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			id: "144076FD8FAEF0A3"
+			rewards: [{
+				id: "4153EE2FDCB21AE2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "06550E81375D112E"
+				item: { count: 1, id: "endrem:evil_eye" }
+				type: "item"
+			}]
+			x: 6.93d
+			y: 2.87d
+		}
+		{
+			id: "1E98B67B7E8A3C4B"
+			rewards: [{
+				id: "7968DA3B8ACAA3B7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "302CEC65028A6118"
+				item: { count: 1, id: "endrem:exotic_eye" }
+				type: "item"
+			}]
+			x: 5.3d
+			y: 5.3d
+		}
+		{
+			id: "42A446008222E32F"
+			rewards: [{
+				id: "4BABB20894D30348"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4183C080A522112F"
+				item: { count: 1, id: "endrem:guardian_eye" }
+				type: "item"
+			}]
+			x: 2.87d
+			y: 6.93d
+		}
+		{
+			id: "0F114D99DBBA3DC3"
+			rewards: [{
+				id: "5C410935CCCABA34"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "53F02B579B9ADF90"
+				item: { count: 1, id: "endrem:lost_eye" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			id: "320E6412DD9108D7"
+			rewards: [{
+				id: "77AC366E48F88B5A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "21BADE026A6AE768"
+				item: { count: 1, id: "endrem:magical_eye" }
+				type: "item"
+			}]
+			x: -2.87d
+			y: 6.93d
+		}
+		{
+			id: "147DB657B4C01331"
+			rewards: [{
+				id: "4C0EA4CB8C65C358"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5D00C46C0D3EEB14"
+				item: { count: 1, id: "endrem:nether_eye" }
+				type: "item"
+			}]
+			x: -5.3d
+			y: 5.3d
+		}
+		{
+			id: "2AA3764B6DD95F89"
+			rewards: [{
+				id: "2A153A79563CABC1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1ACB2C7422DFB16E"
+				item: { count: 1, id: "endrem:old_eye" }
+				type: "item"
+			}]
+			x: -6.93d
+			y: 2.87d
+		}
+		{
+			id: "7ACB3B7E407EF010"
+			rewards: [{
+				id: "2F57DC7FA0B23607"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "417B163AB82E39DF"
+				item: { count: 1, id: "endrem:rogue_eye" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			id: "1F51D5C177C88D2E"
+			rewards: [{
+				id: "20CE550628147705"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "36AEAF6EE57863B2"
+				item: { count: 1, id: "endrem:undead_eye" }
+				type: "item"
+			}]
+			x: -6.93d
+			y: -2.87d
+		}
+		{
+			id: "649F84B704E95DDB"
+			rewards: [{
+				id: "73D9A7BAA8DB4994"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "693F08ED58A89C25"
+				item: { count: 1, id: "endrem:witch_eye" }
+				type: "item"
+			}]
+			x: -5.3d
+			y: -5.3d
+		}
+		{
+			id: "6B070FADBF99D95B"
+			rewards: [{
+				id: "205C19898669D23F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7CE0DF0423FA480A"
+				item: { count: 1, id: "endrem:wither_eye" }
+				type: "item"
+			}]
+			x: -2.87d
+			y: -6.93d
+		}
+		{
+			dependencies: [
+				"3BFB43C104E61B8B"
+				"2BA9D6F718EE0E2C"
+				"39FA841C487E43A5"
+				"014AD13428587D3C"
+				"12284FDF743FCDE2"
+				"144076FD8FAEF0A3"
+				"1E98B67B7E8A3C4B"
+				"42A446008222E32F"
+				"0F114D99DBBA3DC3"
+				"320E6412DD9108D7"
+				"147DB657B4C01331"
+				"2AA3764B6DD95F89"
+				"7ACB3B7E407EF010"
+				"1F51D5C177C88D2E"
+				"649F84B704E95DDB"
+				"6B070FADBF99D95B"
+			]
+			id: "06EE5E4D92A40B5E"
+			rewards: [{
+				id: "28D44A019EF7CE66"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6B5B141FA8C71558"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

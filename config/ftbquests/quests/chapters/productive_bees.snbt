@@ -3581,36 +3581,5 @@
 			x: -12.0d
 			y: 0.8d
 		}
-		{
-			dependencies: ["19E8B2CABE3FAFF0"]
-			id: "0AB9F427B4CBC993"
-			rewards: [
-				{
-					count: 2
-					id: "7F0583338F9DBED1"
-					item: {
-						components: {
-							"productivebees:bee_type": "productivebees:menril"
-						}
-						count: 1
-						id: "productivebees:configurable_honeycomb"
-					}
-					type: "item"
-				}
-				{
-					id: "563A34C03F54D6AA"
-					type: "xp"
-					xp: 18
-				}
-			]
-			tasks: [{
-				id: "137A5CE42D1415D8"
-				item: { components: { "productivebees:bee_type": "productivebees:menril" }, count: 1, id: "productivebees:configurable_honeycomb" }
-				match_components: "strict"
-				type: "item"
-			}]
-			x: -14.0d
-			y: -2.4d
-		}
 	]
 }

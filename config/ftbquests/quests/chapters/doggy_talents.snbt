@@ -1,0 +1,2224 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "doggy_talents"
+	group: "3F9A7C21D5B80E46"
+	icon: {
+		id: "doggytalents:breeding_bone"
+	}
+	id: "1444E827DE809BE6"
+	images: [{
+		height: 3.8d
+		id: "1B0AFA8C463B9DA8"
+		image: "neotechreborn:textures/quests/doggy_talents_title.png"
+		rotation: 0.0d
+		width: 19.2d
+		x: -0.36d
+		y: -5.3d
+	}]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "223B00D5D106F75E"
+			tasks: [{
+				id: "537F4D8EDD2466F3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.4d
+		}
+		{
+			id: "43E08BBFB8DE5414"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "7084AC22D6231CFE"
+				type: "checkmark"
+			}]
+			x: -15.0d
+			y: 0.0d
+		}
+		{
+			id: "5E50C5BF12778252"
+			rewards: [{
+				id: "50C23172AB6CCEBC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0F77FBE9EA48B19A"
+				item: { count: 1, id: "doggytalents:doggy_charm" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 1.9d
+		}
+		{
+			id: "6E96F365E2DD546A"
+			rewards: [{
+				id: "310AB71B62B98728"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5E067771F1647E7B"
+				item: { count: 1, id: "doggytalents:training_treat" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 1.9d
+		}
+		{
+			id: "5E04E5B943FF2049"
+			rewards: [{
+				id: "366CD557FFEE2CC9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "33882DCE7403D274"
+				item: { count: 1, id: "doggytalents:super_treat" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 1.9d
+		}
+		{
+			id: "0918779E93D37CD1"
+			rewards: [{
+				id: "3E015F6E83A380AC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "72AC21F7BDD56383"
+				item: { count: 1, id: "doggytalents:master_treat" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 1.9d
+		}
+		{
+			id: "448EF17E923F7966"
+			rewards: [{
+				id: "4A63F3D7642C0C69"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "20BEF8FC9433A355"
+				item: { count: 1, id: "doggytalents:kami_treat" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 3.5d
+		}
+		{
+			id: "63ED2CE22B3F710E"
+			rewards: [{
+				id: "57361C8AD36423E6"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6F96718E41F0927F"
+				item: { count: 1, id: "doggytalents:scent_treat" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 3.5d
+		}
+		{
+			id: "333C78CEB74E3CBD"
+			rewards: [{
+				id: "1975B55892684681"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "07498CAECC793D88"
+				item: { count: 1, id: "doggytalents:drool_scent_treat" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 3.5d
+		}
+		{
+			id: "21B90C21202875BB"
+			rewards: [{
+				id: "68F3B73AD4465D62"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0E879A56A4C5727A"
+				item: { count: 1, id: "doggytalents:treat_bag" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 3.5d
+		}
+		{
+			id: "4F1FE6A80CB0B0C2"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "766E6D654BF4C8B6"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			id: "2EB707FB626C800B"
+			rewards: [{
+				id: "514C1C8C69BF8040"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "58FA021C5DC7902A"
+				item: { count: 1, id: "doggytalents:whistle" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.9d
+		}
+		{
+			id: "429A0BDEEF7FD239"
+			rewards: [{
+				id: "081C8F097C0AFB81"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0864970EB05AB093"
+				item: { count: 1, id: "doggytalents:canine_tracker" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.9d
+		}
+		{
+			id: "5C9FAE33A2BC326C"
+			rewards: [{
+				id: "4BA745C7D09C30A0"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "391DC3AEE2502941"
+				item: { count: 1, id: "doggytalents:creative_canine_tracker" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.9d
+		}
+		{
+			id: "24B02ABAE98C685F"
+			rewards: [{
+				id: "1AA70F3D6CF31A8C"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4CB29EDD5052AC53"
+				item: { count: 1, id: "doggytalents:bandaid" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.9d
+		}
+		{
+			id: "31A9BD65CC7D6DC6"
+			rewards: [{
+				id: "77D2E3663CC6068A"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "21BB1590A60236DF"
+				item: { count: 1, id: "doggytalents:amnesia_bone" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.5d
+		}
+		{
+			id: "5F59143D86396CCE"
+			rewards: [{
+				id: "4C1FDCD0584F5BA3"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "02411FDDE7EC3824"
+				item: { count: 1, id: "doggytalents:gender_bone" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			id: "26741DDE3633523F"
+			rewards: [{
+				id: "6D7BE556FDBAEA2C"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "64F50FD617666538"
+				item: { count: 1, id: "doggytalents:breeding_bone" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			id: "000F09B859FF02AC"
+			rewards: [{
+				id: "127B75EE2C81E1C4"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "10EA2D1F53FFF164"
+				item: { count: 1, id: "doggytalents:conducting_bone" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			id: "233642EF90329ABC"
+			rewards: [{
+				id: "18A74A671FBC72AE"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "09DFC5A3F0FC4CBC"
+				item: { count: 1, id: "doggytalents:shrinking_mallet" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.1d
+		}
+		{
+			id: "5D6423D93E5B2F6D"
+			rewards: [{
+				id: "16E560D6F37F7655"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "36F4F0E844F5B166"
+				item: { count: 1, id: "doggytalents:magnifying_bone" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.1d
+		}
+		{
+			id: "0F6C4FFAEA01E820"
+			rewards: [{
+				id: "0953013C2FC77948"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "72ADE52E102C247D"
+				item: { count: 1, id: "doggytalents:dog_bath" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.1d
+		}
+		{
+			id: "0BB41FB434B04A48"
+			rewards: [{
+				id: "2B5957A2E761544D"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "69B5C4EBFB9A1EAF"
+				item: { count: 1, id: "doggytalents:food_bowl" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.1d
+		}
+		{
+			id: "1BD05376B7749A3D"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "6FC52DC3BFB24922"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "3262F3053E509C8D"
+			rewards: [{
+				id: "664390A61AF670BD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5BCB11E1F47AA5AB"
+				item: { count: 1, id: "doggytalents:throw_bone" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.9d
+		}
+		{
+			id: "4650F888C6D42487"
+			rewards: [{
+				id: "05D29E4E4671D8F5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "126D8A4634410F08"
+				item: { count: 1, id: "doggytalents:throw_bone_wet" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.9d
+		}
+		{
+			id: "565E9A7D7F87F11A"
+			rewards: [{
+				id: "5813EF87B00E88E5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1552A92D535F6FA0"
+				item: { count: 1, id: "doggytalents:throw_stick" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.9d
+		}
+		{
+			id: "65F8818E66F378DB"
+			rewards: [{
+				id: "155A3692CE1F43F8"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4F286B460C44E484"
+				item: { count: 1, id: "doggytalents:throw_stick_wet" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.9d
+		}
+		{
+			id: "746964BFB2588469"
+			rewards: [{
+				id: "037731A3B87DB475"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "48A6C4B4A2E5814E"
+				item: { count: 1, id: "doggytalents:frisbee" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			id: "727D0D55890A5BD5"
+			rewards: [{
+				id: "1F452D9B14EA36A4"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "046115822FD31192"
+				item: { count: 1, id: "doggytalents:frisbee_wet" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			id: "0D7C0A87F8C51EAB"
+			rewards: [{
+				id: "24F0FFA43C540D80"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "7599340236A464A3"
+				item: { count: 1, id: "doggytalents:energizer_stick" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			id: "6B5DCA6D0C185CAA"
+			rewards: [{
+				id: "22D50DFE9EE2139B"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0BD9B4642848720B"
+				item: { count: 1, id: "doggytalents:giant_stick" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			id: "655D5F84090E926F"
+			rewards: [{
+				id: "202D5283CD6DFEB9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5672385B0CA2DC7B"
+				item: { count: 1, id: "doggytalents:dog_plushie_toy_item" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.1d
+		}
+		{
+			id: "5EE126FA57CB924F"
+			rewards: [{
+				id: "54ED6A17688260CF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2109D6EEF2FC1FC2"
+				item: { count: 1, id: "doggytalents:samoyed_plushie_toy_item" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.1d
+		}
+		{
+			id: "2D1F519D4816D238"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "4DD7949FAFC0CA4A"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			id: "1568FB6249C47E1A"
+			rewards: [{
+				id: "618FE8EDF7505918"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4BD35B3E7DDAFEBB"
+				item: { count: 1, id: "doggytalents:birthday_hat" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.9d
+		}
+		{
+			id: "192FA876F6B70B7F"
+			rewards: [{
+				id: "6EB03EFCFC252A01"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "594ADA7F4894A314"
+				item: { count: 1, id: "doggytalents:baker_hat" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 1.9d
+		}
+		{
+			id: "20422B211FBA852C"
+			rewards: [{
+				id: "736AE0D1C607FD86"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5E2FD4885658EFF4"
+				item: { count: 1, id: "doggytalents:chef_hat" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 1.9d
+		}
+		{
+			id: "6C8845BFB2834144"
+			rewards: [{
+				id: "4DD80700C2624A34"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "144C72CFB0F38474"
+				item: { count: 1, id: "doggytalents:flatcap" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.9d
+		}
+		{
+			id: "740F3F63802E73B4"
+			rewards: [{
+				id: "708E038DF5843427"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1EB9164071A18CBB"
+				item: { count: 1, id: "doggytalents:fedora" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			id: "0770DE9F03EAB475"
+			rewards: [{
+				id: "750198AC5E129565"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2A267C2F34CC9589"
+				item: { count: 1, id: "doggytalents:witch_hat" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 3.5d
+		}
+		{
+			id: "5006CA4EFAE7FA70"
+			rewards: [{
+				id: "008C91773431AAA6"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "240BB761248A5AD3"
+				item: { count: 1, id: "doggytalents:propeller_hat" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			id: "67D076FDB3253937"
+			rewards: [{
+				id: "49C4E44C793F17A0"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2272A067B3475FD1"
+				item: { count: 1, id: "doggytalents:bach_wig" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			id: "141EE962FF60F017"
+			rewards: [{
+				id: "7AACF2DB7BBB49F6"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "461CBD13125DE164"
+				item: { count: 1, id: "doggytalents:wig" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 5.1d
+		}
+		{
+			id: "28136BC81534CFC7"
+			rewards: [{
+				id: "70B799E92C0543DE"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "59C1946A664A3319"
+					item: { count: 1, id: "doggytalents:firefighter_hat_red" }
+					type: "item"
+				}
+				{
+					id: "2ABE9A391C482A90"
+					item: { count: 1, id: "doggytalents:firefighter_hat_blue" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 5.1d
+		}
+		{
+			id: "222949762D544A62"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "597A7AFF1D2EB57E"
+				type: "checkmark"
+			}]
+			x: -15.0d
+			y: 7.9d
+		}
+		{
+			id: "180777B446E3D4E0"
+			rewards: [{
+				id: "04B15185541E43B6"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "708BD5FAA50395FC"
+				item: { count: 1, id: "doggytalents:wool_collar" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 9.8d
+		}
+		{
+			id: "6D811E7382928B59"
+			rewards: [{
+				id: "31EDE0305373D060"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2F27027061F8ABF9"
+				item: { count: 1, id: "doggytalents:wool_collar_thicc" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 9.8d
+		}
+		{
+			id: "5937429032DB517E"
+			rewards: [{
+				id: "505885A61CBA3C5C"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5872C96509ABD643"
+				item: { count: 1, id: "doggytalents:radio_collar" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 9.8d
+		}
+		{
+			id: "4CB98F544AE34CEE"
+			rewards: [{
+				id: "3129BA8B2B7FF14E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "51A3B4C17D8AFC64"
+				item: { count: 1, id: "doggytalents:creative_collar" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 9.8d
+		}
+		{
+			id: "03D50EBF9177FC63"
+			rewards: [{
+				id: "5B6A18A95A9B84D2"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "57DA9FF8063CCB02"
+				item: { count: 1, id: "doggytalents:spotted_collar" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 11.4d
+		}
+		{
+			id: "5223E134A750DD3C"
+			rewards: [{
+				id: "2C33D3589A74A10D"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "31C729A17AB9F306"
+				item: { count: 1, id: "doggytalents:multicoloured_collar" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 11.4d
+		}
+		{
+			id: "4B96BC27C54F7257"
+			rewards: [{
+				id: "078652E9F2C4D0A5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "06541E405E733B19"
+				item: { count: 1, id: "doggytalents:striped_scarf" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 11.4d
+		}
+		{
+			id: "75FA987F9194EF84"
+			rewards: [{
+				id: "23A33EAC19122A56"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "066819F0C18A87C2"
+				item: { count: 1, id: "doggytalents:bowtie" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 11.4d
+		}
+		{
+			id: "6F335B4972609F24"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "1D261E11D9A9A06D"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 7.9d
+		}
+		{
+			id: "034E6ACCECD59C61"
+			rewards: [{
+				id: "5EF5F628EC173569"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "38E44F17B0CA06CC"
+				item: { count: 1, id: "doggytalents:sunglasses" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 9.8d
+		}
+		{
+			id: "6FDBA25C0F0F39ED"
+			rewards: [{
+				id: "331EDAF102D98526"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3DB4A230ADBADFDF"
+				item: { count: 1, id: "doggytalents:smarty_glasses" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 9.8d
+		}
+		{
+			id: "0545D8DA8636AB79"
+			rewards: [{
+				id: "2392DD73B69DF593"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1D61B7D8F386C4AD"
+				item: { count: 1, id: "doggytalents:doggy_contacts" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 9.8d
+		}
+		{
+			id: "51603731248C4FEA"
+			rewards: [{
+				id: "77C07744607CB0C5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "67344DB17914335F"
+				item: { count: 1, id: "doggytalents:snorkel" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.8d
+		}
+		{
+			id: "5FF4D29BA4AFA53B"
+			rewards: [{
+				id: "5351769EC226173F"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6D99C10BEBA6E210"
+				item: { count: 1, id: "doggytalents:head_band_blank" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 11.4d
+		}
+		{
+			id: "0D1EAA37806647F2"
+			rewards: [{
+				id: "25CDA0C55AFC2AC8"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "38E97D2DA99DE93F"
+				item: { count: 1, id: "doggytalents:head_band_mystery" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 11.4d
+		}
+		{
+			id: "7F579CF5504117C6"
+			rewards: [{
+				id: "7F68055E99F2BF44"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3A3C54B5E2D90CAE"
+				item: { count: 1, id: "doggytalents:head_band_highhh" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 11.4d
+		}
+		{
+			id: "7D2383E56A566CD8"
+			rewards: [{
+				id: "70AC34B78FCD67D0"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "240C2B3F9E2D410E"
+				item: { count: 1, id: "doggytalents:kitsune_mask" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 11.4d
+		}
+		{
+			id: "3B2AAE84CEE2922A"
+			rewards: [{
+				id: "0DAF033505161F32"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "61842D2C7F0DCDEB"
+				item: { count: 1, id: "doggytalents:tengu_mask" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 13.0d
+		}
+		{
+			id: "7B50430CDE84B806"
+			rewards: [{
+				id: "5E00CCC0C82AFDA8"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "19EA2E60229DC190"
+				item: { count: 1, id: "doggytalents:demon_horns" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 13.0d
+		}
+		{
+			id: "72CA51C3D98E21EF"
+			rewards: [{
+				id: "3F1456F5651B1E06"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "07A11FD23C716602"
+				item: { count: 1, id: "doggytalents:deer_antlers" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 13.0d
+		}
+		{
+			id: "039CCF15F07E0398"
+			rewards: [{
+				id: "676CD1F054E37AA5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2F79434ACE6AB626"
+				item: { count: 1, id: "doggytalents:angel_halo" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 13.0d
+		}
+		{
+			id: "23A4ECE105CF7F81"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "6B92DD29CBD9A3BB"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 7.9d
+		}
+		{
+			id: "50D2E8B8D77745CE"
+			rewards: [{
+				id: "3B7943154E968E8B"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2919476390E2A7BF"
+				item: { count: 1, id: "doggytalents:crow_wings" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.8d
+		}
+		{
+			id: "326DE033670DD9B4"
+			rewards: [{
+				id: "0A05A55A65A0AD96"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "7D7DBD4E78BEAC7B"
+				item: { count: 1, id: "doggytalents:bat_wings" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.8d
+		}
+		{
+			id: "260C44B38C7F5425"
+			rewards: [{
+				id: "4E61191E6C89D2B2"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "46D8B36992172378"
+				item: { count: 1, id: "doggytalents:angel_wings" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.8d
+		}
+		{
+			id: "0B37C4FA33CE442A"
+			rewards: [{
+				id: "0CCE5F528AE32028"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "145BB52CD4824096"
+				item: { count: 1, id: "doggytalents:flying_cape" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.8d
+		}
+		{
+			id: "64300F9D61DF0C19"
+			rewards: [{
+				id: "4985F52B965BF643"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "74A42728478A6B9E"
+				item: { count: 1, id: "doggytalents:cape_coloured" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 11.4d
+		}
+		{
+			id: "1D884FAEF118FEF1"
+			rewards: [{
+				id: "7A662C16626F754E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "612D3ED34801D17E"
+				item: { count: 1, id: "doggytalents:tantan_cape" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 11.4d
+		}
+		{
+			id: "1833244C7ADFF768"
+			rewards: [{
+				id: "0BD80DFAC745AAC9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6F5274E3AEB8A38B"
+				item: { count: 1, id: "doggytalents:feathered_mantle" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 11.4d
+		}
+		{
+			id: "6308B05EA771A9DD"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "5DE0D3090ED21902"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 7.9d
+		}
+		{
+			id: "3F5599F5DAC7FBDC"
+			rewards: [{
+				id: "208219AD7EBE035A"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "37D0DA2D65B1A77E"
+				item: { count: 1, id: "doggytalents:leather_jacket" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 9.8d
+		}
+		{
+			id: "28B05526796F90B2"
+			rewards: [{
+				id: "6CF42DF4FF3E9925"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0F21B3DA7942477E"
+				item: { count: 1, id: "doggytalents:lab_coat" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 9.8d
+		}
+		{
+			id: "7EDC938D1EDF4DD8"
+			rewards: [{
+				id: "3CFAA050E12E15DC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "41373040630AE373"
+				item: { count: 1, id: "doggytalents:hot_dog" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 9.8d
+		}
+		{
+			id: "71DE0805DCCEBB88"
+			rewards: [{
+				id: "49B370D9F7C4FF4C"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "703BC96E5C4D570E"
+				item: { count: 1, id: "doggytalents:guard_suit" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 9.8d
+		}
+		{
+			id: "27A78ABAD15E37F0"
+			rewards: [{
+				id: "4CF6961418F98610"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "15B3D7FF10D165E6"
+				item: { count: 1, id: "doggytalents:death_hood" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 11.4d
+		}
+		{
+			id: "5583AD67BA8E3853"
+			rewards: [{
+				id: "71C03AC7D3A36ADF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4C1EA50403D065F4"
+				item: { count: 1, id: "doggytalents:pianist_suit" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 11.4d
+		}
+		{
+			id: "76F82AA9B69EB220"
+			rewards: [{
+				id: "377EB8272F641195"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2DCD99CDFF47EF64"
+				item: { count: 1, id: "doggytalents:beastars_uniform_male" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 11.4d
+		}
+		{
+			id: "63C50AE2F4B1F550"
+			rewards: [{
+				id: "73A9C7377DF21A21"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "09DDD77B746D3047"
+				item: { count: 1, id: "doggytalents:beastars_uniform_female" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 11.4d
+		}
+		{
+			id: "5196128A28C4267F"
+			rewards: [{
+				id: "282FEB99A9698079"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "22F0DE4FE307AA23"
+				item: { count: 1, id: "doggytalents:conan_suit" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 13.0d
+		}
+		{
+			id: "5A749EDC196B7F50"
+			rewards: [{
+				id: "0546F68FE3C35956"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "46B602E8CFEEF548"
+				item: { count: 1, id: "doggytalents:ceremonial_garb" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 13.0d
+		}
+		{
+			id: "33312C08FF9DE871"
+			rewards: [{
+				id: "04C6BA851B7A707D"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "7EB8AD38D88DE984"
+					item: { count: 1, id: "doggytalents:firefighter_suit_red" }
+					type: "item"
+				}
+				{
+					id: "2C23B0EF04F130BD"
+					item: { count: 1, id: "doggytalents:firefighter_suit_blue" }
+					type: "item"
+				}
+				{
+					id: "62737635F5940BED"
+					item: { count: 1, id: "doggytalents:firefighter_suit_black" }
+					type: "item"
+				}
+				{
+					id: "52492E7797A988F6"
+					item: { count: 1, id: "doggytalents:firefighter_suit_kaki" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 13.0d
+		}
+		{
+			id: "3E809E9640A3A69D"
+			rewards: [{
+				id: "2DEFCB4ED785C403"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "52D504D0CBA4ED58"
+				item: { count: 1, id: "doggytalents:superdog_suit" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 13.0d
+		}
+		{
+			id: "19C32571E18D4A8D"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "3A3A43752BA3A01E"
+				type: "checkmark"
+			}]
+			x: -15.0d
+			y: 15.8d
+		}
+		{
+			id: "588B63B4C4C0B93B"
+			rewards: [{
+				id: "702AC64D2473D639"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2513BE12445B73EE"
+				item: { count: 1, id: "doggytalents:empty_locator_orb" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 17.7d
+		}
+		{
+			id: "24A9492A6A16AD02"
+			rewards: [{
+				id: "75E642FAC0D4FB20"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0C223F3706AD6C42"
+				item: { count: 1, id: "doggytalents:locator_orb_dyable" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 17.7d
+		}
+		{
+			id: "0CB987F3445C0A85"
+			rewards: [{
+				id: "54461AF077D6C370"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4073AD858B48482D"
+				item: { count: 1, id: "doggytalents:locator_orb_jin" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 17.7d
+		}
+		{
+			id: "7FF3F50BDA5C1484"
+			rewards: [{
+				id: "14673BD0FDC6ABDF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "338070A27AC15235"
+				item: { count: 1, id: "doggytalents:locator_orb_tei" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 17.7d
+		}
+		{
+			id: "7C47B1A99BBE8132"
+			rewards: [{
+				id: "0561145967B5971A"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "121FFDA44095D10B"
+				item: { count: 1, id: "doggytalents:locator_orb_rei" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 19.3d
+		}
+		{
+			id: "6BE742B49A7D6C8D"
+			rewards: [{
+				id: "74204BA7DA8A48F0"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3C2387A185B37558"
+				item: { count: 1, id: "doggytalents:locator_orb_shin" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 19.3d
+		}
+		{
+			id: "0559610E5F7E7B95"
+			rewards: [{
+				id: "65DDD92A8575C9F3"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6403E938CB045B79"
+				item: { count: 1, id: "doggytalents:locator_orb_chu" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 19.3d
+		}
+		{
+			id: "5B4E3464AE1D321A"
+			rewards: [{
+				id: "72B703F3BF064737"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2E334B3C1BA95821"
+				item: { count: 1, id: "doggytalents:locator_orb_gi" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 19.3d
+		}
+		{
+			id: "4FD367050CBACE76"
+			rewards: [{
+				id: "58CCF996EE02462A"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "60C30395202F0295"
+				item: { count: 1, id: "doggytalents:locator_orb_ko" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 20.9d
+		}
+		{
+			id: "137A85B996C7153A"
+			rewards: [{
+				id: "3168A8C17D736E11"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2EDECBE4E549A98A"
+				item: { count: 1, id: "doggytalents:locator_orb_chi" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 20.9d
+		}
+		{
+			id: "41C5EC60BC079E6A"
+			rewards: [{
+				id: "57C2F8349B61F460"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1A3E47CE9160F128"
+				item: { count: 1, id: "doggytalents:locator_orb_ka" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 20.9d
+		}
+		{
+			id: "1AFA7434607691B3"
+			rewards: [{
+				id: "155D5C46849327F4"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "526E4A553D4E52BC"
+				item: { count: 1, id: "doggytalents:locator_orb_moku" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 20.9d
+		}
+		{
+			id: "1C343BC4DF62195B"
+			rewards: [{
+				id: "0637F8DDC1D63D83"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6709442C0E0090B5"
+				item: { count: 1, id: "doggytalents:locator_orb_sui" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 22.5d
+		}
+		{
+			id: "1EBF933284DFF448"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "4B42C860F99A5390"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 15.8d
+		}
+		{
+			id: "0CF15A3FD52ADA09"
+			rewards: [{
+				id: "36294F52A7F8A3FE"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "639461148B2D555B"
+				item: { count: 1, id: "doggytalents:divine_retribution" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 17.7d
+		}
+		{
+			id: "7AAA9F4B368F3842"
+			rewards: [{
+				id: "411247B05F8CB979"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5FE7B15B6DDE8D80"
+				item: { count: 1, id: "doggytalents:soul_reflector" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 17.7d
+		}
+		{
+			id: "5A190C4F8523A70F"
+			rewards: [{
+				id: "06FE086C05D691D4"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "530A3377F3B2F328"
+				item: { count: 1, id: "doggytalents:goose" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 17.7d
+		}
+		{
+			id: "7533BB58B90AA68B"
+			rewards: [{
+				id: "247BDE0D1734BB81"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "328F7C2013FB7164"
+				item: { count: 1, id: "doggytalents:midi_keyboard" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 17.7d
+		}
+		{
+			id: "53574C6812C5922E"
+			rewards: [{
+				id: "16BD05A65DD498B7"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "079B81911026F1A9"
+				item: { count: 1, id: "doggytalents:disc_chopin_op64_no1" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 19.3d
+		}
+		{
+			id: "54FA0F9A98F1B81F"
+			rewards: [{
+				id: "3A69E5D6EFD41649"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2E5015F02B037DDC"
+				item: { count: 1, id: "doggytalents:grand_piano_white_item" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 19.3d
+		}
+		{
+			id: "59E120C92C1130F2"
+			rewards: [{
+				id: "55C472A24F876B07"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "59E0E5352731C139"
+				item: { count: 1, id: "doggytalents:grand_piano_black_item" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 19.3d
+		}
+		{
+			id: "3724C37A6F9F7F01"
+			rewards: [{
+				id: "1D7E4EEDB991D1ED"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4ABDD0B0DFF758CF"
+				item: { count: 1, id: "doggytalents:upright_piano_black_item" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 19.3d
+		}
+		{
+			id: "6EAABC5272948893"
+			rewards: [{
+				id: "7B414B3C2D33F700"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "38300FC6264C5D7B"
+				item: { count: 1, id: "doggytalents:upright_piano_brown_item" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 20.9d
+		}
+		{
+			id: "59E2EB146CC89B7C"
+			rewards: [{
+				id: "60B4090249FC86C4"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "51C0C98722F9CF45"
+				item: { count: 1, id: "doggytalents:upright_piano_white_item" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 20.9d
+		}
+		{
+			id: "5C32F3C42BD98600"
+			rewards: [{
+				id: "629F3C2E3256125B"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3E4F7CBC93FA9484"
+				item: { count: 1, id: "doggytalents:dog_bed" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 20.9d
+		}
+		{
+			id: "5F7ABF5F97B19533"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "7F631B44C6ED697A"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 15.8d
+		}
+		{
+			id: "75A620C4F6368217"
+			rewards: [{
+				id: "1982BFEEB288ED37"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3F6D1B47262DA999"
+				item: { count: 1, id: "doggytalents:soy_beans" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 17.7d
+		}
+		{
+			id: "7898D35BC9E61FEA"
+			rewards: [{
+				id: "2AF974300B8BAC15"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "29A4D5C1020D4D67"
+				item: { count: 1, id: "doggytalents:soy_pods" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 17.7d
+		}
+		{
+			id: "35314B937D1A87B5"
+			rewards: [{
+				id: "369911520749582E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "77F129CACD6B9C8D"
+				item: { count: 1, id: "doggytalents:rice_wheat" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 17.7d
+		}
+		{
+			id: "5DB5930B3BC35511"
+			rewards: [{
+				id: "1839D0FA21A94E58"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "52C1AC23FED19DAA"
+				item: { count: 1, id: "doggytalents:rice_mill" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 17.7d
+		}
+		{
+			id: "297779134B80D5C9"
+			rewards: [{
+				id: "2FCA71A77DD77222"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "62D4920CA0B50037"
+				item: { count: 1, id: "doggytalents:rice_grains" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 19.3d
+		}
+		{
+			id: "285D3A06BB48D420"
+			rewards: [{
+				id: "46B6DA95166EDBDC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "102DBDA45C2278A3"
+				item: { count: 1, id: "doggytalents:uncooked_rice" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 19.3d
+		}
+		{
+			id: "4E7F5102487BA1EB"
+			rewards: [{
+				id: "32CF5436476368A6"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "079A41D65758DE08"
+				item: { count: 1, id: "doggytalents:uncooked_rice_bowl" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 19.3d
+		}
+		{
+			id: "07FEAA525CE8BCB2"
+			rewards: [{
+				id: "64CF61422BC27FF7"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "46690875605DE3DB"
+				item: { count: 1, id: "doggytalents:koji" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 19.3d
+		}
+		{
+			id: "463B90FFEFAB2469"
+			rewards: [{
+				id: "2284C282542FE353"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2FA32A7D9EF4E1BC"
+				item: { count: 1, id: "doggytalents:miso_paste" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 20.9d
+		}
+		{
+			id: "1706E86199BC18D0"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "4ADD6C4E6E3CDF91"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 15.8d
+		}
+		{
+			id: "3FEE2BE4A012D3A5"
+			rewards: [{
+				id: "15BE4C483D4207D7"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "42137FA68224A706"
+				item: { count: 1, id: "doggytalents:christmas_hat" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 17.7d
+		}
+		{
+			id: "4A34E191E95B9B15"
+			rewards: [{
+				id: "2E6B75B6C9BC95A4"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "14FD461D21238AB4"
+				item: { count: 1, id: "doggytalents:dog_christmas_star" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 17.7d
+		}
+		{
+			id: "2B22839558F52462"
+			rewards: [{
+				id: "4048DBF8A1717976"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "321A53F1C09A2909"
+				item: { count: 1, id: "doggytalents:dog_christmas_tree" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 17.7d
+		}
+		{
+			id: "767E0BC8C94B3DEF"
+			rewards: [{
+				id: "71014163DF96E61E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5240EDCC5B39E7E4"
+				item: { count: 1, id: "doggytalents:dog_gift_costume" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 17.7d
+		}
+		{
+			id: "5FB752EAC53E7084"
+			rewards: [{
+				id: "32AA2F33B6D4BC60"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "285E402C9885A424"
+				item: { count: 1, id: "doggytalents:bunny_ears" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 19.3d
+		}
+		{
+			id: "4236D7ED77B98462"
+			rewards: [{
+				id: "4A387D64DE07EA5E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1E147D6819F3CE53"
+				item: { count: 1, id: "doggytalents:easter_egg_candy" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 19.3d
+		}
+		{
+			id: "651CD98986A5A334"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "54E8A0ED88E3CAA8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 25.3d
+		}
+		{
+			id: "767F912CB6D1D011"
+			rewards: [{
+				id: "700AAA98DB65D3AB"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "000BFFEFB3FAC194"
+				item: { count: 1, id: "doggytalents:onigiri" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 27.2d
+		}
+		{
+			id: "69901736F987CFC3"
+			rewards: [{
+				id: "77DBE6421023321F"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0801CCA35649D654"
+				item: { count: 1, id: "doggytalents:rice_bowl" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 27.2d
+		}
+		{
+			id: "2E11577B5B8EFFF7"
+			rewards: [{
+				id: "07AFBFE5DF68FB14"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4837820E5F8820A0"
+				item: { count: 1, id: "doggytalents:natto" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 27.2d
+		}
+		{
+			id: "45CEA39A46A6E403"
+			rewards: [{
+				id: "71CCF8AEEF6451BD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6522600C48DA3E1F"
+				item: { count: 1, id: "doggytalents:natto_rice" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 27.2d
+		}
+		{
+			id: "15950B686CC649A3"
+			rewards: [{
+				id: "075FD980A8EF8C48"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2B18D5EF25C0FBE1"
+				item: { count: 1, id: "doggytalents:tofu" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 27.2d
+		}
+		{
+			id: "02B70180904D290E"
+			rewards: [{
+				id: "21623D4A15D72770"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "62B373ABC5CB31EA"
+				item: { count: 1, id: "doggytalents:aburaage" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 27.2d
+		}
+		{
+			id: "6C3266259A757E44"
+			rewards: [{
+				id: "6A0145A3279D3A04"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "69A3505BC3D815C6"
+				item: { count: 1, id: "doggytalents:edamame" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 28.8d
+		}
+		{
+			id: "772DA1E31C135FD2"
+			rewards: [{
+				id: "171F888167AF97D3"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "45D8926A2A3A7BEB"
+				item: { count: 1, id: "doggytalents:miso_soup" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 28.8d
+		}
+		{
+			id: "7AEF4BB395282E80"
+			rewards: [{
+				id: "6E74F0B83CB98F3E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "601C9D965FDA573F"
+				item: { count: 1, id: "doggytalents:egg_sandwich" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 28.8d
+		}
+		{
+			id: "1A9B1CD10FB70303"
+			rewards: [{
+				id: "4F8E957B13C4202F"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "098DB52BE0BEDDBE"
+				item: { count: 1, id: "doggytalents:gyudon" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 28.8d
+		}
+		{
+			id: "25D77EAD2468960D"
+			rewards: [{
+				id: "632201E71F0B95B8"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "049C13C4ED568F03"
+				item: { count: 1, id: "doggytalents:oyakodon" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 28.8d
+		}
+		{
+			id: "6BAFAFB48A48D8DA"
+			rewards: [{
+				id: "64A819317866AA2C"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "00B3F93D40DD66C2"
+				item: { count: 1, id: "doggytalents:onsen_tamago" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 28.8d
+		}
+		{
+			id: "10A5222DABD93213"
+			rewards: [{
+				id: "1B8C8E21CE7FB1DE"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "63173B69DA65BEA7"
+				item: { count: 1, id: "doggytalents:salmon_sushi" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 30.4d
+		}
+		{
+			id: "7B499B3E4379C311"
+			rewards: [{
+				id: "5346A966BB655250"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "688A1E73A4260F27"
+				item: { count: 1, id: "doggytalents:sausage" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 30.4d
+		}
+		{
+			id: "7192E159179EB078"
+			rewards: [{
+				id: "383BA636CF92BC14"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "33A26B3F7D8B3407"
+				item: { count: 1, id: "doggytalents:golden_a_five_wagyu" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 30.4d
+		}
+		{
+			id: "11BC04D50EDF5AE2"
+			rewards: [{
+				id: "1F20F2A9EDCC3890"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "639760FAA97E1850"
+				item: { count: 1, id: "doggytalents:sake" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 30.4d
+		}
+		{
+			id: "47B11027E8609D86"
+			rewards: [{
+				id: "2C0A27889F9E2C94"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6BF9033A7FF847A4"
+				item: { count: 1, id: "doggytalents:soy_milk" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 30.4d
+		}
+	]
+}

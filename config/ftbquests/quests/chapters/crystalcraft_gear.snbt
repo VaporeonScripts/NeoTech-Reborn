@@ -1,0 +1,1735 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "crystalcraft_gear"
+	group: "56A66C57DE55E953"
+	icon: {
+		id: "crystalcraft_unlimited_java:supreme_ultimate_sword"
+	}
+	id: "1A716956C4DF7F48"
+	images: [{
+		height: 5.6d
+		id: "0DBD788DCC59F0A4"
+		image: "neotechreborn:textures/quests/crystalcraft_gear_title.png"
+		rotation: 0.0d
+		width: 20.0d
+		x: 0.0d
+		y: -5.4d
+	}]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1E3F1BD3F10D86A0"
+			rewards: [
+				{
+					id: "51E22BAC5EE53553"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "65CEB25CDA04F67C"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "05C08642A61D3944"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "19882A895FFECD5A"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5F47D9E78244FA1B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "401FB77D9C447C06"
+					type: "xp"
+					xp: 19
+				}
+			]
+			tasks: [
+				{
+					id: "28BDDC47A1935074"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_armor_helmet" }
+					type: "item"
+				}
+				{
+					id: "1F679A05400EDFBD"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_armor_chestplate" }
+					type: "item"
+				}
+				{
+					id: "1ADCECF06660FB40"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_armor_leggings" }
+					type: "item"
+				}
+				{
+					id: "1EE5DAF0FE85FF83"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_armor_boots" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: -1.6d
+		}
+		{
+			id: "1A5BB37A532DFDAD"
+			rewards: [
+				{
+					id: "66FAA69555B65520"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "36BD263303C0C452"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "251477396E92CBAC"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5DFD7A5CE1C4A450"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "7B91A934715EBB75"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "4D2C7208DD7BA6F7"
+					type: "xp"
+					xp: 23
+				}
+			]
+			tasks: [
+				{
+					id: "76A61B57F81018B9"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_blade" }
+					type: "item"
+				}
+				{
+					id: "0A5C4E392B4D303D"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "6736DA6A5DD4B3EA"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_axe" }
+					type: "item"
+				}
+				{
+					id: "283ED7633E8DDB2E"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_shovel" }
+					type: "item"
+				}
+				{
+					id: "016407F49DD463E1"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_hoe" }
+					type: "item"
+				}
+				{
+					id: "7B6943D1E9844798"
+					item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_shield" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["1E3F1BD3F10D86A0"]
+			id: "3786D50AF577736A"
+			rewards: [
+				{
+					id: "304E8530A567B86B"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6284F8DD3C674789"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "4139CA03B391E29B"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "787CC77B83036AC9"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "601E35DC232E778C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "765C6CC4A67C8DD6"
+					type: "xp"
+					xp: 22
+				}
+			]
+			tasks: [
+				{
+					id: "19658DCDE85A11D8"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite_armor_helmet" }
+					type: "item"
+				}
+				{
+					id: "0740894F08F8DE99"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite_armor_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6114287FE313C8FB"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite_armor_leggings" }
+					type: "item"
+				}
+				{
+					id: "53A0603999C0EA1B"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite_armor_boots" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["1A5BB37A532DFDAD"]
+			id: "74FC6C5784106170"
+			rewards: [
+				{
+					id: "3E2341584A9A3B7F"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4E8DE20B20308CAE"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2DBE59198408AB22"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "62A395157C971FA0"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "72E3B15DCA2779DB"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "59F3D8C258DF6191"
+					type: "xp"
+					xp: 24
+				}
+			]
+			tasks: [
+				{
+					id: "017F81F6E615CD83"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite_blade" }
+					type: "item"
+				}
+				{
+					id: "34A4012B55C6F44A"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "11F990110124666C"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite_axe" }
+					type: "item"
+				}
+				{
+					id: "10D624B5258FABC4"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite_shovel" }
+					type: "item"
+				}
+				{
+					id: "2EA48CDFC821AE0D"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite_hoe" }
+					type: "item"
+				}
+				{
+					id: "1A85FF689A6DE596"
+					item: { count: 1, id: "crystalcraft_unlimited_java:neon_shield" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["3786D50AF577736A"]
+			id: "5AB8F3F3EA6A4D1A"
+			rewards: [
+				{
+					id: "27F8CED056155B1B"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6564FA9A2DEDFF31"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5BFC478D799BF600"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6F9380B8BB8E6E62"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "18F37E0FC53861F2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "4601A8CF810482A2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "2CD965D4DA0BB98F"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_armor_helmet" }
+					type: "item"
+				}
+				{
+					id: "7DB140B5ED3FC914"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_armor_chestplate" }
+					type: "item"
+				}
+				{
+					id: "3B58C5462880A688"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_armor_leggings" }
+					type: "item"
+				}
+				{
+					id: "2CD59F59CCE5914D"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_armor_boots" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["74FC6C5784106170"]
+			id: "330414F40C3DFF02"
+			rewards: [
+				{
+					id: "6F3F1F4428B847CB"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B6D19224EEEA150"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1258F2CF688DAF6B"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "19ED29D9475A261F"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "70D4D638FD5AAD7E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "7C447AA545AD6A0E"
+					type: "xp"
+					xp: 18
+				}
+			]
+			tasks: [
+				{
+					id: "713B307F47ADA9E8"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_sword" }
+					type: "item"
+				}
+				{
+					id: "3E9781D9679AEA87"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_opal_picaxe" }
+					type: "item"
+				}
+				{
+					id: "1530B43EF8711F47"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_axe" }
+					type: "item"
+				}
+				{
+					id: "0C7A5FB674D0C246"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_shovel" }
+					type: "item"
+				}
+				{
+					id: "193F931D03A43069"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_hoe" }
+					type: "item"
+				}
+				{
+					id: "44AECADA93444032"
+					item: { count: 1, id: "crystalcraft_unlimited_java:matrix_opal_shield" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.6d
+		}
+		{
+			id: "6E0A3730009F9CDA"
+			rewards: [
+				{
+					id: "46480641E4E8ABF9"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "22E3BF6D9A4B3C5F"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5884C9422D96A4FB"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0308856089545F76"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4EC072F5670983E1"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "448AC74135C69BEC"
+					type: "xp"
+					xp: 17
+				}
+			]
+			tasks: [
+				{
+					id: "6A62BD6F3776BD29"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_armor_helmet" }
+					type: "item"
+				}
+				{
+					id: "69ACFFD79E24E3D3"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_armor_chestplate" }
+					type: "item"
+				}
+				{
+					id: "63F41FC381FA299D"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_armor_leggings" }
+					type: "item"
+				}
+				{
+					id: "52E37BB76CD41A60"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_armor_boots" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.6d
+		}
+		{
+			id: "74336C39AB5C2083"
+			rewards: [
+				{
+					id: "62BBE81FBB11F93A"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3AAF8A2213EB2A93"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "100B33EA7B6583EF"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2A976390BEBA8EDB"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "080EC3C7408F83CA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "5F08EE4FFE292F34"
+					type: "xp"
+					xp: 17
+				}
+			]
+			tasks: [
+				{
+					id: "64B6CCFEDE61986C"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_blade" }
+					type: "item"
+				}
+				{
+					id: "6DC942C74C6DD5D5"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "1B45D2397C5F82D0"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_axe" }
+					type: "item"
+				}
+				{
+					id: "7EB4118F7231619E"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_shovel" }
+					type: "item"
+				}
+				{
+					id: "30EA33DF15550180"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_hoe" }
+					type: "item"
+				}
+				{
+					id: "0E45F66529CD88A3"
+					item: { count: 1, id: "crystalcraft_unlimited_java:gamma_shield" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.6d
+		}
+		{
+			id: "2C7CB737A6E97D3C"
+			rewards: [
+				{
+					id: "3E5D3BCC0894E1FA"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3D6807FD3F7CDE35"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "354F76D70A5DF011"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "7D82B88D3F6425CC"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "46B331995F6FA033"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "76B19C8CF52F71FD"
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "0363478E0FA1A505"
+					item: { count: 1, id: "crystalcraft_unlimited_java:void_angel_sword" }
+					type: "item"
+				}
+				{
+					id: "3E3CD36C159DF0B2"
+					item: { count: 1, id: "crystalcraft_unlimited_java:void_angel_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "3CF86362A5DA7B3B"
+					item: { count: 1, id: "crystalcraft_unlimited_java:void_angel_axe" }
+					type: "item"
+				}
+				{
+					id: "76A831F16665137B"
+					item: { count: 1, id: "crystalcraft_unlimited_java:void_angel_shovel" }
+					type: "item"
+				}
+				{
+					id: "1E5CA98803C5F1A2"
+					item: { count: 1, id: "crystalcraft_unlimited_java:void_angel_scythe" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "1AF1AFCDE870D2B4"
+			rewards: [
+				{
+					id: "5738135AD1AF352A"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7E285DCFEA1FDA05"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3650D7E8F1DDC8F2"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "195B08D8D2AF889C"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4739063C46B3236C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0E673D841293EC4A"
+					type: "xp"
+					xp: 14
+				}
+			]
+			tasks: [
+				{
+					id: "01368DE3D5EC5BBB"
+					item: { count: 1, id: "crystalcraft_unlimited_java:hero_blade" }
+					type: "item"
+				}
+				{
+					id: "37F8A8830DBE7329"
+					item: { count: 1, id: "crystalcraft_unlimited_java:hero_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "771DD5E676022CAF"
+					item: { count: 1, id: "crystalcraft_unlimited_java:hero_axe" }
+					type: "item"
+				}
+				{
+					id: "2C9D485702CC0167"
+					item: { count: 1, id: "crystalcraft_unlimited_java:hero_shovel" }
+					type: "item"
+				}
+				{
+					id: "506B46CCDA98E87F"
+					item: { count: 1, id: "crystalcraft_unlimited_java:hero_scythe" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "179EC3E53DA1AC40"
+			rewards: [
+				{
+					id: "2E7DB3FBF44B81F9"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6610023D65D03066"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0A4317A68115B421"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0295061B7577943F"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "683F0C4C0738BBF5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "68AD27E2CCF795C9"
+					type: "xp"
+					xp: 13
+				}
+			]
+			tasks: [
+				{
+					id: "6D0D17B2C8B721BF"
+					item: { count: 1, id: "crystalcraft_unlimited_java:coeur_de_tempete_sword" }
+					type: "item"
+				}
+				{
+					id: "1C04C519FC2C35E3"
+					item: { count: 1, id: "crystalcraft_unlimited_java:coeur_de_tempete_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "5618F365F666F99C"
+					item: { count: 1, id: "crystalcraft_unlimited_java:coeur_de_tempete_axe" }
+					type: "item"
+				}
+				{
+					id: "4B3F3FFFED7ACC90"
+					item: { count: 1, id: "crystalcraft_unlimited_java:coeur_de_tempete_shovel" }
+					type: "item"
+				}
+				{
+					id: "63C46508535C27E5"
+					item: { count: 1, id: "crystalcraft_unlimited_java:coeur_de_tempete_scythe" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "7DDF998F2BEAC088"
+			rewards: [
+				{
+					id: "5C8EB5DB309AEB5C"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "09A7709A2D626B0A"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7529BF9083676118"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "799522B70F6D0A3C"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "752A8D42B2AEE6A8"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0F96B2FD4E2A0655"
+					type: "xp"
+					xp: 17
+				}
+			]
+			tasks: [
+				{
+					id: "7C883D3E3EBCDFBD"
+					item: { count: 1, id: "crystalcraft_unlimited_java:princess_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "5AB4D6ECFF7A5F43"
+					item: { count: 1, id: "crystalcraft_unlimited_java:princess_axe" }
+					type: "item"
+				}
+				{
+					id: "68601AF85361DB4B"
+					item: { count: 1, id: "crystalcraft_unlimited_java:princess_shovel" }
+					type: "item"
+				}
+				{
+					id: "09A2734F061FB208"
+					item: { count: 1, id: "crystalcraft_unlimited_java:princess_scythe" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "313E25CBBB8B1AA0"
+			rewards: [
+				{
+					id: "4126F02482703B55"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5DAEC342FC0C1C7E"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2C362C9F29E7F1D1"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "573359BB8BC57791"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6737FB1F3850E387"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "02EC8316E0F0C4F5"
+					type: "xp"
+					xp: 13
+				}
+			]
+			tasks: [
+				{
+					id: "2C367BC4E902D149"
+					item: { count: 1, id: "crystalcraft_unlimited_java:uranium_and_titanium_sword" }
+					type: "item"
+				}
+				{
+					id: "162ED34772938D01"
+					item: { count: 1, id: "crystalcraft_unlimited_java:uranium_and_titanium_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "528691D3AE782047"
+					item: { count: 1, id: "crystalcraft_unlimited_java:uranium_and_titanium_axe" }
+					type: "item"
+				}
+				{
+					id: "6155052EAA4E3DF7"
+					item: { count: 1, id: "crystalcraft_unlimited_java:uranium_and_titanium_shovel" }
+					type: "item"
+				}
+				{
+					id: "28A9D67706C617A6"
+					item: { count: 1, id: "crystalcraft_unlimited_java:uranium_and_titanium_hoe" }
+					type: "item"
+				}
+				{
+					id: "3D3030500873F60E"
+					item: { count: 1, id: "crystalcraft_unlimited_java:uranium_and_titanium_shield" }
+					type: "item"
+				}
+				{
+					id: "387C04C69CC7E5A9"
+					item: { count: 1, id: "crystalcraft_unlimited_java:uranium_and_titanium_bow" }
+					type: "item"
+				}
+				{
+					id: "5F72B0243331C1CD"
+					item: { count: 1, id: "crystalcraft_unlimited_java:uranium_and_titanium_arrow" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "47A3DEDE08329C26"
+			rewards: [
+				{
+					id: "0C4531865DA6B4A1"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16310EC83946C47E"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4398039E64394E06"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "521EFA980892333B"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4F7B1F19347AC87D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "490D3BA8004C52D8"
+					type: "xp"
+					xp: 17
+				}
+			]
+			tasks: [
+				{
+					id: "414CC50A26CB6130"
+					item: { count: 1, id: "crystalcraft_unlimited_java:ilmeniteand_carnotite_sword" }
+					type: "item"
+				}
+				{
+					id: "5957E802AE6E7D5F"
+					item: { count: 1, id: "crystalcraft_unlimited_java:ilmeniteand_carnotite_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "796CAD2811A67047"
+					item: { count: 1, id: "crystalcraft_unlimited_java:ilmeniteand_carnotite_axe" }
+					type: "item"
+				}
+				{
+					id: "3D7CDBD8BA6DBB36"
+					item: { count: 1, id: "crystalcraft_unlimited_java:ilmeniteand_carnotite_shovel" }
+					type: "item"
+				}
+				{
+					id: "0096F3B2F16CAF6F"
+					item: { count: 1, id: "crystalcraft_unlimited_java:ilmeniteand_carnotite_scythe" }
+					type: "item"
+				}
+				{
+					id: "0F079A9BF5121A6E"
+					item: { count: 1, id: "crystalcraft_unlimited_java:ilmeniteand_carnotite_shield" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "073BCB739296CA74"
+			rewards: [
+				{
+					id: "7F3FE3715FA7A411"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5D72380BB64B1752"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5E1D04BAE946A856"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "695D2332C25835B4"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "25D960B900271B20"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "3FD6F3BF22F98571"
+					type: "xp"
+					xp: 14
+				}
+			]
+			tasks: [
+				{
+					id: "34188832FDBD20FF"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_sword" }
+					type: "item"
+				}
+				{
+					id: "6FC44812D097D640"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "70B9C8C981967690"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_shovel" }
+					type: "item"
+				}
+				{
+					id: "061D5705F3678308"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_hoe" }
+					type: "item"
+				}
+				{
+					id: "63B134770D678DD9"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_shield" }
+					type: "item"
+				}
+				{
+					id: "3FA3AAD9855E14DF"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_bow" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "43BD097283853A03"
+			rewards: [
+				{
+					id: "09131BB070D810E5"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0412DE07B7333112"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2E44648E4FD5BF3A"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6C7B4EA4D4053C8E"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1DEF484883347AB5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0C3982DF8E2A69BF"
+					type: "xp"
+					xp: 13
+				}
+			]
+			tasks: [
+				{
+					id: "08CE5CB6B2156319"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_armor_helmet" }
+					type: "item"
+				}
+				{
+					id: "5E69D413F716A522"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_armor_chestplate" }
+					type: "item"
+				}
+				{
+					id: "7D316C8E118246AF"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_armor_leggings" }
+					type: "item"
+				}
+				{
+					id: "3C6CFD377DB697A3"
+					item: { count: 1, id: "crystalcraft_unlimited_java:prism_armor_boots" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "261D058BE472E23C"
+			rewards: [
+				{
+					id: "227CEFFEC215E94A"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "36C2699919BB0C1E"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "59444E859554E231"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "29AA83EF17CAA4FB"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5B62EC27E707DA0A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "0903DAD9310E3C5E"
+					type: "xp"
+					xp: 17
+				}
+			]
+			tasks: [
+				{
+					id: "11D03E0F1A897D98"
+					item: { count: 1, id: "crystalcraft_unlimited_java:wither_armor_helmet" }
+					type: "item"
+				}
+				{
+					id: "64BC53CFC4C9E2BD"
+					item: { count: 1, id: "crystalcraft_unlimited_java:wither_armor_chestplate" }
+					type: "item"
+				}
+				{
+					id: "44C6E8092C404455"
+					item: { count: 1, id: "crystalcraft_unlimited_java:wither_armor_leggings" }
+					type: "item"
+				}
+				{
+					id: "178C508E3F183995"
+					item: { count: 1, id: "crystalcraft_unlimited_java:wither_armor_boots" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "5C4DEA81D37E1DC8"
+			rewards: [
+				{
+					id: "186BE0D04FCE734F"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6544D08B07494DB2"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "36BDCE06B8484FCC"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "781143F87CE044EC"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "14577E58BBD5BFF6"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "08E3D3A43B2486BD"
+					type: "xp"
+					xp: 14
+				}
+			]
+			tasks: [
+				{
+					id: "5D91CB9FD165098E"
+					item: { count: 1, id: "crystalcraft_unlimited_java:legendary_blue_cyber_sword" }
+					type: "item"
+				}
+				{
+					id: "4E56D0C69DF3CE7C"
+					item: { count: 1, id: "crystalcraft_unlimited_java:legendary_green_cyber_sword" }
+					type: "item"
+				}
+				{
+					id: "61DB83A2ED446FCB"
+					item: { count: 1, id: "crystalcraft_unlimited_java:corrupted_legendary_blue_cyber_sword" }
+					type: "item"
+				}
+				{
+					id: "33B0E1B35F990BCF"
+					item: { count: 1, id: "crystalcraft_unlimited_java:rainbow_cyber_sword" }
+					type: "item"
+				}
+				{
+					id: "579613D898A957BF"
+					item: { count: 1, id: "crystalcraft_unlimited_java:corrupted_rainbow_cyber_sword" }
+					type: "item"
+				}
+				{
+					id: "5B83AEA872892A43"
+					item: { count: 1, id: "crystalcraft_unlimited_java:shadow_cyber_sword" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 1.6d
+		}
+		{
+			id: "30D2F9838AC38C16"
+			rewards: [
+				{
+					count: 12
+					id: "21DF733C1B9D29DC"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "697B339E0B7E985C"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_socketing"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3DC7AC3F14E30731"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "07C405EBE6A8493D"
+					type: "xp"
+					xp: 14
+				}
+			]
+			tasks: [
+				{
+					id: "2408A9AF5E4FEE62"
+					item: { count: 1, id: "crystalcraft_unlimited_java:katana" }
+					type: "item"
+				}
+				{
+					id: "55B6E5E3E6C7E7B2"
+					item: { count: 1, id: "crystalcraft_unlimited_java:cursed_katana" }
+					type: "item"
+				}
+				{
+					id: "7C64CEA8F17C29DA"
+					item: { count: 1, id: "crystalcraft_unlimited_java:americium_katana" }
+					type: "item"
+				}
+				{
+					id: "605E317194190416"
+					item: { count: 1, id: "crystalcraft_unlimited_java:bronze_katana" }
+					type: "item"
+				}
+				{
+					id: "08E466A4151FBD27"
+					item: { count: 1, id: "crystalcraft_unlimited_java:electrum_katana" }
+					type: "item"
+				}
+				{
+					id: "146EF71E3D621493"
+					item: { count: 1, id: "crystalcraft_unlimited_java:iridium_katana" }
+					type: "item"
+				}
+				{
+					id: "17CEDD6C37FCB86F"
+					item: { count: 1, id: "crystalcraft_unlimited_java:platinum_katana" }
+					type: "item"
+				}
+				{
+					id: "0D6572C0A0E5C6DB"
+					item: { count: 1, id: "crystalcraft_unlimited_java:silver_katana" }
+					type: "item"
+				}
+				{
+					id: "094837285C647AA8"
+					item: { count: 1, id: "crystalcraft_unlimited_java:tungsten_katana" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 1.6d
+		}
+		{
+			id: "4AFD9F17F5CB6FB9"
+			rewards: [
+				{
+					count: 12
+					id: "365C355093E670C4"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0319E64D307DC564"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_socketing"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "13F0E7D392706A98"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "1F00688D62399D07"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [
+				{
+					id: "598B2E10C3F19292"
+					item: { count: 1, id: "crystalcraft_unlimited_java:galaxite_blade" }
+					type: "item"
+				}
+				{
+					id: "4D1D326227C7F7B8"
+					item: { count: 1, id: "crystalcraft_unlimited_java:helios_blade" }
+					type: "item"
+				}
+				{
+					id: "7F4649EF1F82E3EE"
+					item: { count: 1, id: "crystalcraft_unlimited_java:helios_battle_axe" }
+					type: "item"
+				}
+				{
+					id: "5ECDE55A1C01436B"
+					item: { count: 1, id: "crystalcraft_unlimited_java:wither_blade" }
+					type: "item"
+				}
+				{
+					id: "4C020E56F888C1DF"
+					item: { count: 1, id: "crystalcraft_unlimited_java:obsidian_blade" }
+					type: "item"
+				}
+				{
+					id: "2CF080ED1AE880D9"
+					item: { count: 1, id: "crystalcraft_unlimited_java:adamantite_and_mythril_bow" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 1.6d
+		}
+		{
+			id: "1E980C8CAAC5D60A"
+			rewards: [
+				{
+					id: "42A0090DDE10EBE7"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "481E06290A8BCF49"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "318BB3C618103923"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6F4E168C6274ABE4"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6CEA62185B36E4F3"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "2B86C44D966D1C86"
+					type: "xp"
+					xp: 9
+				}
+			]
+			tasks: [{
+				id: "5E48E86CD6B53F46"
+				item: { count: 1, id: "crystalcraft_unlimited_java:seagull_x" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.6d
+		}
+		{
+			id: "67C7048E470D9472"
+			rewards: [
+				{
+					id: "39F2ACDDB8E28CB1"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0F07A6E852663FAA"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3C51C56E7D89D232"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2DAE4F16C3668AEF"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "53F085DA5185F9FA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+				{
+					id: "19C4B555DDB45E1D"
+					type: "xp"
+					xp: 9
+				}
+			]
+			tasks: [{
+				id: "209671D5906BC27A"
+				item: { count: 1, id: "crystalcraft_unlimited_java:supreme_ultimate_sword" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+	]
+}

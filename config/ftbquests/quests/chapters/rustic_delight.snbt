@@ -1,0 +1,1853 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rustic_delight"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "rusticdelight:coffee"
+	}
+	id: "7A7E28CC7C7AE5BB"
+	images: [{
+		height: 3.73d
+		id: "48CBCBC90B121DB8"
+		image: "neotechreborn:textures/quests/rustic_delight_title.png"
+		rotation: 0.0d
+		width: 20.0d
+		x: 0.0d
+		y: -13.29d
+	}]
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3DFD29AB270ED307"
+			rewards: [{
+				id: "778498165EFD6A2A"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "16FFB7FA7B33C229"
+				item: { count: 1, id: "rusticdelight:baked_potato_slices" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -10.4d
+		}
+		{
+			id: "3F6EDE6242D62384"
+			rewards: [{
+				id: "30E27E9E56A094FE"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "34BC79C70D099DD8"
+				item: { count: 1, id: "rusticdelight:bell_pepper_black" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -10.4d
+		}
+		{
+			id: "36F206198D0D2311"
+			rewards: [{
+				id: "5B253672C67BB201"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "16AB05BFF05B3D02"
+				item: { count: 1, id: "rusticdelight:bell_pepper_blue" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -10.4d
+		}
+		{
+			id: "566522EE818A911D"
+			rewards: [{
+				id: "0CD16E7A6F494DBD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4F0BED5F3561B283"
+				item: { count: 1, id: "rusticdelight:bell_pepper_green" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -10.4d
+		}
+		{
+			id: "25B3195A92CD6096"
+			rewards: [{
+				id: "55A7AD97483052EC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "32BBCD6AF206B4D6"
+				item: { count: 1, id: "rusticdelight:bell_pepper_orange" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.4d
+		}
+		{
+			id: "36E2AE4FE9484B4C"
+			rewards: [{
+				id: "5CDE14B4C97EBF3B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0270F7B8CEBAC05A"
+				item: { count: 1, id: "rusticdelight:bell_pepper_pink" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -10.4d
+		}
+		{
+			id: "431B1A97EDA86360"
+			rewards: [{
+				id: "21B36FE1B6172B6B"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "06B47DEBD65E5F17"
+				item: { count: 1, id: "rusticdelight:bell_pepper_purple" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -10.4d
+		}
+		{
+			id: "7BC2C00EF2F87934"
+			rewards: [{
+				id: "236924219AB2E974"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "210DBCEDA054DF43"
+				item: { count: 1, id: "rusticdelight:bell_pepper_red" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -10.4d
+		}
+		{
+			id: "35769A8658061D32"
+			rewards: [{
+				id: "487286286BC32237"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "388FCB58F079E530"
+				item: { count: 1, id: "rusticdelight:bell_pepper_slice_black" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -10.4d
+		}
+		{
+			id: "5E7C82BB4BDAF41F"
+			rewards: [{
+				id: "620B0C140F4872CA"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "3985B280FAB068EE"
+				item: { count: 1, id: "rusticdelight:bell_pepper_slice_blue" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -8.8d
+		}
+		{
+			id: "592B6B9AB85F61F0"
+			rewards: [{
+				id: "6BBD05D3C7CE6CF7"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "4567FEB68AB62D87"
+				item: { count: 1, id: "rusticdelight:bell_pepper_slice_green" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -8.8d
+		}
+		{
+			id: "7F5B24ABD81B8027"
+			rewards: [{
+				id: "410264E3DE0BD3B8"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "69B67A22045E9E5C"
+				item: { count: 1, id: "rusticdelight:bell_pepper_slice_orange" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -8.8d
+		}
+		{
+			id: "6457FB5590F1243A"
+			rewards: [{
+				id: "0FBC17D4C6874B5C"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "43CEAE628D8E926F"
+				item: { count: 1, id: "rusticdelight:bell_pepper_slice_pink" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -8.8d
+		}
+		{
+			id: "02D4F6154DEBB363"
+			rewards: [{
+				id: "37F8538EED9F7B0B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6EAADA76B6A8F2D7"
+				item: { count: 1, id: "rusticdelight:bell_pepper_slice_purple" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.8d
+		}
+		{
+			id: "3903B9BA289CA438"
+			rewards: [{
+				id: "11861D10D359EB20"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "3FCB730AE309658E"
+				item: { count: 1, id: "rusticdelight:bell_pepper_slice_red" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -8.8d
+		}
+		{
+			id: "469271D4F449D4C4"
+			rewards: [{
+				id: "7E9B54A797B5A863"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2AF424A331917234"
+				item: { count: 1, id: "rusticdelight:bell_pepper_slice_white" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -8.8d
+		}
+		{
+			id: "3922E47A3799FB93"
+			rewards: [{
+				id: "5EB27EF46AB53FEC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "57A017A7791D991F"
+				item: { count: 1, id: "rusticdelight:bell_pepper_slice_yellow" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -8.8d
+		}
+		{
+			id: "16CFF65150EBCF17"
+			rewards: [{
+				id: "7C33367EB4B5A96A"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "5441DEC184CAC9E2"
+				item: { count: 1, id: "rusticdelight:bell_pepper_white" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -8.8d
+		}
+		{
+			id: "0E4AA7BB17C4CB00"
+			rewards: [{
+				id: "69849DE2EA9927AE"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "0B1E689A601A3270"
+				item: { count: 1, id: "rusticdelight:bell_pepper_yellow" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -7.2d
+		}
+		{
+			id: "3D892448A90D7C7D"
+			rewards: [{
+				id: "36FA52C150B9D5F5"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "581F60031A5492F6"
+				item: { count: 1, id: "rusticdelight:calamari" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -7.2d
+		}
+		{
+			id: "6F471E1A9DB44973"
+			rewards: [{
+				id: "272F7529C9A2A489"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "42F25C018C6AF97F"
+				item: { count: 1, id: "rusticdelight:calamari_slice" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -7.2d
+		}
+		{
+			id: "34057CB4F27697F3"
+			rewards: [{
+				id: "250B82F640C79F68"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "2985386D2934B054"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_cheesecake_slice" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -7.2d
+		}
+		{
+			id: "0209598FF1131F38"
+			rewards: [{
+				id: "370A4015A5F06251"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "4904D340AB37F3A3"
+				item: { count: 1, id: "rusticdelight:coffee_cheesecake_slice" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.2d
+		}
+		{
+			id: "0628E57AADE1EED3"
+			rewards: [{
+				id: "05FF4C798D518741"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "70825AE787DD9C73"
+				item: { count: 1, id: "rusticdelight:cooked_calamari" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -7.2d
+		}
+		{
+			id: "61AF1D4307BC2978"
+			rewards: [{
+				id: "3586D9A96B06F03A"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "429ACA641FE98040"
+				item: { count: 1, id: "rusticdelight:cooked_calamari_slice" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -7.2d
+		}
+		{
+			id: "42EB0F8D01E22A2C"
+			rewards: [{
+				id: "5D1B86CE2D0B58BC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5D39257264807645"
+				item: { count: 1, id: "rusticdelight:cotton_boll" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.2d
+		}
+		{
+			id: "34F2264D8861CF56"
+			rewards: [{
+				id: "0D0142DAE8B36239"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4CAA844FBF0518A2"
+				item: { count: 1, id: "rusticdelight:potato_slices" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -7.2d
+		}
+		{
+			id: "7F3A6E684E638E59"
+			rewards: [{
+				id: "2C614F6659846C93"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "22BD1F4527B5CC32"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_black" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -5.6d
+		}
+		{
+			id: "5D06106901C42D0F"
+			rewards: [{
+				id: "506F4DD752F597BC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1D57AA874AA62CAF"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_blue" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.6d
+		}
+		{
+			id: "3AB46232B7C50C28"
+			rewards: [{
+				id: "74F522D99545851A"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "0C378AA23500E862"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_green" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.6d
+		}
+		{
+			id: "0DC6FEB53883B907"
+			rewards: [{
+				id: "0A1F32525C30EBE2"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "0D161C2B5EAD675C"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_orange" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.6d
+		}
+		{
+			id: "38FF6D7F684DD5E1"
+			rewards: [{
+				id: "087A1160E8460386"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "31CD8CB357C622C9"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_pink" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.6d
+		}
+		{
+			id: "15B6345D7423513E"
+			rewards: [{
+				id: "761745C21ECEA45B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "724FCC7ED242AFB8"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_purple" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.6d
+		}
+		{
+			id: "3B001718D9ED40F8"
+			rewards: [{
+				id: "40AB5F16C026A6DC"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "0AA0849B8BD0E69A"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_red" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.6d
+		}
+		{
+			id: "0CA74698CBDE780E"
+			rewards: [{
+				id: "15DB5C802114FFB6"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "2AEABF95AE0820E8"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_slice_black" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.6d
+		}
+		{
+			id: "4709F1FDF39F3024"
+			rewards: [{
+				id: "43D1A46704EA4B2D"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "3BEC2ADC5EC82535"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_slice_blue" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.6d
+		}
+		{
+			id: "33B427CF0575849B"
+			rewards: [{
+				id: "36A643B031924F2C"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "179B419E7C03AAE4"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_slice_green" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			id: "2B151E337E2F975B"
+			rewards: [{
+				id: "6C997DB0C77D037F"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6F77E580E23B2B0B"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_slice_orange" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			id: "5352E17A6E32B6E7"
+			rewards: [{
+				id: "5BE05E451EAF9D56"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "5EF042E357FF828C"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_slice_pink" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			id: "159FDD8F46FA721C"
+			rewards: [{
+				id: "57BDF78C3D8973AA"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "316999AF17541CFD"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_slice_purple" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			id: "4896A41E5C8B017A"
+			rewards: [{
+				id: "2A6BFF5B5D06A883"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "1C57784B6F035329"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_slice_red" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "5087335492323E03"
+			rewards: [{
+				id: "6751B9707FCB3ED5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "47E1FC98E7DF3793"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_slice_white" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "2FB3E00E42D6D586"
+			rewards: [{
+				id: "40865BED412BF81E"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "1D0A5434CF0CFF90"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_slice_yellow" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "0F041FB3D91B5120"
+			rewards: [{
+				id: "3CB8C162808166C2"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "52757B3092D4D8AB"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_white" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			id: "540C24BF56FC9F42"
+			rewards: [{
+				id: "279793B961306732"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "43481A48D9AA0B1D"
+				item: { count: 1, id: "rusticdelight:roasted_bell_pepper_yellow" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "7281504D88EE9F28"
+			rewards: [{
+				id: "7782DF1C37AC22FF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "75900849276A0C19"
+				item: { count: 1, id: "rusticdelight:syrup_cheesecake_slice" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.4d
+		}
+		{
+			id: "48898E504D9CC472"
+			rewards: [{
+				id: "35ED57BE4675588B"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2A0DF81B97D548D8"
+				item: { count: 1, id: "rusticdelight:batter" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.4d
+		}
+		{
+			id: "190268FDB990EFEF"
+			rewards: [{
+				id: "4850046787407F7C"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "7893F7D11BF207BF"
+				item: { count: 1, id: "rusticdelight:bell_pepper_medley" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.4d
+		}
+		{
+			id: "15DD4788D4B0287E"
+			rewards: [{
+				id: "600FF5F3D652864B"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "24A0E8D4E530FF88"
+				item: { count: 1, id: "rusticdelight:bell_pepper_pasta" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.4d
+		}
+		{
+			id: "35B68362ED53EAF1"
+			rewards: [{
+				id: "4331A4ABAF2DBDAB"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "60FBDCD27F43BB53"
+				item: { count: 1, id: "rusticdelight:bell_pepper_roll_black" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.4d
+		}
+		{
+			id: "2D4ADBABCC62DB96"
+			rewards: [{
+				id: "16AEB31C31030992"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "366F6C88BD60568A"
+				item: { count: 1, id: "rusticdelight:bell_pepper_roll_blue" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.4d
+		}
+		{
+			id: "4CFD14E9CD547E4E"
+			rewards: [{
+				id: "5AF2F1A5216DE660"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "173D6298D453F899"
+				item: { count: 1, id: "rusticdelight:bell_pepper_roll_green" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.4d
+		}
+		{
+			id: "60E4E255DE0D2B83"
+			rewards: [{
+				id: "2551ED8D9039212A"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "68D1AC6FD7B26A11"
+				item: { count: 1, id: "rusticdelight:bell_pepper_roll_orange" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.4d
+		}
+		{
+			id: "4D5A97A1D097AE31"
+			rewards: [{
+				id: "3EC9C936DDA958B1"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "4FE8BA509F621F6F"
+				item: { count: 1, id: "rusticdelight:bell_pepper_roll_pink" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.4d
+		}
+		{
+			id: "1A0497B575F56895"
+			rewards: [{
+				id: "4FAA505D48E17628"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "0882EE1F24B51209"
+				item: { count: 1, id: "rusticdelight:bell_pepper_roll_purple" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.8d
+		}
+		{
+			id: "46EB9B2D89EE63F2"
+			rewards: [{
+				id: "3777E538F6EEEB0A"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "260C0738237BCDD4"
+				item: { count: 1, id: "rusticdelight:bell_pepper_roll_red" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -0.8d
+		}
+		{
+			id: "1374F305EBA03677"
+			rewards: [{
+				id: "5EE85BB78B67F4EC"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "63DE4B5392346DC2"
+				item: { count: 1, id: "rusticdelight:bell_pepper_roll_white" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.8d
+		}
+		{
+			id: "08C7B7A03886244A"
+			rewards: [{
+				id: "3610C9D207605957"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "2EE3E772B960924D"
+				item: { count: 1, id: "rusticdelight:bell_pepper_roll_yellow" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.8d
+		}
+		{
+			id: "549A3713F59ACE6C"
+			rewards: [{
+				id: "4C5EB629E71CA1DD"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2EAF1B4E5EE2967D"
+				item: { count: 1, id: "rusticdelight:bell_pepper_seeds" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.8d
+		}
+		{
+			id: "19DE85B5A721EADE"
+			rewards: [{
+				id: "20893A0667025B25"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "435656450951E4CE"
+				item: { count: 1, id: "rusticdelight:bell_pepper_soup" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.8d
+		}
+		{
+			id: "7D43CF7CAA1C0E1C"
+			rewards: [{
+				id: "7D2D1CDF41EB2029"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "447F50EB5AB5D488"
+				item: { count: 1, id: "rusticdelight:calamari_roll" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.8d
+		}
+		{
+			id: "04713EA2CA4346BC"
+			rewards: [{
+				id: "6FBACDE6ACE5E3CC"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "0B9B612F4C7BAF7C"
+				item: { count: 1, id: "rusticdelight:calamari_soup" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.8d
+		}
+		{
+			id: "04C6BD2F08B2BDEB"
+			rewards: [{
+				id: "212856E322D12968"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "273F2B00E7AFEABC"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_cheesecake" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.8d
+		}
+		{
+			id: "74E634388BDE738F"
+			rewards: [{
+				id: "6AB35348F849B9CD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "494F0D2736449FC7"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_coffee" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.8d
+		}
+		{
+			id: "0ADA07ADF1810EA9"
+			rewards: [{
+				id: "4B0017337D5392CB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "29075106AFC1C23F"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_cookie" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.8d
+		}
+		{
+			id: "1BEEC45A04C8D1DA"
+			rewards: [{
+				id: "14362FD37EC6A85F"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "07E553233DBC266C"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_pancake" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.8d
+		}
+		{
+			id: "586C83A2EB2370B1"
+			rewards: [{
+				id: "24A19CE7BD220BEE"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "5019DAF11FE54D54"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_pancakes" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.8d
+		}
+		{
+			id: "306576E5FE49C641"
+			rewards: [{
+				id: "3103B4395E2C188A"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "0369513F45DF906D"
+				item: { count: 1, id: "rusticdelight:cherry_blossom_roll" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.8d
+		}
+		{
+			id: "689C31131F3A6D8C"
+			rewards: [{
+				id: "557C6714A24D66C4"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "0E773B993AC3C336"
+				item: { count: 1, id: "rusticdelight:chocolate_coffee" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.8d
+		}
+		{
+			id: "060664A6374792AF"
+			rewards: [{
+				id: "018FF322914FEDB2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "41FE9A85BFE0C0AE"
+				item: { count: 1, id: "rusticdelight:chocolate_pancake" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.8d
+		}
+		{
+			id: "52FE70F25569BC38"
+			rewards: [{
+				id: "4A46F2E4ABF693D6"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "40B09CEDB6676095"
+				item: { count: 1, id: "rusticdelight:chocolate_pancakes" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.8d
+		}
+		{
+			id: "58DE8019F343175C"
+			rewards: [{
+				id: "238E43C0D98EF0C3"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "6BA2FADE8EE3D38C"
+				item: { count: 1, id: "rusticdelight:coffee" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.8d
+		}
+		{
+			id: "35399809B80D436F"
+			rewards: [{
+				id: "570853259802014E"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6D131EA43BA03A8F"
+				item: { count: 1, id: "rusticdelight:coffee_beans" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.4d
+		}
+		{
+			id: "4DA54AB5CFBA932A"
+			rewards: [{
+				id: "28333D141F19159F"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "77C4EAB043B9B6AD"
+				item: { count: 1, id: "rusticdelight:coffee_braised_beef" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.4d
+		}
+		{
+			id: "5B1198D66EAACDA4"
+			rewards: [{
+				id: "16196BD5451739D6"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "0AED86E814C126B5"
+				item: { count: 1, id: "rusticdelight:coffee_cheesecake" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.4d
+		}
+		{
+			id: "77AAD06B550C7615"
+			rewards: [{
+				id: "7A432FFB2C021A74"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "19844B343D506109"
+				item: { count: 1, id: "rusticdelight:coffee_cookie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.4d
+		}
+		{
+			id: "51568DE089C7B57D"
+			rewards: [{
+				id: "28FD57358C08546A"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "3F77F762C067B763"
+				item: { count: 1, id: "rusticdelight:coffee_pancake" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.4d
+		}
+		{
+			id: "5D2FD4DF6A960C66"
+			rewards: [{
+				id: "7EF8067E784B3EBB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "73B048CC53CB7717"
+				item: { count: 1, id: "rusticdelight:coffee_pancakes" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.4d
+		}
+		{
+			id: "7E122FE0C426D267"
+			rewards: [{
+				id: "2D480457DC845DA9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3E05F1F23070D42B"
+				item: { count: 1, id: "rusticdelight:cotton_seeds" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.4d
+		}
+		{
+			id: "3490784C06B776E1"
+			rewards: [{
+				id: "1BEC2E43C43B87AA"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "13C03364D9A1A9F0"
+				item: { count: 1, id: "rusticdelight:dark_bell_pepper_medley" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.4d
+		}
+		{
+			id: "49BD0F8DEAEB1236"
+			rewards: [{
+				id: "4A9A6A07EE410D4B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "37E7F1365C977F12"
+				item: { count: 1, id: "rusticdelight:dark_bell_pepper_seeds" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.4d
+		}
+		{
+			id: "2CCD4296EDB31DBB"
+			rewards: [{
+				id: "7434B52ADE62A15D"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "6018DEA5F69064AB"
+				item: { count: 1, id: "rusticdelight:dark_coffee" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			id: "0A0BA41064C118B4"
+			rewards: [{
+				id: "3D474E1795971071"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "4CF521929C8A3B77"
+				item: { count: 1, id: "rusticdelight:fried_calamari" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			id: "5C6E70DB0CC0DA74"
+			rewards: [{
+				id: "0707260EE21671CB"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "16AD0640C629FA19"
+				item: { count: 1, id: "rusticdelight:fried_chicken" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			id: "7CAE17C58F472E80"
+			rewards: [{
+				id: "28FC3E4ED17669EF"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6B5EF83F2252C3A7"
+				item: { count: 1, id: "rusticdelight:fried_dough" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			id: "28A5473D5B20666E"
+			rewards: [{
+				id: "32CA8EBE887693A2"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "2C24284E397A34ED"
+				item: { count: 1, id: "rusticdelight:fried_dumplings" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "1DF471B0DEE8038A"
+			rewards: [{
+				id: "4DCD515E71AA62E2"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "445348CFFCCA1AC9"
+				item: { count: 1, id: "rusticdelight:fried_fish" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "7D452BC8EAAC88A7"
+			rewards: [{
+				id: "3D08A060D555747B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0FC686B8C98153E0"
+				item: { count: 1, id: "rusticdelight:fried_mushrooms" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "5952599A791CE9D3"
+			rewards: [{
+				id: "5F13F87E8C78F94B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "7BC488B29D5399BD"
+				item: { count: 1, id: "rusticdelight:fruit_beignet" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "2222580D9DEE4FC6"
+			rewards: [{
+				id: "28948D6A50609F6E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3D64F0C936E1D8F4"
+				item: { count: 1, id: "rusticdelight:golden_coffee_beans" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "29FDD2F09BC5B467"
+			rewards: [{
+				id: "7CA0A2E227365219"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "06474B9CDDBFC756"
+				item: { count: 1, id: "rusticdelight:honey_coffee" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.6d
+		}
+		{
+			id: "21BFF1365C5DF7EF"
+			rewards: [{
+				id: "2C33E16B6162F31F"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "3E79D37F67865188"
+				item: { count: 1, id: "rusticdelight:honey_pancake" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.6d
+		}
+		{
+			id: "1E782B0A4EE77E13"
+			rewards: [{
+				id: "095FE008F8186CB1"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "5648D40CD82473EE"
+				item: { count: 1, id: "rusticdelight:honey_pancakes" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.6d
+		}
+		{
+			id: "151037B3B504175E"
+			rewards: [{
+				id: "162AABD6B3A84577"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4971624A681FF296"
+				item: { count: 1, id: "rusticdelight:milk_coffee" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.6d
+		}
+		{
+			id: "3E301DF87CD8E4BF"
+			rewards: [{
+				id: "44A70FFC4491CEB0"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "687C57D962FB39AA"
+				item: { count: 1, id: "rusticdelight:pale_bell_pepper_medley" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.6d
+		}
+		{
+			id: "2C82D9358C54C2B3"
+			rewards: [{
+				id: "377E76BF6F027EF6"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "20652BF83F4BA3D9"
+				item: { count: 1, id: "rusticdelight:pale_bell_pepper_seeds" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.6d
+		}
+		{
+			id: "7C89793C4A8C366F"
+			rewards: [{
+				id: "242A6A157E2BACDD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "083575D91CDAC4C7"
+				item: { count: 1, id: "rusticdelight:pancake" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.6d
+		}
+		{
+			id: "39F0257789CEAE91"
+			rewards: [{
+				id: "2494FA3F382D0F6D"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "4CB4DB9161594BDC"
+				item: { count: 1, id: "rusticdelight:pancakes" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.6d
+		}
+		{
+			id: "60AA9AF9DE531EEB"
+			rewards: [{
+				id: "4B97776E898C97D3"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "4437E84290082A4A"
+				item: { count: 1, id: "rusticdelight:potato_salad" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.6d
+		}
+		{
+			id: "686ED9AAE4F204CB"
+			rewards: [{
+				id: "6004590B66A10220"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "616155732D8F277C"
+				item: { count: 1, id: "rusticdelight:pumpkin_coffee" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 7.2d
+		}
+		{
+			id: "20758DF4DE62C3ED"
+			rewards: [{
+				id: "1EA7FC2A9062EBD7"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "23D242EF05B357D0"
+				item: { count: 1, id: "rusticdelight:pumpkin_pancake" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.2d
+		}
+		{
+			id: "3FA0B1D1D0A5D29D"
+			rewards: [{
+				id: "2335DE7E24F79E55"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "2BE9AC18C31BCFA9"
+				item: { count: 1, id: "rusticdelight:pumpkin_pancakes" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.2d
+		}
+		{
+			id: "4B64EF6549753556"
+			rewards: [{
+				id: "35B9D2F42DFCF93B"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3B7CDA1FA8D632C8"
+				item: { count: 1, id: "rusticdelight:rice_roll_royale" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.2d
+		}
+		{
+			id: "67DDF9FFFC2633FA"
+			rewards: [{
+				id: "5DC38C2DAB912728"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "1217EA8F41CF6948"
+				item: { count: 1, id: "rusticdelight:roasted_coffee_beans" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.2d
+		}
+		{
+			id: "1A9A93FAA927B89D"
+			rewards: [{
+				id: "3A9F42DB1334E558"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "1AA0F46915D343E4"
+				item: { count: 1, id: "rusticdelight:spring_rolls" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.2d
+		}
+		{
+			id: "19D2E650218A8469"
+			rewards: [{
+				id: "2D3E926F890D6FEF"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "366ADD8232D9AFD0"
+				item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_black" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.2d
+		}
+		{
+			id: "3FE2FE3FDCEDEB9F"
+			rewards: [{
+				id: "36BEBB8A1548CEDC"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "1F4C8A6BE5AB0C8D"
+				item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_blue" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.2d
+		}
+		{
+			id: "5C3F4D2700AC38DA"
+			rewards: [{
+				id: "7D1BEA9544DBCE16"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5812266C8B0BE4E2"
+				item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_green" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 7.2d
+		}
+		{
+			id: "54D6A08A7BD4E7FC"
+			rewards: [{
+				id: "634E47AFB5BF31CA"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "62E1B3EB8DA56EFF"
+				item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_orange" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 8.8d
+		}
+		{
+			id: "5248DC3E36CEE871"
+			rewards: [{
+				id: "41BC38658353303C"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2AFBBC75E6A4F74E"
+				item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_pink" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 8.8d
+		}
+		{
+			id: "1F59B22613711645"
+			rewards: [{
+				id: "5896B33948F75101"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "32D9AC5C79A23454"
+				item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_purple" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.8d
+		}
+		{
+			id: "354DADDC84A21EEC"
+			rewards: [{
+				id: "42D0CA12DCDACDC0"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3BBFF9B5B16E1988"
+				item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_red" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.8d
+		}
+		{
+			id: "63AB454EEF5ECCA9"
+			rewards: [{
+				id: "1BADE8943518918C"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "7ED9061B8C7196D4"
+				item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_white" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.8d
+		}
+		{
+			id: "56EABACA878C1D0E"
+			rewards: [{
+				id: "2838D8251E840B45"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5772F2CD97F18845"
+				item: { count: 1, id: "rusticdelight:stuffed_bell_pepper_yellow" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.8d
+		}
+		{
+			id: "0AEB0A4A5A41C297"
+			rewards: [{
+				id: "621971D9EB0DB563"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "47169E90F1D4FF60"
+				item: { count: 1, id: "rusticdelight:sweet_salad" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.8d
+		}
+		{
+			id: "5FF73A7F403DADCC"
+			rewards: [{
+				id: "6E6BDE5905B3CCF5"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "6A883060D518E580"
+				item: { count: 1, id: "rusticdelight:syrup" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.8d
+		}
+		{
+			id: "189A73F3AD2B56F8"
+			rewards: [{
+				id: "1813AB69C9519D64"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "595401EF6FA71C8B"
+				item: { count: 1, id: "rusticdelight:syrup_cheesecake" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.8d
+		}
+		{
+			id: "7B3979C39AF30EBE"
+			rewards: [{
+				id: "21CC894C8988EFB7"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3256C70A2373CFC9"
+				item: { count: 1, id: "rusticdelight:syrup_coffee" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 10.4d
+		}
+		{
+			id: "40E4E36ECF7DE8F1"
+			rewards: [{
+				id: "6FF43319206852F4"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "17BEDFE1525B3EF7"
+				item: { count: 1, id: "rusticdelight:syrup_cookie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.4d
+		}
+		{
+			id: "250078EE7F8A4E3D"
+			rewards: [{
+				id: "063540341FD3A033"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "73BBB658AAD3C4ED"
+				item: { count: 1, id: "rusticdelight:syrup_sandwich" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.4d
+		}
+		{
+			id: "5841B12DFED09341"
+			rewards: [{
+				id: "4075A7528BB6BD78"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "2EF9B657A98348A1"
+				item: { count: 1, id: "rusticdelight:vegetable_pancake" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.4d
+		}
+		{
+			id: "5D6CBFFF0A164C07"
+			rewards: [{
+				id: "7F9A42B2713535F1"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "450A252BCBBC4BA3"
+				item: { count: 1, id: "rusticdelight:vegetable_pancakes" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.4d
+		}
+	]
+}

@@ -1,0 +1,848 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "starcatcher_delight"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "starcatcher_delight:nigiri_legendary"
+	}
+	id: "6684B6D494AEE6A6"
+	images: [{
+		height: 5.6d
+		id: "763DE04C3F6CF13F"
+		image: "neotechreborn:textures/quests/starcatcher_delight_title.png"
+		rotation: 0.0d
+		width: 18.8d
+		x: 0.0d
+		y: -8.6d
+	}]
+	order_index: 24
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5AFD96E1D7BCB565"
+			rewards: [{
+				id: "3515852655016142"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "79C506AC08925BD3"
+				item: { count: 1, id: "starcatcher_delight:starcaught_fillet_common" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.8d
+		}
+		{
+			id: "3C06AE48BAC2DF60"
+			rewards: [{
+				id: "3AC80AEF7108EC78"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "4A28F3AAB70DBFD0"
+				item: { count: 1, id: "starcatcher_delight:starcaught_fillet_epic" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.8d
+		}
+		{
+			id: "326D5AAD7707E057"
+			rewards: [{
+				id: "0A44BA18393C57B1"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "7D5FABC572336638"
+				item: { count: 1, id: "starcatcher_delight:starcaught_fillet_legendary" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.8d
+		}
+		{
+			id: "5155A5A87C3519D3"
+			rewards: [{
+				id: "08040851BAC2D3CE"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "4CB8854AAC792B24"
+				item: { count: 1, id: "starcatcher_delight:starcaught_fillet_rare" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.8d
+		}
+		{
+			id: "32136E9DBDDF746F"
+			rewards: [{
+				id: "5610E963156E7FBC"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "54A6602129352343"
+				item: { count: 1, id: "starcatcher_delight:starcaught_fillet_uncommon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.8d
+		}
+		{
+			id: "00A52B365F080AC9"
+			rewards: [{
+				id: "4457247424BC1510"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "43180124468FBE55"
+				item: { count: 1, id: "starcatcher_delight:blossom_toast" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.8d
+		}
+		{
+			id: "5E70B5D635E5F7C3"
+			rewards: [{
+				id: "6BEAC9DA69B0F579"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "1068EF770170E6BD"
+				item: { count: 1, id: "starcatcher_delight:cactifish_stew" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.8d
+		}
+		{
+			id: "4E0E473F216F19CD"
+			rewards: [{
+				id: "4C2D7BDE5A3D5654"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "7445DD0A0C9BE612"
+				item: { count: 1, id: "starcatcher_delight:chocolate_taiyaki" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.8d
+		}
+		{
+			id: "714891CFF95DC3D2"
+			rewards: [{
+				id: "707EF64E5C716962"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "738D3E7D56B8D4BD"
+				item: { count: 1, id: "starcatcher_delight:fish_and_chips_common" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.8d
+		}
+		{
+			id: "15936396A7A69211"
+			rewards: [{
+				id: "1075BF9017AC495A"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "101485E2F21D0D77"
+				item: { count: 1, id: "starcatcher_delight:fish_and_chips_epic" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.2d
+		}
+		{
+			id: "3133D68F016D642A"
+			rewards: [{
+				id: "587F76192BE06098"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "1DC35FC14AA75E75"
+				item: { count: 1, id: "starcatcher_delight:fish_and_chips_legendary" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.2d
+		}
+		{
+			id: "6F92FB1178AEC11B"
+			rewards: [{
+				id: "3F3039E1C5EAE47E"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6200D2B2F42FD9B2"
+				item: { count: 1, id: "starcatcher_delight:fish_and_chips_rare" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.2d
+		}
+		{
+			id: "645F07B6E96448B3"
+			rewards: [{
+				id: "69C84B80A46833F3"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "648D4527F5F72A04"
+				item: { count: 1, id: "starcatcher_delight:fish_and_chips_uncommon" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.2d
+		}
+		{
+			id: "099419385A6E3F94"
+			rewards: [{
+				id: "58D4749BDEB42C2B"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "2224EA5FC76EDA82"
+				item: { count: 1, id: "starcatcher_delight:fish_salad_common" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.2d
+		}
+		{
+			id: "12F757C3488C6B27"
+			rewards: [{
+				id: "3BD0E990B81DDFC4"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "2F6D7828D8680A7A"
+				item: { count: 1, id: "starcatcher_delight:fish_salad_epic" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.2d
+		}
+		{
+			id: "34636DA8ACA9FC14"
+			rewards: [{
+				id: "62E606A43BC623E7"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "580E3ACEF5317F68"
+				item: { count: 1, id: "starcatcher_delight:fish_salad_legendary" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.2d
+		}
+		{
+			id: "7F56F11FFDE31C01"
+			rewards: [{
+				id: "0CBDD6CBC5A3268F"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "386881311BB03E82"
+				item: { count: 1, id: "starcatcher_delight:fish_salad_rare" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.2d
+		}
+		{
+			id: "2DCE35DAE7EC0F5A"
+			rewards: [{
+				id: "4B8F414AF644D44D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "181C2B314F8914C4"
+				item: { count: 1, id: "starcatcher_delight:fish_salad_uncommon" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.2d
+		}
+		{
+			id: "43BBF97F62067C21"
+			rewards: [{
+				id: "2F1A7D11CE3FDCFA"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "65688363B3B2919E"
+				item: { count: 1, id: "starcatcher_delight:glow_berry_taiyaki" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.6d
+		}
+		{
+			id: "43DA22ECCE06C8EB"
+			rewards: [{
+				id: "3C1C66E357289EF7"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "557C15968141ED9E"
+				item: { count: 1, id: "starcatcher_delight:grilled_shroomfish" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.6d
+		}
+		{
+			id: "1AAB140C25AA29FF"
+			rewards: [{
+				id: "27A0B229F3B8AD15"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "0D6B609577B3D79D"
+				item: { count: 1, id: "starcatcher_delight:healthy_fish_omelette_common" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.6d
+		}
+		{
+			id: "19139938F532C269"
+			rewards: [{
+				id: "0614C3994775E188"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "16D51E4D3F8B9796"
+				item: { count: 1, id: "starcatcher_delight:healthy_fish_omelette_epic" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.6d
+		}
+		{
+			id: "4786A3DB170C8E8A"
+			rewards: [{
+				id: "60AE859B6CED516B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "3F66D89365F7AC66"
+				item: { count: 1, id: "starcatcher_delight:healthy_fish_omelette_legendary" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			id: "632C672989C2A454"
+			rewards: [{
+				id: "2BE82B635AE99D7D"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "54DE20EAC6A5F674"
+				item: { count: 1, id: "starcatcher_delight:healthy_fish_omelette_rare" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.6d
+		}
+		{
+			id: "5BA0AB8DA6A6DB25"
+			rewards: [{
+				id: "16E8AC2536295299"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "749EAA39A0F84519"
+				item: { count: 1, id: "starcatcher_delight:healthy_fish_omelette_uncommon" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.6d
+		}
+		{
+			id: "337FC84B4C40E2DD"
+			rewards: [{
+				id: "054D541F880A42DD"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "000AEB473C32BD09"
+				item: { count: 1, id: "starcatcher_delight:honey_taiyaki" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.6d
+		}
+		{
+			id: "7E265FAFAD90C300"
+			rewards: [{
+				id: "1C4EA7FD882CA576"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "486B522BD528E4B4"
+				item: { count: 1, id: "starcatcher_delight:hosomaki_common" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.6d
+		}
+		{
+			id: "57924EFA37CD8A84"
+			rewards: [{
+				id: "06A31682E659C9CD"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "0830C541719ACB25"
+				item: { count: 1, id: "starcatcher_delight:hosomaki_epic" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "46CE8B7013BA473E"
+			rewards: [{
+				id: "326A0ED7E7B0A507"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "50FA3FF10F3F302F"
+				item: { count: 1, id: "starcatcher_delight:hosomaki_legendary" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "1A7319E3187413AF"
+			rewards: [{
+				id: "3A6998728594E3EA"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3E47331FE2D6DE0E"
+				item: { count: 1, id: "starcatcher_delight:hosomaki_rare" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "4C9F42AE5B4DD209"
+			rewards: [{
+				id: "3453C1150E205D0C"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "007F93D3757FE6FB"
+				item: { count: 1, id: "starcatcher_delight:hosomaki_uncommon" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "20E9BFBB05E35A9A"
+			rewards: [{
+				id: "1B22CE16E62882DD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3CCE61083EA8BE08"
+				item: { count: 1, id: "starcatcher_delight:magma_fish_balls" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1DFF37B54E661FD3"
+			rewards: [{
+				id: "390473347D8D330B"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "51891350A715353A"
+				item: { count: 1, id: "starcatcher_delight:nigiri_common" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "424ED045745AE08C"
+			rewards: [{
+				id: "6433F0E08C0B07B3"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6AB4C415767E4E3C"
+				item: { count: 1, id: "starcatcher_delight:nigiri_epic" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "6FB3A2E20206B41E"
+			rewards: [{
+				id: "6D95B71935ED8F4E"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "3A927972B7EB2AEC"
+				item: { count: 1, id: "starcatcher_delight:nigiri_legendary" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "496D79C5292F9A53"
+			rewards: [{
+				id: "7E0506873353562F"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2B10432CEAD01A73"
+				item: { count: 1, id: "starcatcher_delight:nigiri_rare" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "3820CDD8389BC0F3"
+			rewards: [{
+				id: "2D14EC69CC9AF34B"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "591D922FC2162CEB"
+				item: { count: 1, id: "starcatcher_delight:nigiri_uncommon" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.6d
+		}
+		{
+			id: "662084C14C8B9BFA"
+			rewards: [{
+				id: "65B0869FB30F6962"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "344A4683C7393409"
+				item: { count: 1, id: "starcatcher_delight:pumpkin_taiyaki" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.6d
+		}
+		{
+			id: "7CCDA5D0F70B3F64"
+			rewards: [{
+				id: "225081676A14813D"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "7CE1AE8F5BD92127"
+				item: { count: 1, id: "starcatcher_delight:sludge_stew" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.6d
+		}
+		{
+			id: "697CD52FB672F0AB"
+			rewards: [{
+				id: "417410804274F561"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1731E28E0997B71D"
+				item: { count: 1, id: "starcatcher_delight:spore_nigiri" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.6d
+		}
+		{
+			id: "6638B15AAF1BF158"
+			rewards: [{
+				id: "70C847F61338C899"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0AA2333399E8BD38"
+				item: { count: 1, id: "starcatcher_delight:steamed_redscaled_tuna" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			id: "3A9B2D1C967CBDB5"
+			rewards: [{
+				id: "485277B4AB01EDEB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7752A6CF5B5C0D85"
+				item: { count: 1, id: "starcatcher_delight:suspicious_taiyaki" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.6d
+		}
+		{
+			id: "4B091F3A67237606"
+			rewards: [{
+				id: "60F6307043CAD390"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7D553508C1209481"
+				item: { count: 1, id: "starcatcher_delight:sweet_berry_taiyaki" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.6d
+		}
+		{
+			id: "65AD832B6B47CD68"
+			rewards: [{
+				id: "797A0F27928307CC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "7C707F147D9BA633"
+				item: { count: 1, id: "starcatcher_delight:temaki_common" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.6d
+		}
+		{
+			id: "710629C6A6CFD8A1"
+			rewards: [{
+				id: "63C46ADE23242135"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "6D840D4BB3DB7AE0"
+				item: { count: 1, id: "starcatcher_delight:temaki_epic" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.6d
+		}
+		{
+			id: "280B8B9BF074F1F0"
+			rewards: [{
+				id: "5037F298D7341381"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "1785567A72A02101"
+				item: { count: 1, id: "starcatcher_delight:temaki_legendary" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.2d
+		}
+		{
+			id: "4D5EB4460D8368EF"
+			rewards: [{
+				id: "260AFF97A66FD77F"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "5078D7B50EFE62AC"
+				item: { count: 1, id: "starcatcher_delight:temaki_rare" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.2d
+		}
+		{
+			id: "35DACD644927299A"
+			rewards: [{
+				id: "5C7E6FD9D7250BFC"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "614EC6E9585C7FC7"
+				item: { count: 1, id: "starcatcher_delight:temaki_uncommon" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.2d
+		}
+		{
+			id: "38A5D951E4C60484"
+			rewards: [{
+				id: "5C0AAF7976DFE9B4"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "02DD2302B56A5024"
+				item: { count: 1, id: "starcatcher_delight:uramaki_common" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.2d
+		}
+		{
+			id: "2CB11D3AFF42B893"
+			rewards: [{
+				id: "195BF49F86751164"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2369C1FB3EEDB3BB"
+				item: { count: 1, id: "starcatcher_delight:uramaki_epic" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			id: "4683B83D2CAE5247"
+			rewards: [{
+				id: "07A8B9FA51799926"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "55131837A676776F"
+				item: { count: 1, id: "starcatcher_delight:uramaki_legendary" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.2d
+		}
+		{
+			id: "45D32FACD16830F1"
+			rewards: [{
+				id: "7291F76058D61A61"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2100A4081E5A2A1B"
+				item: { count: 1, id: "starcatcher_delight:uramaki_rare" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.2d
+		}
+		{
+			id: "4A4C499FD24F23C3"
+			rewards: [{
+				id: "464DAE6C4C743280"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2EE93C0B2B377CD2"
+				item: { count: 1, id: "starcatcher_delight:uramaki_uncommon" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.2d
+		}
+		{
+			id: "38005E612464B941"
+			rewards: [{
+				id: "7F357E42D52080F8"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "5A139B42CFF9A1B8"
+				item: { count: 1, id: "starcatcher_delight:watermelon_taiyaki" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.2d
+		}
+		{
+			id: "2B894BFC136DBC0D"
+			rewards: [{
+				id: "7CAFA236836185F2"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6CA597B0CFBBCA22"
+				item: { count: 1, id: "starcatcher_delight:weather_soup" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.8d
+		}
+	]
+}

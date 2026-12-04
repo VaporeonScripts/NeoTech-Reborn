@@ -1,0 +1,1103 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars_delight"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "arsdelight:source_berry_cookie"
+	}
+	id: "62E0EF601E71DF6C"
+	images: [{
+		height: 4.44d
+		id: "7B7E4041E9FCECC7"
+		image: "neotechreborn:textures/quests/ars_delight_title.png"
+		rotation: 0.0d
+		width: 20.0d
+		x: 0.0d
+		y: -9.07d
+	}]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1678D3EDA6774D75"
+			rewards: [{
+				id: "11B3511BFC330654"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "600A18AEF0AEC7AB"
+				item: { count: 1, id: "arsdelight:bastion_pie_slice" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -5.6d
+		}
+		{
+			id: "4FE5CCF13B3AA4B8"
+			rewards: [{
+				id: "3EAA74EAA282CFFA"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "18EF26F2C398A2E1"
+				item: { count: 1, id: "arsdelight:blazing_bark" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.6d
+		}
+		{
+			id: "6956F6555BC72ABD"
+			rewards: [{
+				id: "7EDFCBFEE28703D6"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "7A8B9C14555B0007"
+				item: { count: 1, id: "arsdelight:bombegrante_pie_slice" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.6d
+		}
+		{
+			id: "0EA9520FF021FA88"
+			rewards: [{
+				id: "3F97D0F13324D3C2"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "0B14B80E19F3DE13"
+				item: { count: 1, id: "arsdelight:bowl_of_honey_glazed_chimera" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.6d
+		}
+		{
+			id: "6EF22C01EA3DFB34"
+			rewards: [{
+				id: "16674C281ACDE40B"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "129E6D38687DCF55"
+				item: { count: 1, id: "arsdelight:bowl_of_wilden_salad" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.6d
+		}
+		{
+			id: "5E0B1B1134DA6920"
+			rewards: [{
+				id: "4D1F1154B03D24DA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3A8CDCE683D727FF"
+				item: { count: 1, id: "arsdelight:cascading_bark" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.6d
+		}
+		{
+			id: "0AD6CD8E8F3B001B"
+			rewards: [{
+				id: "39094E787B3C7B6C"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "59654D9BB9B7C57B"
+				item: { count: 1, id: "arsdelight:chimera_horn" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.6d
+		}
+		{
+			id: "092ECD4CC985B2F2"
+			rewards: [{
+				id: "1946A7E96439AF6A"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "29012507A64DE88D"
+				item: { count: 1, id: "arsdelight:chimera_meat" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.6d
+		}
+		{
+			id: "729B5373CA825DC6"
+			rewards: [{
+				id: "3E31252B66A3DE67"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "039D0BD97A831673"
+				item: { count: 1, id: "arsdelight:chimera_meat_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.6d
+		}
+		{
+			id: "37D6D1F09A735898"
+			rewards: [{
+				id: "63C06021763F00FD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "25D2C9D435B3F4FE"
+				item: { count: 1, id: "arsdelight:enchanters_knife" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			id: "77CC1A94B2EF2A55"
+			rewards: [{
+				id: "51FEA9CB9E6379C1"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "63517BC23D23F0DD"
+				item: { count: 1, id: "arsdelight:flashing_bark" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			id: "04F7723A6E5DDCEE"
+			rewards: [{
+				id: "0AEF0416BD54FEF5"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2B117371CA9A34F2"
+				item: { count: 1, id: "arsdelight:flashpine_pie_slice" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			id: "79ABA4AE29D1B0F4"
+			rewards: [{
+				id: "4174DEA5BB64E841"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "5E9F8C807D7E70B5"
+				item: { count: 1, id: "arsdelight:flourishing_bark" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			id: "6608D1B5EB2F854C"
+			rewards: [{
+				id: "5A063C0E65F1FDCF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1F0D74EB5047A240"
+				item: { count: 1, id: "arsdelight:frostaya_pie_slice" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "23C9812F0F55CC24"
+			rewards: [{
+				id: "2236CAE9A69A8FA7"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "7285AC0364A8604E"
+				item: { count: 1, id: "arsdelight:grilled_chimera_meat" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			id: "653C8A41B01C1763"
+			rewards: [{
+				id: "63139530BB8BDEC4"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "696086AD83A6066C"
+				item: { count: 1, id: "arsdelight:grilled_chimera_meat_slice" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "45A185DFAC10E80D"
+			rewards: [{
+				id: "7549B7725BB4E02D"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "396F776BAB9A75AF"
+				item: { count: 1, id: "arsdelight:grilled_chimera_skewer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			id: "6EC126FE67F23BEF"
+			rewards: [{
+				id: "0CD340FF585BFF88"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "79905532A36AAED5"
+				item: { count: 1, id: "arsdelight:grilled_wilden_meat" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "59AF3F1E554828C6"
+			rewards: [{
+				id: "376F90FBCD4F8DAC"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "470494C51EA6B4F2"
+				item: { count: 1, id: "arsdelight:grilled_wilden_meat_slice" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.4d
+		}
+		{
+			id: "56C6D435CE4B65F0"
+			rewards: [{
+				id: "11E78517C5260970"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "32A9CBE9C44558C2"
+				item: { count: 1, id: "arsdelight:grilled_wilden_skewer" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.4d
+		}
+		{
+			id: "42ECA324BFDB4177"
+			rewards: [{
+				id: "55AFEF09D5662C0C"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "4730F0E2D748162E"
+				item: { count: 1, id: "arsdelight:horn_roll" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.4d
+		}
+		{
+			id: "69DC42D4DA7CB002"
+			rewards: [{
+				id: "27C5C7B64BF27F76"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "5A68F080080B32AA"
+				item: { count: 1, id: "arsdelight:mendosteen_pie_slice" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.4d
+		}
+		{
+			id: "37FDA14AE2A64E5A"
+			rewards: [{
+				id: "2EB4CFAC55D69798"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "1413CC5CE81BA5EE"
+				item: { count: 1, id: "arsdelight:source_berry_pie_slice" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.4d
+		}
+		{
+			id: "172EF4DA356E39F0"
+			rewards: [{
+				id: "692364F0BA0EBC24"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0369E93244AEA7AC"
+				item: { count: 1, id: "arsdelight:vexing_bark" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.4d
+		}
+		{
+			id: "6798001F1341AC32"
+			rewards: [{
+				id: "73CF39EDA2900D88"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "34BCAA85C7983E77"
+				item: { count: 1, id: "arsdelight:wilden_horn_powder" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.4d
+		}
+		{
+			id: "317288D8267C31B7"
+			rewards: [{
+				id: "754FAF7107AC3A98"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "0AB6865A59CA8D14"
+				item: { count: 1, id: "arsdelight:wilden_meat" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.4d
+		}
+		{
+			id: "1BCE5C87B32AA7D3"
+			rewards: [{
+				id: "11EC91483CC2999F"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "4D71C783EFF72FA8"
+				item: { count: 1, id: "arsdelight:wilden_meat_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.4d
+		}
+		{
+			id: "4AD873518D8942F4"
+			rewards: [{
+				id: "140EBD65E74451EC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "01C943D3BE661778"
+				item: { count: 1, id: "arsdelight:wilden_spike_powder" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -0.8d
+		}
+		{
+			id: "088B6322E6FAF9FC"
+			rewards: [{
+				id: "0CB1D9A8EF0847B1"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "2DA9779F9FB54F78"
+				item: { count: 1, id: "arsdelight:activated_bastion_jam" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -0.8d
+		}
+		{
+			id: "444830C1CE861D0B"
+			rewards: [{
+				id: "267A4C409EE27F4A"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "63C18C91BF766BE6"
+				item: { count: 1, id: "arsdelight:activated_mendosteen_jam" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.8d
+		}
+		{
+			id: "10DFC66DCA4B9174"
+			rewards: [{
+				id: "0AC6EECE1344E229"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3B88CECA8E5C0B64"
+				item: { count: 1, id: "arsdelight:arch_sauce" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.8d
+		}
+		{
+			id: "5E5D3D063D82D6B7"
+			rewards: [{
+				id: "1EE91AC9F8383BC9"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "5C4548C9FABAE360"
+				item: { count: 1, id: "arsdelight:arch_soup" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.8d
+		}
+		{
+			id: "2E9E91F285547A24"
+			rewards: [{
+				id: "5245B13EFE58933B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "36DC6A5E1C3E8287"
+				item: { count: 1, id: "arsdelight:bastion_hornbeer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.8d
+		}
+		{
+			id: "2F5251115D627198"
+			rewards: [{
+				id: "43192FD5016E8D65"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7BE4B6F7F82B1B4F"
+				item: { count: 1, id: "arsdelight:bastion_jelly" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.8d
+		}
+		{
+			id: "7504061328B0FC64"
+			rewards: [{
+				id: "2CE9EBADBB30FE08"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "46CB6EB6C874B0FB"
+				item: { count: 1, id: "arsdelight:bastion_pie" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.8d
+		}
+		{
+			id: "54BF59B4CB20A872"
+			rewards: [{
+				id: "124E2A9025E5D9AA"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2EB3B937D633F10D"
+				item: { count: 1, id: "arsdelight:bastion_pork" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.8d
+		}
+		{
+			id: "247FA65D8F10C5D2"
+			rewards: [{
+				id: "6E608CE595A267D2"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "7BF8EAAA9E051C94"
+				item: { count: 1, id: "arsdelight:bastion_tea" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.8d
+		}
+		{
+			id: "5BA89D477E7D57A1"
+			rewards: [{
+				id: "6F26CD5DA387CBAF"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "578E152233D5287F"
+				item: { count: 1, id: "arsdelight:bombegrante_hornbeer" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.8d
+		}
+		{
+			id: "4B80AB84384586A9"
+			rewards: [{
+				id: "484C1CD389233D15"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "366AA12970F88E0A"
+				item: { count: 1, id: "arsdelight:bombegrante_jelly" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.8d
+		}
+		{
+			id: "40BDC49C12B925C4"
+			rewards: [{
+				id: "00EDF85ED30A3351"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "52F13D614D8F4218"
+				item: { count: 1, id: "arsdelight:bombegrante_pie" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.8d
+		}
+		{
+			id: "519B4E219C5DF3C8"
+			rewards: [{
+				id: "18AF7161A048EEDC"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "07BD440B67FD50CE"
+				item: { count: 1, id: "arsdelight:bombegrante_steak" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.8d
+		}
+		{
+			id: "07D92820060D2856"
+			rewards: [{
+				id: "737913D51CC84EE9"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "568D41DBB45AD59E"
+				item: { count: 1, id: "arsdelight:bombegrante_tea" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.8d
+		}
+		{
+			id: "52FD1DF6C8690D1B"
+			rewards: [{
+				id: "55DC07D38B2D2B79"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "379D54156A1FDB93"
+				item: { count: 1, id: "arsdelight:chimera_skewer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.8d
+		}
+		{
+			id: "2829FDDB21EA939B"
+			rewards: [{
+				id: "2DAFA726A2B16483"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "140CCEBF3D2D49A8"
+				item: { count: 1, id: "arsdelight:flashpine_hornbeer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.8d
+		}
+		{
+			id: "35B3A24DA774C792"
+			rewards: [{
+				id: "77AA00E46D45CFCC"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "6D6DAF24EBE74E52"
+				item: { count: 1, id: "arsdelight:flashpine_jelly" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.8d
+		}
+		{
+			id: "0E81A0D9D90B26AC"
+			rewards: [{
+				id: "7A2134E46DAFDCC1"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "0EF674C34983FA6A"
+				item: { count: 1, id: "arsdelight:flashpine_pie" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.4d
+		}
+		{
+			id: "3561BC26062312A3"
+			rewards: [{
+				id: "75E576F54A980714"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "411FE41565F35AB7"
+				item: { count: 1, id: "arsdelight:flashpine_tea" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.4d
+		}
+		{
+			id: "573538630EFAF093"
+			rewards: [{
+				id: "7F1F4B54ABDE7738"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6D0EA5EDF9893770"
+				item: { count: 1, id: "arsdelight:frostaya_hornbeer" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.4d
+		}
+		{
+			id: "2DA77D2C10920B97"
+			rewards: [{
+				id: "63704F49BAA3A155"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "5D1C7558DD6719FB"
+				item: { count: 1, id: "arsdelight:frostaya_jelly" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.4d
+		}
+		{
+			id: "782D1D4A97CAFA5C"
+			rewards: [{
+				id: "058B8CCD6836D446"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "3ECDA43B8AD73A49"
+				item: { count: 1, id: "arsdelight:frostaya_mutton" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.4d
+		}
+		{
+			id: "0A97674BA9E83C43"
+			rewards: [{
+				id: "35FC93030FF9FB8E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2823E6F88573D068"
+				item: { count: 1, id: "arsdelight:frostaya_pie" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.4d
+		}
+		{
+			id: "0F20F9B826D06493"
+			rewards: [{
+				id: "1B420CE49D4EBABA"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "383487999ABFB3E1"
+				item: { count: 1, id: "arsdelight:frostaya_tea" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.4d
+		}
+		{
+			id: "20845DE91AB411F8"
+			rewards: [{
+				id: "3AD483F8C4EC9EA3"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "2AECEEE6D27F79F5"
+				item: { count: 1, id: "arsdelight:honey_glazed_chimera" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.4d
+		}
+		{
+			id: "53A66608F6CD4D4B"
+			rewards: [{
+				id: "0EA5AF4703392D89"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "54134ABDFDBA089C"
+				item: { count: 1, id: "arsdelight:mendosteen_chicken" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.4d
+		}
+		{
+			id: "45A3B44B7341AC66"
+			rewards: [{
+				id: "17A6F9B7A698581A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1FB511C93B2908A0"
+				item: { count: 1, id: "arsdelight:mendosteen_hornbeer" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			id: "105C3BF800E4C7DE"
+			rewards: [{
+				id: "4BE7113EABAAE56C"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "70068C70E15B41E7"
+				item: { count: 1, id: "arsdelight:mendosteen_jelly" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			id: "301DF5A8A44F0B10"
+			rewards: [{
+				id: "587977C139BC78BD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0D13744539A1B293"
+				item: { count: 1, id: "arsdelight:mendosteen_pie" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			id: "5BF94136B28A2316"
+			rewards: [{
+				id: "4A1CB9CE9874ADE1"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "23BB868FB07138A4"
+				item: { count: 1, id: "arsdelight:mendosteen_tea" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			id: "6DE85E6F88A650BB"
+			rewards: [{
+				id: "3C92A0D3F9B6A761"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "660E43A7C0A79175"
+				item: { count: 1, id: "arsdelight:neutralized_bombegrante_jam" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "1C93F702EA64CC72"
+			rewards: [{
+				id: "4AE1625B37DF2AB1"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "159B2E2A8B71A890"
+				item: { count: 1, id: "arsdelight:neutralized_flashpine_jam" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "5C532ADC0C2207FB"
+			rewards: [{
+				id: "31EFCAFE5EA89C41"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "31E97175D1D87080"
+				item: { count: 1, id: "arsdelight:neutralized_frostaya_jam" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "4646C2F0F02D3512"
+			rewards: [{
+				id: "3F943DFA88892277"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6CED1EBE49B01B80"
+				item: { count: 1, id: "arsdelight:source_berry_cookie" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "1E706BB5C3383E42"
+			rewards: [{
+				id: "3526835188880550"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6BD2BEBCFC16E6B2"
+				item: { count: 1, id: "arsdelight:source_berry_cupcake" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "397730AE610FA753"
+			rewards: [{
+				id: "46F24371E08D1D76"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "2C4F35C1D841A1BB"
+				item: { count: 1, id: "arsdelight:source_berry_hornbeer" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.6d
+		}
+		{
+			id: "5EA0822BF97E1110"
+			rewards: [{
+				id: "496EF21BBE6BF331"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "4AA957F3AF54B382"
+				item: { count: 1, id: "arsdelight:source_berry_jam" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.6d
+		}
+		{
+			id: "5E45E359CCB00584"
+			rewards: [{
+				id: "79D66910DCF94C1D"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "57E77C01BD505833"
+				item: { count: 1, id: "arsdelight:source_berry_jelly" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.6d
+		}
+		{
+			id: "19EE939737A91EED"
+			rewards: [{
+				id: "49195ABE36CE18A6"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "24DB957DE4E91CFC"
+				item: { count: 1, id: "arsdelight:source_berry_tea" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.6d
+		}
+		{
+			id: "2DCA59E8032D1DE1"
+			rewards: [{
+				id: "2791DB0C9AA7E0DB"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "765B1734DA4567F4"
+				item: { count: 1, id: "arsdelight:unstable_cocktail" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.6d
+		}
+		{
+			id: "76F6B5D77CE3308B"
+			rewards: [{
+				id: "707068865446D854"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "59AB03661DCE9661"
+				item: { count: 1, id: "arsdelight:wilden_salad" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.6d
+		}
+		{
+			id: "57CB2A9DB311DDF5"
+			rewards: [{
+				id: "1A2AF81B5F6C189F"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "34ECF5ECF67F620E"
+				item: { count: 1, id: "arsdelight:wilden_sauce" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.6d
+		}
+		{
+			id: "103E93E243AD4A8E"
+			rewards: [{
+				id: "7B898B2014C90019"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1DDF9CAE7BC85B4A"
+				item: { count: 1, id: "arsdelight:wilden_skewer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.6d
+		}
+		{
+			id: "0912586DD54EA3CC"
+			rewards: [{
+				id: "4AA3C8863A2F7E46"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "1EC22B0D419F8097"
+				item: { count: 1, id: "arsdelight:wilden_stew" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.6d
+		}
+	]
+}

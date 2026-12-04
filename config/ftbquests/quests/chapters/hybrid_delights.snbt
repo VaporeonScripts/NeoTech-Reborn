@@ -1,0 +1,893 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hybrid_delights"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "hybrid_delights:fishermans_pie"
+	}
+	id: "4761D8D2F69E3F25"
+	images: [{
+		height: 3.52d
+		id: "4E4E0EB7A1D5C8C8"
+		image: "neotechreborn:textures/quests/hybrid_delights_title.png"
+		rotation: 0.0d
+		width: 20.0d
+		x: 0.0d
+		y: -7.65d
+	}]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			id: "70B3E900F9991DD6"
+			rewards: [{
+				id: "21FC7C6B2432E191"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "34BE2150C8BE1A97"
+				item: { count: 1, id: "hybrid_delights:carp_roe" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.8d
+		}
+		{
+			id: "6D991ECB601EA04B"
+			rewards: [{
+				id: "4314ADB12890C35F"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "25ADAAA946D00C43"
+				item: { count: 1, id: "hybrid_delights:cod_roe" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.8d
+		}
+		{
+			id: "2308356D30EBE0D1"
+			rewards: [{
+				id: "19211AC2F0DB975D"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "7BFFBDE949E652AB"
+				item: { count: 1, id: "hybrid_delights:cooked_pufferfish_slice" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.8d
+		}
+		{
+			id: "0105385DC366FF2A"
+			rewards: [{
+				id: "197EDE1BD11FB365"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "0F2A4D5C5AB7CFE1"
+				item: { count: 1, id: "hybrid_delights:cooked_ray_wing" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.8d
+		}
+		{
+			id: "2A914D4E8999A21C"
+			rewards: [{
+				id: "1EDA69B8DE50C4FA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7D15F851F91661E6"
+				item: { count: 1, id: "hybrid_delights:fish_gelatin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.8d
+		}
+		{
+			id: "54F8C45B727A5DD0"
+			rewards: [{
+				id: "07A4DCD91036BC5F"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "05E9075DAA55654F"
+				item: { count: 1, id: "hybrid_delights:jelly" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.8d
+		}
+		{
+			id: "1A44FBF423715D52"
+			rewards: [{
+				id: "4BA0E99B1C873C66"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "52743911AE607E88"
+				item: { count: 1, id: "hybrid_delights:plunderers_roe" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.8d
+		}
+		{
+			id: "6796B1A0B4EF6434"
+			rewards: [{
+				id: "792DED402E964CBE"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "3534A4EC38231F84"
+				item: { count: 1, id: "hybrid_delights:pufferfish_slice" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.8d
+		}
+		{
+			id: "6DA710B161DBE728"
+			rewards: [{
+				id: "728CBB63A2ED18AD"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "3E421BF1A0A0AC8E"
+				item: { count: 1, id: "hybrid_delights:ray_wing" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.8d
+		}
+		{
+			id: "6E1DE0AEAEFC8AF1"
+			rewards: [{
+				id: "0A5FC06D892BE860"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2987C21F6D176B78"
+				item: { count: 1, id: "hybrid_delights:salmon_roe" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.2d
+		}
+		{
+			id: "799B5F1A4F1734F8"
+			rewards: [{
+				id: "14260A99D2001A51"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "2CD1C50111DED302"
+				item: { count: 1, id: "hybrid_delights:tropical_fish_roe" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.2d
+		}
+		{
+			id: "203794ED3ECF0433"
+			rewards: [{
+				id: "4C12B8BF408A4A48"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "7E3DB180A2B6960B"
+				item: { count: 1, id: "hybrid_delights:baked_stuffed_lobster" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.2d
+		}
+		{
+			id: "4397AB75FB91B8CD"
+			rewards: [{
+				id: "04739262A65B84DC"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "4E496A042372E24A"
+				item: { count: 1, id: "hybrid_delights:bisque" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.2d
+		}
+		{
+			id: "2333DF66F9F03564"
+			rewards: [{
+				id: "2E22628AE5393A39"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "423AF8FA30E2AC0B"
+				item: { count: 1, id: "hybrid_delights:brine_bottle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.2d
+		}
+		{
+			id: "61856EAB80156682"
+			rewards: [{
+				id: "73B31F00FF430133"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "7BEBA4B82301466B"
+				item: { count: 1, id: "hybrid_delights:bucket_of_chicken" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.2d
+		}
+		{
+			id: "43EEF5D639F99D84"
+			rewards: [{
+				id: "4A6A68382B51D3F6"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "285153F8FD591565"
+				item: { count: 1, id: "hybrid_delights:caviar_toast" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.2d
+		}
+		{
+			id: "75B4A29D539B5C12"
+			rewards: [{
+				id: "7CF7879F26077360"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "35A3F61A78D4D174"
+				item: { count: 1, id: "hybrid_delights:chicken_nugget" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.2d
+		}
+		{
+			id: "28C0892D22980100"
+			rewards: [{
+				id: "35670231C4584123"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "50E32138A589FD74"
+				item: { count: 1, id: "hybrid_delights:chowder" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.2d
+		}
+		{
+			id: "3CF0DB788A1961DD"
+			rewards: [{
+				id: "1EF60CF9EED813A2"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "0231F288F02E66F2"
+				item: { count: 1, id: "hybrid_delights:coral_knife" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.6d
+		}
+		{
+			id: "711D4AE1F901D13B"
+			rewards: [{
+				id: "2837F8D41965E898"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "174C6A75230AA942"
+				item: { count: 1, id: "hybrid_delights:crab_cake" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.6d
+		}
+		{
+			id: "527CF1C83048F13C"
+			rewards: [{
+				id: "615B43569CF858C2"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "4C20BE50C7F80FAE"
+				item: { count: 1, id: "hybrid_delights:crab_rangoon" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.6d
+		}
+		{
+			id: "0AA542DCE1207AF5"
+			rewards: [{
+				id: "7C467793576766D2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6EDA54D04D951835"
+				item: { count: 1, id: "hybrid_delights:cured_carp_roe" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.6d
+		}
+		{
+			id: "5191E8052AF1D08B"
+			rewards: [{
+				id: "74465CB9426C09D1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3223C7749DE796B7"
+				item: { count: 1, id: "hybrid_delights:cured_cod_roe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			id: "5F6929807499D2ED"
+			rewards: [{
+				id: "0BF37180C6E334A2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "54D9CC1B6B6BAB96"
+				item: { count: 1, id: "hybrid_delights:cured_plunderers_roe" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.6d
+		}
+		{
+			id: "7D8B4B01D7D7A6B4"
+			rewards: [{
+				id: "5E23B140AEE82B25"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5B001B8A0F3F8652"
+				item: { count: 1, id: "hybrid_delights:cured_salmon_roe" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.6d
+		}
+		{
+			id: "2A66B00001257939"
+			rewards: [{
+				id: "5DCD28DFADBE3F3B"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4A40261344359AD2"
+				item: { count: 1, id: "hybrid_delights:cured_tropical_fish_roe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.6d
+		}
+		{
+			id: "3561018F007E3AAB"
+			rewards: [{
+				id: "3F0C3D2F33B62699"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3A99C51CAA045C67"
+				item: { count: 1, id: "hybrid_delights:eel_noodles" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.6d
+		}
+		{
+			id: "5355FEFE1D0A4374"
+			rewards: [{
+				id: "4F467F7F2EF232BC"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "496141C454CB40BE"
+				item: { count: 1, id: "hybrid_delights:fish_kebab" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "727B2B094A184A61"
+			rewards: [{
+				id: "48775B0C121AC925"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "668D0460AB9765D5"
+				item: { count: 1, id: "hybrid_delights:fish_n_chips" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "4FEE6553F1F80F9B"
+			rewards: [{
+				id: "60E30AEE8B3DC35A"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "3B9A33DB2A973BD1"
+				item: { count: 1, id: "hybrid_delights:fishermans_pie" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "55E1928C84815190"
+			rewards: [{
+				id: "2C296860640A149D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "490117DC5FDF09D8"
+				item: { count: 1, id: "hybrid_delights:fishermans_soup" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "4CF445E347655756"
+			rewards: [{
+				id: "10535E6D42ECC92C"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "051A60C8B847C873"
+				item: { count: 1, id: "hybrid_delights:fishsicle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1F7434D285B7EF93"
+			rewards: [{
+				id: "71A34ED49657D332"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "36DC2EFB1D3778C8"
+				item: { count: 1, id: "hybrid_delights:fried_chicken" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "05DB5B4171A5E00F"
+			rewards: [{
+				id: "6E0F12E2304F9CEA"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "2FDC52348952F5E0"
+				item: { count: 1, id: "hybrid_delights:glow_berry_fishsicle" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "26A9363AF3694046"
+			rewards: [{
+				id: "71BAD4B186059F3B"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "4E771B911DF0F679"
+				item: { count: 1, id: "hybrid_delights:jellied_carp" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "3D494BDB0BDC2001"
+			rewards: [{
+				id: "1A063A175EF5A9F3"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "3E589C99DECF07E2"
+				item: { count: 1, id: "hybrid_delights:jelly_toast" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "6BDBE55DDBB03585"
+			rewards: [{
+				id: "0C9801A7603191A5"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "2823BFAEBD5301A6"
+				item: { count: 1, id: "hybrid_delights:lobster_stew" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 1.6d
+		}
+		{
+			id: "78FA3127DC3DE0D8"
+			rewards: [{
+				id: "3ADA2E9632CB2394"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "1E5E89A02B1E945E"
+				item: { count: 1, id: "hybrid_delights:masgouf" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.6d
+		}
+		{
+			id: "7F2C1EA2461AC9A3"
+			rewards: [{
+				id: "3043473C72A8CF7D"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "28783BB846D1AF9F"
+				item: { count: 1, id: "hybrid_delights:melon_fishsicle" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.6d
+		}
+		{
+			id: "0B9C0B98FF590BCB"
+			rewards: [{
+				id: "76ABAE0AD838DF99"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "67F5E9798D9E6B7A"
+				item: { count: 1, id: "hybrid_delights:morsel_of_morsel" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.6d
+		}
+		{
+			id: "50B47CF4AF013959"
+			rewards: [{
+				id: "4DBF206257A4D434"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "248C817B2F6429FF"
+				item: { count: 1, id: "hybrid_delights:pickled_bull_kelp" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			id: "6360E69AB60C1091"
+			rewards: [{
+				id: "253659F14F2F2448"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "17065DDA4295C0D0"
+				item: { count: 1, id: "hybrid_delights:pickled_herring" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.6d
+		}
+		{
+			id: "69B0F90D84A5976C"
+			rewards: [{
+				id: "3E9DB97301BA5795"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "14A90B8E49E1F673"
+				item: { count: 1, id: "hybrid_delights:pumpkin_fishsicle" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.6d
+		}
+		{
+			id: "28EAA3E40C81535D"
+			rewards: [{
+				id: "318C654F4BC2F082"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "3778B87C64671FDD"
+				item: { count: 1, id: "hybrid_delights:salted_cod" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.6d
+		}
+		{
+			id: "28B7C62B6FF3A78F"
+			rewards: [{
+				id: "4356647A88552B19"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "723DB348BCEAAFEA"
+				item: { count: 1, id: "hybrid_delights:salted_cod_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.6d
+		}
+		{
+			id: "55B4E6E0B7CD0AFA"
+			rewards: [{
+				id: "1221CEBB0403348C"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "5D85F7C851B7DC7E"
+				item: { count: 1, id: "hybrid_delights:salted_pufferfish_slice" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.2d
+		}
+		{
+			id: "7F81FE09C4EFBC5D"
+			rewards: [{
+				id: "7C78E3F8E2188132"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "26079107C54A7B02"
+				item: { count: 1, id: "hybrid_delights:salted_ray_wing" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.2d
+		}
+		{
+			id: "1C3ED04D41278DC2"
+			rewards: [{
+				id: "60EE14BCE0CD41CE"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "3947943F7D2DCF3F"
+				item: { count: 1, id: "hybrid_delights:salted_salmon" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.2d
+		}
+		{
+			id: "31D25BFF9D6B1B2D"
+			rewards: [{
+				id: "608862A10EF54D24"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "122AE86C25096693"
+				item: { count: 1, id: "hybrid_delights:salted_salmon_slice" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.2d
+		}
+		{
+			id: "3B8B687F07A52F1E"
+			rewards: [{
+				id: "75010577B75FA14F"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "741CE3B8D2DA55C9"
+				item: { count: 1, id: "hybrid_delights:shark_tooth_knife" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			id: "1BB998857632A796"
+			rewards: [{
+				id: "4713B56B1B18E321"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "6D7785DAE4728741"
+				item: { count: 1, id: "hybrid_delights:shrimp_fried_rice" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.2d
+		}
+		{
+			id: "7967C43E76D33AD6"
+			rewards: [{
+				id: "455007BD9044BC3D"
+				type: "xp"
+				xp: 13
+			}]
+			tasks: [{
+				id: "06703A098D48D96D"
+				item: { count: 1, id: "hybrid_delights:sunflower_oil" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.2d
+		}
+		{
+			id: "5A3DC837E56CE03C"
+			rewards: [{
+				id: "55FDDCA2CC1ADD41"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "72E0A7BBA975D994"
+				item: { count: 1, id: "hybrid_delights:sweet_berry_fishsicle" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.2d
+		}
+		{
+			id: "6F359D27F8256631"
+			rewards: [{
+				id: "07C242EB3D9DBDA5"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "15F2CF83BC54A4C3"
+				item: { count: 1, id: "hybrid_delights:tuna_casserole" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.2d
+		}
+		{
+			id: "4DD478AA6D5A6F98"
+			rewards: [{
+				id: "53E184CB0F9F17C4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "298BF85BA34F2BD1"
+				item: { count: 1, id: "hybrid_delights:tuna_nachos" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.8d
+		}
+		{
+			id: "7568741B5F171116"
+			rewards: [{
+				id: "709EB88421477998"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "10B1C66DFB0B2106"
+				item: { count: 1, id: "hybrid_delights:tuna_roll" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.8d
+		}
+		{
+			id: "75011EBE6F0B4D30"
+			rewards: [{
+				id: "74E9AB073E636DF6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4B0FEDCB750EBE25"
+				item: { count: 1, id: "hybrid_delights:tuna_salad" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.8d
+		}
+		{
+			id: "51B8217B953D68BC"
+			rewards: [{
+				id: "2F914ABAFAA31BAB"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "229E261B220BFC0E"
+				item: { count: 1, id: "hybrid_delights:tuna_sandwich" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.8d
+		}
+	]
+}
