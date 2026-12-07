@@ -51,12 +51,3 @@
 	# Default: 20.0
 	# Range: 0.0 ~ 100.0
 	ejectButtonHealthPerch = 20.0
-
-[Loot]
-	#These are relics whose loot is externally handled. For other relics, use the files in config/morerelics/relics.
-	#Format: 'loot_table_id|chance' (chance from 0.0 to 1.0, e.g. minecraft:chests/buried_treasure|0.75)
-	slumberingAmuletLoot = ["minecraft:chests/buried_treasure|0.75"]
-	convergingOrbLoot = ["minecraft:chests/woodland_mansion|0.15"]
-	twinFangsLoot = ["minecraft:chests/woodland_mansion|0.05", "minecraft:chests/pillager_outpost|0.10"]
-	epochAppleLoot = ["minecraft:chests/simple_dungeon|0.10"]
-	homesickLoot = ["minecraft:chests/end_city_treasure|0.08"]

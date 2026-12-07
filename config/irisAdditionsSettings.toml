@@ -1,11 +1,15 @@
 # This file stores configuration options for the IrisAdditions mod
-# Made for version 1.2.0+mc1.21.1-neoforge
+# Made for version 1.4.0+mc1.21.1-neoforge
 # Thank you for using IrisAdditions - SpacEagle17
 
 [features]
 	# Lets shaders use block textures on Distant Horizons terrain. Needs Distant Horizons 3.3.0 or newer. Changing this needs the shaders to be reloaded.
 	# Default = true
 	distantHorizonsTexturesSupport = true
+
+	# Lets Distant Horizons show the real shapes of blocks such as plants and fences, with shaders which use its block textures. Needs Distant Horizons 3.4.0 or newer.
+	# Default = true
+	distantHorizonsModelsSupport = true
 
 	# Lets you drop a shader settings file onto the shader pack list, to import it into the active shader pack.
 	# Default = true

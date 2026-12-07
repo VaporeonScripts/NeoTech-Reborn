@@ -78,7 +78,7 @@
 	# Default: -18
 	# Range: -2000 ~ 2000
 	offsetY = -18
-	# Default: 280
+	# Default: 360
 	# Range: 160 ~ 640
 	panelWidth = 280
 	# Default: 1.0
@@ -106,9 +106,22 @@
 	showMemoryUsage = true
 	showFps = false
 	showDimension = true
-	showCoordinates = true
+	showCoordinates = false
 	showTips = false
 	# Default: 5
 	# Range: 1 ~ 60
 	tipIntervalSeconds = 5
 	tips = ["TIP: Never dig straight down or straight up.", "TIP: Sprint jumping on ice is faster than just sprint jumping.", "TIP: A Lava Bucket will smelt 100 blocks "]
+	showGenerationStages = true
+	showStageCounts = true
+	showStageStructureStarts = true
+	showStageStructureReferences = true
+	showStageBiomes = true
+	showStageNoise = true
+	showStageSurface = true
+	showStageCarvers = true
+	showStageFeatures = true
+	showStageInitializeLight = true
+	showStageLight = true
+	showStageSpawn = true
+	showStageFull = true
