@@ -1,0 +1,415 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "nether_expansion"
+	group: "49288E17E9D90688"
+	icon: { id: "eternalnether:chiseled_warped_nether_bricks" }
+	id: "1C75FBF6B72AC3EA"
+	images: [{
+		height: 5.09d
+		id: "6377643715A8B1BA"
+		image: "neotechreborn:textures/quests/nether_expansion_title.png"
+		rotation: 0.0d
+		width: 20.0d
+		x: -1.0d
+		y: -3.65d
+	}]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3D6242DD916EE447"
+			rewards: [
+				{
+					count: 4
+					id: "223F2220A9D15575"
+					item: { count: 4, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					id: "3F4636121BF90360"
+					item: { count: 4, id: "minecraft:fire_charge" }
+					type: "item"
+				}
+				{
+					id: "31843BEA4FEF4A63"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "52DDF1D36E8A21D6"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D6242DD916EE447"]
+			id: "48DC64FD51933B5C"
+			rewards: [
+				{
+					count: 8
+					id: "40C2EC3D53D2C9F9"
+					item: { count: 8, id: "minecraft:nether_bricks" }
+					type: "item"
+				}
+				{
+					id: "36AAE7795640EB43"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "59127AA9477C62C4"
+				item: { count: 1, id: "netherex:kiln" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["48DC64FD51933B5C"]
+			id: "5D1465E83ED7955B"
+			rewards: [
+				{
+					count: 4
+					id: "4B36A95CE4C2617B"
+					item: { count: 8, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "6DF62142F84395A0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "0D70C687AD9027CB"
+				item: { count: 1, id: "netherex:ash" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5D1465E83ED7955B"]
+			id: "1103944AFAE84BBF"
+			rewards: [
+				{
+					count: 8
+					id: "3BBE437DD6E2960B"
+					item: { count: 8, id: "minecraft:feather" }
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1EA48558CCC831F6"
+					item: { count: 8, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
+					id: "03F099B460894BDE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "787BC3663AC55422"
+				item: { count: 1, id: "netherex:ashen_arrow" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3D6242DD916EE447"]
+			id: "64CA4B079294EF09"
+			rewards: [
+				{
+					count: 4
+					id: "6E54B693029A038A"
+					item: { count: 4, id: "netherex:twisted_shroomfruit" }
+					type: "item"
+				}
+				{
+					id: "15A548B652A1B7F4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "2354A8358D81C223"
+				item: { count: 1, id: "netherex:shroomfruit" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["64CA4B079294EF09"]
+			id: "0EB3840FCE75A254"
+			rewards: [
+				{
+					count: 2
+					id: "0735D7D96268F69E"
+					item: { count: 4, id: "netherex:red_elder_mushroom" }
+					type: "item"
+				}
+				{
+					id: "6F8A75A3B23C5A10"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "68CB072FC5E074FF"
+				item: { count: 1, id: "netherex:brown_elder_mushroom" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3D6242DD916EE447"]
+			id: "65B37F773FAC934C"
+			rewards: [
+				{
+					id: "724EC2E0E789E2CF"
+					item: { count: 1, id: "minecraft:brewing_stand" }
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1347777C4B2F63F0"
+					item: { count: 4, id: "minecraft:blaze_powder" }
+					type: "item"
+				}
+				{
+					id: "27A0B06D8580B6C9"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "708B7001FD8B747B"
+				item: { count: 1, id: "netherex:hoglin_tusk" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3D6242DD916EE447"]
+			id: "18DB81C6BCA736CE"
+			rewards: [
+				{
+					id: "52559F7E7476FDD1"
+					item: { count: 1, id: "minecraft:warped_fungus_on_a_stick" }
+					type: "item"
+				}
+				{
+					id: "73725BF042FB478C"
+					item: { count: 1, id: "minecraft:saddle" }
+					type: "item"
+				}
+				{
+					id: "6DA7171C1FBFE78B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "07366A3869AAF353"
+				item: { count: 1, id: "netherex:strider_bucket" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["18DB81C6BCA736CE"]
+			id: "782C98B13EB920DA"
+			rewards: [
+				{
+					count: 4
+					id: "76179590C7C73044"
+					item: { count: 8, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+				{
+					id: "00B32B7F2F0B3EFC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "6587E59CAD2E3F87"
+				item: { count: 1, id: "netherex:boomstone" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3D6242DD916EE447"]
+			id: "07F2360ED6FC1614"
+			rewards: [
+				{
+					count: 4
+					id: "395BE5A7E7E46E90"
+					item: { count: 4, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "1BAEE9E7E127F8A8"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "78D83ABFC2A62B5E"
+				item: { count: 1, id: "eternalnether:warped_ender_pearl" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["07F2360ED6FC1614"]
+			id: "7123DAF5D2EB0A07"
+			rewards: [
+				{
+					count: 2
+					id: "39B5AAE389AED6F9"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "76D0E14983C3F185"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "362902D344BCEE5E"
+				item: { count: 1, id: "eternalnether:chiseled_warped_nether_bricks" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3D6242DD916EE447"]
+			id: "38C11E1F7C8F6018"
+			rewards: [
+				{
+					count: 4
+					id: "28B0442A9A0AF6C0"
+					item: { count: 8, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "37E667BA4E0DFEEF"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					type: "item"
+				}
+				{
+					id: "75CCC27DE2CC718F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "3E01670EB6126824"
+				item: { count: 1, id: "eternalnether:withered_bone" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["38C11E1F7C8F6018"]
+			id: "51911A23933289EC"
+			rewards: [
+				{
+					count: 2
+					id: "1D7B76D51DF32165"
+					item: { count: 1, id: "minecraft:ancient_debris" }
+					type: "item"
+				}
+				{
+					id: "67DE0DE91E7143FA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "5AEC1064CE52FFD6"
+				item: { count: 1, id: "eternalnether:soul_stone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3D6242DD916EE447"]
+			id: "26787A4B19914DC1"
+			rewards: [
+				{
+					count: 4
+					id: "1EAB021B3FAADE92"
+					item: { count: 1, id: "minecraft:gold_block" }
+					type: "item"
+				}
+				{
+					id: "338A67E250A21834"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "1E40433CDA133AC0"
+				item: { count: 1, id: "eternalnether:netherite_bell" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["26787A4B19914DC1"]
+			id: "0A3E824E2D6A769E"
+			rewards: [
+				{
+					id: "561DC53301ECDA99"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "22B10A2BC08F7BCD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "2845840EB6844589"
+				item: { count: 1, id: "eternalnether:cutlass" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+	]
+}

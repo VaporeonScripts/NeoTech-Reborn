@@ -1,0 +1,946 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "wilder_nature"
+	group: "2E7D4A9C6B1F8305"
+	icon: { id: "wildernature:cod_catcher_banner" }
+	id: "40826EE5D922A5EE"
+	images: [{
+		height: 5.6d
+		id: "24D4A6FDF0DA015B"
+		image: "neotechreborn:textures/quests/wilder_nature_title.png"
+		rotation: 0.0d
+		width: 12.8d
+		x: 5.6d
+		y: -3.8d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "603F8AC7A9ABCC85"
+			rewards: [
+				{
+					id: "7D77B8D7019A78FD"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "66F583E19C7DA58A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "105FCDE6BA0C1FB3"
+				item: { count: 1, id: "wildernature:bunny_stalker_banner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2CE1DC578404C26C"
+			rewards: [
+				{
+					id: "2BBAD570B7F76633"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "08408690458C0B9B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0E04BE30A688879C"
+				item: { count: 1, id: "wildernature:cod_catcher_banner" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 0.0d
+		}
+		{
+			id: "6CFB9D23DB5225FD"
+			rewards: [
+				{
+					id: "1F8BC2B94EFFA969"
+					item: { count: 1, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+				{
+					id: "67583ED8A7EDB1C7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "116B49D915550F16"
+				item: { count: 1, id: "wildernature:bounty_board" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 0.0d
+		}
+		{
+			id: "347B0B060661BA83"
+			rewards: [
+				{
+					id: "3B25B9AEDCF88EBD"
+					item: { count: 1, id: "wildernature:hazelnut" }
+					type: "item"
+				}
+				{
+					id: "7558041A906A4A73"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "051DFA6D7D8281C8"
+				item: { count: 1, id: "wildernature:hazelnut" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 0.0d
+		}
+		{
+			id: "760AF25376A006A0"
+			rewards: [
+				{
+					id: "3EBBB186AA99E1BA"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "2E46E37AE09CC321"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3D21BCD5A9D228AA"
+				item: { count: 1, id: "wildernature:bison_meat" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 0.0d
+		}
+		{
+			id: "17F3B8FBA702CFBB"
+			rewards: [
+				{
+					id: "719C2A41EB833DD5"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "6AD27678E045C72A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6D59ED502616FFDF"
+				item: { count: 1, id: "wildernature:cooked_bison_meat" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "2DF0BCE52BB9058E"
+			rewards: [
+				{
+					id: "2894F1BBB71565F1"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "63C29EB767D883C0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7448A57640405E2E"
+				item: { count: 1, id: "wildernature:venison" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 0.0d
+		}
+		{
+			id: "11C3B6DBA5C10010"
+			rewards: [
+				{
+					id: "7C467A4895CF3008"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "7E983EB392EF7BB8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "75E838208F018401"
+				item: { count: 1, id: "wildernature:cooked_venison" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 0.0d
+		}
+		{
+			id: "4E6CA9DD1C0D89DE"
+			rewards: [
+				{
+					id: "1D8ACE2492AF4051"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "616857E3C6F964CF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "277DA5DFD756497D"
+				item: { count: 1, id: "wildernature:cassowary_meat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			id: "755B92EE2B844AD4"
+			rewards: [
+				{
+					id: "19AA389305DB55FE"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "3FB9626784B2648A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "38D82640DCEC5009"
+				item: { count: 1, id: "wildernature:cooked_cassowary_meat" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 1.6d
+		}
+		{
+			id: "09BB5A993E3E8E58"
+			rewards: [
+				{
+					id: "61EF369ED6FCBB9A"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "42BCA1992DB431BC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2104E3BAF44CFEC5"
+				item: { count: 1, id: "wildernature:turkey_meat" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 1.6d
+		}
+		{
+			id: "39D0D261DB4F78A1"
+			rewards: [
+				{
+					id: "626974E1534576D7"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "0E7085A4D1E50F86"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "479E1176DDAEC72B"
+				item: { count: 1, id: "wildernature:cooked_turkey_meat" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 1.6d
+		}
+		{
+			id: "31FDB42312C7D94A"
+			rewards: [
+				{
+					id: "10641909356B056D"
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					id: "07F5C84A81C98566"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5D4DA6D1CA714597"
+				item: { count: 1, id: "wildernature:bison_horn" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 1.6d
+		}
+		{
+			id: "053D0083620B9A3B"
+			rewards: [
+				{
+					id: "242778A92BCC93E7"
+					item: { count: 1, id: "minecraft:cod" }
+					type: "item"
+				}
+				{
+					id: "037F5003FC3CDB14"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6A0AC8430B9249AF"
+				item: { count: 1, id: "wildernature:fish_oil" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.6d
+		}
+		{
+			id: "4D3E8805EABF074C"
+			rewards: [
+				{
+					id: "7226F86909E35B51"
+					item: { count: 1, id: "wildernature:truffle" }
+					type: "item"
+				}
+				{
+					id: "1210CA1F61FBC8A1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5AD294584F9F462D"
+				item: { count: 1, id: "wildernature:truffle" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 1.6d
+		}
+		{
+			id: "130539649014A868"
+			rewards: [
+				{
+					id: "64B2163D3B143EB2"
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					id: "1DBBC6229F838BE2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1C7196C813ACF03D"
+				item: { count: 1, id: "wildernature:loot_bag" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 1.6d
+		}
+		{
+			id: "69388F0B402CE58F"
+			rewards: [
+				{
+					id: "4261F2ADB719BC20"
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					id: "7D0646ABB6EFC934"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0E8788495A36C05D"
+				item: { count: 1, id: "wildernature:fur_cloak" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			id: "53373C678F9BF3ED"
+			rewards: [
+				{
+					id: "72A03A0CA072CD69"
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					id: "52FC62E5008839E4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "431E925C8048310C"
+				item: { count: 1, id: "wildernature:stylin_purple_hat" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 3.2d
+		}
+		{
+			id: "22F1FD4F1746301B"
+			rewards: [
+				{
+					id: "45D3B97D573D1711"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "26D7F2AF266A4E25"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "68C1B1C599D9E214"
+				item: { count: 1, id: "wildernature:blunderbuss" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 3.2d
+		}
+		{
+			id: "26674B987AF023BA"
+			rewards: [
+				{
+					id: "23FD2193B3E74F74"
+					item: { count: 1, id: "wildernature:flint_ammunition" }
+					type: "item"
+				}
+				{
+					id: "6FE03CCAA67BE6CA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "026AFB4579E812D3"
+				item: { count: 1, id: "wildernature:flint_ammunition" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 3.2d
+		}
+		{
+			id: "58FE8677526A77AD"
+			rewards: [
+				{
+					id: "7938F8D6D9FBC400"
+					item: { count: 1, id: "wildernature:diamond_ammunition" }
+					type: "item"
+				}
+				{
+					id: "032E7AD2723526F5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "29B96B15B535C5D9"
+				item: { count: 1, id: "wildernature:diamond_ammunition" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 3.2d
+		}
+		{
+			id: "5DBB4A4262CB3ACD"
+			rewards: [
+				{
+					id: "07B72D4568868BED"
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					id: "14AAC23596CDBC3B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3E079FD0826135B2"
+				item: { count: 1, id: "wildernature:deer_trophy" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.2d
+		}
+		{
+			id: "2231D4ED8567BB4E"
+			rewards: [
+				{
+					id: "336EC663C77BF7F4"
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					id: "60841309F8A2CFC0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7E042105F2109ABA"
+				item: { count: 1, id: "wildernature:bison_trophy" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 3.2d
+		}
+		{
+			icon: { id: "wildernature:deer_spawn_egg" }
+			id: "664BAE28E7FB9DFB"
+			rewards: [
+				{
+					id: "2A352E4FC4AD2879"
+					item: { count: 1, id: "minecraft:grass" }
+					type: "item"
+				}
+				{
+					id: "0D9EAB16D70AE010"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5444EBEA48F76E02"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:deer"
+				type: "observation"
+			}]
+			x: 11.2d
+			y: 3.2d
+		}
+		{
+			icon: { id: "wildernature:bison_spawn_egg" }
+			id: "56E017C5F8779C2E"
+			rewards: [
+				{
+					id: "45A128D2D2B3EB2B"
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					id: "23A5AEE6CF07AF33"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "06F27DB1EFC7265F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:bison"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			icon: { id: "wildernature:boar_spawn_egg" }
+			id: "7085C1BEA0D4B579"
+			rewards: [
+				{
+					id: "22FE58158C26FB18"
+					item: { count: 1, id: "minecraft:porkchop" }
+					type: "item"
+				}
+				{
+					id: "0695DD56F4279201"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "02615DCF2A753A89"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:boar"
+				type: "observation"
+			}]
+			x: 1.6d
+			y: 4.8d
+		}
+		{
+			icon: { id: "wildernature:cassowary_spawn_egg" }
+			id: "4EF1151D324D9AD3"
+			rewards: [
+				{
+					id: "25D200B43D26D7AC"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					id: "78AE9F155B16A2C3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "033EAA4B508FCA3F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:cassowary"
+				type: "observation"
+			}]
+			x: 3.2d
+			y: 4.8d
+		}
+		{
+			icon: { id: "wildernature:dog_spawn_egg" }
+			id: "06FE5DF3B8B66922"
+			rewards: [
+				{
+					id: "1BDD688673CA7DE8"
+					item: { count: 1, id: "minecraft:cooked_mutton" }
+					type: "item"
+				}
+				{
+					id: "67F6253303098325"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0564CED4D44C91FF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:dog"
+				type: "observation"
+			}]
+			x: 4.8d
+			y: 4.8d
+		}
+		{
+			icon: { id: "wildernature:hedgehog_spawn_egg" }
+			id: "75D8156EA32A0186"
+			rewards: [
+				{
+					id: "262CF19711E07DE7"
+					item: { count: 1, id: "minecraft:brown_mushroom" }
+					type: "item"
+				}
+				{
+					id: "51BB314C98FB16B1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1E677CA79B5C8A9C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:hedgehog"
+				type: "observation"
+			}]
+			x: 6.4d
+			y: 4.8d
+		}
+		{
+			icon: { id: "wildernature:minisheep_spawn_egg" }
+			id: "45206EB3C4900D43"
+			rewards: [
+				{
+					id: "2415283417568AF5"
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					id: "032C28D4CC87D2AF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "33F6644F3FEC7B96"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:minisheep"
+				type: "observation"
+			}]
+			x: 8.0d
+			y: 4.8d
+		}
+		{
+			icon: { id: "wildernature:raccoon_spawn_egg" }
+			id: "09D4FBFC75F51065"
+			rewards: [
+				{
+					id: "1D80F6B7725CBDFF"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					id: "152A7C719403F34C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1D4CB2EF22678F03"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:raccoon"
+				type: "observation"
+			}]
+			x: 9.6d
+			y: 4.8d
+		}
+		{
+			icon: { id: "wildernature:squirrel_spawn_egg" }
+			id: "38D40ED29722A6AD"
+			rewards: [
+				{
+					id: "0674EB8A1DB214BA"
+					item: { count: 1, id: "wildernature:hazelnut" }
+					type: "item"
+				}
+				{
+					id: "0FB838318C013FD8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7220CA66B0AF6D40"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:squirrel"
+				type: "observation"
+			}]
+			x: 11.2d
+			y: 4.8d
+		}
+		{
+			id: "057B25E17B3CB387"
+			rewards: [
+				{
+					id: "4587163B454A7E9F"
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					id: "3F9CD60C5B1832EA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5AF8305618D4FFE1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:swift_fox"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 6.4d
+			icon: { id: "wildernature:swift_fox_spawn_egg" }
+		}
+		{
+			icon: { id: "wildernature:turkey_spawn_egg" }
+			id: "2178E0B655EE4B5E"
+			rewards: [
+				{
+					id: "16241FE6049EA5EA"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					id: "768DD678F0263054"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6D8BF89858C3AD73"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:turkey"
+				type: "observation"
+			}]
+			x: 1.6d
+			y: 6.4d
+		}
+		{
+			id: "2EFB48ECF309322E"
+			tasks: [{
+				id: "57A4055A73829228"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:beaver"
+				type: "observation"
+			}]
+			x: 3.2d
+			y: 6.4d
+			rewards: [{
+				id: "6FCF61D7A823E3D9"
+				type: "xp"
+				xp: 20
+			}]
+			icon: { id: "wildernature:beaver_spawn_egg" }
+		}
+		{
+			id: "7E3FF963F455B25D"
+			tasks: [{
+				id: "434FDC1C2D693695"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:elephant"
+				type: "observation"
+			}]
+			x: 4.8d
+			y: 6.4d
+			rewards: [{
+				id: "2A944C16AC2FAE06"
+				type: "xp"
+				xp: 20
+			}]
+			icon: { id: "wildernature:elephant_spawn_egg" }
+		}
+		{
+			id: "273B3B1428CCD3A2"
+			tasks: [{
+				id: "4AAA28A5D82FF881"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:giraffe"
+				type: "observation"
+			}]
+			x: 6.4d
+			y: 6.4d
+			rewards: [{
+				id: "178E119C99EFB748"
+				type: "xp"
+				xp: 20
+			}]
+			icon: { id: "wildernature:giraffe_spawn_egg" }
+		}
+		{
+			id: "5ED653C9DC6F69F8"
+			tasks: [{
+				id: "1E50F45D12621EB9"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:hippo"
+				type: "observation"
+			}]
+			x: 8.0d
+			y: 6.4d
+			rewards: [{
+				id: "6A7D0942AAA79511"
+				type: "xp"
+				xp: 20
+			}]
+			icon: { id: "wildernature:hippo_spawn_egg" }
+		}
+		{
+			id: "5449E29DCE637FB5"
+			tasks: [{
+				id: "54D71F97F890E89A"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:lion"
+				type: "observation"
+			}]
+			x: 9.6d
+			y: 6.4d
+			rewards: [{
+				id: "2FE9E4E8DD38DB80"
+				type: "xp"
+				xp: 20
+			}]
+			icon: { id: "wildernature:lion_spawn_egg" }
+		}
+		{
+			id: "18A926BC578265BE"
+			tasks: [{
+				id: "7BB36E28B6C44292"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:scorpion"
+				type: "observation"
+			}]
+			x: 11.2d
+			y: 6.4d
+			rewards: [{
+				id: "1EFDC2C02AEF270C"
+				type: "xp"
+				xp: 20
+			}]
+			icon: { id: "wildernature:scorpion_spawn_egg" }
+		}
+		{
+			id: "3F7B3C65E75A05EE"
+			tasks: [{
+				id: "73FD38D9C66570AB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "wildernature:termite"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: 8.0d
+			rewards: [{
+				id: "72D2598EA042B09C"
+				type: "xp"
+				xp: 20
+			}]
+			icon: { id: "wildernature:termite_spawn_egg" }
+		}
+	]
+}

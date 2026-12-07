@@ -1,0 +1,1671 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "blooming_nature"
+	group: "2E7D4A9C6B1F8305"
+	icon: { id: "bloomingnature:larch_log" }
+	id: "134603249E0D3F7D"
+	images: [{
+		height: 5.6d
+		id: "063B8319575963E2"
+		image: "neotechreborn:textures/quests/blooming_nature_title.png"
+		rotation: 0.0d
+		width: 15.2d
+		x: 5.6d
+		y: -3.8d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "30F572FEC81017EB"
+			rewards: [
+				{
+					id: "46852EE5D76AB9BA"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "4D6A731D4E6FEEFE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4CFAD58153F64BE8"
+				item: { count: 1, id: "bloomingnature:bloomingnature_banner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0CC9C36054C30DA4"
+			rewards: [
+				{
+					id: "6898FAEDE623884C"
+					item: { count: 1, id: "bloomingnature:larch_log" }
+					type: "item"
+				}
+				{
+					id: "24A1F49F11833E64"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0FD2FF0C23967E69"
+				item: { count: 1, id: "bloomingnature:larch_log" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 0.0d
+		}
+		{
+			id: "73F8931C339A348D"
+			rewards: [
+				{
+					id: "1D293065BCEC5D01"
+					item: { count: 1, id: "bloomingnature:baobab_log" }
+					type: "item"
+				}
+				{
+					id: "06FEB21A9ABDDD93"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "56F490DA6362FA3F"
+				item: { count: 1, id: "bloomingnature:baobab_log" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 0.0d
+		}
+		{
+			id: "45AD1FC48875AA6C"
+			rewards: [
+				{
+					id: "79D4032E7C664543"
+					item: { count: 1, id: "bloomingnature:aspen_log" }
+					type: "item"
+				}
+				{
+					id: "28B475B1247DD395"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "30C475D4D7153016"
+				item: { count: 1, id: "bloomingnature:aspen_log" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 0.0d
+		}
+		{
+			id: "384B26EBC81F9034"
+			rewards: [
+				{
+					id: "00B4C7515CE82E98"
+					item: { count: 1, id: "bloomingnature:swamp_oak_log" }
+					type: "item"
+				}
+				{
+					id: "250A8A67A321F504"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "128DEE9B7B2531B6"
+				item: { count: 1, id: "bloomingnature:swamp_oak_log" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 0.0d
+		}
+		{
+			id: "0F50F50E94A81A9F"
+			rewards: [
+				{
+					id: "35AC132866FD1BD8"
+					item: { count: 1, id: "bloomingnature:swamp_cypress_log" }
+					type: "item"
+				}
+				{
+					id: "66BC81A0A9602AFA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6222FA44FAE4F848"
+				item: { count: 1, id: "bloomingnature:swamp_cypress_log" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "07DC501C3AA58F15"
+			rewards: [
+				{
+					id: "39A792BB47872800"
+					item: { count: 1, id: "bloomingnature:fan_palm_log" }
+					type: "item"
+				}
+				{
+					id: "6F2CB3A1022431AC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0947CD72BCA6C24F"
+				item: { count: 1, id: "bloomingnature:fan_palm_log" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 0.0d
+		}
+		{
+			id: "7FBB78CD8D9F0AB7"
+			rewards: [
+				{
+					id: "188A5D85F2714E01"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "692AC405FD502A91"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4A23B3352A5D610A"
+				item: { count: 1, id: "bloomingnature:larch_sapling" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 0.0d
+		}
+		{
+			id: "5B2A3568133537AF"
+			rewards: [
+				{
+					id: "3D1791969B8E7C49"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "2E4FE75501F5B237"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6EEFEA30C7C20D1D"
+				item: { count: 1, id: "bloomingnature:baobab_sapling" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			id: "0DB8F34FAE9DFD78"
+			rewards: [
+				{
+					id: "35CEDC0985A465DF"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "46DA56CA65ADB7FD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4E1E126DC307764E"
+				item: { count: 1, id: "bloomingnature:aspen_sapling" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 1.6d
+		}
+		{
+			id: "749519B85BAD2E6E"
+			rewards: [
+				{
+					id: "25CBD3CA2188C7DA"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "3205DE1851B4EE6C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "154E295673DE7A3A"
+				item: { count: 1, id: "bloomingnature:swamp_oak_sapling" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 1.6d
+		}
+		{
+			id: "7AE99C971CAB78B5"
+			rewards: [
+				{
+					id: "38246BE6BE1470E0"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "0E898B007B82D408"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3325F0FEF3F73A98"
+				item: { count: 1, id: "bloomingnature:swamp_cypress_sapling" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 1.6d
+		}
+		{
+			id: "7B054BA730E943C7"
+			rewards: [
+				{
+					id: "4DC336B70550070B"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "72EDC72AF31BD979"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3A62436DB08B07E5"
+				item: { count: 1, id: "bloomingnature:fan_palm_sprout" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 1.6d
+		}
+		{
+			id: "264BD93FA1CD8399"
+			rewards: [
+				{
+					id: "21FF3E51D8F3F077"
+					item: { count: 1, id: "bloomingnature:ebony_log" }
+					type: "item"
+				}
+				{
+					id: "1F6605E584BCBC7D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "65FD624191B4FF5F"
+				item: { count: 1, id: "bloomingnature:ebony_log" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.6d
+		}
+		{
+			id: "1BF268196C42DECF"
+			rewards: [
+				{
+					id: "5DC71F779E3541A9"
+					item: { count: 1, id: "bloomingnature:chestnut_log" }
+					type: "item"
+				}
+				{
+					id: "432722409EC7ADE4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6EB9C9B9E49CBD8F"
+				item: { count: 1, id: "bloomingnature:chestnut_log" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 1.6d
+		}
+		{
+			id: "3338B3E922C23A55"
+			rewards: [
+				{
+					id: "009580FA7B4357DC"
+					item: { count: 1, id: "bloomingnature:fir_log" }
+					type: "item"
+				}
+				{
+					id: "39E7667B625200A6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2169D0B9F22C1000"
+				item: { count: 1, id: "bloomingnature:fir_log" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 1.6d
+		}
+		{
+			id: "26330A3632D1A488"
+			rewards: [
+				{
+					id: "63CE9CD5734A3C40"
+					item: { count: 1, id: "bloomingnature:small_cactus" }
+					type: "item"
+				}
+				{
+					id: "684DF9072AEB9BC2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "112313F867506B91"
+				item: { count: 1, id: "bloomingnature:small_cactus" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			id: "218B05FC91853CC1"
+			rewards: [
+				{
+					id: "6BBA87B95677FF3A"
+					item: { count: 1, id: "bloomingnature:forest_moss" }
+					type: "item"
+				}
+				{
+					id: "2593CAD491884136"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "11DCDD82D684F62F"
+				item: { count: 1, id: "bloomingnature:forest_moss" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 3.2d
+		}
+		{
+			id: "298695C679501A09"
+			rewards: [
+				{
+					id: "021B6B36133179B5"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "5D800D60C3B50683"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4C32FE819A3A852C"
+				item: { count: 1, id: "bloomingnature:ebony_sapling" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 3.2d
+		}
+		{
+			id: "74FB8A755188341B"
+			rewards: [
+				{
+					id: "5E4666B45AFFD6F6"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "6A82C8B6AF55F63F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "41EADF39EC84192D"
+				item: { count: 1, id: "bloomingnature:chestnut_sapling" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 3.2d
+		}
+		{
+			id: "654D67305BA82DE4"
+			rewards: [
+				{
+					id: "045D8C664F01776E"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "4D48811632F83BB8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1DB31AF532845F43"
+				item: { count: 1, id: "bloomingnature:fir_sapling" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 3.2d
+		}
+		{
+			id: "29E3C13B915FD61E"
+			rewards: [
+				{
+					id: "4B2532EF0E67A128"
+					item: { count: 1, id: "bloomingnature:cactus_planks" }
+					type: "item"
+				}
+				{
+					id: "1E1D69A763F8B30E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6A77D1ED5872F82E"
+				item: { count: 1, id: "bloomingnature:cactus_planks" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.2d
+		}
+		{
+			id: "3EC6632F826FFEC6"
+			rewards: [
+				{
+					id: "618F19D7D0212B7B"
+					item: { count: 1, id: "bloomingnature:travertin" }
+					type: "item"
+				}
+				{
+					id: "6B8AB4089F0DCAE9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "38F6D0A244DAE723"
+				item: { count: 1, id: "bloomingnature:travertin" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 3.2d
+		}
+		{
+			id: "0AE246A7B2A600E0"
+			rewards: [
+				{
+					id: "24F3FB6A04BB309F"
+					item: { count: 1, id: "bloomingnature:slate" }
+					type: "item"
+				}
+				{
+					id: "61BA2CB1E567D20E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "17E86CBFF5E5509F"
+				item: { count: 1, id: "bloomingnature:slate" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 3.2d
+		}
+		{
+			id: "2E1662DE0134F932"
+			rewards: [
+				{
+					id: "1D229862E2B2B618"
+					item: { count: 1, id: "bloomingnature:laterit" }
+					type: "item"
+				}
+				{
+					id: "3E4C06A24CFD7BB0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "09AC1FF6EE55BE66"
+				item: { count: 1, id: "bloomingnature:laterit" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			id: "4B31B8B16626C5A8"
+			rewards: [
+				{
+					id: "76ECD6F66DB45C77"
+					item: { count: 1, id: "bloomingnature:mushroom_bricks" }
+					type: "item"
+				}
+				{
+					id: "376D3BD1A3BC6116"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "52D5CB6590A22553"
+				item: { count: 1, id: "bloomingnature:mushroom_bricks" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 4.8d
+		}
+		{
+			id: "65CAB0335380E147"
+			rewards: [
+				{
+					id: "1054415AA8AA74CD"
+					item: { count: 1, id: "bloomingnature:brown_mushroom_bricks" }
+					type: "item"
+				}
+				{
+					id: "6B6E935105133FAB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4AAED1B769D934CA"
+				item: { count: 1, id: "bloomingnature:brown_mushroom_bricks" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 4.8d
+		}
+		{
+			id: "363E4CB7CC36B058"
+			rewards: [
+				{
+					id: "52B744DF4A5B3128"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "319B3CCE5663184F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6352A7439B69B1C5"
+				structure: "bloomingnature:cave"
+				type: "structure"
+			}]
+			x: 4.8d
+			y: 4.8d
+		}
+		{
+			id: "7469E07B5FE53A25"
+			rewards: [
+				{
+					id: "4C11D60007924686"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "5C037CC489606902"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "04438E29D7EE2AE3"
+				structure: "bloomingnature:cottage"
+				type: "structure"
+			}]
+			x: 6.4d
+			y: 4.8d
+		}
+		{
+			id: "5060B7990C588EFA"
+			rewards: [
+				{
+					id: "50F9448B505E1C1A"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "36F668E05E20DA37"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "49D769EF0E44F44C"
+				structure: "bloomingnature:little_house"
+				type: "structure"
+			}]
+			x: 8.0d
+			y: 4.8d
+		}
+		{
+			id: "690771EECB9EA6F7"
+			rewards: [
+				{
+					id: "4BF04EF789CEA165"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "3AD3782ADD7B720C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "60C087B8E258BC46"
+				structure: "bloomingnature:swamp_hut"
+				type: "structure"
+			}]
+			x: 9.6d
+			y: 4.8d
+		}
+		{
+			id: "2C6DBB73A1E91EBF"
+			rewards: [
+				{
+					id: "0E4639BFD0C7E808"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "02CDA7C78DB97720"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3F3B1F0C4F413147"
+				structure: "bloomingnature:swamp_ruin_1"
+				type: "structure"
+			}]
+			x: 11.2d
+			y: 4.8d
+		}
+		{
+			id: "0B4E30863BB9B615"
+			rewards: [
+				{
+					id: "2F46A91A38C5A346"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "22094AE30332DF96"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "355371317EB2B796"
+				structure: "bloomingnature:swamp_ruin_2"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 6.4d
+		}
+		{
+			id: "170A25AEC2D7DAFC"
+			rewards: [
+				{
+					id: "7223D4B5C24BB251"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "4B8327FD5051254B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0AD3EFDE5281D968"
+				structure: "bloomingnature:swamp_ruin_3"
+				type: "structure"
+			}]
+			x: 1.6d
+			y: 6.4d
+		}
+		{
+			id: "7B0750A7C7C1F8AD"
+			rewards: [
+				{
+					id: "509AED963FBAFBA4"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "6A010BD474C8C622"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "39264BC5D215E76E"
+				structure: "bloomingnature:tree_stump"
+				type: "structure"
+			}]
+			x: 3.2d
+			y: 6.4d
+		}
+		{
+			id: "083B5987ECF89478"
+			rewards: [
+				{
+					id: "3B15FD3812FCE707"
+					item: { count: 1, id: "bloomingnature:mountain_snowbell" }
+					type: "item"
+				}
+				{
+					id: "1DD1091D690647DC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5CE9CBF45B00B40D"
+				item: { count: 1, id: "bloomingnature:mountain_snowbell" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 6.4d
+		}
+		{
+			id: "4680037D9363017D"
+			rewards: [
+				{
+					id: "62E52D24E8E772B2"
+					item: { count: 1, id: "bloomingnature:hyssop" }
+					type: "item"
+				}
+				{
+					id: "58DA7EF7C57ECF76"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "00192F666889FAC7"
+				item: { count: 1, id: "bloomingnature:hyssop" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 6.4d
+		}
+		{
+			id: "7B7BC5F9E760DC4E"
+			rewards: [
+				{
+					id: "008F85CEB7814B49"
+					item: { count: 1, id: "bloomingnature:reed" }
+					type: "item"
+				}
+				{
+					id: "72EE720708D5D367"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3325B1AA69DCB3A8"
+				item: { count: 1, id: "bloomingnature:reed" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.4d
+		}
+		{
+			id: "056B97E3B63F67B8"
+			rewards: [
+				{
+					id: "625EAA017CBF56DC"
+					item: { count: 1, id: "bloomingnature:cattail" }
+					type: "item"
+				}
+				{
+					id: "31C505C283CEA9A2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "15B570E4EC7E1A0F"
+				item: { count: 1, id: "bloomingnature:cattail" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 6.4d
+		}
+		{
+			id: "770DAB6A42F1FA34"
+			rewards: [
+				{
+					id: "7A536A0923BF2D39"
+					item: { count: 1, id: "bloomingnature:begonie" }
+					type: "item"
+				}
+				{
+					id: "45420E636AE5DD5D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "43260BA4D90AAC17"
+				item: { count: 1, id: "bloomingnature:begonie" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 6.4d
+		}
+		{
+			id: "6D3189AD5D9C8E7F"
+			rewards: [
+				{
+					id: "646654B2077C13C7"
+					item: { count: 1, id: "bloomingnature:joe_pye" }
+					type: "item"
+				}
+				{
+					id: "5E139ADBA47E3E4E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "71FF6D2C82D5CFA6"
+				item: { count: 1, id: "bloomingnature:joe_pye" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "05CCE712C009F632"
+			rewards: [
+				{
+					id: "50A8D0FEEC83D67C"
+					item: { count: 1, id: "bloomingnature:mountain_laurel" }
+					type: "item"
+				}
+				{
+					id: "7C887C20CE485BD4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "44B25225B51B5ACA"
+				item: { count: 1, id: "bloomingnature:mountain_laurel" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 8.0d
+		}
+		{
+			id: "01CD404F1F49F72E"
+			rewards: [
+				{
+					id: "46CD2A545364C954"
+					item: { count: 1, id: "bloomingnature:tall_mountain_laurel" }
+					type: "item"
+				}
+				{
+					id: "030619BEF00AE68C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "264964BC44B3100E"
+				item: { count: 1, id: "bloomingnature:tall_mountain_laurel" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 8.0d
+		}
+		{
+			id: "75D99F543C896AD7"
+			rewards: [
+				{
+					id: "75E679CA56B56E79"
+					item: { count: 1, id: "bloomingnature:cardinal" }
+					type: "item"
+				}
+				{
+					id: "0EAED4F594C4BBF3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "71D7906FD4F1EDEF"
+				item: { count: 1, id: "bloomingnature:cardinal" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 8.0d
+		}
+		{
+			id: "33527847DD74BE90"
+			rewards: [
+				{
+					id: "6B83AC04129594EE"
+					item: { count: 1, id: "bloomingnature:bottlebrushes" }
+					type: "item"
+				}
+				{
+					id: "343D5C9E5AF83629"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5A463477FD7C7DC4"
+				item: { count: 1, id: "bloomingnature:bottlebrushes" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 8.0d
+		}
+		{
+			id: "7C61D2F87B1C3566"
+			rewards: [
+				{
+					id: "5CE3309B65618FD4"
+					item: { count: 1, id: "bloomingnature:daphne" }
+					type: "item"
+				}
+				{
+					id: "70C20B906DDD1079"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "45F5263E67580811"
+				item: { count: 1, id: "bloomingnature:daphne" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "37185EB09E40EFF5"
+			rewards: [
+				{
+					id: "7FB67F0C1EAD207C"
+					item: { count: 1, id: "bloomingnature:wild_sunflower" }
+					type: "item"
+				}
+				{
+					id: "794E6962BCA49167"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "012FEC0A7D3BAC33"
+				item: { count: 1, id: "bloomingnature:wild_sunflower" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 8.0d
+		}
+		{
+			id: "70537C1A4AF41531"
+			rewards: [
+				{
+					id: "1409EF986B4532BA"
+					item: { count: 1, id: "bloomingnature:golden_rod" }
+					type: "item"
+				}
+				{
+					id: "3B0D5F63F5015819"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0581031EEDA60549"
+				item: { count: 1, id: "bloomingnature:golden_rod" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 8.0d
+		}
+		{
+			id: "5BCE180F223DAA33"
+			rewards: [
+				{
+					id: "71E31F8D41431108"
+					item: { count: 1, id: "bloomingnature:bird_of_paradise" }
+					type: "item"
+				}
+				{
+					id: "538335C0051C0D90"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "68B1FFA294F28F3B"
+				item: { count: 1, id: "bloomingnature:bird_of_paradise" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.6d
+		}
+		{
+			id: "07DC1F06F252CED8"
+			rewards: [
+				{
+					id: "12C413A38617F3DC"
+					item: { count: 1, id: "bloomingnature:white_orchid" }
+					type: "item"
+				}
+				{
+					id: "36A7FE73C92E1236"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0CDC1FFC45F7E28B"
+				item: { count: 1, id: "bloomingnature:white_orchid" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 9.6d
+		}
+		{
+			id: "56796814387B894A"
+			rewards: [
+				{
+					id: "2195498A5141483F"
+					item: { count: 1, id: "bloomingnature:bluebell" }
+					type: "item"
+				}
+				{
+					id: "5BBDFD58437A2D39"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "38D8128A10F91D51"
+				item: { count: 1, id: "bloomingnature:bluebell" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 9.6d
+		}
+		{
+			id: "4BE08F31FC7BFACD"
+			rewards: [
+				{
+					id: "20987348D24997A4"
+					item: { count: 1, id: "bloomingnature:goatsbeard" }
+					type: "item"
+				}
+				{
+					id: "591CD97323028976"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1A98D70288D74A5F"
+				item: { count: 1, id: "bloomingnature:goatsbeard" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 9.6d
+		}
+		{
+			id: "5FB3EECBB6D6FF01"
+			rewards: [
+				{
+					id: "04AB1A0791D66D55"
+					item: { count: 1, id: "bloomingnature:genisteae" }
+					type: "item"
+				}
+				{
+					id: "3C1AA12161B71C6E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "42145EE3E4999F50"
+				item: { count: 1, id: "bloomingnature:genisteae" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 9.6d
+		}
+		{
+			id: "024AD12A0B680075"
+			rewards: [
+				{
+					id: "40F4B84F41CD2E6E"
+					item: { count: 1, id: "bloomingnature:forsythia" }
+					type: "item"
+				}
+				{
+					id: "462C76F9043272A5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "556D050368EDEEDB"
+				item: { count: 1, id: "bloomingnature:forsythia" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.6d
+		}
+		{
+			id: "560A978FEE8FD794"
+			rewards: [
+				{
+					id: "7EDA4FC9FC48B92B"
+					item: { count: 1, id: "bloomingnature:anemone" }
+					type: "item"
+				}
+				{
+					id: "0128B808A475C174"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "365A55022B7B5286"
+				item: { count: 1, id: "bloomingnature:anemone" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 9.6d
+		}
+		{
+			id: "333C12DB70ADCAFE"
+			rewards: [
+				{
+					id: "23D6083CB525C437"
+					item: { count: 1, id: "bloomingnature:foxglove_white" }
+					type: "item"
+				}
+				{
+					id: "155C9F6582AAE074"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6C450B221AA097C0"
+				item: { count: 1, id: "bloomingnature:foxglove_white" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 9.6d
+		}
+		{
+			id: "3BDA9B48D57C3D08"
+			rewards: [
+				{
+					id: "7D0F92869316DCBC"
+					item: { count: 1, id: "bloomingnature:foxglove_pink" }
+					type: "item"
+				}
+				{
+					id: "41E92A6C6730E165"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "32006E6B478047AB"
+				item: { count: 1, id: "bloomingnature:foxglove_pink" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.2d
+		}
+		{
+			id: "00B4C14FE952E0A9"
+			rewards: [
+				{
+					id: "1C0450A33C2AF9FC"
+					item: { count: 1, id: "bloomingnature:amaryllis" }
+					type: "item"
+				}
+				{
+					id: "4AA6EA331DB6EE75"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4518F2A8BF7AE51F"
+				item: { count: 1, id: "bloomingnature:amaryllis" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 11.2d
+		}
+		{
+			id: "4E087509FD7DE0DB"
+			rewards: [
+				{
+					id: "3BD1151CD4AF7305"
+					item: { count: 1, id: "bloomingnature:gladiolus" }
+					type: "item"
+				}
+				{
+					id: "17D46202A7BD7DD2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6C581E5A82764B1B"
+				item: { count: 1, id: "bloomingnature:gladiolus" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 11.2d
+		}
+		{
+			id: "34C8B5446952F048"
+			rewards: [
+				{
+					id: "073785247C04F58C"
+					item: { count: 1, id: "bloomingnature:freesia_yellow" }
+					type: "item"
+				}
+				{
+					id: "027F24234C3FC0C0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "79C4B463DB880C2F"
+				item: { count: 1, id: "bloomingnature:freesia_yellow" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 11.2d
+		}
+		{
+			id: "47BA728D23AAD2EC"
+			rewards: [
+				{
+					id: "3001088B1CCE4C96"
+					item: { count: 1, id: "bloomingnature:freesia_pink" }
+					type: "item"
+				}
+				{
+					id: "482EB1F082D4C2FC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7B093E8199DBB485"
+				item: { count: 1, id: "bloomingnature:freesia_pink" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 11.2d
+		}
+		{
+			id: "7EF2E066C6798132"
+			rewards: [
+				{
+					id: "5BEA74130FE72DD6"
+					item: { count: 1, id: "bloomingnature:lupine_blue" }
+					type: "item"
+				}
+				{
+					id: "3C986FA9196B0E0A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "531F6B4CC9DA989A"
+				item: { count: 1, id: "bloomingnature:lupine_blue" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 11.2d
+		}
+		{
+			id: "3AF111B40B45B7DE"
+			rewards: [
+				{
+					id: "5F6171E3408B2F84"
+					item: { count: 1, id: "bloomingnature:tall_lupine_blue" }
+					type: "item"
+				}
+				{
+					id: "7D1AF14E7F89AAE0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "08659E4B4494305E"
+				item: { count: 1, id: "bloomingnature:tall_lupine_blue" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 11.2d
+		}
+		{
+			id: "52142E1B6B3D139A"
+			rewards: [
+				{
+					id: "027B9C51F1978F40"
+					item: { count: 1, id: "bloomingnature:lupine_purple" }
+					type: "item"
+				}
+				{
+					id: "69E8B7721102F7D5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "634230D2B2112204"
+				item: { count: 1, id: "bloomingnature:lupine_purple" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 11.2d
+		}
+		{
+			id: "63847C052FA5216B"
+			rewards: [
+				{
+					id: "22C050C23754FACE"
+					item: { count: 1, id: "bloomingnature:tall_lupine_purple" }
+					type: "item"
+				}
+				{
+					id: "72B12FCBD36A71B8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "372ED9A75F72E365"
+				item: { count: 1, id: "bloomingnature:tall_lupine_purple" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.8d
+		}
+		{
+			id: "2CAF05E26624E7C9"
+			rewards: [
+				{
+					id: "5D83846D42A4C5C8"
+					item: { count: 1, id: "bloomingnature:sungrass" }
+					type: "item"
+				}
+				{
+					id: "4C06FB506D212059"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "54A9B02C60A5CF32"
+				item: { count: 1, id: "bloomingnature:sungrass" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 12.8d
+		}
+		{
+			id: "5AB2A162D61D68F2"
+			rewards: [
+				{
+					id: "6D930D32C1677D92"
+					item: { count: 1, id: "bloomingnature:tall_sungrass" }
+					type: "item"
+				}
+				{
+					id: "536B395D0615A4BA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6DEB49C1E65FAFAA"
+				item: { count: 1, id: "bloomingnature:tall_sungrass" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 12.8d
+		}
+		{
+			id: "486A0EF7F19236EC"
+			rewards: [
+				{
+					id: "172A9E67384B9A77"
+					item: { count: 1, id: "bloomingnature:silkgrass" }
+					type: "item"
+				}
+				{
+					id: "602DFD3F64967F68"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "20B8FB2B2A58A616"
+				item: { count: 1, id: "bloomingnature:silkgrass" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 12.8d
+		}
+		{
+			id: "46AF7677E09548FF"
+			rewards: [
+				{
+					id: "5227A0FC6B193F62"
+					item: { count: 1, id: "bloomingnature:tall_silkgrass" }
+					type: "item"
+				}
+				{
+					id: "44FC20E0B9D20895"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1381D0E2D18834A6"
+				item: { count: 1, id: "bloomingnature:tall_silkgrass" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 12.8d
+		}
+		{
+			id: "2E76CBC2AB6AFC49"
+			rewards: [
+				{
+					id: "39FA358BA9039523"
+					item: { count: 1, id: "bloomingnature:mossgrass" }
+					type: "item"
+				}
+				{
+					id: "397CEDD2C0330E1F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "49BA90F89D8F78E6"
+				item: { count: 1, id: "bloomingnature:mossgrass" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 12.8d
+		}
+		{
+			id: "2D872632F050E0DE"
+			rewards: [
+				{
+					id: "3CF6F12953E9AB7E"
+					item: { count: 1, id: "bloomingnature:red_oat_grass" }
+					type: "item"
+				}
+				{
+					id: "6143BE50A5CDD875"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2DCC9836707D492C"
+				item: { count: 1, id: "bloomingnature:red_oat_grass" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 12.8d
+		}
+		{
+			id: "05D5F0387C7ACF7B"
+			rewards: [
+				{
+					id: "4E459FF45DA787ED"
+					item: { count: 1, id: "bloomingnature:tall_red_oat_grass" }
+					type: "item"
+				}
+				{
+					id: "5E0B589107011D3C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2FB0367E59969297"
+				item: { count: 1, id: "bloomingnature:tall_red_oat_grass" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 12.8d
+		}
+		{
+			id: "6DF7742F85B8C624"
+			rewards: [
+				{
+					id: "6DD9A40037B1F010"
+					item: { count: 1, id: "bloomingnature:barrel_cactus" }
+					type: "item"
+				}
+				{
+					id: "5BB5673FF75DB24A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3BA26C5241E52228"
+				item: { count: 1, id: "bloomingnature:barrel_cactus" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.4d
+		}
+		{
+			id: "6F2BE398331476AE"
+			rewards: [
+				{
+					id: "373011D761E622D6"
+					item: { count: 1, id: "bloomingnature:prickly_pear_cactus" }
+					type: "item"
+				}
+				{
+					id: "2B3BCE48FE41D632"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1A0D2DCD3A97F9CB"
+				item: { count: 1, id: "bloomingnature:prickly_pear_cactus" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 14.4d
+		}
+		{
+			id: "0081B5846F76148B"
+			rewards: [
+				{
+					id: "49DB561094AE9F76"
+					item: { count: 1, id: "bloomingnature:floating_leaves" }
+					type: "item"
+				}
+				{
+					id: "60BE4731E9E28AAA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "53D01DF48F4A603E"
+				item: { count: 1, id: "bloomingnature:floating_leaves" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 14.4d
+		}
+	]
+}

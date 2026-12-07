@@ -1,0 +1,1209 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "beachparty"
+	group: "2E7D4A9C6B1F8305"
+	icon: { id: "beachparty:beachparty_banner" }
+	id: "5CBA6C59722AF236"
+	images: [{
+		height: 3.8d
+		id: "4F2BF766ECBBDE4E"
+		image: "neotechreborn:textures/quests/beachparty_title.png"
+		rotation: 0.0d
+		width: 16.0d
+		x: 5.6d
+		y: -2.9d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0B1527F24ECDA654"
+			rewards: [
+				{
+					id: "5136BD62C662D94E"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "4FFFDEC908B51D19"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2A038950EA4D5AA4"
+				item: { count: 1, id: "beachparty:beachparty_banner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2B7FAEC775E2D927"
+			rewards: [
+				{
+					id: "3E0578ABBA2C0DBE"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "0444F58A9B6E5635"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0F87FA164D369B42"
+				item: { count: 1, id: "beachparty:palm_sprout" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 0.0d
+		}
+		{
+			id: "4AB6C3E789D80937"
+			rewards: [
+				{
+					id: "434355E5DDE4838E"
+					item: { count: 1, id: "beachparty:palm_log" }
+					type: "item"
+				}
+				{
+					id: "7016881C35C76F95"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "483BF5EAD204922B"
+				item: { count: 1, id: "beachparty:palm_log" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 0.0d
+		}
+		{
+			id: "1A9010DA99F54906"
+			rewards: [
+				{
+					id: "59244FD48F6E2E1E"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "3E3B4B6ADC54856F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "221DE8831E31AAD4"
+				item: { count: 1, id: "beachparty:palm_glass" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 0.0d
+		}
+		{
+			id: "2710B23C9472D0CB"
+			rewards: [
+				{
+					id: "0A0BAFBFBBF1CF75"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "5BD6F69977BCEC1D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "63978D08DD5AAE53"
+				item: { count: 1, id: "beachparty:palm_cabinet" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 0.0d
+		}
+		{
+			id: "76E13F6B31AF2862"
+			rewards: [
+				{
+					id: "5794BA3BE3FEEC21"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "2A3D2ACBB492C77C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "196882DAC34E8007"
+				item: { count: 1, id: "beachparty:palm_bar" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "2A59DECCAFAE370C"
+			rewards: [
+				{
+					id: "1303F7F0BC3E92F8"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "60926A6ED4E755BD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2DEAFD5D6FF980DC"
+				item: { count: 1, id: "beachparty:palm_bar_stool" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 0.0d
+		}
+		{
+			id: "5FD24A07A31D4F73"
+			rewards: [
+				{
+					id: "5FC309B6631CD744"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "4BA736A5922FE80F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "400249DEF363A02C"
+				item: { count: 1, id: "beachparty:beach_chair" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 0.0d
+		}
+		{
+			id: "3A52096994C4D244"
+			rewards: [
+				{
+					id: "6B112E11F1200517"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "0CA90B97C12EA12E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "785DDBBF26492DA8"
+				item: { count: 1, id: "beachparty:palm_chair" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			id: "2E3190FAD0BEA02A"
+			rewards: [
+				{
+					id: "293D7B154F558CCF"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "45D2A0B37EDEF9B5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5FBED2B0F91D0087"
+				item: { count: 1, id: "beachparty:palm_table" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 1.6d
+		}
+		{
+			id: "04566A25EA988A5A"
+			rewards: [
+				{
+					id: "6EA18C2BE498AB77"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "663FC7103E8694F6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "03AA748D562A8670"
+				item: { count: 1, id: "beachparty:hooded_beach_chair" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 1.6d
+		}
+		{
+			id: "2BC427AFB08B9176"
+			rewards: [
+				{
+					id: "39962FFE4136AF00"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "46B0D57A6946BA8B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "61D67ACDFF9C0345"
+				item: { count: 1, id: "beachparty:beach_sun_lounger" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 1.6d
+		}
+		{
+			id: "18CC0FCAB60EF0BF"
+			rewards: [
+				{
+					id: "3EEC1CF4A9D8984E"
+					item: { count: 1, id: "beachparty:thatch" }
+					type: "item"
+				}
+				{
+					id: "54584AB008F403B3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0F7340BBC6E11DB0"
+				item: { count: 1, id: "beachparty:thatch" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 1.6d
+		}
+		{
+			id: "6D963B0E920698C1"
+			rewards: [
+				{
+					id: "0D2B343AB3570BC0"
+					item: { count: 1, id: "minecraft:hay_block" }
+					type: "item"
+				}
+				{
+					id: "43B387AD514A3EFE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "743C124111A8D4D8"
+				item: { count: 1, id: "beachparty:wet_hay_block" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.6d
+		}
+		{
+			id: "47ECB54F9420623D"
+			rewards: [
+				{
+					id: "0AE098AE64441E59"
+					item: { count: 1, id: "beachparty:sandwaves" }
+					type: "item"
+				}
+				{
+					id: "09E9666F41F73395"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1BC012CB8F46DE38"
+				item: { count: 1, id: "beachparty:sandwaves" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 1.6d
+		}
+		{
+			id: "6D44367E60565F1C"
+			rewards: [
+				{
+					id: "10E491BAB63073FB"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "0B4301207CE494FE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4D23E54A8C7FED81"
+				item: { count: 1, id: "beachparty:palm_torch_item" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 1.6d
+		}
+		{
+			id: "751BE7A2D54A2C4F"
+			rewards: [
+				{
+					id: "2A2FB92F508B2632"
+					item: { count: 1, id: "beachparty:palm_planks" }
+					type: "item"
+				}
+				{
+					id: "76043FECF6126F07"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7FBA361A687264F5"
+				item: { count: 1, id: "beachparty:tall_palm_torch" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			id: "2190D84667319DDF"
+			rewards: [
+				{
+					id: "02F3D6A3D4524A8B"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "5DBBCA523037CAFE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4F45CC15E0A2BE63"
+				item: { count: 1, id: "beachparty:mini_fridge" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 3.2d
+		}
+		{
+			id: "387B4EABD0362813"
+			rewards: [
+				{
+					id: "71A8F0AF8EB352AE"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "041E4D0D0AA9DB42"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "666116FE95BF7E2E"
+				item: { count: 1, id: "beachparty:floaty_boat" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 3.2d
+		}
+		{
+			id: "0FF7F082F8DD663E"
+			rewards: [
+				{
+					id: "23ABB44E76C919F2"
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					id: "64E24A724FAC3D5C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "11587B534FABC6DA"
+				item: { count: 1, id: "beachparty:radio" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 3.2d
+		}
+		{
+			id: "6D60A1A2D9FA1CEE"
+			rewards: [{
+				id: "51C7C17185585F97"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "200A10A1A565645A"
+				item: { count: 1, id: "beachparty:beach_goal" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 3.2d
+		}
+		{
+			id: "30FB35287C51B4BF"
+			rewards: [
+				{
+					id: "59B2D565F5C4EBA0"
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					id: "536D95FE1A0B61AC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "20C7CA86AA2309D8"
+				item: { count: 1, id: "beachparty:beach_towel" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.2d
+		}
+		{
+			id: "65DBF5A70D28A5AE"
+			rewards: [
+				{
+					id: "59CBA1A0AF4F8B57"
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					id: "4147D47B01C39681"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1B1A92705B9DFF0B"
+				item: { count: 1, id: "beachparty:beach_parasol" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 3.2d
+		}
+		{
+			id: "2D2994E56D19BCBB"
+			rewards: [
+				{
+					id: "20A0D9AF6BC8BB7B"
+					item: { count: 1, id: "minecraft:glass" }
+					type: "item"
+				}
+				{
+					id: "243D599789F62BBA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1E4BFB9834248F15"
+				item: { count: 1, id: "beachparty:message_in_a_bottle" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 3.2d
+		}
+		{
+			id: "647E2E02A0414877"
+			rewards: [
+				{
+					id: "30F3D2FB0DC1DE70"
+					item: { count: 1, id: "beachparty:seashell" }
+					type: "item"
+				}
+				{
+					id: "7D8E8A679618FB6E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "046AEEF3534517D5"
+				item: { count: 1, id: "beachparty:seashell" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			id: "68DAA3BA6E27E440"
+			rewards: [
+				{
+					id: "1E38CE987CD0D7A0"
+					item: { count: 1, id: "minecraft:dried_kelp" }
+					type: "item"
+				}
+				{
+					id: "221030AAA36A441E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "06F8505ADC00FEBE"
+				item: { count: 1, id: "beachparty:sand_bucket_empty" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 4.8d
+		}
+		{
+			id: "1A482DB74241A651"
+			rewards: [
+				{
+					id: "3654738E867A4A60"
+					item: { count: 1, id: "minecraft:dried_kelp" }
+					type: "item"
+				}
+				{
+					id: "59B7C7798703773D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1AC976A175F232D4"
+				item: { count: 1, id: "beachparty:sand_bucket_filled" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 4.8d
+		}
+		{
+			id: "34DB1E0CCEF31A2F"
+			rewards: [
+				{
+					id: "058D80137D616BAC"
+					item: { count: 1, id: "minecraft:magenta_dye" }
+					type: "item"
+				}
+				{
+					id: "464103351BC6AD6B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7ACB4E14EFF0B761"
+				item: { count: 1, id: "beachparty:pool_noodle" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 4.8d
+		}
+		{
+			id: "5518330040FE8C3F"
+			rewards: [
+				{
+					id: "30CB3F60B5D278C5"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "7F2841B0C629F36C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0D013B7009D3272B"
+				item: { count: 1, id: "beachparty:raw_mussel_meat" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 4.8d
+		}
+		{
+			id: "725DD69FC6E7A14F"
+			rewards: [
+				{
+					id: "630CD97C8BD0CC8B"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "35D4E407574EBBBE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "003818E10F915EE2"
+				item: { count: 1, id: "beachparty:cooked_mussel_meat" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.8d
+		}
+		{
+			id: "667094529067E9F8"
+			rewards: [
+				{
+					id: "2BB1F8E21A92D289"
+					item: { count: 1, id: "beachparty:coconut" }
+					type: "item"
+				}
+				{
+					id: "667DE52D447208CB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "46E955A19C4FCE3A"
+				item: { count: 1, id: "beachparty:coconut" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 4.8d
+		}
+		{
+			id: "6417A493700341AE"
+			rewards: [
+				{
+					id: "4706878CF4FEC238"
+					item: { count: 1, id: "beachparty:coconut" }
+					type: "item"
+				}
+				{
+					id: "1F3D8C5C697D85DE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "36B8AFC3A57E8148"
+				item: { count: 1, id: "beachparty:coconut_open" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 4.8d
+		}
+		{
+			id: "40F97914AC15D8AB"
+			rewards: [
+				{
+					id: "1C0B2535D01FC447"
+					item: { count: 1, id: "beachparty:coconut" }
+					type: "item"
+				}
+				{
+					id: "28E5E135E046825E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "79785D43F0EA7C90"
+				item: { count: 1, id: "beachparty:coconut_cocktail" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.4d
+		}
+		{
+			id: "42E1A93D88AC0239"
+			rewards: [
+				{
+					id: "46C49AAA24276C06"
+					item: { count: 1, id: "minecraft:sugar" }
+					type: "item"
+				}
+				{
+					id: "73EB5A992DD9E799"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "26DED63DC76F666B"
+					item: { count: 1, id: "beachparty:coconut_cocktail" }
+					type: "item"
+				}
+				{
+					id: "1D4EFA355E004313"
+					item: { count: 1, id: "beachparty:sweetberries_cocktail" }
+					type: "item"
+				}
+				{
+					id: "5AF231AF7C9C7EA6"
+					item: { count: 1, id: "beachparty:cocoa_cocktail" }
+					type: "item"
+				}
+				{
+					id: "5CDD5F7BFABBD8FA"
+					item: { count: 1, id: "beachparty:pumpkin_cocktail" }
+					type: "item"
+				}
+				{
+					id: "221A8F23CA7D6F5B"
+					item: { count: 1, id: "beachparty:melon_cocktail" }
+					type: "item"
+				}
+				{
+					id: "4DCEAACA73CA21C0"
+					item: { count: 1, id: "beachparty:honey_cocktail" }
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: 6.4d
+			icon: { id: "beachparty:coconut_cocktail" }
+		}
+		{
+			id: "3D28F196E743D59C"
+			rewards: [
+				{
+					id: "3AE0A6746C8D2F81"
+					item: { count: 1, id: "minecraft:sugar" }
+					type: "item"
+				}
+				{
+					id: "79F0B3B1510A3ECC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "14DB820EAD7DE719"
+				item: { count: 1, id: "beachparty:sweetberries_cocktail" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 6.4d
+		}
+		{
+			id: "5364EFE2E0863DF5"
+			rewards: [
+				{
+					id: "5DAC281E52BBCC98"
+					item: { count: 1, id: "minecraft:sugar" }
+					type: "item"
+				}
+				{
+					id: "79A2B38D20BBA85F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5878EF01A9FF224D"
+				item: { count: 1, id: "beachparty:cocoa_cocktail" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 6.4d
+		}
+		{
+			id: "07F04D7485B13BFD"
+			rewards: [
+				{
+					id: "0D628C30587FD71C"
+					item: { count: 1, id: "minecraft:sugar" }
+					type: "item"
+				}
+				{
+					id: "4516EC19DDF27A72"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7B069A936F7BBDA7"
+				item: { count: 1, id: "beachparty:pumpkin_cocktail" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 6.4d
+		}
+		{
+			id: "6F7E8241094BDDB0"
+			rewards: [
+				{
+					id: "3F30BE3469A90A61"
+					item: { count: 1, id: "minecraft:sugar" }
+					type: "item"
+				}
+				{
+					id: "51213CD72F0A9328"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "462DD413D13E839B"
+				item: { count: 1, id: "beachparty:melon_cocktail" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.4d
+		}
+		{
+			id: "44E4261DB61851FD"
+			rewards: [
+				{
+					id: "23A084849AE2E28B"
+					item: { count: 1, id: "minecraft:honeycomb" }
+					type: "item"
+				}
+				{
+					id: "1EB2F71DFFE3B0DB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "73F6D115FB50665B"
+				item: { count: 1, id: "beachparty:honey_cocktail" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 6.4d
+		}
+		{
+			id: "6FD10CA3FF00BCFA"
+			rewards: [
+				{
+					id: "3AD8F78D92D92C91"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "33CC2534D01276D2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3803713304D007CC"
+				item: { count: 1, id: "beachparty:beach_ball" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 6.4d
+		}
+		{
+			id: "37A16D65AD4CDF37"
+			rewards: [
+				{
+					id: "245F58E6F872751E"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "17216969245A595A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "02AB731E757A1ABE"
+				item: { count: 1, id: "beachparty:beach_hat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "727E2FFDA947563C"
+			rewards: [
+				{
+					id: "2EF6324632A28044"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "4FD23DFB82FC8186"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6B8C8AA5AE429CD7"
+				item: { count: 1, id: "beachparty:sunglasses" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 8.0d
+		}
+		{
+			id: "4CBCFDD45EDB2EF7"
+			rewards: [
+				{
+					id: "3545FFE1C57BC2EE"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "75609316FCC891B4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6E0C1C73F838106F"
+				item: { count: 1, id: "beachparty:trunks" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 8.0d
+		}
+		{
+			id: "02E5410036ADAAEE"
+			rewards: [
+				{
+					id: "14E9DA070456FC91"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "54E474D1CA8BCCAF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "010E00B35F673BD5"
+				item: { count: 1, id: "beachparty:bikini" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 8.0d
+		}
+		{
+			id: "2D1A9363B5471BC5"
+			rewards: [
+				{
+					id: "25A6597C6FB36E2C"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "7FA270C9BACE67EF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "09B86FECA1D371E8"
+				item: { count: 1, id: "beachparty:crocs" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 8.0d
+		}
+		{
+			id: "4B868F7DB39EDA88"
+			rewards: [
+				{
+					id: "414AA5D17538449B"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "20D6AF79893292D5"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "019F3A84FF8C1497"
+				item: { count: 1, id: "beachparty:swim_wings" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "139A551F142AC5B6"
+			rewards: [
+				{
+					id: "52EC559EECE2E9C3"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "2B57F6D7D1DC59B9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "59F404F7ACC44BA8"
+					item: { count: 1, id: "beachparty:rubber_ring_blue" }
+					type: "item"
+				}
+				{
+					id: "6D612D201D714B58"
+					item: { count: 1, id: "beachparty:rubber_ring_pink" }
+					type: "item"
+				}
+				{
+					id: "6393E69BDF1A4E2E"
+					item: { count: 1, id: "beachparty:rubber_ring_stripped" }
+					type: "item"
+				}
+				{
+					id: "6598324E2E7A0358"
+					item: { count: 1, id: "beachparty:rubber_ring_axolotl" }
+					type: "item"
+				}
+				{
+					id: "6AFD548667641583"
+					item: { count: 1, id: "beachparty:rubber_ring_pelican" }
+					type: "item"
+				}
+			]
+			x: 9.6d
+			y: 8.0d
+			icon: { id: "beachparty:rubber_ring_blue" }
+		}
+		{
+			id: "38536F2534B59005"
+			rewards: [
+				{
+					id: "12B1DD99873E9A79"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "7C8C1EF208351B2E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "441CCE87C2821366"
+				item: { count: 1, id: "beachparty:rubber_ring_blue" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 8.0d
+		}
+		{
+			id: "2F1F911CDE69AA8B"
+			rewards: [
+				{
+					id: "3D16DF7C4206D7A2"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "787E9ECDA479EB4C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3A887B6AAE2EED3E"
+				item: { count: 1, id: "beachparty:rubber_ring_pink" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.6d
+		}
+		{
+			id: "39842B38DFB83FDA"
+			rewards: [
+				{
+					id: "3509BEC62F9A9645"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "0076EF8417A2ABFC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1507B8100D669894"
+				item: { count: 1, id: "beachparty:rubber_ring_stripped" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 9.6d
+		}
+		{
+			id: "613713E70CC4A5DA"
+			rewards: [
+				{
+					id: "6BDCF8988D28C24D"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "34419F06F1FD637D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "47AD00287A02C2FA"
+				item: { count: 1, id: "beachparty:rubber_ring_axolotl" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 9.6d
+		}
+		{
+			id: "656E0B65D015D68A"
+			rewards: [
+				{
+					id: "36FF09F6D29E7255"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "16C2368547EDE035"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6A9896F77A8E36E4"
+				item: { count: 1, id: "beachparty:rubber_ring_pelican" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 9.6d
+		}
+	]
+}

@@ -1,0 +1,780 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "modular_routers"
+	group: "2401AD943A650627"
+	icon: { id: "modularrouters:modular_router" }
+	id: "067E6B8BA75B93A6"
+	images: [{
+		height: 5.6d
+		id: "65E6AC6857EC4816"
+		image: "neotechreborn:textures/quests/modular_routers_title.png"
+		rotation: 0.0d
+		width: 14.0d
+		x: -0.5d
+		y: -15.8d
+	}]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "441D3B74567EBD2D"
+			rewards: [{
+				id: "3797BDB7DB8139CF"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{ id: "0B7DAF4C73CA2F8E", type: "checkmark" }]
+			x: -0.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["441D3B74567EBD2D"]
+			id: "48AD0D95B7D70774"
+			rewards: [{
+				id: "0C3FA98733FC4E41"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "030EF3BC492CFDFB"
+				item: { count: 1, id: "modularrouters:modular_router" }
+				type: "item"
+			}]
+			x: -0.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["48AD0D95B7D70774"]
+			id: "3FA33916CD09CA22"
+			rewards: [
+				{
+					id: "164833E07891E32A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3DF2E7A8C5F61419"
+					item: { count: 1, id: "modularrouters:blank_module" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "4004805D3A5627E0"
+				item: { count: 1, id: "modularrouters:blank_module" }
+				type: "item"
+			}]
+			x: -0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["48AD0D95B7D70774"]
+			id: "7667E9C157FD4B54"
+			rewards: [
+				{
+					id: "11B20C09509FDB33"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "79D79C8EBB3B6DBE"
+					item: { count: 1, id: "modularrouters:blank_upgrade" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "5977C072D3382D05"
+				item: { count: 1, id: "modularrouters:blank_upgrade" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["48AD0D95B7D70774"]
+			id: "2F60ED58EA7EF9D1"
+			rewards: [
+				{
+					id: "0F7D0D60CCF381B3"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "0FF0A2F868C5797A"
+					item: { count: 1, id: "modularrouters:augment_core" }
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "720BE745DDB2143E"
+				item: { count: 1, id: "modularrouters:augment_core" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "5E006F01C2487E90"
+			rewards: [{
+				id: "3D04C962DD42A9BA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6B5B2D721742BEB5"
+				item: { count: 1, id: "modularrouters:fast_pickup_augment" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "1D957FCCAAF411E2"
+			rewards: [{
+				id: "02098BD9DCE2E334"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "3BCF25E1475B1CB0"
+				item: { count: 1, id: "modularrouters:filter_round_robin_augment" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "4619AC8F8F433199"
+			rewards: [{
+				id: "0292200C4AD4DEAF"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2537B78B124BC4F3"
+				item: { count: 1, id: "modularrouters:mimic_augment" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "18260D7847C166D1"
+			rewards: [{
+				id: "34B073059DA7880B"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2AD8B04B1F1EAFF7"
+				item: { count: 1, id: "modularrouters:pickup_delay_augment" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "435362662ABAACFE"
+			rewards: [{
+				id: "7FDADC84B74B4842"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2379ABE4792F4B21"
+				item: { count: 1, id: "modularrouters:pushing_augment" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "53ED46F0E387A32B"
+			rewards: [{
+				id: "7B6AB4C39E7F7246"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0BC0B586E6841912"
+				item: { count: 1, id: "modularrouters:range_down_augment" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "0363954C13E093C5"
+			rewards: [{
+				id: "626CFA77EB5E9EEC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1A662255A4656D91"
+				item: { count: 1, id: "modularrouters:range_up_augment" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "1339AD5D9101C8BF"
+			rewards: [{
+				id: "701295891799DCAC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6F51519FF80A22A6"
+				item: { count: 1, id: "modularrouters:redstone_augment" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "4AD575AD8BE7252D"
+			rewards: [{
+				id: "7E8D74C720CF5386"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "124994D6E503DFD1"
+				item: { count: 1, id: "modularrouters:regulator_augment" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "651B81B4456B6E49"
+			rewards: [{
+				id: "432C961F8D760B6A"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "604C8071D4F6FAE1"
+				item: { count: 1, id: "modularrouters:stack_augment" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["2F60ED58EA7EF9D1"]
+			id: "31B2E482FDDA6D83"
+			rewards: [{
+				id: "31C7BFFBFCA7EFF1"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "032BB150649B211E"
+				item: { count: 1, id: "modularrouters:xp_vacuum_augment" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["7667E9C157FD4B54"]
+			id: "591B832FDF6F8259"
+			rewards: [{
+				id: "63C8B5064E4BC8A4"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "00DF361FCBBC9D9F"
+				item: { count: 1, id: "modularrouters:blast_upgrade" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7667E9C157FD4B54"]
+			id: "6637F695F6A535FF"
+			rewards: [{
+				id: "55429774BD12E6B9"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "01208F4B64835424"
+				item: { count: 1, id: "modularrouters:camouflage_upgrade" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["7667E9C157FD4B54"]
+			id: "684797205283917A"
+			rewards: [{
+				id: "08B1DFD5B0F92985"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7EEAE1C09477735C"
+				item: { count: 1, id: "modularrouters:energy_upgrade" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7667E9C157FD4B54"]
+			id: "35856E224E93DCEC"
+			rewards: [{
+				id: "61332C3F3A0F5691"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "507CF84003FC6528"
+				item: { count: 1, id: "modularrouters:fluid_upgrade" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7667E9C157FD4B54"]
+			id: "13E4468C63348997"
+			rewards: [{
+				id: "0D14DBE080C2ADBF"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7CC58FA551A4D243"
+				item: { count: 1, id: "modularrouters:security_upgrade" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["7667E9C157FD4B54"]
+			id: "5A68C27E701029B1"
+			rewards: [{
+				id: "4B50A5F951C23035"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4A9D4FC3E6441ABB"
+				item: { count: 1, id: "modularrouters:speed_upgrade" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["7667E9C157FD4B54"]
+			id: "06EFCB609826BE1B"
+			rewards: [{
+				id: "3B87E4C8AD9C1986"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "42AB24BC3972E282"
+				item: { count: 1, id: "modularrouters:stack_upgrade" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["7667E9C157FD4B54"]
+			id: "304B2D3581AAEFEB"
+			rewards: [{
+				id: "34C2222A60888EBB"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "666F8911D68F14D2"
+				item: { count: 1, id: "modularrouters:sync_upgrade" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "5B227F066182A316"
+			rewards: [{
+				id: "731B72ED37FF8CF8"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "69CBD86DBC6CE1B5"
+				item: { count: 1, id: "modularrouters:activator_module" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "2F53CCB7D529196E"
+			rewards: [{
+				id: "186271EC05290BF3"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "162EE3747A623BF5"
+				item: { count: 1, id: "modularrouters:breaker_module" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "145E2490802CE97B"
+			rewards: [{
+				id: "211548905B125142"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "50DF2129EBFF2D91"
+				item: { count: 1, id: "modularrouters:detector_module" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "0272AB32CC434CE8"
+			rewards: [{
+				id: "2FA4C75D6C7E25ED"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "68E82C9C0F867EDC"
+				item: { count: 1, id: "modularrouters:distributor_module" }
+				type: "item"
+			}]
+			x: -0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "313EE7B5D0D53B24"
+			rewards: [{
+				id: "3224B5DC9DFFE405"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "15590171DB22537D"
+				item: { count: 1, id: "modularrouters:dropper_module" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "7B3FCA47086D7B55"
+			rewards: [{
+				id: "261CF3701468FF1F"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6754CB679DD60B22"
+				item: { count: 1, id: "modularrouters:energy_distributor_module" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "47BEC203444C1D2C"
+			rewards: [{
+				id: "715EEC88945393EB"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "41E9B576ED9D0E4B"
+				item: { count: 1, id: "modularrouters:energy_output_module" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "522BF86A8DDE82FF"
+			rewards: [{
+				id: "03FDC76FE08CA89E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6701C62B22FA9698"
+				item: { count: 1, id: "modularrouters:extruder_module_1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "6A39F8DB8ECBE135"
+			rewards: [{
+				id: "2193A5F371E4304B"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1ECC5C3EEB8FEBEB"
+				item: { count: 1, id: "modularrouters:extruder_module_2" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "2199A89E77057AF2"
+			rewards: [{
+				id: "3E64F6BDA5AFDABC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "372FBF821A0DB357"
+				item: { count: 1, id: "modularrouters:flinger_module" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "4DDB572FC3FDE710"
+			rewards: [{
+				id: "3840D9B301B6BB29"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "39B1C1CD6B49D328"
+				item: { count: 1, id: "modularrouters:fluid_module" }
+				type: "item"
+			}]
+			x: -0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "439B7A0D4E0944B3"
+			rewards: [{
+				id: "1528C57972B69C1B"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5EE35A6D5DE991B2"
+				item: { count: 1, id: "modularrouters:fluid_module_2" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "7C203182C8021607"
+			rewards: [{
+				id: "6AFD51BAD9629F7B"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "36736C993FCFA8A2"
+				item: { count: 1, id: "modularrouters:placer_module" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "50627BC77296D6C6"
+			rewards: [{
+				id: "23B5747EEF36D6CA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "43E3AF35FB60CF40"
+				item: { count: 1, id: "modularrouters:player_module" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "5C5688D3ECBB02EF"
+			rewards: [{
+				id: "379C1E7D26866336"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7CBA865D17413F30"
+				item: { count: 1, id: "modularrouters:puller_module_1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "11E7D5C0037CBC5B"
+			rewards: [{
+				id: "73A55C3F95D28141"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1629B450F662EF72"
+				item: { count: 1, id: "modularrouters:puller_module_2" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "2458C41AF8488607"
+			rewards: [{
+				id: "57E6C22856379C47"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "32C715D1ABFC08A6"
+				item: { count: 1, id: "modularrouters:sender_module_2" }
+				type: "item"
+			}]
+			x: -0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "00C6252120D58EAF"
+			rewards: [{
+				id: "4B1F82E3760EF04F"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2874AAF5DFBC6C95"
+				item: { count: 1, id: "modularrouters:sender_module_1" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "5936E9B2270E8921"
+			rewards: [{
+				id: "34167287A2ADFD98"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4C5049486A4DB20A"
+				item: { count: 1, id: "modularrouters:sender_module_3" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "101C9CB83F5C67A0"
+			rewards: [{
+				id: "61A43EC437CA46F9"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "67C8914846C0B8F0"
+				item: { count: 1, id: "modularrouters:vacuum_module" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3FA33916CD09CA22"]
+			id: "313EC1440A424F06"
+			rewards: [{
+				id: "0022369DE2966468"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6625387D1E3DC228"
+				item: { count: 1, id: "modularrouters:void_module" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7667E9C157FD4B54"]
+			id: "77AFB6E1C7AAC800"
+			rewards: [{
+				id: "06FF70A9F8F0A3D6"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1DC431E49829BC6C"
+				item: { count: 1, id: "modularrouters:muffler_upgrade" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -8.5d
+		}
+	]
+}

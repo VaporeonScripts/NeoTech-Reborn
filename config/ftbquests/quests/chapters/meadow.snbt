@@ -1,0 +1,1983 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "meadow"
+	group: "2E7D4A9C6B1F8305"
+	icon: { id: "meadow:cheese_wheel" }
+	id: "34CD7734C5B82A38"
+	images: [{
+		height: 3.8d
+		id: "683BCB78AC61205F"
+		image: "neotechreborn:textures/quests/meadow_title.png"
+		rotation: 0.0d
+		width: 11.2d
+		x: 5.6d
+		y: -2.9d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0415E56452F70B4C"
+			rewards: [
+				{
+					id: "52626FC7FE2AD6BE"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "583B2341F4C060AA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0DDE4A827BA2FB96"
+				item: { count: 1, id: "meadow:meadow_banner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "19F5AE021F4FA51A"
+			rewards: [
+				{
+					id: "248F4FC2F7C5AF61"
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "0BA3F740D048EBCC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1BCC9D75C2ABB132"
+				item: { count: 1, id: "meadow:fur_helmet" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 0.0d
+		}
+		{
+			id: "5374F4CB1AF74A2D"
+			rewards: [
+				{
+					id: "5D3D026B0C38D44F"
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "1E82B3CAC7D5AC50"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0E1C9132DCC67E3C"
+				item: { count: 1, id: "meadow:fur_chestplate" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 0.0d
+		}
+		{
+			id: "221376FBA87BF2B6"
+			rewards: [
+				{
+					id: "69E5103ABE1544B2"
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "783A3A869E6E5EC0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5B48CC2A3BE555E2"
+				item: { count: 1, id: "meadow:fur_leggings" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 0.0d
+		}
+		{
+			id: "123E52062F7D2CF3"
+			rewards: [
+				{
+					id: "13D52FC9D5308E3C"
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "3EEEFD09D0925139"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "473E042B67CE0556"
+				item: { count: 1, id: "meadow:fur_boots" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 0.0d
+		}
+		{
+			id: "4CD094FE2FE5A4CE"
+			rewards: [
+				{
+					count: 2
+					id: "161F7FE288FC708A"
+					item: { count: 2, id: "meadow:cobbled_limestone" }
+					type: "item"
+				}
+				{
+					id: "190BEFEA4F9A390E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "74E63EAD2560CD85"
+				item: { count: 1, id: "meadow:stove_tiles" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "20BEBD28B6A579AC"
+			rewards: [
+				{
+					count: 2
+					id: "5D4F552B64FF34E7"
+					item: { count: 2, id: "meadow:cobbled_limestone" }
+					type: "item"
+				}
+				{
+					id: "588E71A40AB12AEB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7EB36CC99D7D4BC8"
+				item: { count: 1, id: "meadow:stove_tiles_wood" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 0.0d
+		}
+		{
+			id: "30BD352E12F59791"
+			rewards: [
+				{
+					count: 2
+					id: "6F49FF865E45F48C"
+					item: { count: 2, id: "meadow:cobbled_limestone" }
+					type: "item"
+				}
+				{
+					id: "17B16B7E5403726B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2A49D03EF1D8C360"
+				item: { count: 1, id: "meadow:stove_tiles_lid" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 0.0d
+		}
+		{
+			id: "4B048960E67C6F76"
+			rewards: [
+				{
+					count: 2
+					id: "0F55ED7018B0DADE"
+					item: { count: 2, id: "meadow:cobbled_limestone" }
+					type: "item"
+				}
+				{
+					id: "7627426D84D37D7F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "30395E832EA6D3F6"
+				item: { count: 1, id: "meadow:stove_tiles_bench" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.6d
+		}
+		{
+			id: "18C5B5CEEAB6E0CC"
+			rewards: [
+				{
+					id: "2018A652DD3B1274"
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					id: "40F914B57F7B2F8A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "170C345AAA200850"
+				item: { count: 1, id: "meadow:straw_bed" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 1.6d
+		}
+		{
+			id: "49CFCC4F98586F00"
+			rewards: [
+				{
+					id: "7836F418CD21E9D0"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "4FBA8DF9D12921AA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4F9224ED811E8FF8"
+				item: { count: 1, id: "meadow:watering_can" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 1.6d
+		}
+		{
+			id: "34C2D71295536F49"
+			rewards: [
+				{
+					id: "00DAE3BED5262404"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "119CDB722EA5ED19"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3EEF8C0EA89CE365"
+				item: { count: 1, id: "meadow:milk_can" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 1.6d
+		}
+		{
+			id: "037E7E6215E55B05"
+			rewards: [
+				{
+					id: "7D34337AAFA2B9BF"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "32024358603CE526"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4E4A48F1BF3CD64F"
+				item: { count: 1, id: "meadow:cookpot" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 1.6d
+		}
+		{
+			id: "007992BD64F71CD9"
+			rewards: [
+				{
+					id: "06F0BBC4B26FA587"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "5B2C7D00DEBA6C5D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "02906A55134B2197"
+				item: { count: 1, id: "meadow:fondue_pot" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.6d
+		}
+		{
+			id: "47B6AABB5C067A35"
+			rewards: [
+				{
+					id: "02E4DF88D420CE8D"
+					item: { count: 1, id: "minecraft:campfire" }
+					type: "item"
+				}
+				{
+					id: "0C60F12C36D851EF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "41FDCAEA37E85490"
+				item: { count: 1, id: "meadow:cooking_frame" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 1.6d
+		}
+		{
+			id: "3CB2F2A2FD536736"
+			rewards: [
+				{
+					id: "3E2CADB5159DD745"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "7F641A901E69366C"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5DBF44458DA2034D"
+				item: { count: 1, id: "meadow:woodcutter" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 1.6d
+		}
+		{
+			id: "6CFB0D7CD4D39D4C"
+			rewards: [
+				{
+					id: "438DCF13AB081852"
+					item: { count: 1, id: "meadow:tweed_wool" }
+					type: "item"
+				}
+				{
+					id: "50A60ED56E5D33FA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "745F30AA6BD4ADDA"
+				item: { count: 1, id: "meadow:tweed_wool" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			id: "1D731B50E54C8B86"
+			rewards: [
+				{
+					id: "268AF7125D7752D2"
+					item: { count: 1, id: "meadow:chambray_wool" }
+					type: "item"
+				}
+				{
+					id: "442E9314CF99226A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4A842F7B7E6C7CC4"
+				item: { count: 1, id: "meadow:chambray_wool" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 3.2d
+		}
+		{
+			id: "53F3F678E9EBC643"
+			rewards: [
+				{
+					id: "25E6E6A42C978C48"
+					item: { count: 1, id: "meadow:alpine_poppy" }
+					type: "item"
+				}
+				{
+					id: "77A17C734D2D127F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6B4CFD06A5C0E995"
+				item: { count: 1, id: "meadow:alpine_poppy" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 3.2d
+		}
+		{
+			id: "315CB664FF32AC50"
+			rewards: [
+				{
+					id: "3E1573F887F88290"
+					item: { count: 1, id: "meadow:delphinium" }
+					type: "item"
+				}
+				{
+					id: "5F161E88D610F8C4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "24675FF600E3F64A"
+				item: { count: 1, id: "meadow:delphinium" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 3.2d
+		}
+		{
+			id: "700AB30D802BDEA6"
+			rewards: [
+				{
+					id: "15CC482C1DE8BF60"
+					item: { count: 1, id: "meadow:saxifrage" }
+					type: "item"
+				}
+				{
+					id: "433BCFA85B54B5F1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "50233B47AA6F80AB"
+				item: { count: 1, id: "meadow:saxifrage" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 3.2d
+		}
+		{
+			id: "407ADF8B423260D9"
+			rewards: [
+				{
+					id: "6E08BAF7251F883D"
+					item: { count: 1, id: "meadow:enzian" }
+					type: "item"
+				}
+				{
+					id: "1782AB5615A7F7D3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "20E356B2ED0996CE"
+				item: { count: 1, id: "meadow:enzian" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.2d
+		}
+		{
+			id: "727C6B04B9012251"
+			rewards: [
+				{
+					id: "45412E9C3E267504"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "65F8CB16C487A7BD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2CE5B1B20081B6D5"
+				item: { count: 1, id: "meadow:wooden_cauldron" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 3.2d
+		}
+		{
+			id: "09CE715473B946DA"
+			rewards: [
+				{
+					id: "6A63F4F6E028ED2F"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "69AC370644C9E29F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0F48E9B4722A5F7A"
+				item: { count: 1, id: "meadow:wheelbarrow" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 3.2d
+		}
+		{
+			id: "6556B4387C0E9BBC"
+			rewards: [
+				{
+					id: "7B8250125B1B1C9F"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "4456BCB9F8C9DF25"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1E271D66A0EA13B9"
+				item: { count: 1, id: "meadow:camera" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			id: "193203734C04FE73"
+			rewards: [
+				{
+					id: "05FAA049803AA14C"
+					item: { count: 1, id: "meadow:pine_log" }
+					type: "item"
+				}
+				{
+					id: "188957E6395AB892"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "09E19FDCB9F2EFE9"
+				item: { count: 1, id: "meadow:firewood" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 4.8d
+		}
+		{
+			id: "4583E391E3B0C88F"
+			rewards: [
+				{
+					id: "767554DB8D951721"
+					item: { count: 1, id: "meadow:climbing_rope" }
+					type: "item"
+				}
+				{
+					id: "3CB0A9F201F7D7F7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "27F4B9B234202F20"
+				item: { count: 1, id: "meadow:climbing_rope" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 4.8d
+		}
+		{
+			id: "14F1AE6009678563"
+			rewards: [
+				{
+					id: "50848B25D1BEBBE8"
+					item: { count: 1, id: "meadow:rustic_wool" }
+					type: "item"
+				}
+				{
+					id: "5D2FF20A9BA846C0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "12199AAC6E7C867D"
+				item: { count: 1, id: "meadow:rustic_wool" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 4.8d
+		}
+		{
+			id: "31CFA444E8BCC908"
+			rewards: [
+				{
+					id: "06189EBD848AB979"
+					item: { count: 1, id: "meadow:small_fir" }
+					type: "item"
+				}
+				{
+					id: "0DB9408B6A9D5510"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "38E61A222ABA2FBF"
+				item: { count: 1, id: "meadow:small_fir" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 4.8d
+		}
+		{
+			id: "61607D72DD9438ED"
+			rewards: [
+				{
+					id: "03289C6AB37EB910"
+					item: { count: 1, id: "meadow:fire_lily" }
+					type: "item"
+				}
+				{
+					id: "6C3DDFDD7FDD7C9F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "22D66A7C468B1076"
+				item: { count: 1, id: "meadow:fire_lily" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.8d
+		}
+		{
+			id: "550FF18299AC3C1F"
+			rewards: [
+				{
+					id: "6BC22077866C6CBF"
+					item: { count: 1, id: "meadow:eriophorum" }
+					type: "item"
+				}
+				{
+					id: "68B0B97031BD6FB2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "40DC932665F9B44A"
+				item: { count: 1, id: "meadow:eriophorum" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 4.8d
+		}
+		{
+			id: "38448900EC5B5D39"
+			rewards: [
+				{
+					id: "63082463E9ED3E52"
+					item: { count: 1, id: "meadow:tall_eriophorum" }
+					type: "item"
+				}
+				{
+					id: "2103F183E94228F1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5DB9D46F530FD2B7"
+				item: { count: 1, id: "meadow:tall_eriophorum" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 4.8d
+		}
+		{
+			id: "511178D4F4FEE6AF"
+			rewards: [
+				{
+					id: "0AE988D58DAD2010"
+					item: { count: 1, id: "meadow:doormat" }
+					type: "item"
+				}
+				{
+					id: "6C078640D5ECF673"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0CE963EBF7775220"
+				item: { count: 1, id: "meadow:doormat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.4d
+		}
+		{
+			id: "4E89762B3FD101FF"
+			rewards: [
+				{
+					id: "2D76918FC947411C"
+					item: { count: 1, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+				{
+					id: "21E84C2D49A68E7B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2354DFFDB773DC95"
+				item: { count: 1, id: "meadow:wooden_flower_pot_big" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 6.4d
+		}
+		{
+			id: "7B7DC0E937D46436"
+			rewards: [
+				{
+					id: "499835BF91DD7BA4"
+					item: { count: 1, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+				{
+					id: "292456BBBFF34E83"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "79079A0595126D49"
+				item: { count: 1, id: "meadow:wooden_flower_pot_small" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 6.4d
+		}
+		{
+			id: "101EC2B7F390C47F"
+			rewards: [
+				{
+					id: "77BF170E8040E749"
+					item: { count: 1, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+				{
+					id: "322951DD276C80F9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "336C70E0C3249687"
+				item: { count: 1, id: "meadow:wooden_flower_box" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 6.4d
+		}
+		{
+			id: "5EBA340A1719688C"
+			rewards: [
+				{
+					id: "52D20035E293B64C"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "4025F3491A91024A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "71659171144383BB"
+				item: { count: 1, id: "meadow:oil_lantern" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 6.4d
+		}
+		{
+			id: "5FFE942C93F12322"
+			rewards: [
+				{
+					id: "3BEB280107EDE3D2"
+					item: { count: 1, id: "meadow:plaid_wool" }
+					type: "item"
+				}
+				{
+					id: "3421EF1787E6E41B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "00D7BED77ED40E67"
+				item: { count: 1, id: "meadow:plaid_wool" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.4d
+		}
+		{
+			id: "1C1877C8C21BD3AB"
+			rewards: [
+				{
+					id: "73D62DEC6D65FDD2"
+					item: { count: 1, id: "meadow:warped_wool" }
+					type: "item"
+				}
+				{
+					id: "6F7BF9EBC98EA756"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "79857563749EC520"
+				item: { count: 1, id: "meadow:warped_wool" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 6.4d
+		}
+		{
+			id: "351D1FA70C8DEB47"
+			rewards: [
+				{
+					id: "13308F3584A5F8FA"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "2F7D4C6CF169C1F4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1349F8AFBCD93BCA"
+				item: { count: 1, id: "meadow:pine_sapling" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 6.4d
+		}
+		{
+			id: "0FE1796D3DF9BFF2"
+			rewards: [
+				{
+					id: "3A591E0C36A9C588"
+					item: { count: 1, id: "meadow:pine_log" }
+					type: "item"
+				}
+				{
+					id: "4ABD4F6D6335A3F0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "3FDC4B2E291FB6FB"
+				item: { count: 1, id: "meadow:pine_log" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "79D9500BE96A7CA6"
+			rewards: [
+				{
+					id: "0518876BBA9A4638"
+					item: { count: 1, id: "meadow:pine_planks" }
+					type: "item"
+				}
+				{
+					id: "73951CCB89565149"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0B41B5E1625D08DD"
+				item: { count: 1, id: "meadow:pine_cheese_rack" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 8.0d
+		}
+		{
+			id: "2585CFF715D9C873"
+			rewards: [
+				{
+					id: "78507F435126573A"
+					item: { count: 1, id: "meadow:jacquard_wool" }
+					type: "item"
+				}
+				{
+					id: "194F645FE7C3E5B4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4711A9ED1E1E269F"
+				item: { count: 1, id: "meadow:jacquard_wool" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 8.0d
+		}
+		{
+			id: "083DC2E997B8FAE0"
+			rewards: [
+				{
+					id: "73589E744520103D"
+					item: { count: 1, id: "meadow:pine_planks" }
+					type: "item"
+				}
+				{
+					id: "4A6BA3C7E44285DA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "72680A8D8388EA05"
+				item: { count: 1, id: "meadow:pine_window" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 8.0d
+		}
+		{
+			id: "48CD1DC73F4B3346"
+			rewards: [
+				{
+					id: "1BC86444C982E248"
+					item: { count: 1, id: "meadow:pine_planks" }
+					type: "item"
+				}
+				{
+					id: "09A73E739E255405"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "38B14D104A77E273"
+				item: { count: 1, id: "meadow:pine_table" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 8.0d
+		}
+		{
+			id: "7EC5BCEE0D4E55B6"
+			rewards: [
+				{
+					id: "1375A23328BAC365"
+					item: { count: 1, id: "meadow:pine_planks" }
+					type: "item"
+				}
+				{
+					id: "0E5577310D9A8CAB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "311C56F78426B7BA"
+				item: { count: 1, id: "meadow:pine_bench" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "74763B87076E1956"
+			rewards: [
+				{
+					id: "68A522A9841E7E28"
+					item: { count: 1, id: "meadow:pine_planks" }
+					type: "item"
+				}
+				{
+					id: "3BD2F777948B8C31"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7F1A89D1EB6961EF"
+				item: { count: 1, id: "meadow:pine_chair" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 8.0d
+		}
+		{
+			id: "7EB73F229B6A5FA6"
+			rewards: [
+				{
+					id: "3B931D734B1CE68E"
+					item: { count: 1, id: "minecraft:milk_bucket" }
+					type: "item"
+				}
+				{
+					id: "362E51D0519F2DB9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "43A553CFC77E28B2"
+				item: { count: 1, id: "meadow:cheese_form" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 8.0d
+		}
+		{
+			id: "5B44DDB06E69A77B"
+			rewards: [
+				{
+					id: "1E2A92D88315364F"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "77E690A20B815692"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "31C546F9F8B732A7"
+				item: { count: 1, id: "meadow:cheese_wheel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.6d
+		}
+		{
+			id: "076E7788EC8FFD2A"
+			rewards: [
+				{
+					id: "605889A927C7D4E2"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "1123B834AE915C11"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "08DA04D7366D4BAA"
+				item: { count: 1, id: "meadow:sheep_cheese_wheel" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 9.6d
+		}
+		{
+			id: "66F6E85543C914F2"
+			rewards: [
+				{
+					id: "06BBD7414275C3F2"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "40B364CC21D38758"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7782A8275EAFA093"
+				item: { count: 1, id: "meadow:grain_cheese_wheel" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 9.6d
+		}
+		{
+			id: "44B19073A89899D1"
+			rewards: [
+				{
+					id: "7EDCD3E24F3C2721"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "4D2F8B76A9CBCFAB"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "414B58B332C220EF"
+				item: { count: 1, id: "meadow:amethyst_cheese_wheel" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 9.6d
+		}
+		{
+			id: "54D6E79384114A45"
+			rewards: [
+				{
+					id: "54480AD874E5D37E"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "65449B3C25C2A927"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1E420D952F708F0E"
+				item: { count: 1, id: "meadow:goat_cheese_wheel" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 9.6d
+		}
+		{
+			id: "21C55D0C044A5D26"
+			rewards: [
+				{
+					id: "6A5B23DDDEF2C852"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "1C208E94237E52CC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "11DC80F66C950F98"
+				item: { count: 1, id: "meadow:buffalo_cheese_wheel" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.6d
+		}
+		{
+			id: "6722234B5436B78C"
+			rewards: [
+				{
+					id: "20B47537C6BB796B"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "34D0E8F3CA7C64C6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0486AD6F4CCEC918"
+				item: { count: 1, id: "meadow:warped_cheese_wheel" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 9.6d
+		}
+		{
+			id: "26093CFDAF24065D"
+			rewards: [
+				{
+					id: "62E5F2469DBDC038"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "7C50528F0405A974"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0266E2F29E7A351F"
+				item: { count: 1, id: "meadow:cheesecake" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 9.6d
+		}
+		{
+			id: "0B97B8E19C63C5A1"
+			rewards: [
+				{
+					id: "76DDE1F251A221FE"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "287972D52A2B6915"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "58F6CC8023BCD783"
+				item: { count: 1, id: "meadow:cheese_tart" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.2d
+		}
+		{
+			id: "6AD81D23F998700A"
+			rewards: [
+				{
+					id: "0C6981074DEE2361"
+					item: { count: 1, id: "meadow:cheese_slice" }
+					type: "item"
+				}
+				{
+					id: "306C4DCFE38F87C7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5ED588EF35F66BD9"
+				item: { count: 1, id: "meadow:cheese_slice" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 11.2d
+		}
+		{
+			id: "15AF27A4AC3AA4BE"
+			rewards: [
+				{
+					id: "4CB8426C9D699493"
+					item: { count: 1, id: "meadow:sheep_cheese_slice" }
+					type: "item"
+				}
+				{
+					id: "6DF955438E76EA71"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "625635339119160F"
+				item: { count: 1, id: "meadow:sheep_cheese_slice" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 11.2d
+		}
+		{
+			id: "186627522C076C06"
+			rewards: [
+				{
+					id: "22A106705A3E218B"
+					item: { count: 1, id: "meadow:grain_cheese_slice" }
+					type: "item"
+				}
+				{
+					id: "7B10CA6752F77975"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "733FED84871BE162"
+				item: { count: 1, id: "meadow:grain_cheese_slice" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 11.2d
+		}
+		{
+			id: "62BEF9E466D45C40"
+			rewards: [
+				{
+					id: "21484E516679949F"
+					item: { count: 1, id: "meadow:amethyst_cheese_slice" }
+					type: "item"
+				}
+				{
+					id: "7E9BAB1AE68B01F9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0BE26049B2FF006E"
+				item: { count: 1, id: "meadow:amethyst_cheese_slice" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 11.2d
+		}
+		{
+			id: "363001D6A15AB1A2"
+			rewards: [
+				{
+					id: "2C45F030AA399DDB"
+					item: { count: 1, id: "meadow:goat_cheese_slice" }
+					type: "item"
+				}
+				{
+					id: "1430B3814D811078"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "473F96903212C691"
+				item: { count: 1, id: "meadow:goat_cheese_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 11.2d
+		}
+		{
+			id: "508486339720B615"
+			rewards: [
+				{
+					id: "55A7CCCD1BDF17A2"
+					item: { count: 1, id: "meadow:buffalo_cheese_slice" }
+					type: "item"
+				}
+				{
+					id: "07BA4636C26619D3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6080F8C94042385A"
+				item: { count: 1, id: "meadow:buffalo_cheese_slice" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 11.2d
+		}
+		{
+			id: "1E9E0DBE3C3D90FA"
+			rewards: [
+				{
+					id: "5EA33A9014ED8520"
+					item: { count: 1, id: "meadow:warped_cheese_slice" }
+					type: "item"
+				}
+				{
+					id: "768E2E6F329FE643"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7A1E0680A08974D5"
+				item: { count: 1, id: "meadow:warped_cheese_slice" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 11.2d
+		}
+		{
+			id: "2554626F73F2879D"
+			rewards: [
+				{
+					id: "1129EE8E03314E1D"
+					item: { count: 1, id: "meadow:cheesecake_slice" }
+					type: "item"
+				}
+				{
+					id: "1A2E919D0EE1A190"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "254D6EB3FEE663F5"
+				item: { count: 1, id: "meadow:cheesecake_slice" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.8d
+		}
+		{
+			id: "192CDF88477A2CD3"
+			rewards: [
+				{
+					id: "7A304F8B88F6FE23"
+					item: { count: 1, id: "meadow:cheese_tart_slice" }
+					type: "item"
+				}
+				{
+					id: "4DDFCC67B4CA5931"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "75A1164A5255BF82"
+				item: { count: 1, id: "meadow:cheese_tart_slice" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 12.8d
+		}
+		{
+			id: "6B2F6427B7A33ADA"
+			rewards: [
+				{
+					id: "425A88CE9919545A"
+					item: { count: 1, id: "meadow:limestone" }
+					type: "item"
+				}
+				{
+					id: "1CFD1398CDF571E6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "406DAC7F8D87BFB3"
+				item: { count: 1, id: "meadow:limestone" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 12.8d
+		}
+		{
+			id: "2039DD177D6F090C"
+			rewards: [
+				{
+					id: "31F90ADA6953BBE9"
+					item: { count: 1, id: "meadow:limestone" }
+					type: "item"
+				}
+				{
+					id: "669A83D68275F9DD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "49353C6ECC4E58EA"
+				item: { count: 1, id: "meadow:stone_table" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 12.8d
+		}
+		{
+			id: "01B262DCE85B6F13"
+			rewards: [
+				{
+					id: "51945AE490BB2733"
+					item: { count: 1, id: "meadow:limestone" }
+					type: "item"
+				}
+				{
+					id: "185BD45D77E293FD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6E5FADA360F381C9"
+				item: { count: 1, id: "meadow:stone_bench" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 12.8d
+		}
+		{
+			id: "05D0BE501494D9B2"
+			rewards: [
+				{
+					id: "2BDBA1C1CB2E3947"
+					item: { count: 1, id: "meadow:rennet" }
+					type: "item"
+				}
+				{
+					id: "1E1C135E33B68272"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2F6B4142BEDC9826"
+				item: { count: 1, id: "meadow:rennet" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 12.8d
+		}
+		{
+			id: "7686CB2B414C37B7"
+			rewards: [
+				{
+					id: "5F0F7E63DD176E9C"
+					item: { count: 1, id: "meadow:alpine_salt" }
+					type: "item"
+				}
+				{
+					id: "579791AB8ACF4C63"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "240FDB1312FABC70"
+				item: { count: 1, id: "meadow:alpine_salt" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 12.8d
+		}
+		{
+			id: "13BFCB7B207F7357"
+			rewards: [
+				{
+					id: "7E790A2B3AF3A3F1"
+					item: { count: 1, id: "meadow:cheese_sandwich" }
+					type: "item"
+				}
+				{
+					id: "610BE1BEC7D64448"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1B99BF1245C88E5A"
+				item: { count: 1, id: "meadow:cheese_sandwich" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 12.8d
+		}
+		{
+			id: "0A2B96B614834D32"
+			rewards: [
+				{
+					id: "56143D71A1D119C9"
+					item: { count: 1, id: "meadow:cheese_roll" }
+					type: "item"
+				}
+				{
+					id: "4BD3AA980D2FFBE0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6538218283F3AD02"
+				item: { count: 1, id: "meadow:cheese_roll" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.4d
+		}
+		{
+			id: "2812D50A3DA2AC3B"
+			rewards: [
+				{
+					id: "3E55FC4979908D8E"
+					item: { count: 1, id: "meadow:raw_buffalo_meat" }
+					type: "item"
+				}
+				{
+					id: "09A0BA062790CCC6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "2D859664193249A4"
+				item: { count: 1, id: "meadow:raw_buffalo_meat" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 14.4d
+		}
+		{
+			id: "233EF8627D991A43"
+			rewards: [
+				{
+					id: "4C48477D20C2543A"
+					item: { count: 1, id: "meadow:raw_buffalo_meat" }
+					type: "item"
+				}
+				{
+					id: "4BEC28BBE1C25929"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "65D2237F0F4D3C1E"
+				item: { count: 1, id: "meadow:cooked_buffalo_meat" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 14.4d
+		}
+		{
+			id: "3E51CDDC9F5E134C"
+			rewards: [
+				{
+					id: "42D8361FC9606138"
+					item: { count: 1, id: "meadow:raw_buffalo_meat" }
+					type: "item"
+				}
+				{
+					id: "5A82B7C02FF55A2B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5C34DE369FE0B948"
+				item: { count: 1, id: "meadow:roasted_buffalo_ham" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 14.4d
+		}
+		{
+			id: "6E200C625E21754A"
+			rewards: [
+				{
+					id: "75B2822DF443DC4E"
+					item: { count: 1, id: "meadow:raw_buffalo_meat" }
+					type: "item"
+				}
+				{
+					id: "15DF7776EEA8FB71"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7AD3664AED3A0FF3"
+				item: { count: 1, id: "meadow:sausage_with_cheese" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 14.4d
+		}
+		{
+			id: "7C88110B8D3E47B1"
+			rewards: [
+				{
+					id: "42E4DB3090B4BB34"
+					item: { count: 1, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+				{
+					id: "3D5FA259F19D1992"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "6FB06EE92B226BAC"
+				item: { count: 1, id: "meadow:wooden_bucket" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 14.4d
+		}
+		{
+			id: "53AEA9D2D8923D8A"
+			rewards: [
+				{
+					id: "03519AEB6B1D44B9"
+					item: { count: 1, id: "meadow:wooden_sheep_milk_bucket" }
+					type: "item"
+				}
+				{
+					id: "34C5FF8D36138620"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "5F8FF1A03C1EB8BD"
+				item: { count: 1, id: "meadow:wooden_sheep_milk_bucket" }
+				type: "item"
+			}]
+			x: 9.6d
+			y: 14.4d
+		}
+		{
+			id: "5BA15CFDA2477668"
+			rewards: [
+				{
+					id: "1ED2234AF1ECCBA2"
+					item: { count: 1, id: "meadow:wooden_grain_milk_bucket" }
+					type: "item"
+				}
+				{
+					id: "1A88A03EE129FFAA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "20C478BE00DEBDA9"
+				item: { count: 1, id: "meadow:wooden_grain_milk_bucket" }
+				type: "item"
+			}]
+			x: 11.2d
+			y: 14.4d
+		}
+		{
+			id: "7A95B8123C68EFF0"
+			rewards: [
+				{
+					id: "1841508478371FED"
+					item: { count: 1, id: "meadow:wooden_amethyst_milk_bucket" }
+					type: "item"
+				}
+				{
+					id: "7D6B611A8C6E89CA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "26B28D9F9F8F8157"
+				item: { count: 1, id: "meadow:wooden_amethyst_milk_bucket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			id: "33C8D4AE008E04E4"
+			rewards: [
+				{
+					id: "4D575E6E3BAAE923"
+					item: { count: 1, id: "meadow:wooden_goat_milk_bucket" }
+					type: "item"
+				}
+				{
+					id: "592F8732FDC523A1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "21A0DE569992E75F"
+				item: { count: 1, id: "meadow:wooden_goat_milk_bucket" }
+				type: "item"
+			}]
+			x: 1.6d
+			y: 16.0d
+		}
+		{
+			id: "249A2137E0B447CF"
+			rewards: [
+				{
+					id: "0E1EA78A11FBD20A"
+					item: { count: 1, id: "meadow:wooden_buffalo_milk_bucket" }
+					type: "item"
+				}
+				{
+					id: "0269FE75E601F210"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "11DDF7656E8216C8"
+				item: { count: 1, id: "meadow:wooden_buffalo_milk_bucket" }
+				type: "item"
+			}]
+			x: 3.2d
+			y: 16.0d
+		}
+		{
+			id: "7823FACF8E3EA6A6"
+			rewards: [
+				{
+					id: "3B4FA8DCD7339576"
+					item: { count: 1, id: "meadow:wooden_warped_milk_bucket" }
+					type: "item"
+				}
+				{
+					id: "2917970DB3F91C75"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "7D5C93A1CCD2416A"
+				item: { count: 1, id: "meadow:wooden_warped_milk_bucket" }
+				type: "item"
+			}]
+			x: 4.8d
+			y: 16.0d
+		}
+		{
+			id: "27DA3D312215FBEE"
+			rewards: [
+				{
+					id: "77E5A88D1D78D7B5"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "06DCC74D92184F54"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "62D3EBE104C2594C"
+				structure: "meadow:chalet"
+				type: "structure"
+			}]
+			x: 6.4d
+			y: 16.0d
+		}
+		{
+			id: "0042D1D719C8E42A"
+			rewards: [
+				{
+					id: "781193F5C9B653B8"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "654FE177F5B7E42D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "1B1442183969C591"
+				structure: "meadow:chapel"
+				type: "structure"
+			}]
+			x: 8.0d
+			y: 16.0d
+		}
+		{
+			id: "017E9F818D99D331"
+			rewards: [
+				{
+					id: "3E75B7C51F348B07"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "7E2BD03BC8967EE3"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "4EEDF3DD2440B706"
+				structure: "meadow:logging_camp"
+				type: "structure"
+			}]
+			x: 9.6d
+			y: 16.0d
+		}
+		{
+			id: "1EB885429B6C2815"
+			rewards: [
+				{
+					id: "170B1EF2C160828D"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "1428442A1180E0FA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "00243E0408CFF125"
+				structure: "meadow:monument"
+				type: "structure"
+			}]
+			x: 11.2d
+			y: 16.0d
+		}
+		{
+			id: "1A686375D3D16E52"
+			rewards: [
+				{
+					id: "4C6BA0BD4A5C2CC4"
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "5FBC611216302BFA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0F88AED97F845EFF"
+				structure: "meadow:observation_post"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 17.6d
+		}
+	]
+}
