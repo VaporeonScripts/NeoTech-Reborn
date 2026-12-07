@@ -3,27 +3,7 @@
 	default_quest_shape: ""
 	filename: "relics"
 	group: "56A66C57DE55E953"
-	icon: {
-		components: {
-			"relics:data": {
-				abilities: {
-					abilities: {
-						rewind: {
-							stats: {
-								time: {
-									initialQuality: 1
-								}
-							}
-						}
-					}
-					synergies: { }
-				}
-				leveling: { }
-				statistic: { }
-			}
-		}
-		id: "relics:clot_of_time"
-	}
+	icon: { id: "relics:clot_of_time" }
 	id: "775FD9662F4BD788"
 	images: [{
 		height: 3.8d
@@ -43,10 +23,7 @@
 				{
 					count: 2
 					id: "38539ED78E9EC036"
-					item: {
-						count: 1
-						id: "aquaculture:jellyfish"
-					}
+					item: { count: 1, id: "aquaculture:jellyfish" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -63,7 +40,45 @@
 			]
 			tasks: [{
 				id: "2D014CA573D943E4"
-				item: { components: { "relics:data": { abilities: { abilities: { regeneration: { stats: { max_health: { initialQuality: 9 }, regeneration: { } } }, shock: { stats: { bounces: { initialQuality: 6 }, cooldown: { initialQuality: 6 }, damage: { initialQuality: 3 }, damage_modifier: { initialQuality: 7 }, distance: { initialQuality: 5 }, duration: { initialQuality: 8 }, knockback: { initialQuality: 10 }, paralysis: { initialQuality: 9 }, radius: { initialQuality: 7 }, rings: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:jellyfish_necklace" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									regeneration: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											max_health: { initialQuality: 9 }
+											regeneration: { }
+										}
+									}
+									shock: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											bounces: { initialQuality: 6 }
+											cooldown: { initialQuality: 6 }
+											damage: { initialQuality: 3 }
+											damage_modifier: { initialQuality: 7 }
+											distance: { initialQuality: 5 }
+											duration: { initialQuality: 8 }
+											knockback: { initialQuality: 10 }
+											paralysis: { initialQuality: 9 }
+											radius: { initialQuality: 7 }
+											rings: { initialQuality: 8 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "relics:jellyfish_necklace"
+				}
 				type: "item"
 			}]
 			x: -6.0d
@@ -97,10 +112,7 @@
 				{
 					count: 2
 					id: "37E320181435F2FE"
-					item: {
-						count: 1
-						id: "minecraft:slime_ball"
-					}
+					item: { count: 1, id: "minecraft:slime_ball" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -117,7 +129,32 @@
 			]
 			tasks: [{
 				id: "27614A2BE02A9C66"
-				item: { components: { "relics:data": { abilities: { abilities: { bounce: { stats: { damage: { initialQuality: 1 }, damage_modifier: { initialQuality: 1 }, power: { initialQuality: 1 }, radius: { initialQuality: 8 }, stun: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:springy_boot" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									bounce: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											damage: { initialQuality: 1 }
+											damage_modifier: { initialQuality: 1 }
+											power: { initialQuality: 1 }
+											radius: { initialQuality: 8 }
+											stun: { initialQuality: 3 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "relics:springy_boot"
+				}
 				type: "item"
 			}]
 			x: -2.0d
@@ -130,9 +167,7 @@
 					id: "5E99B50B47A12ADB"
 					item: {
 						components: {
-							"minecraft:potion_contents": {
-								potion: "ars_nouveau:mana_regen_potion_long"
-							}
+							"minecraft:potion_contents": { potion: "ars_nouveau:mana_regen_potion_long" }
 						}
 						count: 1
 						id: "minecraft:potion"
@@ -152,7 +187,32 @@
 			]
 			tasks: [{
 				id: "171D0C057FB8EF73"
-				item: { components: { "relics:data": { abilities: { abilities: { absorption: { stats: { chain_damage_reduction: { initialQuality: 10 }, distribution_radius: { initialQuality: 7 }, healing_conversion: { initialQuality: 6 }, mana_per_damage: { initialQuality: 4 }, reflect_window: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:cloak_of_concealment" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									absorption: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											chain_damage_reduction: { initialQuality: 10 }
+											distribution_radius: { initialQuality: 7 }
+											healing_conversion: { initialQuality: 6 }
+											mana_per_damage: { initialQuality: 4 }
+											reflect_window: { initialQuality: 1 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:cloak_of_concealment"
+				}
 				type: "item"
 			}]
 			x: 4.0d
@@ -196,7 +256,32 @@
 			]
 			tasks: [{
 				id: "65B8BE3F3E21202E"
-				item: { components: { "relics:data": { abilities: { abilities: { pyroclastic: { stats: { fire_damage_bonus: { initialQuality: 10 }, fire_regeneration: { initialQuality: 2 }, magic_fire_damage: { initialQuality: 1 }, paralysis_chance: { initialQuality: 10 }, paralysis_duration: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:flaming_bracer" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									pyroclastic: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											fire_damage_bonus: { initialQuality: 10 }
+											fire_regeneration: { initialQuality: 2 }
+											magic_fire_damage: { initialQuality: 1 }
+											paralysis_chance: { initialQuality: 10 }
+											paralysis_duration: { initialQuality: 2 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:flaming_bracer"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -208,10 +293,7 @@
 				{
 					count: 2
 					id: "54EA533C08BDC8DC"
-					item: {
-						count: 1
-						id: "endermanoverhaul:bubble_pearl"
-					}
+					item: { count: 1, id: "endermanoverhaul:bubble_pearl" }
 					type: "item"
 				}
 				{
@@ -227,7 +309,32 @@
 			]
 			tasks: [{
 				id: "44C4ECFA29DB4F48"
-				item: { components: { "relics:data": { abilities: { abilities: { stasis: { stats: { blinding_duration: { initialQuality: 8 }, blinding_radius: { initialQuality: 10 }, charge_regen_time: { initialQuality: 8 }, max_charges: { initialQuality: 5 }, protection_radius: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:quantum_bubble" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									stasis: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											blinding_duration: { initialQuality: 8 }
+											blinding_radius: { initialQuality: 10 }
+											charge_regen_time: { initialQuality: 8 }
+											max_charges: { initialQuality: 5 }
+											protection_radius: { initialQuality: 10 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:quantum_bubble"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -238,10 +345,7 @@
 			rewards: [
 				{
 					id: "66B277822BB2C629"
-					item: {
-						count: 1
-						id: "mekanismtools:refined_glowstone_shield"
-					}
+					item: { count: 1, id: "mekanismtools:refined_glowstone_shield" }
 					type: "item"
 				}
 				{
@@ -257,7 +361,50 @@
 			]
 			tasks: [{
 				id: "4BC46C2A338CA457"
-				item: { components: { "ars_nouveau:spell_caster": { spells: { 0: { color: { b: 180, g: 25, r: 255, type: "ars_nouveau:constant" }, name: "", particleTimeline: { }, recipe: [ ], sound: { } } } }, "relics:data": { abilities: { abilities: { sentinel: { stats: { max_glyphs: { initialQuality: 1 }, propagation_chance: { initialQuality: 7 }, propagation_radius: { initialQuality: 9 }, propagation_targets: { initialQuality: 7 }, resistance_duration: { initialQuality: 6 }, resistance_reduction: { initialQuality: 9 }, trigger_chance: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:emblem_of_defense" }
+				item: {
+					components: {
+						"ars_nouveau:spell_caster": {
+							spells: {
+								0: {
+									color: {
+										b: 180
+										g: 25
+										id: "ars_nouveau:constant"
+										r: 255
+									}
+									name: ""
+									particleTimeline: { }
+									recipe: [ ]
+									sound: { }
+								}
+							}
+						}
+						"relics:data": {
+							abilities: {
+								abilities: {
+									sentinel: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											max_glyphs: { initialQuality: 1 }
+											propagation_chance: { initialQuality: 7 }
+											propagation_radius: { initialQuality: 9 }
+											propagation_targets: { initialQuality: 7 }
+											resistance_duration: { initialQuality: 6 }
+											resistance_reduction: { initialQuality: 9 }
+											trigger_chance: { initialQuality: 4 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:emblem_of_defense"
+				}
 				type: "item"
 			}]
 			x: -2.0d
@@ -270,9 +417,7 @@
 					id: "2D53EE7852741FCC"
 					item: {
 						components: {
-							"minecraft:potion_contents": {
-								potion: "ars_nouveau:mana_regen_potion_long"
-							}
+							"minecraft:potion_contents": { potion: "ars_nouveau:mana_regen_potion_long" }
 						}
 						count: 1
 						id: "minecraft:potion"
@@ -292,7 +437,31 @@
 			]
 			tasks: [{
 				id: "03B745F78BB150EA"
-				item: { components: { "relics:data": { abilities: { abilities: { resonance: { stats: { debt_cost_increase: { initialQuality: 2 }, mana_per_health: { initialQuality: 2 }, mana_regen_bonus: { initialQuality: 1 }, max_mana_bonus: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:mana_ring" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									resonance: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											debt_cost_increase: { initialQuality: 2 }
+											mana_per_health: { initialQuality: 2 }
+											mana_regen_bonus: { initialQuality: 1 }
+											max_mana_bonus: { initialQuality: 9 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:mana_ring"
+				}
 				type: "item"
 			}]
 			x: 4.0d
@@ -306,9 +475,7 @@
 					item: {
 						components: {
 							"minecraft:stored_enchantments": {
-								levels: {
-									"minecraft:infinity": 1
-								}
+								levels: { "minecraft:infinity": 1 }
 							}
 						}
 						count: 1
@@ -329,7 +496,34 @@
 			]
 			tasks: [{
 				id: "6AC809F6F6D57392"
-				item: { components: { "relics:data": { abilities: { abilities: { thrift: { stats: { combo_duration: { initialQuality: 7 }, combo_max_stacks: { initialQuality: 4 }, combo_regen_bonus_per_cast: { initialQuality: 6 }, free_cast_chance: { initialQuality: 6 }, mana_cost_reduction: { initialQuality: 7 }, refund_delay: { initialQuality: 10 }, refund_percent: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:ring_of_thrift" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									thrift: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											combo_duration: { initialQuality: 7 }
+											combo_max_stacks: { initialQuality: 4 }
+											combo_regen_bonus_per_cast: { initialQuality: 6 }
+											free_cast_chance: { initialQuality: 6 }
+											mana_cost_reduction: { initialQuality: 7 }
+											refund_delay: { initialQuality: 10 }
+											refund_percent: { initialQuality: 6 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:ring_of_thrift"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -340,10 +534,7 @@
 			rewards: [
 				{
 					id: "79DE7262CA949F3E"
-					item: {
-						count: 1
-						id: "friendsandfoes:totem_of_illusion"
-					}
+					item: { count: 1, id: "friendsandfoes:totem_of_illusion" }
 					type: "item"
 				}
 				{
@@ -359,7 +550,33 @@
 			]
 			tasks: [{
 				id: "45F70D6208902EEF"
-				item: { components: { "relics:data": { abilities: { abilities: { multicasted: { stats: { failed_multicast_bonus: { initialQuality: 3 }, mana_refund_chance: { initialQuality: 3 }, mana_refund_percent: { initialQuality: 4 }, max_multicasts: { initialQuality: 1 }, multicast_chance: { initialQuality: 4 }, multicast_damage_reduction: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:archmage_glove" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									multicasted: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											failed_multicast_bonus: { initialQuality: 3 }
+											mana_refund_chance: { initialQuality: 3 }
+											mana_refund_percent: { initialQuality: 4 }
+											max_multicasts: { initialQuality: 1 }
+											multicast_chance: { initialQuality: 4 }
+											multicast_damage_reduction: { initialQuality: 7 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:archmage_glove"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -370,10 +587,7 @@
 			rewards: [
 				{
 					id: "481D15A8AD5C58F4"
-					item: {
-						count: 1
-						id: "ars_nouveau:whirlisprig_shards"
-					}
+					item: { count: 1, id: "ars_nouveau:whirlisprig_shards" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -390,7 +604,31 @@
 			]
 			tasks: [{
 				id: "61DC2FDB18DE23D4"
-				item: { components: { "relics:data": { abilities: { abilities: { petal_lift: { stats: { charge_regen_time: { initialQuality: 7 }, lift_speed: { initialQuality: 9 }, max_charges: { initialQuality: 3 }, ranged_bonus_damage: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:whirlisprig_petals" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									petal_lift: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											charge_regen_time: { initialQuality: 7 }
+											lift_speed: { initialQuality: 9 }
+											max_charges: { initialQuality: 3 }
+											ranged_bonus_damage: { initialQuality: 4 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:whirlisprig_petals"
+				}
 				type: "item"
 			}]
 			x: 8.0d
@@ -402,10 +640,7 @@
 				{
 					count: 6
 					id: "0C159389F7225A73"
-					item: {
-						count: 1
-						id: "ars_nouveau:wilden_spike"
-					}
+					item: { count: 1, id: "ars_nouveau:wilden_spike" }
 					random_bonus: 4
 					type: "item"
 				}
@@ -422,7 +657,37 @@
 			]
 			tasks: [{
 				id: "33AEA0DDA0796CE0"
-				item: { components: { "relics:data": { abilities: { abilities: { thorn_burst: { stats: { bleeding_duration: { initialQuality: 8 }, bleeding_level: { initialQuality: 4 }, chain_chance: { initialQuality: 10 }, chain_max_spikes: { initialQuality: 7 }, damage_threshold_fraction: { initialQuality: 5 }, max_spikes: { initialQuality: 8 }, resistance_bonus: { initialQuality: 10 }, resistance_duration: { initialQuality: 8 }, spike_damage: { }, trigger_chance: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:spiked_cloak" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									thorn_burst: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											bleeding_duration: { initialQuality: 8 }
+											bleeding_level: { initialQuality: 4 }
+											chain_chance: { initialQuality: 10 }
+											chain_max_spikes: { initialQuality: 7 }
+											damage_threshold_fraction: { initialQuality: 5 }
+											max_spikes: { initialQuality: 8 }
+											resistance_bonus: { initialQuality: 10 }
+											resistance_duration: { initialQuality: 8 }
+											spike_damage: { }
+											trigger_chance: { initialQuality: 3 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:spiked_cloak"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -434,10 +699,7 @@
 				{
 					count: 6
 					id: "042CA710C53F6851"
-					item: {
-						count: 1
-						id: "ars_nouveau:wilden_horn"
-					}
+					item: { count: 1, id: "ars_nouveau:wilden_horn" }
 					random_bonus: 4
 					type: "item"
 				}
@@ -454,7 +716,36 @@
 			]
 			tasks: [{
 				id: "1C286AB8D5CA7743"
-				item: { components: { "relics:data": { abilities: { abilities: { summoner: { stats: { bleeding_duration: { initialQuality: 2 }, bleeding_level: { }, bone_drop_chance: { initialQuality: 2 }, bone_drop_max: { initialQuality: 7 }, extra_wolf_cap: { initialQuality: 10 }, extra_wolf_chance: { initialQuality: 2 }, extra_wolf_lifetime: { initialQuality: 2 }, max_wolves: { initialQuality: 10 }, wolf_damage: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:horn_of_the_wild_hunter" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									summoner: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											bleeding_duration: { initialQuality: 2 }
+											bleeding_level: { }
+											bone_drop_chance: { initialQuality: 2 }
+											bone_drop_max: { initialQuality: 7 }
+											extra_wolf_cap: { initialQuality: 10 }
+											extra_wolf_chance: { initialQuality: 2 }
+											extra_wolf_lifetime: { initialQuality: 2 }
+											max_wolves: { initialQuality: 10 }
+											wolf_damage: { initialQuality: 1 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:horn_of_the_wild_hunter"
+				}
 				type: "item"
 			}]
 			x: -8.0d
@@ -466,10 +757,7 @@
 				{
 					count: 6
 					id: "485C30BD5B26A8F0"
-					item: {
-						count: 1
-						id: "ars_nouveau:wilden_wing"
-					}
+					item: { count: 1, id: "ars_nouveau:wilden_wing" }
 					random_bonus: 4
 					type: "item"
 				}
@@ -486,7 +774,32 @@
 			]
 			tasks: [{
 				id: "26E2B30728245FD0"
-				item: { components: { "relics:data": { abilities: { abilities: { wild_flight: { stats: { dash_cooldown: { }, dash_strength: { initialQuality: 9 }, flight_attack_bonus: { initialQuality: 9 }, flight_damage_reduction: { initialQuality: 10 }, flight_duration: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:wing_of_the_wild_stalker" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									wild_flight: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											dash_cooldown: { }
+											dash_strength: { initialQuality: 9 }
+											flight_attack_bonus: { initialQuality: 9 }
+											flight_damage_reduction: { initialQuality: 10 }
+											flight_duration: { }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:wing_of_the_wild_stalker"
+				}
 				type: "item"
 			}]
 			x: 8.0d
@@ -498,10 +811,7 @@
 				{
 					count: 4
 					id: "39291D92F17C95DC"
-					item: {
-						count: 1
-						id: "ars_nouveau:whirlisprig_shards"
-					}
+					item: { count: 1, id: "ars_nouveau:whirlisprig_shards" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -518,7 +828,35 @@
 			]
 			tasks: [{
 				id: "5299022B3256DA37"
-				item: { components: { "relics:data": { abilities: { abilities: { broom: { stats: { broom_health: { initialQuality: 6 }, damage_reduction: { }, health_regen_interval: { initialQuality: 2 }, max_height: { initialQuality: 5 }, revive_cooldown: { initialQuality: 4 }, speed: { initialQuality: 7 }, sprint_mana_per_second: { initialQuality: 3 }, sprint_speed_bonus: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:whirling_broom" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									broom: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											broom_health: { initialQuality: 6 }
+											damage_reduction: { }
+											health_regen_interval: { initialQuality: 2 }
+											max_height: { initialQuality: 5 }
+											revive_cooldown: { initialQuality: 4 }
+											speed: { initialQuality: 7 }
+											sprint_mana_per_second: { initialQuality: 3 }
+											sprint_speed_bonus: { initialQuality: 4 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:whirling_broom"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -529,10 +867,7 @@
 			rewards: [
 				{
 					id: "478CD8207E168513"
-					item: {
-						count: 1
-						id: "friendsandfoes:totem_of_illusion"
-					}
+					item: { count: 1, id: "friendsandfoes:totem_of_illusion" }
 					type: "item"
 				}
 				{
@@ -548,7 +883,32 @@
 			]
 			tasks: [{
 				id: "1F4BFA394F45A5D7"
-				item: { components: { "relics:data": { abilities: { abilities: { deception: { stats: { damage_reduction_per_illusion: { initialQuality: 2 }, illusion_duration: { initialQuality: 9 }, illusion_radius: { initialQuality: 7 }, paralysis_duration: { initialQuality: 7 }, trigger_chance: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:illusionists_mantle" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									deception: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											damage_reduction_per_illusion: { initialQuality: 2 }
+											illusion_duration: { initialQuality: 9 }
+											illusion_radius: { initialQuality: 7 }
+											paralysis_duration: { initialQuality: 7 }
+											trigger_chance: { initialQuality: 10 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:illusionists_mantle"
+				}
 				type: "item"
 			}]
 			x: -8.0d
@@ -560,10 +920,7 @@
 				{
 					count: 4
 					id: "4A11BA5F702D9075"
-					item: {
-						count: 1
-						id: "ars_nouveau:source_gem"
-					}
+					item: { count: 1, id: "ars_nouveau:source_gem" }
 					type: "item"
 				}
 				{
@@ -579,7 +936,34 @@
 			]
 			tasks: [{
 				id: "69116A31508C6512"
-				item: { components: { "relics:data": { abilities: { abilities: { bridgecraft: { stats: { bridge_duration: { initialQuality: 3 }, charge_regen_time: { initialQuality: 10 }, disappearance_action_lock_time: { initialQuality: 5 }, healing_bonus: { initialQuality: 4 }, max_bridge_length: { initialQuality: 4 }, max_charges: { initialQuality: 6 }, projectile_damage_bonus: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:architects_staff" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									bridgecraft: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											bridge_duration: { initialQuality: 3 }
+											charge_regen_time: { initialQuality: 10 }
+											disappearance_action_lock_time: { initialQuality: 5 }
+											healing_bonus: { initialQuality: 4 }
+											max_bridge_length: { initialQuality: 4 }
+											max_charges: { initialQuality: 6 }
+											projectile_damage_bonus: { initialQuality: 9 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:architects_staff"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -601,7 +985,36 @@
 			]
 			tasks: [{
 				id: "61AA512DD4714EF0"
-				item: { components: { "relics:data": { abilities: { abilities: { devotion: { stats: { absorption_cap: { initialQuality: 8 }, absorption_hearts: { initialQuality: 6 }, max_glyphs: { initialQuality: 6 }, max_orbs: { initialQuality: 1 }, preservation_chance: { initialQuality: 4 }, propagation_chance: { initialQuality: 1 }, propagation_radius: { initialQuality: 4 }, propagation_targets: { initialQuality: 1 }, spawn_interval: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:emblem_of_devotion" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									devotion: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											absorption_cap: { initialQuality: 8 }
+											absorption_hearts: { initialQuality: 6 }
+											max_glyphs: { initialQuality: 6 }
+											max_orbs: { initialQuality: 1 }
+											preservation_chance: { initialQuality: 4 }
+											propagation_chance: { initialQuality: 1 }
+											propagation_radius: { initialQuality: 4 }
+											propagation_targets: { initialQuality: 1 }
+											spawn_interval: { }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:emblem_of_devotion"
+				}
 				type: "item"
 			}]
 			x: -4.0d
@@ -615,9 +1028,7 @@
 					item: {
 						components: {
 							"minecraft:enchantments": {
-								levels: {
-									"minecraft:power": 4
-								}
+								levels: { "minecraft:power": 4 }
 							}
 							"minecraft:repair_cost": 1
 						}
@@ -639,7 +1050,35 @@
 			]
 			tasks: [{
 				id: "4D7CCB3A24D8202D"
-				item: { components: { "relics:data": { abilities: { abilities: { ballistary: { stats: { absorption_on_kill: { initialQuality: 7 }, duplication_chance: { initialQuality: 6 }, duplication_radius: { initialQuality: 1 }, max_absorption: { initialQuality: 3 }, projectile_count: { }, projectile_damage: { initialQuality: 7 }, stun_duration: { initialQuality: 6 }, trigger_chance: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_ars_nouveau:ballistarian_bracer" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									ballistary: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											absorption_on_kill: { initialQuality: 7 }
+											duplication_chance: { initialQuality: 6 }
+											duplication_radius: { initialQuality: 1 }
+											max_absorption: { initialQuality: 3 }
+											projectile_count: { }
+											projectile_damage: { initialQuality: 7 }
+											stun_duration: { initialQuality: 6 }
+											trigger_chance: { }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_ars_nouveau:ballistarian_bracer"
+				}
 				type: "item"
 			}]
 			x: -6.0d
@@ -651,10 +1090,7 @@
 				{
 					count: 8
 					id: "1923C20C781C2817"
-					item: {
-						count: 1
-						id: "twilightforest:steeleaf_ingot"
-					}
+					item: { count: 1, id: "twilightforest:steeleaf_ingot" }
 					type: "item"
 				}
 				{
@@ -670,7 +1106,40 @@
 			]
 			tasks: [{
 				id: "513A8F1671C0A95B"
-				item: { components: { "relics:data": { abilities: { abilities: { camouflage: { stats: { absorption: { initialQuality: 4 }, cooldown: { initialQuality: 1 }, heal: { initialQuality: 6 } } }, revival: { stats: { damage: { initialQuality: 3 }, heal: { initialQuality: 9 }, paralysis: { initialQuality: 1 }, radius: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics:leafy_mantle" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									camouflage: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											absorption: { initialQuality: 4 }
+											cooldown: { initialQuality: 1 }
+											heal: { initialQuality: 6 }
+										}
+									}
+									revival: {
+										lock: { breaks: 0 }
+										points: 0
+										stats: {
+											damage: { initialQuality: 3 }
+											heal: { initialQuality: 9 }
+											paralysis: { initialQuality: 1 }
+											radius: { initialQuality: 8 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "relics:leafy_mantle"
+				}
 				type: "item"
 			}]
 			x: -8.0d
@@ -683,9 +1152,7 @@
 					id: "262DEE32932E2A06"
 					item: {
 						components: {
-							"minecraft:potion_contents": {
-								potion: "minecraft:long_slow_falling"
-							}
+							"minecraft:potion_contents": { potion: "minecraft:long_slow_falling" }
 						}
 						count: 1
 						id: "minecraft:potion"
@@ -705,7 +1172,41 @@
 			]
 			tasks: [{
 				id: "09D57ACA8218A7D6"
-				item: { components: { "relics:data": { abilities: { abilities: { gliding: { stats: { damage: { initialQuality: 8 }, efficiency: { initialQuality: 2 }, resistance: { initialQuality: 7 } } }, slots: { stats: { amount: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 381.0d } } } } }, count: 1, id: "relics:kinetic_belt" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									gliding: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											damage: { initialQuality: 8 }
+											efficiency: { initialQuality: 2 }
+											resistance: { initialQuality: 7 }
+										}
+									}
+									slots: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											amount: { initialQuality: 9 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 381.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:kinetic_belt"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -727,7 +1228,37 @@
 			]
 			tasks: [{
 				id: "719141FCCC98A908"
-				item: { components: { "relics:data": { abilities: { abilities: { reflection: { stats: { bounces: { initialQuality: 4 }, chance: { initialQuality: 3 }, damage: { initialQuality: 2 }, lifetime: { initialQuality: 7 }, piercings: { initialQuality: 9 }, stun: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 385.0d } } } } }, count: 1, id: "relics:reflective_necklace" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									reflection: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											bounces: { initialQuality: 4 }
+											chance: { initialQuality: 3 }
+											damage: { initialQuality: 2 }
+											lifetime: { initialQuality: 7 }
+											piercings: { initialQuality: 9 }
+											stun: { initialQuality: 2 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 385.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:reflective_necklace"
+				}
 				type: "item"
 			}]
 			x: -4.0d
@@ -740,9 +1271,7 @@
 					id: "61B51BFB765B769C"
 					item: {
 						components: {
-							"minecraft:potion_contents": {
-								potion: "minecraft:strong_swiftness"
-							}
+							"minecraft:potion_contents": { potion: "minecraft:strong_swiftness" }
 						}
 						count: 1
 						id: "minecraft:potion"
@@ -762,7 +1291,70 @@
 			]
 			tasks: [{
 				id: "47E4B6DCC96359EB"
-				item: { components: { "relics:data": { abilities: { abilities: { constellation: { stats: { constellation_radius: { }, explosion_damage: { initialQuality: 6 }, explosion_radius: { initialQuality: 7 }, star_chance: { initialQuality: 8 }, star_lifetime: { initialQuality: 5 }, stun_duration: { initialQuality: 10 }, tremor_duration: { initialQuality: 4 } } }, invisibility: { stats: { brightness: { initialQuality: 6 }, cooldown: { initialQuality: 7 }, damage: { initialQuality: 2 } } }, phase: { stats: { attack_damage: { initialQuality: 1 }, attack_speed: { initialQuality: 6 }, duration: { initialQuality: 3 }, health_regeneration: { initialQuality: 1 }, max_health: { initialQuality: 7 }, modifier: { } } }, starfall: { stats: { bounce_chance: { initialQuality: 10 }, chance: { initialQuality: 10 }, damage: { initialQuality: 7 }, radius: { initialQuality: 10 }, stun: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 377.0d } } } } }, count: 1, id: "relics:midnight_mantle" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									constellation: {
+										lock: { breaks: 0 }
+										points: 0
+										stats: {
+											constellation_radius: { }
+											explosion_damage: { initialQuality: 6 }
+											explosion_radius: { initialQuality: 7 }
+											star_chance: { initialQuality: 8 }
+											star_lifetime: { initialQuality: 5 }
+											stun_duration: { initialQuality: 10 }
+											tremor_duration: { initialQuality: 4 }
+										}
+									}
+									invisibility: {
+										lock: { breaks: 0 }
+										points: 0
+										stats: {
+											brightness: { initialQuality: 6 }
+											cooldown: { initialQuality: 7 }
+											damage: { initialQuality: 2 }
+										}
+									}
+									phase: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											attack_damage: { initialQuality: 1 }
+											attack_speed: { initialQuality: 6 }
+											duration: { initialQuality: 3 }
+											health_regeneration: { initialQuality: 1 }
+											max_health: { initialQuality: 7 }
+											modifier: { }
+										}
+									}
+									starfall: {
+										lock: { breaks: 0 }
+										points: 0
+										stats: {
+											bounce_chance: { initialQuality: 10 }
+											chance: { initialQuality: 10 }
+											damage: { initialQuality: 7 }
+											radius: { initialQuality: 10 }
+											stun: { initialQuality: 4 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 377.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:midnight_mantle"
+				}
 				type: "item"
 			}]
 			x: 8.0d
@@ -774,10 +1366,7 @@
 				{
 					count: 2
 					id: "5B14E2375AF657E4"
-					item: {
-						count: 1
-						id: "minecraft:blue_ice"
-					}
+					item: { count: 1, id: "minecraft:blue_ice" }
 					type: "item"
 				}
 				{
@@ -793,7 +1382,36 @@
 			]
 			tasks: [{
 				id: "08476EAD7411B81A"
-				item: { components: { "relics:data": { abilities: { abilities: { skating: { stats: { damage: { initialQuality: 1 }, ignite: { initialQuality: 10 }, resistance: { initialQuality: 2 }, speed: { initialQuality: 6 }, step_height: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 376.0d } } } } }, count: 1, id: "relics:roller_skate" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									skating: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											damage: { initialQuality: 1 }
+											ignite: { initialQuality: 10 }
+											resistance: { initialQuality: 2 }
+											speed: { initialQuality: 6 }
+											step_height: { initialQuality: 2 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 376.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:roller_skate"
+				}
 				type: "item"
 			}]
 			x: -6.0d
@@ -805,19 +1423,13 @@
 				{
 					count: 8
 					id: "1EF3BC6C74F2DBF4"
-					item: {
-						count: 1
-						id: "minecraft:chorus_fruit"
-					}
+					item: { count: 1, id: "minecraft:chorus_fruit" }
 					type: "item"
 				}
 				{
 					count: 2
 					id: "598D731727CA11EB"
-					item: {
-						count: 1
-						id: "minecraft:ender_pearl"
-					}
+					item: { count: 1, id: "minecraft:ender_pearl" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -834,7 +1446,35 @@
 			]
 			tasks: [{
 				id: "173A370E99D91A46"
-				item: { components: { "relics:chorus_staff/charge": 3, "relics:data": { abilities: { abilities: { blink: { stats: { cooldown: { initialQuality: 8 }, distance: { initialQuality: 10 }, max_charge: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 380.0d } } } } }, count: 1, id: "relics:chorus_staff" }
+				item: {
+					components: {
+						"relics:chorus_staff/charge": 3
+						"relics:data": {
+							abilities: {
+								abilities: {
+									blink: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											cooldown: { initialQuality: 8 }
+											distance: { initialQuality: 10 }
+											max_charge: { initialQuality: 1 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 380.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:chorus_staff"
+				}
 				type: "item"
 			}]
 			x: -6.0d
@@ -845,10 +1485,7 @@
 			rewards: [
 				{
 					id: "5FEFE0BC4D64C035"
-					item: {
-						count: 1
-						id: "gag:time_sand_pouch"
-					}
+					item: { count: 1, id: "gag:time_sand_pouch" }
 					type: "item"
 				}
 				{
@@ -864,7 +1501,32 @@
 			]
 			tasks: [{
 				id: "6A9D11DB4D0A0525"
-				item: { components: { "relics:data": { abilities: { abilities: { rewind: { stats: { time: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 376.0d } } } } }, count: 1, id: "relics:clot_of_time" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									rewind: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											time: { initialQuality: 7 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 376.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:clot_of_time"
+				}
 				type: "item"
 			}]
 			x: -4.0d
@@ -875,10 +1537,7 @@
 			rewards: [
 				{
 					id: "14ECAAE594372492"
-					item: {
-						count: 1
-						id: "minecraft:gold_block"
-					}
+					item: { count: 1, id: "minecraft:gold_block" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -895,7 +1554,49 @@
 			]
 			tasks: [{
 				id: "3D58DC3C31C9A9B6"
-				item: { components: { "relics:data": { abilities: { abilities: { barter: { stats: { items_count: { initialQuality: 3 }, trades: { initialQuality: 2 } } }, looting: { stats: { attack_damage: { initialQuality: 8 }, attack_speed: { initialQuality: 3 }, chance: { initialQuality: 3 }, duration: { initialQuality: 5 }, health: { initialQuality: 9 } } }, neutrality: { } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 381.0d } } } } }, count: 1, id: "relics:piglin_mask" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									barter: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											items_count: { initialQuality: 3 }
+											trades: { initialQuality: 2 }
+										}
+									}
+									looting: {
+										lock: { breaks: 0 }
+										points: 0
+										stats: {
+											attack_damage: { initialQuality: 8 }
+											attack_speed: { initialQuality: 3 }
+											chance: { initialQuality: 3 }
+											duration: { initialQuality: 5 }
+											health: { initialQuality: 9 }
+										}
+									}
+									neutrality: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: { }
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 381.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:piglin_mask"
+				}
 				type: "item"
 			}]
 			x: -2.0d
@@ -907,10 +1608,7 @@
 				{
 					count: 2
 					id: "70EA23C1E6B03567"
-					item: {
-						count: 1
-						id: "farmersdelight:pasta_with_meatballs"
-					}
+					item: { count: 1, id: "farmersdelight:pasta_with_meatballs" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -927,7 +1625,33 @@
 			]
 			tasks: [{
 				id: "13AA7632AF70CD4D"
-				item: { components: { "relics:data": { abilities: { abilities: { satiety: { stats: { chance: { initialQuality: 10 }, healing: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 386.0d } } } } }, count: 1, id: "relics:chef_hat" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									satiety: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											chance: { initialQuality: 10 }
+											healing: { initialQuality: 2 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 386.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:chef_hat"
+				}
 				type: "item"
 			}]
 			x: 4.0d
@@ -949,7 +1673,34 @@
 			]
 			tasks: [{
 				id: "1B0965986C8C401B"
-				item: { components: { "relics:data": { abilities: { abilities: { glass: { stats: { capacity: { initialQuality: 5 }, max_fluids: { initialQuality: 9 }, speed: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 393.0d } } } } }, count: 1, id: "relics:cut_glass_boot" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									glass: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											capacity: { initialQuality: 5 }
+											max_fluids: { initialQuality: 9 }
+											speed: { initialQuality: 3 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 393.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:cut_glass_boot"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -960,10 +1711,7 @@
 			rewards: [
 				{
 					id: "0F4B3FCDD8A444F6"
-					item: {
-						count: 1
-						id: "minecraft:saddle"
-					}
+					item: { count: 1, id: "minecraft:saddle" }
 					type: "item"
 				}
 				{
@@ -979,7 +1727,34 @@
 			]
 			tasks: [{
 				id: "6E8FEE1E1119F1C4"
-				item: { components: { "relics:data": { abilities: { abilities: { stable: { stats: { heal: { initialQuality: 9 }, max_slots: { initialQuality: 10 }, resistance: { } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 393.0d } } } } }, count: 1, id: "relics:rider_flute" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									stable: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											heal: { initialQuality: 9 }
+											max_slots: { initialQuality: 10 }
+											resistance: { }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 393.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:rider_flute"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -993,9 +1768,7 @@
 					id: "7A0F3BECCE7C2BBD"
 					item: {
 						components: {
-							"minecraft:potion_contents": {
-								potion: "minecraft:strong_harming"
-							}
+							"minecraft:potion_contents": { potion: "minecraft:strong_harming" }
 						}
 						count: 1
 						id: "minecraft:splash_potion"
@@ -1016,7 +1789,82 @@
 			]
 			tasks: [{
 				id: "39A1355F057D14C1"
-				item: { components: { "relics:data": { abilities: { abilities: { envy: { stats: { incoming_damage_multiplier: { }, outgoing_damage_multiplier: { initialQuality: 8 } } }, gluttony: { stats: { early_multiplier: { initialQuality: 4 }, late_multiplier: { initialQuality: 5 } } }, greed: { stats: { chance: { initialQuality: 9 }, looting: { initialQuality: 4 }, luck: { initialQuality: 1 } } }, lust: { stats: { amount: { initialQuality: 1 }, time: { initialQuality: 4 } } }, pride: { stats: { multiplier: { initialQuality: 1 } } }, sloth: { stats: { speed: { initialQuality: 2 }, time: { initialQuality: 7 } } }, wrath: { stats: { early_multiplier: { initialQuality: 8 }, late_multiplier: { initialQuality: 4 }, window: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 397.0d } } } } }, count: 1, id: "relics:ring_of_the_seven_deadly_sins" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									envy: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											incoming_damage_multiplier: { }
+											outgoing_damage_multiplier: { initialQuality: 8 }
+										}
+									}
+									gluttony: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											early_multiplier: { initialQuality: 4 }
+											late_multiplier: { initialQuality: 5 }
+										}
+									}
+									greed: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											chance: { initialQuality: 9 }
+											looting: { initialQuality: 4 }
+											luck: { initialQuality: 1 }
+										}
+									}
+									lust: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											amount: { initialQuality: 1 }
+											time: { initialQuality: 4 }
+										}
+									}
+									pride: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											multiplier: { initialQuality: 1 }
+										}
+									}
+									sloth: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											speed: { initialQuality: 2 }
+											time: { initialQuality: 7 }
+										}
+									}
+									wrath: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											early_multiplier: { initialQuality: 8 }
+											late_multiplier: { initialQuality: 4 }
+											window: { initialQuality: 5 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 397.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:ring_of_the_seven_deadly_sins"
+				}
 				type: "item"
 			}]
 			x: -4.0d
@@ -1038,7 +1886,33 @@
 			]
 			tasks: [{
 				id: "56E7A5017A638A70"
-				item: { components: { "relics:data": { abilities: { abilities: { sacrifice: { stats: { resistance: { }, stacks: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 385.0d } } } } }, count: 1, id: "relics:sphere_of_self_sacrifice" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									sacrifice: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											resistance: { }
+											stacks: { initialQuality: 3 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 385.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:sphere_of_self_sacrifice"
+				}
 				type: "item"
 			}]
 			x: 4.0d
@@ -1060,7 +1934,42 @@
 			]
 			tasks: [{
 				id: "1008E9C040932586"
-				item: { components: { "relics:data": { abilities: { abilities: { pack: { stats: { damage_modifier: { initialQuality: 8 }, pet_radius: { initialQuality: 2 }, resistance_per_pet: { initialQuality: 6 }, revival_cost: { initialQuality: 9 } } }, slots: { stats: { amount: { } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 392.0d } } } } }, count: 1, id: "relics:hunting_belt" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									pack: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											damage_modifier: { initialQuality: 8 }
+											pet_radius: { initialQuality: 2 }
+											resistance_per_pet: { initialQuality: 6 }
+											revival_cost: { initialQuality: 9 }
+										}
+									}
+									slots: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											amount: { }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 392.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:hunting_belt"
+				}
 				type: "item"
 			}]
 			x: 8.0d
@@ -1072,10 +1981,7 @@
 				{
 					count: 16
 					id: "1A35E0AC065FA6A1"
-					item: {
-						count: 1
-						id: "minecraft:experience_bottle"
-					}
+					item: { count: 1, id: "minecraft:experience_bottle" }
 					type: "item"
 				}
 				{
@@ -1091,7 +1997,34 @@
 			]
 			tasks: [{
 				id: "073DB8F90DBFC5CD"
-				item: { components: { "relics:data": { abilities: { abilities: { dispersion: { stats: { distribution_ratio: { initialQuality: 1 }, player_xp_ratio: { initialQuality: 6 }, same_item_bonus: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 399.0d } } } } }, count: 1, id: "relics:experience_disperser" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									dispersion: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											distribution_ratio: { initialQuality: 1 }
+											player_xp_ratio: { initialQuality: 6 }
+											same_item_bonus: { initialQuality: 10 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 399.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:experience_disperser"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -1113,7 +2046,52 @@
 			]
 			tasks: [{
 				id: "7479664F108EF2D4"
-				item: { components: { "relics:data": { abilities: { abilities: { distortion: { stats: { miss_chance: { initialQuality: 7 } } }, glitch: { stats: { fall_damage: { initialQuality: 7 }, phase_time: { initialQuality: 3 }, stability_time: { initialQuality: 1 } } }, illusion: { stats: { duration: { initialQuality: 9 }, echo_radius: { initialQuality: 9 }, interval: { initialQuality: 3 }, stun: { initialQuality: 5 }, stun_radius: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 400.0d } } } } }, count: 1, id: "relics:glitchy_mantle" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									distortion: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											miss_chance: { initialQuality: 7 }
+										}
+									}
+									glitch: {
+										lock: { breaks: 0 }
+										points: 0
+										stats: {
+											fall_damage: { initialQuality: 7 }
+											phase_time: { initialQuality: 3 }
+											stability_time: { initialQuality: 1 }
+										}
+									}
+									illusion: {
+										lock: { breaks: 0 }
+										points: 0
+										stats: {
+											duration: { initialQuality: 9 }
+											echo_radius: { initialQuality: 9 }
+											interval: { initialQuality: 3 }
+											stun: { initialQuality: 5 }
+											stun_radius: { initialQuality: 4 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 400.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:glitchy_mantle"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -1125,10 +2103,7 @@
 				{
 					count: 2
 					id: "6603FE52630157B4"
-					item: {
-						count: 1
-						id: "mcwholidays:ghost_balloon"
-					}
+					item: { count: 1, id: "mcwholidays:ghost_balloon" }
 					type: "item"
 				}
 				{
@@ -1144,7 +2119,55 @@
 			]
 			tasks: [{
 				id: "438D410AA9091940"
-				item: { components: { "relics:data": { abilities: { abilities: { fog: { stats: { air_loss: { initialQuality: 10 }, duration: { initialQuality: 5 }, radius: { initialQuality: 4 }, suffocation_damage: { initialQuality: 3 }, tremor: { initialQuality: 6 } } }, gaze: { stats: { charges: { initialQuality: 3 }, damage: { initialQuality: 1 }, range: { initialQuality: 1 }, weakness: { initialQuality: 3 } } }, spectral_escape: { stats: { cooldown: { initialQuality: 1 }, damage: { initialQuality: 5 }, duration: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 409.0d } } } } }, count: 1, id: "relics:ghostly_mantle" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									fog: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											air_loss: { initialQuality: 10 }
+											duration: { initialQuality: 5 }
+											radius: { initialQuality: 4 }
+											suffocation_damage: { initialQuality: 3 }
+											tremor: { initialQuality: 6 }
+										}
+									}
+									gaze: {
+										lock: { breaks: 0 }
+										points: 0
+										stats: {
+											charges: { initialQuality: 3 }
+											damage: { initialQuality: 1 }
+											range: { initialQuality: 1 }
+											weakness: { initialQuality: 3 }
+										}
+									}
+									spectral_escape: {
+										lock: { breaks: 0 }
+										points: 0
+										stats: {
+											cooldown: { initialQuality: 1 }
+											damage: { initialQuality: 5 }
+											duration: { initialQuality: 7 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 409.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:ghostly_mantle"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -1155,10 +2178,7 @@
 			rewards: [
 				{
 					id: "5431F1EAC320928E"
-					item: {
-						count: 1
-						id: "mekanismtools:refined_obsidian_shield"
-					}
+					item: { count: 1, id: "mekanismtools:refined_obsidian_shield" }
 					type: "item"
 				}
 				{
@@ -1174,7 +2194,39 @@
 			]
 			tasks: [{
 				id: "7F571E1B00EDE039"
-				item: { components: { "relics:data": { abilities: { abilities: { retaliation: { stats: { cooldown: { initialQuality: 2 }, extension: { initialQuality: 10 }, miss_damage: { initialQuality: 4 }, miss_duration: { initialQuality: 7 }, projectile_damage: { initialQuality: 8 }, stun: { initialQuality: 5 }, stun_radius: { }, window: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { metrics: { retention_time: { value: 411.0d } } } } }, count: 1, id: "relics:shield_of_retaliation" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									retaliation: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											cooldown: { initialQuality: 2 }
+											extension: { initialQuality: 10 }
+											miss_damage: { initialQuality: 4 }
+											miss_duration: { initialQuality: 7 }
+											projectile_damage: { initialQuality: 8 }
+											stun: { initialQuality: 5 }
+											stun_radius: { }
+											window: { initialQuality: 3 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: {
+								metrics: {
+									retention_time: { value: 411.0d }
+								}
+							}
+						}
+					}
+					count: 1
+					id: "relics:shield_of_retaliation"
+				}
 				type: "item"
 			}]
 			x: -2.0d
@@ -1196,7 +2248,35 @@
 			]
 			tasks: [{
 				id: "5395EEEBEFB233A4"
-				item: { components: { "relics:data": { abilities: { abilities: { voodoo_mark: { stats: { death_burst_multicast_chance: { initialQuality: 5 }, death_burst_needles: { initialQuality: 6 }, mark_chance: { initialQuality: 5 }, max_needles: { initialQuality: 9 }, needle_damage: { initialQuality: 4 }, needle_heal: { initialQuality: 7 }, ricochet_chance: { initialQuality: 2 }, ricochet_range: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:bloody_voodoo_doll" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									voodoo_mark: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											death_burst_multicast_chance: { initialQuality: 5 }
+											death_burst_needles: { initialQuality: 6 }
+											mark_chance: { initialQuality: 5 }
+											max_needles: { initialQuality: 9 }
+											needle_damage: { initialQuality: 4 }
+											needle_heal: { initialQuality: 7 }
+											ricochet_chance: { initialQuality: 2 }
+											ricochet_range: { initialQuality: 9 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:bloody_voodoo_doll"
+				}
 				type: "item"
 			}]
 			x: 4.0d
@@ -1210,9 +2290,7 @@
 					id: "7D694AE76B268503"
 					item: {
 						components: {
-							"minecraft:potion_contents": {
-								potion: "minecraft:strong_healing"
-							}
+							"minecraft:potion_contents": { potion: "minecraft:strong_healing" }
 						}
 						count: 1
 						id: "minecraft:potion"
@@ -1233,7 +2311,33 @@
 			]
 			tasks: [{
 				id: "5DEA54480C4D6A0C"
-				item: { components: { "relics:data": { abilities: { abilities: { cardiac_trap: { stats: { cooldown: { initialQuality: 4 }, cooldown_skip_chance: { initialQuality: 7 }, heartstop_duration: { initialQuality: 5 }, paralysis_duration: { initialQuality: 4 }, paralysis_radius: { initialQuality: 7 }, regen_boost: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:cardiac_trap" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									cardiac_trap: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											cooldown: { initialQuality: 4 }
+											cooldown_skip_chance: { initialQuality: 7 }
+											heartstop_duration: { initialQuality: 5 }
+											paralysis_duration: { initialQuality: 4 }
+											paralysis_radius: { initialQuality: 7 }
+											regen_boost: { }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:cardiac_trap"
+				}
 				type: "item"
 			}]
 			x: -4.0d
@@ -1245,10 +2349,7 @@
 				{
 					count: 3
 					id: "3A00F7C13B4A4389"
-					item: {
-						count: 1
-						id: "minecraft:ender_pearl"
-					}
+					item: { count: 1, id: "minecraft:ender_pearl" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -1265,7 +2366,32 @@
 			]
 			tasks: [{
 				id: "2EB722F9D10C52FF"
-				item: { components: { "relics:data": { abilities: { abilities: { red_mist: { stats: { blindness_duration: { initialQuality: 1 }, cooldown: { initialQuality: 10 }, next_attack_bonus: { initialQuality: 10 }, next_attack_window: { initialQuality: 1 }, taunt_radius: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:flask_of_the_red_mist" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									red_mist: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											blindness_duration: { initialQuality: 1 }
+											cooldown: { initialQuality: 10 }
+											next_attack_bonus: { initialQuality: 10 }
+											next_attack_window: { initialQuality: 1 }
+											taunt_radius: { }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:flask_of_the_red_mist"
+				}
 				type: "item"
 			}]
 			x: -2.0d
@@ -1277,10 +2403,7 @@
 				{
 					count: 6
 					id: "2A5867EC36265632"
-					item: {
-						count: 1
-						id: "eternal_starlight:rotten_flesh_jerky"
-					}
+					item: { count: 1, id: "eternal_starlight:rotten_flesh_jerky" }
 					type: "item"
 				}
 				{
@@ -1296,7 +2419,34 @@
 			]
 			tasks: [{
 				id: "65F80EFB872BB838"
-				item: { components: { "relics:data": { abilities: { abilities: { living_flesh: { stats: { devour_damage: { initialQuality: 7 }, devour_food: { initialQuality: 10 }, devour_heal: { }, devour_saturation: { initialQuality: 7 }, mark_duration: { initialQuality: 8 }, repeat_chance: { initialQuality: 8 }, repeat_limit: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:living_flesh" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									living_flesh: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											devour_damage: { initialQuality: 7 }
+											devour_food: { initialQuality: 10 }
+											devour_heal: { }
+											devour_saturation: { initialQuality: 7 }
+											mark_duration: { initialQuality: 8 }
+											repeat_chance: { initialQuality: 8 }
+											repeat_limit: { initialQuality: 10 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:living_flesh"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -1307,10 +2457,7 @@
 			rewards: [
 				{
 					id: "28C170A904940C1D"
-					item: {
-						count: 1
-						id: "friendsandfoes:wildfire_crown"
-					}
+					item: { count: 1, id: "friendsandfoes:wildfire_crown" }
 					type: "item"
 				}
 				{
@@ -1326,7 +2473,32 @@
 			]
 			tasks: [{
 				id: "3ACB2878E83B6114"
-				item: { components: { "relics:data": { abilities: { abilities: { sinner_crown: { stats: { explosion_damage: { initialQuality: 6 }, max_summons: { initialQuality: 10 }, shared_pain_radius: { initialQuality: 6 }, summon_damage: { }, summon_duration: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:sinner_crown" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									sinner_crown: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											explosion_damage: { initialQuality: 6 }
+											max_summons: { initialQuality: 10 }
+											shared_pain_radius: { initialQuality: 6 }
+											summon_damage: { }
+											summon_duration: { initialQuality: 5 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:sinner_crown"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -1340,9 +2512,7 @@
 					item: {
 						components: {
 							"minecraft:stored_enchantments": {
-								levels: {
-									"minecraft:sharpness": 3
-								}
+								levels: { "minecraft:sharpness": 3 }
 							}
 						}
 						count: 1
@@ -1363,7 +2533,43 @@
 			]
 			tasks: [{
 				id: "007C5CC97F6C2BF3"
-				item: { components: { "relics:data": { abilities: { abilities: { slicer: { stats: { attack_interval: { initialQuality: 6 }, cooldown: { initialQuality: 5 }, interval_reduction_on_kill: { initialQuality: 10 }, mark_ignore_chance: { initialQuality: 6 }, radius: { initialQuality: 2 } } }, slicer_weapon: { stats: { charge_damage_bonus: { initialQuality: 6 }, combo_window: { initialQuality: 1 }, max_charges: { initialQuality: 5 }, weapon_attack_speed: { initialQuality: 4 }, weapon_damage: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:slicer" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									slicer: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											attack_interval: { initialQuality: 6 }
+											cooldown: { initialQuality: 5 }
+											interval_reduction_on_kill: { initialQuality: 10 }
+											mark_ignore_chance: { initialQuality: 6 }
+											radius: { initialQuality: 2 }
+										}
+									}
+									slicer_weapon: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											charge_damage_bonus: { initialQuality: 6 }
+											combo_window: { initialQuality: 1 }
+											max_charges: { initialQuality: 5 }
+											weapon_attack_speed: { initialQuality: 4 }
+											weapon_damage: { initialQuality: 9 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:slicer"
+				}
 				type: "item"
 			}]
 			x: -6.0d
@@ -1377,9 +2583,7 @@
 					item: {
 						components: {
 							"minecraft:stored_enchantments": {
-								levels: {
-									"minecraft:knockback": 3
-								}
+								levels: { "minecraft:knockback": 3 }
 							}
 						}
 						count: 1
@@ -1400,7 +2604,33 @@
 			]
 			tasks: [{
 				id: "260DA4AC43971FC0"
-				item: { components: { "relics:data": { abilities: { abilities: { blood_feather: { stats: { bleeding_duration: { initialQuality: 6 }, bleeding_level: { initialQuality: 4 }, buffer_chance: { initialQuality: 4 }, buffered_needles: { }, kill_heal: { initialQuality: 2 }, needle_damage: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:cloak_of_the_bloody_feather" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									blood_feather: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											bleeding_duration: { initialQuality: 6 }
+											bleeding_level: { initialQuality: 4 }
+											buffer_chance: { initialQuality: 4 }
+											buffered_needles: { }
+											kill_heal: { initialQuality: 2 }
+											needle_damage: { initialQuality: 9 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:cloak_of_the_bloody_feather"
+				}
 				type: "item"
 			}]
 			x: 8.0d
@@ -1412,10 +2642,7 @@
 				{
 					count: 8
 					id: "3903360372523A0C"
-					item: {
-						count: 1
-						id: "minecraft:rotten_flesh"
-					}
+					item: { count: 1, id: "minecraft:rotten_flesh" }
 					random_bonus: 8
 					type: "item"
 				}
@@ -1432,7 +2659,34 @@
 			]
 			tasks: [{
 				id: "7E389AAD72E83BE0"
-				item: { components: { "relics:data": { abilities: { abilities: { hunger_mask: { stats: { cooldown: { initialQuality: 1 }, food_per_target: { initialQuality: 7 }, health_threshold: { initialQuality: 4 }, paralysis_duration: { initialQuality: 7 }, saturation_per_target: { initialQuality: 5 }, siphon_damage: { }, siphon_targets: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:mask_of_hunger" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									hunger_mask: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											cooldown: { initialQuality: 1 }
+											food_per_target: { initialQuality: 7 }
+											health_threshold: { initialQuality: 4 }
+											paralysis_duration: { initialQuality: 7 }
+											saturation_per_target: { initialQuality: 5 }
+											siphon_damage: { }
+											siphon_targets: { initialQuality: 3 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:mask_of_hunger"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -1446,9 +2700,7 @@
 					item: {
 						components: {
 							"minecraft:stored_enchantments": {
-								levels: {
-									"minecraft:sharpness": 2
-								}
+								levels: { "minecraft:sharpness": 2 }
 							}
 						}
 						count: 1
@@ -1469,7 +2721,32 @@
 			]
 			tasks: [{
 				id: "47DB21FB002149D0"
-				item: { components: { "relics:data": { abilities: { abilities: { ring_of_blades: { stats: { blade_heal: { initialQuality: 4 }, max_multicast_slashes: { initialQuality: 1 }, multicast_chance: { initialQuality: 4 }, ramping_damage_bonus: { initialQuality: 5 }, slash_damage: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:ring_of_blades" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									ring_of_blades: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											blade_heal: { initialQuality: 4 }
+											max_multicast_slashes: { initialQuality: 1 }
+											multicast_chance: { initialQuality: 4 }
+											ramping_damage_bonus: { initialQuality: 5 }
+											slash_damage: { initialQuality: 6 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:ring_of_blades"
+				}
 				type: "item"
 			}]
 			x: -8.0d
@@ -1491,7 +2768,32 @@
 			]
 			tasks: [{
 				id: "2C70BC4910543CC6"
-				item: { components: { "relics:data": { abilities: { abilities: { dimension_key: { stats: { immortality_duration: { initialQuality: 4 }, portal_duration: { initialQuality: 7 }, regen_boost: { initialQuality: 3 }, tremor_duration: { initialQuality: 8 }, vital_gate_radius: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:dimension_key" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									dimension_key: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											immortality_duration: { initialQuality: 4 }
+											portal_duration: { initialQuality: 7 }
+											regen_boost: { initialQuality: 3 }
+											tremor_duration: { initialQuality: 8 }
+											vital_gate_radius: { initialQuality: 8 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:dimension_key"
+				}
 				type: "item"
 			}]
 			x: -8.0d
@@ -1503,10 +2805,7 @@
 				{
 					count: 2
 					id: "3EE007AAF417F16B"
-					item: {
-						count: 1
-						id: "minecraft:dragon_breath"
-					}
+					item: { count: 1, id: "minecraft:dragon_breath" }
 					type: "item"
 				}
 				{
@@ -1522,7 +2821,34 @@
 			]
 			tasks: [{
 				id: "0BD08D851C9841F3"
-				item: { components: { "relics:data": { abilities: { abilities: { dragon_blood: { stats: { pool_damage: { initialQuality: 3 }, pool_radius: { initialQuality: 3 }, regeneration_per_second: { initialQuality: 4 }, split_chance: { initialQuality: 4 }, split_limit: { initialQuality: 5 }, split_power: { initialQuality: 4 }, trigger_chance: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:dragon_blood_vial" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									dragon_blood: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											pool_damage: { initialQuality: 3 }
+											pool_radius: { initialQuality: 3 }
+											regeneration_per_second: { initialQuality: 4 }
+											split_chance: { initialQuality: 4 }
+											split_limit: { initialQuality: 5 }
+											split_power: { initialQuality: 4 }
+											trigger_chance: { initialQuality: 9 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:dragon_blood_vial"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -1534,10 +2860,7 @@
 				{
 					count: 5
 					id: "306CA1726AD8F430"
-					item: {
-						count: 1
-						id: "minecraft:echo_shard"
-					}
+					item: { count: 1, id: "minecraft:echo_shard" }
 					type: "item"
 				}
 				{
@@ -1553,7 +2876,33 @@
 			]
 			tasks: [{
 				id: "6731F2B04367F0F2"
-				item: { components: { "relics:data": { abilities: { abilities: { echo_glove: { stats: { echo_chance: { initialQuality: 5 }, echo_damage: { initialQuality: 2 }, echo_radius: { initialQuality: 1 }, fall_damage_bonus: { initialQuality: 5 }, launch_height: { initialQuality: 2 }, stun_duration: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:echo_glove" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									echo_glove: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											echo_chance: { initialQuality: 5 }
+											echo_damage: { initialQuality: 2 }
+											echo_radius: { initialQuality: 1 }
+											fall_damage_bonus: { initialQuality: 5 }
+											launch_height: { initialQuality: 2 }
+											stun_duration: { initialQuality: 5 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:echo_glove"
+				}
 				type: "item"
 			}]
 			x: -2.0d
@@ -1565,10 +2914,7 @@
 				{
 					count: 3
 					id: "6A0787CFBDDBF87F"
-					item: {
-						count: 1
-						id: "minecraft:ender_eye"
-					}
+					item: { count: 1, id: "minecraft:ender_eye" }
 					type: "item"
 				}
 				{
@@ -1584,7 +2930,35 @@
 			]
 			tasks: [{
 				id: "11E1EA08013F46CA"
-				item: { components: { "relics:data": { abilities: { abilities: { ender_bow: { stats: { arrow_damage: { initialQuality: 10 }, bonus_duration: { initialQuality: 10 }, bonus_per_mark: { initialQuality: 9 }, max_extra_arrows: { initialQuality: 4 }, multicast_chance: { initialQuality: 1 }, reveal_path_radius: { initialQuality: 3 }, reveal_radius: { initialQuality: 4 }, stun_duration: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:ender_bow" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									ender_bow: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											arrow_damage: { initialQuality: 10 }
+											bonus_duration: { initialQuality: 10 }
+											bonus_per_mark: { initialQuality: 9 }
+											max_extra_arrows: { initialQuality: 4 }
+											multicast_chance: { initialQuality: 1 }
+											reveal_path_radius: { initialQuality: 3 }
+											reveal_radius: { initialQuality: 4 }
+											stun_duration: { initialQuality: 5 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:ender_bow"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -1595,10 +2969,7 @@
 			rewards: [
 				{
 					id: "13630E98EBB19D06"
-					item: {
-						count: 1
-						id: "mekanism:teleportation_core"
-					}
+					item: { count: 1, id: "mekanism:teleportation_core" }
 					type: "item"
 				}
 				{
@@ -1614,7 +2985,35 @@
 			]
 			tasks: [{
 				id: "0B349865F36076F8"
-				item: { components: { "relics:data": { abilities: { abilities: { galaxy_devourer_diadem: { stats: { black_hole_damage: { initialQuality: 5 }, black_hole_lifetime: { initialQuality: 4 }, black_hole_radius: { initialQuality: 3 }, collapse_damage: { initialQuality: 2 }, collapse_radius: { initialQuality: 6 }, fusion_transfer: { initialQuality: 10 }, lifetime_extension: { initialQuality: 7 }, spawn_chance: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:galaxy_devourer_diadem" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									galaxy_devourer_diadem: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											black_hole_damage: { initialQuality: 5 }
+											black_hole_lifetime: { initialQuality: 4 }
+											black_hole_radius: { initialQuality: 3 }
+											collapse_damage: { initialQuality: 2 }
+											collapse_radius: { initialQuality: 6 }
+											fusion_transfer: { initialQuality: 10 }
+											lifetime_extension: { initialQuality: 7 }
+											spawn_chance: { initialQuality: 4 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:galaxy_devourer_diadem"
+				}
 				type: "item"
 			}]
 			x: -2.0d
@@ -1626,10 +3025,7 @@
 				{
 					count: 2
 					id: "6E35B5A0315A1B3E"
-					item: {
-						count: 1
-						id: "minecraft:ender_pearl"
-					}
+					item: { count: 1, id: "minecraft:ender_pearl" }
 					type: "item"
 				}
 				{
@@ -1645,7 +3041,31 @@
 			]
 			tasks: [{
 				id: "3D296A9AE944C052"
-				item: { components: { "relics:data": { abilities: { abilities: { immaterial_disperser: { stats: { dispel_chance: { }, mana_restore: { }, retaliation_bonus: { initialQuality: 2 }, retaliation_duration: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:immaterial_disperser" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									immaterial_disperser: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											dispel_chance: { }
+											mana_restore: { }
+											retaliation_bonus: { initialQuality: 2 }
+											retaliation_duration: { initialQuality: 10 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:immaterial_disperser"
+				}
 				type: "item"
 			}]
 			x: -6.0d
@@ -1659,9 +3079,7 @@
 					item: {
 						components: {
 							"minecraft:stored_enchantments": {
-								levels: {
-									"minecraft:sharpness": 3
-								}
+								levels: { "minecraft:sharpness": 3 }
 							}
 						}
 						count: 1
@@ -1682,7 +3100,38 @@
 			]
 			tasks: [{
 				id: "04DCDF1754269C5C"
-				item: { components: { "relics:data": { abilities: { abilities: { sealed_sword: { stats: { aura_radius: { initialQuality: 9 }, damage_per_sword: { initialQuality: 8 }, heal_on_hit: { initialQuality: 5 }, lose_target_chance: { initialQuality: 4 }, respawn_time: { initialQuality: 4 }, summon_count: { initialQuality: 10 }, summon_damage: { initialQuality: 10 }, summon_health: { initialQuality: 8 }, summon_knockback: { initialQuality: 4 }, summon_regen_amount: { initialQuality: 9 }, summon_regen_interval: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:sealed_sword" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									sealed_sword: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											aura_radius: { initialQuality: 9 }
+											damage_per_sword: { initialQuality: 8 }
+											heal_on_hit: { initialQuality: 5 }
+											lose_target_chance: { initialQuality: 4 }
+											respawn_time: { initialQuality: 4 }
+											summon_count: { initialQuality: 10 }
+											summon_damage: { initialQuality: 10 }
+											summon_health: { initialQuality: 8 }
+											summon_knockback: { initialQuality: 4 }
+											summon_regen_amount: { initialQuality: 9 }
+											summon_regen_interval: { initialQuality: 1 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:sealed_sword"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -1694,10 +3143,7 @@
 				{
 					count: 4
 					id: "7F9025C85CC5A609"
-					item: {
-						count: 1
-						id: "minecraft:tnt"
-					}
+					item: { count: 1, id: "minecraft:tnt" }
 					type: "item"
 				}
 				{
@@ -1713,7 +3159,30 @@
 			]
 			tasks: [{
 				id: "0E6FC36AE8C40A12"
-				item: { components: { "relics:data": { abilities: { abilities: { mirror_of_transgression: { stats: { cast_time: { initialQuality: 3 }, channel_damage_reduction: { initialQuality: 6 }, focus_cast_speed: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:mirror_of_transgression" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									mirror_of_transgression: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											cast_time: { initialQuality: 3 }
+											channel_damage_reduction: { initialQuality: 6 }
+											focus_cast_speed: { }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:mirror_of_transgression"
+				}
 				type: "item"
 			}]
 			x: -4.0d
@@ -1735,7 +3204,34 @@
 			]
 			tasks: [{
 				id: "30DC097BB7778E12"
-				item: { components: { "relics:data": { abilities: { abilities: { pulsar_mantle: { stats: { cooldown: { initialQuality: 8 }, heal_on_hit: { initialQuality: 5 }, health_threshold: { initialQuality: 2 }, missile_count: { initialQuality: 9 }, missile_damage: { }, pulse_push: { initialQuality: 3 }, pulse_radius: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:pulsar_mantle" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									pulsar_mantle: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											cooldown: { initialQuality: 8 }
+											heal_on_hit: { initialQuality: 5 }
+											health_threshold: { initialQuality: 2 }
+											missile_count: { initialQuality: 9 }
+											missile_damage: { }
+											pulse_push: { initialQuality: 3 }
+											pulse_radius: { initialQuality: 9 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:pulsar_mantle"
+				}
 				type: "item"
 			}]
 			x: -8.0d
@@ -1757,7 +3253,33 @@
 			]
 			tasks: [{
 				id: "1B05079FF3A80CD0"
-				item: { components: { "relics:data": { abilities: { abilities: { elusiveness: { stats: { ambush_bonus: { initialQuality: 1 }, ambush_window: { initialQuality: 7 }, charge_regen_time: { }, heal_on_evasion: { initialQuality: 8 }, max_charges: { }, vanish_duration: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:ring_of_elusiveness" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									elusiveness: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											ambush_bonus: { initialQuality: 1 }
+											ambush_window: { initialQuality: 7 }
+											charge_regen_time: { }
+											heal_on_evasion: { initialQuality: 8 }
+											max_charges: { }
+											vanish_duration: { initialQuality: 9 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:ring_of_elusiveness"
+				}
 				type: "item"
 			}]
 			x: -4.0d
@@ -1769,10 +3291,7 @@
 				{
 					count: 3
 					id: "269DCC39E08B1BE7"
-					item: {
-						count: 1
-						id: "eternal_starlight:cooked_shadow_snail_meat"
-					}
+					item: { count: 1, id: "eternal_starlight:cooked_shadow_snail_meat" }
 					type: "item"
 				}
 				{
@@ -1788,7 +3307,43 @@
 			]
 			tasks: [{
 				id: "742A38ABCC542531"
-				item: { components: { "relics:data": { abilities: { abilities: { shadow_claws: { stats: { mana_less_damage_bonus: { initialQuality: 10 }, mana_steal: { initialQuality: 5 }, weapon_attack_speed: { initialQuality: 3 }, weapon_damage: { initialQuality: 2 } } }, shadow_slash: { stats: { bleeding_duration: { }, bleeding_level: { initialQuality: 2 }, charge_refund_chance: { initialQuality: 4 }, charge_regen_time: { initialQuality: 9 }, max_charges: { initialQuality: 8 }, shadow_slash_damage: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:shadow_claws" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									shadow_claws: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											mana_less_damage_bonus: { initialQuality: 10 }
+											mana_steal: { initialQuality: 5 }
+											weapon_attack_speed: { initialQuality: 3 }
+											weapon_damage: { initialQuality: 2 }
+										}
+									}
+									shadow_slash: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											bleeding_duration: { }
+											bleeding_level: { initialQuality: 2 }
+											charge_refund_chance: { initialQuality: 4 }
+											charge_regen_time: { initialQuality: 9 }
+											max_charges: { initialQuality: 8 }
+											shadow_slash_damage: { initialQuality: 1 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:shadow_claws"
+				}
 				type: "item"
 			}]
 			x: 8.0d
@@ -1810,7 +3365,41 @@
 			]
 			tasks: [{
 				id: "2F6CB9E650874111"
-				item: { components: { "relics:data": { abilities: { abilities: { sealed_rapier: { stats: { attack_speed_per_rapier: { initialQuality: 7 }, aura_radius: { initialQuality: 6 }, bleed_chance: { initialQuality: 9 }, bleed_duration: { initialQuality: 5 }, bleed_level: { initialQuality: 5 }, mana_restore: { initialQuality: 8 }, rapier_sidestep_chance: { initialQuality: 2 }, respawn_time: { initialQuality: 4 }, summon_count: { }, summon_damage: { initialQuality: 9 }, summon_health: { initialQuality: 8 }, summon_knockback: { initialQuality: 10 }, summon_regen_amount: { initialQuality: 4 }, summon_regen_interval: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:sealed_rapier" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									sealed_rapier: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											attack_speed_per_rapier: { initialQuality: 7 }
+											aura_radius: { initialQuality: 6 }
+											bleed_chance: { initialQuality: 9 }
+											bleed_duration: { initialQuality: 5 }
+											bleed_level: { initialQuality: 5 }
+											mana_restore: { initialQuality: 8 }
+											rapier_sidestep_chance: { initialQuality: 2 }
+											respawn_time: { initialQuality: 4 }
+											summon_count: { }
+											summon_damage: { initialQuality: 9 }
+											summon_health: { initialQuality: 8 }
+											summon_knockback: { initialQuality: 10 }
+											summon_regen_amount: { initialQuality: 4 }
+											summon_regen_interval: { initialQuality: 7 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:sealed_rapier"
+				}
 				type: "item"
 			}]
 			x: 4.0d
@@ -1832,233 +3421,270 @@
 			]
 			tasks: [{
 				id: "5F08225C90309E21"
-				item: { components: { "relics:data": { abilities: { abilities: { sealed_claymore: { stats: { absorption_cap: { initialQuality: 5 }, absorption_gain: { initialQuality: 10 }, aura_radius: { initialQuality: 6 }, claymore_taunt_cooldown: { initialQuality: 9 }, claymore_taunt_duration: { initialQuality: 5 }, claymore_taunt_min_targets: { initialQuality: 6 }, claymore_taunt_radius: { }, damage_reduction_per_claymore: { }, respawn_time: { initialQuality: 6 }, stun_chance: { }, stun_duration: { initialQuality: 10 }, summon_count: { initialQuality: 6 }, summon_damage: { initialQuality: 2 }, summon_health: { initialQuality: 7 }, summon_knockback: { initialQuality: 5 }, summon_regen_amount: { initialQuality: 1 }, summon_regen_interval: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "reliquified_irons_spells_and_spellbooks:sealed_claymore" }
+				item: {
+					components: {
+						"relics:data": {
+							abilities: {
+								abilities: {
+									sealed_claymore: {
+										lock: { breaks: 5 }
+										points: 0
+										stats: {
+											absorption_cap: { initialQuality: 5 }
+											absorption_gain: { initialQuality: 10 }
+											aura_radius: { initialQuality: 6 }
+											claymore_taunt_cooldown: { initialQuality: 9 }
+											claymore_taunt_duration: { initialQuality: 5 }
+											claymore_taunt_min_targets: { initialQuality: 6 }
+											claymore_taunt_radius: { }
+											damage_reduction_per_claymore: { }
+											respawn_time: { initialQuality: 6 }
+											stun_chance: { }
+											stun_duration: { initialQuality: 10 }
+											summon_count: { initialQuality: 6 }
+											summon_damage: { initialQuality: 2 }
+											summon_health: { initialQuality: 7 }
+											summon_knockback: { initialQuality: 5 }
+											summon_regen_amount: { initialQuality: 1 }
+											summon_regen_interval: { initialQuality: 7 }
+										}
+									}
+								}
+								synergies: { }
+							}
+							leveling: { }
+							statistic: { }
+						}
+					}
+					count: 1
+					id: "reliquified_irons_spells_and_spellbooks:sealed_claymore"
+				}
 				type: "item"
 			}]
 			x: -6.0d
 			y: -3.2d
 		}
 		{
-			id: "2119EC6F3F48863C"
+			id: "28F7B2247E7B672D"
 			rewards: [{
-				id: "387C6665D39182CA"
+				id: "083DE006636D1191"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "3303204FEC0006DC"
-				item: { components: { "relics:data": { abilities: { abilities: { shot: { stats: { dmg: { initialQuality: 8 }, drain: { initialQuality: 4 }, rays: { initialQuality: 9 } } }, storm: { stats: { dmg: { }, dur: { initialQuality: 7 }, heal: { initialQuality: 10 }, radius: { initialQuality: 9 } } }, swim: { stats: { charge: { initialQuality: 6 }, dmg: { initialQuality: 4 }, speed: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } }, "relics_thirteenflames:activity_uuid": [I; -1405358814, 1423196513, -1852060371, 1777308327 ] }, count: 1, id: "relics_thirteenflames:knef_bow" }
+				id: "753922878C4E40C1"
+				item: { count: 1, id: "relics_thirteenflames:knef_bow" }
 				type: "item"
 			}]
 			x: -4.8d
 			y: 7.2d
 		}
 		{
-			id: "54B3B1932A0F8D5E"
+			id: "0DB53534DB5B2F15"
 			rewards: [{
-				id: "416529A3EDEF315C"
+				id: "1D2D3B32F02415B9"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "3D0874CD8D36315B"
-				item: { components: { "relics:data": { abilities: { abilities: { living_rot: { stats: { big_chance: { initialQuality: 5 }, chance: { initialQuality: 1 }, hp_rate: { initialQuality: 7 }, new_one_chance: { initialQuality: 5 } } }, rot_split: { stats: { chance: { initialQuality: 3 }, max_splits: { initialQuality: 3 }, split_size: { } } }, undeath: { stats: { damage_bonus: { initialQuality: 1 }, lifetime_bonus: { initialQuality: 4 }, max_bones: { initialQuality: 6 }, max_health: { initialQuality: 1 }, per_block: { initialQuality: 4 }, per_bone: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics_thirteenflames:knef_rose" }
+				id: "17612DE80BFED5DB"
+				item: { count: 1, id: "relics_thirteenflames:knef_rose" }
 				type: "item"
 			}]
 			x: -3.2d
 			y: 7.2d
 		}
 		{
-			id: "6ADDCDB530CB2668"
+			id: "4673D810E5CA1DC4"
 			rewards: [{
-				id: "7BC2676807BA4427"
+				id: "6C7361298E34F514"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "7E61FA4B13EA4DFD"
-				item: { components: { "relics:data": { abilities: { abilities: { anemia: { stats: { amp: { initialQuality: 3 }, atkspd: { initialQuality: 8 } } }, fart: { stats: { duration: { initialQuality: 3 }, radius: { initialQuality: 7 }, recharge: { initialQuality: 10 } } }, spit: { stats: { explosion_damage: { initialQuality: 3 }, maxstacks: { initialQuality: 2 }, poisondur: { initialQuality: 5 }, range: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics_thirteenflames:ronas_sword" }
+				id: "5D88426008065D9B"
+				item: { count: 1, id: "relics_thirteenflames:ronas_sword" }
 				type: "item"
 			}]
 			x: -1.6d
 			y: 7.2d
 		}
 		{
-			id: "4C381BA7303E9F24"
+			id: "48FA264A2B5D5E66"
 			rewards: [{
-				id: "50C4FD10B73D0C41"
+				id: "6D03D029A708A316"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "4AB3B26715255DD8"
-				item: { components: { "relics:data": { abilities: { abilities: { block: { stats: { blockrate: { initialQuality: 2 }, explosionfood: { initialQuality: 2 }, hungerdmg: { initialQuality: 8 }, speed: { initialQuality: 7 } } }, charge: { stats: { dmg: { initialQuality: 9 }, dur: { initialQuality: 7 }, stunduration: { initialQuality: 3 } } }, rebuke: { stats: { chargerate: { initialQuality: 9 }, dmg: { }, maxcharge: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } }, "relics_thirteenflames:activity_uuid": [I; 476830341, -337819705, -1782088157, 1478745752 ] }, count: 1, id: "relics_thirteenflames:ronas_shield" }
+				id: "388AD755BAF41A07"
+				item: { count: 1, id: "relics_thirteenflames:ronas_shield" }
 				type: "item"
 			}]
 			x: 0.0d
 			y: 7.2d
 		}
 		{
-			id: "3201F993CEDC968F"
+			id: "5A9B33998C157315"
 			rewards: [{
-				id: "0A06B6EE97E5F1AC"
+				id: "0D7A262E5428046F"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "1132657CDF806739"
-				item: { components: { "relics:data": { abilities: { abilities: { aoe: { stats: { fire: { initialQuality: 4 }, radius: { initialQuality: 3 } } }, drill: { stats: { capacity: { initialQuality: 1 }, recharge: { initialQuality: 6 }, strength: { initialQuality: 8 } } }, slap: { stats: { radius: { initialQuality: 9 }, recharge: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } }, "relics_thirteenflames:activity_uuid": [I; 1642337587, -1901312934, -1282187905, -704934195 ] }, count: 1, id: "relics_thirteenflames:montu_hammer" }
+				id: "21A5E6DC6D715742"
+				item: { count: 1, id: "relics_thirteenflames:montu_hammer" }
 				type: "item"
 			}]
 			x: 1.6d
 			y: 7.2d
 		}
 		{
-			id: "22AFFF032C2E0135"
+			id: "78C5D81433A66435"
 			rewards: [{
-				id: "288C3B724B670E48"
+				id: "1845794D6D7E8BD1"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "725CE4E0FE293C44"
-				item: { components: { "relics:data": { abilities: { abilities: { crafting: { stats: { discount: { initialQuality: 10 } } }, gloves_range: { stats: { block_braking: { initialQuality: 9 }, discount: { initialQuality: 3 }, range: { initialQuality: 6 }, unbreaking: { initialQuality: 9 } } }, smelting: { stats: { addLevel: { initialQuality: 6 }, empty: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } }, "relics_thirteenflames:activity_uuid": [I; 1627775617, -871348846, -1121060121, 356737411 ] }, count: 1, id: "relics_thirteenflames:montu_gloves" }
+				id: "7EAD863107F71E44"
+				item: { count: 1, id: "relics_thirteenflames:montu_gloves" }
 				type: "item"
 			}]
 			x: 3.2d
 			y: 7.2d
 		}
 		{
-			id: "755B4EC8F51CE6ED"
+			id: "1DBC5C682DB463E5"
 			rewards: [{
-				id: "60048ED7688488B6"
+				id: "186E8803C42043EF"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "744C2488F4519A8E"
-				item: { components: { "relics:data": { abilities: { abilities: { air_ray: { stats: { distance: { initialQuality: 6 }, efficiency: { initialQuality: 9 } } }, air_vortex: { stats: { maxAge: { initialQuality: 2 }, radius: { initialQuality: 5 }, recharge: { initialQuality: 10 } } }, block: { stats: { recharge: { initialQuality: 2 }, stunDuration: { initialQuality: 4 }, wavesCount: { } } } }, synergies: { } }, leveling: { }, statistic: { } }, "relics_thirteenflames:activity_uuid": [I; -1352544501, 1225215998, -1634247822, -2111374126 ] }, count: 1, id: "relics_thirteenflames:seliaset_horn" }
+				id: "347B9F10565224B4"
+				item: { count: 1, id: "relics_thirteenflames:seliaset_horn" }
 				type: "item"
 			}]
 			x: 4.8d
 			y: 7.2d
 		}
 		{
-			id: "32E7947ECA8464B2"
+			id: "3A80FC80A5AA4D23"
 			rewards: [{
-				id: "27F367C491344F71"
+				id: "740B0CEA3B716A24"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "3E79E407E2C93D73"
-				item: { components: { "relics:data": { abilities: { abilities: { blessed_light: { stats: { breed_chance: { initialQuality: 3 }, radius: { initialQuality: 10 }, speed: { initialQuality: 7 } } }, heat: { stats: { damage: { }, heat_time: { initialQuality: 10 }, radius: { initialQuality: 3 } } }, lightning: { stats: { frequency: { }, radius: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics_thirteenflames:seliaset_sun" }
+				id: "6FCAE664D2BA885D"
+				item: { count: 1, id: "relics_thirteenflames:seliaset_sun" }
 				type: "item"
 			}]
 			x: -4.0d
 			y: 8.8d
 		}
 		{
-			id: "1AE675706E4F0987"
+			id: "0BE56C1D61A9012D"
 			rewards: [{
-				id: "6DDAAF11AAB5122C"
+				id: "684096DE10BCC524"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "640DFDE70E2451E9"
-				item: { components: { "relics:data": { abilities: { abilities: { enchant: { stats: { costModifier: { initialQuality: 7 }, maxLevel: { initialQuality: 8 } } }, passive_effect: { stats: { effectLevel: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "relics_thirteenflames:scroll_of_truth" }
+				id: "0E9100751E322245"
+				item: { count: 1, id: "relics_thirteenflames:scroll_of_truth" }
 				type: "item"
 			}]
 			x: -2.4d
 			y: 8.8d
 		}
 		{
-			id: "35B4A4FF8556E92C"
+			id: "70E9BFBB0DEA10B1"
 			rewards: [{
-				id: "15DF467ECEFDB4E3"
+				id: "6BA6DFDF969C6F0F"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "5E9F1C47B5A120B5"
-				item: { components: { "relics:data": { abilities: { abilities: { book_slap: { stats: { level: { }, maxSize: { initialQuality: 1 }, max_health: { initialQuality: 9 }, recharge: { }, repairCount: { initialQuality: 2 } } }, lifegiving_knowledge: { stats: { book_xp: { initialQuality: 1 }, hp_value: { initialQuality: 7 } } }, savepoint: { stats: { attackLevel: { initialQuality: 9 }, hp_consume: { initialQuality: 4 }, radius: { initialQuality: 5 }, xp_consume: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } }, "relics_thirteenflames:activity_uuid": [I; 1710615588, 1398360187, -1420779844, 1804506297 ] }, count: 1, id: "relics_thirteenflames:hett_feather" }
+				id: "46DF03AB53596EE9"
+				item: { count: 1, id: "relics_thirteenflames:hett_feather" }
 				type: "item"
 			}]
 			x: -0.8d
 			y: 8.8d
 		}
 		{
-			id: "4E659D7D9008F587"
+			id: "02FFB408746C573A"
 			rewards: [{
-				id: "32122DBC3DAACBE9"
+				id: "5EE5C4F8AF3CA7E9"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "56764E7956B05662"
-				item: { components: { "relics:data": { abilities: { abilities: { dash: { stats: { damage_boost: { initialQuality: 6 }, range: { }, recharge: { initialQuality: 7 }, speed_boost: { } } }, swordcut: { stats: { damage: { initialQuality: 9 }, recharge: { initialQuality: 3 }, speed: { initialQuality: 9 } } }, travelers_stride: { stats: { charge: { initialQuality: 9 }, stride_damage: { initialQuality: 8 }, sweep_damage_multi: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } }, "relics_thirteenflames:activity_uuid": [I; -1734097861, -2024845546, -1430115882, -1200125752 ] }, count: 1, id: "relics_thirteenflames:traveller_sword" }
+				id: "0FB9B1922C25758A"
+				item: { count: 1, id: "relics_thirteenflames:traveller_sword" }
 				type: "item"
 			}]
 			x: 0.8d
 			y: 8.8d
 		}
 		{
-			id: "0F4C7652850A675F"
+			id: "724EED892BFAA667"
 			rewards: [{
-				id: "01CFAD259BF55597"
+				id: "1DC8A6FADAEA7B35"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "182C68956DDCB061"
-				item: { components: { "relics:data": { abilities: { abilities: { health_theft: { stats: { durability: { initialQuality: 4 }, entity_count: { initialQuality: 8 }, recharge: { initialQuality: 8 }, xp_modifier: { initialQuality: 8 } } }, one_thousand_eyes: { stats: { recharge: { initialQuality: 8 }, time_add: { initialQuality: 10 } } }, ranging: { stats: { damage_modifier: { initialQuality: 5 }, increasing: { initialQuality: 8 }, xp_consume: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } }, "relics_thirteenflames:activity_uuid": [I; -501972618, 857557982, -1873361020, 668668562 ] }, count: 1, id: "relics_thirteenflames:jodah_staff" }
+				id: "6FFEC3E9E484E102"
+				item: { count: 1, id: "relics_thirteenflames:jodah_staff" }
 				type: "item"
 			}]
 			x: 2.4d
 			y: 8.8d
 		}
 		{
-			id: "7223A8BD2F77741D"
+			id: "2DDE7F19A880E4AA"
 			rewards: [{
-				id: "76E4843149D9F4A3"
+				id: "66CD937C9F73EE83"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "765E1D3BA85D0306"
-				item: { components: { "relics:data": { abilities: { abilities: { dark_star: { stats: { recharge: { }, size: { initialQuality: 10 }, time: { initialQuality: 8 } } }, planeshift: { stats: { agrochance: { initialQuality: 10 }, durability: { }, recharge: { initialQuality: 8 } } }, reversal_aberration: { stats: { recharge: { initialQuality: 1 }, skint_bonus: { initialQuality: 8 } } }, skint_genesis: { stats: { damage: { initialQuality: 7 }, recharge: { initialQuality: 5 }, scint_bonus: { initialQuality: 8 }, shard_count: { initialQuality: 3 }, time: { initialQuality: 7 } } }, sparkslip: { stats: { range: { initialQuality: 1 }, recharge: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } }, "relics_thirteenflames:activity_uuid": [I; 1061316159, 1036207462, -2064319464, 608846364 ] }, count: 1, id: "relics_thirteenflames:jodah_mask" }
+				id: "1D267F267B8E6B9A"
+				item: { count: 1, id: "relics_thirteenflames:jodah_mask" }
 				type: "item"
 			}]
 			x: 4.0d
 			y: 8.8d
 		}
 		{
-			dependencies: ["22AFFF032C2E0135"]
-			id: "23FABCD686060EC9"
+			dependencies: ["78C5D81433A66435"]
+			id: "456702ABED2E3A5E"
 			rewards: [{
-				id: "25F95281CA9C5F0D"
+				id: "5A0461D4528C2DB7"
 				type: "xp"
 				xp: 60
 			}]
 			tasks: [{
-				id: "25E221DAEB927050"
+				id: "5FB66642A2B523ED"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_ingot" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 0d
 			y: 11.2d
 		}
 		{
-			dependencies: ["23FABCD686060EC9"]
-			id: "53157BD30AF6A98F"
+			dependencies: ["456702ABED2E3A5E"]
+			id: "32792AC88BC2E869"
 			rewards: [{
-				id: "3E4B1820EE0AF9E7"
+				id: "67C40709819F324B"
 				type: "xp"
 				xp: 40
 			}]
 			tasks: [{
-				id: "21C435D1E00168A2"
+				id: "6AD095CB6D43E548"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_sword" }
 				type: "item"
 			}]
@@ -2066,15 +3692,15 @@
 			y: 13.0d
 		}
 		{
-			dependencies: ["23FABCD686060EC9"]
-			id: "542DF580C7019DE8"
+			dependencies: ["456702ABED2E3A5E"]
+			id: "16829B73E904F87C"
 			rewards: [{
-				id: "0559672783EF8615"
+				id: "0DFB5DD76769D350"
 				type: "xp"
 				xp: 40
 			}]
 			tasks: [{
-				id: "38A209D3BF374BA6"
+				id: "750C00A9D6CEF7AA"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_pickaxe" }
 				type: "item"
 			}]
@@ -2082,15 +3708,15 @@
 			y: 13.0d
 		}
 		{
-			dependencies: ["23FABCD686060EC9"]
-			id: "198BF4694A583510"
+			dependencies: ["456702ABED2E3A5E"]
+			id: "456EFDE210B245BA"
 			rewards: [{
-				id: "34954EEF466D141C"
+				id: "4AA0650DB70E83F4"
 				type: "xp"
 				xp: 40
 			}]
 			tasks: [{
-				id: "04C799F00E28C6AE"
+				id: "5688DC467F96AE97"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_axe" }
 				type: "item"
 			}]
@@ -2098,15 +3724,15 @@
 			y: 13.0d
 		}
 		{
-			dependencies: ["23FABCD686060EC9"]
-			id: "06770285707DDA09"
+			dependencies: ["456702ABED2E3A5E"]
+			id: "5172E5B647BA2C07"
 			rewards: [{
-				id: "01B393276875B437"
+				id: "75F7132A9DDD7E56"
 				type: "xp"
 				xp: 40
 			}]
 			tasks: [{
-				id: "1FC49A1FD5097C10"
+				id: "10A654F1EC4E3277"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_shovel" }
 				type: "item"
 			}]
@@ -2114,15 +3740,15 @@
 			y: 13.0d
 		}
 		{
-			dependencies: ["23FABCD686060EC9"]
-			id: "1009DC39BB6F1DDE"
+			dependencies: ["456702ABED2E3A5E"]
+			id: "7D519807A1D7F59A"
 			rewards: [{
-				id: "685E990A4AD537C2"
+				id: "147667AC59B4B045"
 				type: "xp"
 				xp: 40
 			}]
 			tasks: [{
-				id: "1C49E835C81AA2C1"
+				id: "3ADF8486A9D30FF5"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_hoe" }
 				type: "item"
 			}]
@@ -2130,15 +3756,15 @@
 			y: 13.0d
 		}
 		{
-			dependencies: ["23FABCD686060EC9"]
-			id: "5FDADF1489DAA880"
+			dependencies: ["456702ABED2E3A5E"]
+			id: "533320169B3A03C4"
 			rewards: [{
-				id: "68CAD1FA6C134263"
+				id: "2D6046A353650D35"
 				type: "xp"
 				xp: 40
 			}]
 			tasks: [{
-				id: "5F2E35515BCC93F1"
+				id: "381F4593B0C92D12"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_elytra" }
 				type: "item"
 			}]
@@ -2146,33 +3772,33 @@
 			y: 13.0d
 		}
 		{
-			dependencies: ["23FABCD686060EC9"]
-			id: "193DFB14F9BA5404"
+			dependencies: ["456702ABED2E3A5E"]
+			id: "7ECCED7ADFB05792"
 			rewards: [{
-				id: "3B40C43902BDA462"
+				id: "337C96392A89CF59"
 				type: "xp"
 				xp: 30
 			}]
 			shape: "diamond"
 			tasks: [{
-				id: "3BD4A9A3AC80EFA3"
+				id: "7A92C8BC64985676"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_boots" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 0d
 			y: 15.5d
 		}
 		{
-			dependencies: ["193DFB14F9BA5404"]
-			id: "5D4C2FDCDDD82506"
+			dependencies: ["7ECCED7ADFB05792"]
+			id: "5234EAAE90EA5646"
 			rewards: [{
-				id: "119D7E2151667C60"
+				id: "3C3132895983F22B"
 				type: "xp"
 				xp: 30
 			}]
 			shape: "diamond"
 			tasks: [{
-				id: "4D698A7A80252A5A"
+				id: "4715AC784AD5FC4C"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_chestplate" }
 				type: "item"
 			}]
@@ -2180,16 +3806,16 @@
 			y: 15.0d
 		}
 		{
-			dependencies: ["193DFB14F9BA5404"]
-			id: "40A6081E4063C8CD"
+			dependencies: ["7ECCED7ADFB05792"]
+			id: "6E50E79DBC37DE0E"
 			rewards: [{
-				id: "34C753C31DB80AA7"
+				id: "31EEF17D63048B55"
 				type: "xp"
 				xp: 30
 			}]
 			shape: "diamond"
 			tasks: [{
-				id: "25758779EC917FA9"
+				id: "29CCA4B5E3F70D82"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_leggings" }
 				type: "item"
 			}]
@@ -2197,488 +3823,455 @@
 			y: 15.0d
 		}
 		{
-			dependencies: [
-				"5D4C2FDCDDD82506"
-				"40A6081E4063C8CD"
-			]
-			id: "012D3D00EB90CD4E"
+			dependencies: ["5234EAAE90EA5646" "6E50E79DBC37DE0E"]
+			id: "59EDA13A00487E69"
 			rewards: [{
-				id: "05C48A7F77D124F1"
+				id: "70EF03705934D6A3"
 				type: "xp"
 				xp: 90
 			}]
 			shape: "diamond"
 			tasks: [{
-				id: "3734316C61E3C4D9"
+				id: "42A5EEBB1A126DAD"
 				item: { count: 1, id: "relics_thirteenflames:auritekh_helmet" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 0d
 			y: 14.5d
 		}
 		{
-			id: "3BAD5AD232174EE5"
+			id: "1541C0512FF1CBA5"
 			rewards: [{
-				id: "0D06A7B71D4EF0C1"
+				id: "42DA781B0E65BC7E"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "1DC39633C45FC92C"
-				item: { components: { "relics:data": { abilities: { abilities: { guts: { stats: { damage_perchantage: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:guts_orb" }
+				id: "05DA6803108B7C5B"
+				item: { count: 1, id: "morerelics:guts_orb" }
 				type: "item"
 			}]
 			x: -5.6d
 			y: 17.9d
 		}
 		{
-			id: "27EC7A47FE1D8E8F"
+			id: "48BE5504DFB6CD51"
 			rewards: [{
-				id: "14C67B1B9E31415A"
+				id: "55A9B3D06C245613"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "453B570E2B6D5900"
-				item: { components: { "relics:data": { abilities: { abilities: { awakening_potential: { }, odd_aura: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:slumbering_amulet" }
+				id: "76A25953DB4D5DA2"
+				item: { count: 1, id: "morerelics:slumbering_amulet" }
 				type: "item"
 			}]
 			x: -4.0d
 			y: 17.9d
 		}
 		{
-			id: "184896F6FDB1496D"
+			id: "417E836BEFACA933"
 			rewards: [{
-				id: "65F7406F101C442D"
+				id: "301B79298EAB15EB"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "319F8F212CF02D4D"
-				item: { components: { "relics:data": { abilities: { abilities: { ascend_heaven: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:whispering_amulet" }
+				id: "592A4517887F1201"
+				item: { count: 1, id: "morerelics:whispering_amulet" }
 				type: "item"
 			}]
 			x: -2.4d
 			y: 17.9d
 		}
 		{
-			id: "7455E6857BBDDF08"
+			id: "233B1856AAC41E1A"
 			rewards: [{
-				id: "1132E2F6B84386D8"
+				id: "001349FB80E2BB08"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "3FFD27AD0B88724F"
-				item: { components: { "relics:data": { abilities: { abilities: { as_one: { stats: { accel_cooldown: { initialQuality: 9 }, initial_boost: { initialQuality: 8 } } }, condemn: { stats: { cooldown: { initialQuality: 6 }, damage: { initialQuality: 7 } } }, divine_judgement: { stats: { cooldown: { initialQuality: 6 }, damage: { initialQuality: 6 } } }, zenith: { stats: { revive_cooldown: { initialQuality: 2 }, stat_boost: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:made_in_heaven" }
+				id: "15F11BC9C97B8282"
+				item: { count: 1, id: "morerelics:made_in_heaven" }
 				type: "item"
 			}]
 			x: -0.8d
 			y: 17.9d
 		}
 		{
-			id: "0798B72E31868081"
+			id: "082F7861CE2A0FC6"
 			rewards: [{
-				id: "04E75F41D5AEA9ED"
+				id: "34130DE989E64C99"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "2381D08D7B71FB81"
-				item: { components: { "relics:data": { abilities: { abilities: { heavy_hitter: { stats: { perch: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:mass_gauntlet" }
+				id: "7E47504ECF5EB2AC"
+				item: { count: 1, id: "morerelics:mass_gauntlet" }
 				type: "item"
 			}]
 			x: 0.8d
 			y: 17.9d
 		}
 		{
-			id: "245815E3A1FC65DC"
+			id: "1B00DF9F6047ACF9"
 			rewards: [{
-				id: "61F410901101974C"
+				id: "624258B0FCCD99BD"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "6EC158FFCAE58E15"
-				item: { components: { "relics:data": { abilities: { abilities: { nope: { stats: { speed: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:eject_button" }
+				id: "648984449B3573F1"
+				item: { count: 1, id: "morerelics:eject_button" }
 				type: "item"
 			}]
 			x: 2.4d
 			y: 17.9d
 		}
 		{
-			id: "507DB2E25161D464"
+			id: "08491F6A4FDCEDDB"
 			rewards: [{
-				id: "1528DA22A9CE4A38"
+				id: "37E28C1A1A9ABB48"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "649477CD12C781C3"
-				item: { components: { "relics:data": { abilities: { abilities: { dynamic_thread: { stats: { perch: { initialQuality: 8 } } }, impact_shield: { stats: { flat_chance: { }, per_armor: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:shieldweave_cape" }
+				id: "38E36ADE8EA1DA43"
+				item: { count: 1, id: "morerelics:shieldweave_cape" }
 				type: "item"
 			}]
 			x: 4.0d
 			y: 17.9d
 		}
 		{
-			id: "05B95899028D5EBE"
+			id: "52FC3B8D73DB61E1"
 			rewards: [{
-				id: "74992935C4E75F3F"
+				id: "47554C92A490E19A"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "3D63E33683A1AC05"
-				item: { components: { "relics:data": { abilities: { abilities: { mend_moisturize: { stats: { multip: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:axolotl_cream" }
+				id: "1A0C492C487CAE21"
+				item: { count: 1, id: "morerelics:axolotl_cream" }
 				type: "item"
 			}]
 			x: 5.6d
 			y: 17.9d
 		}
 		{
-			id: "11FA6CC48D758D9D"
+			id: "2DDF69FABC06644C"
 			rewards: [{
-				id: "7118F51351F84784"
+				id: "3CC86F73E04DA8E2"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "308FA42BF7D9F73B"
-				item: { components: { "relics:data": { abilities: { abilities: { corrosive: { stats: { seconds: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:sentient_rust" }
+				id: "3167D43D41749B64"
+				item: { count: 1, id: "morerelics:sentient_rust" }
 				type: "item"
 			}]
 			x: -5.6d
 			y: 19.5d
 		}
 		{
-			id: "584EB6D1B35535A1"
+			id: "3C6E64E15E2045EC"
 			rewards: [{
-				id: "598AEA568FFAD8B7"
+				id: "3150BE81E02D7945"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "4CA42AD6D8B0728C"
-				item: { components: { "relics:data": { abilities: { abilities: { bubble_shield: { stats: { cooldown: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:opal_necklace" }
+				id: "2134CB2EDDAA05CE"
+				item: { count: 1, id: "morerelics:opal_necklace" }
 				type: "item"
 			}]
 			x: -4.0d
 			y: 19.5d
 		}
 		{
-			id: "30F9D811D3261FA0"
+			id: "0AFDEF1DEAB5F184"
 			rewards: [{
-				id: "0DE8F804783E32D8"
+				id: "581D467EEB1EFC9F"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "556A1EE3458931D0"
-				item: { components: { "relics:data": { abilities: { abilities: { futility: { }, monotony: { }, regrets: { stats: { debuff: { initialQuality: 10 } } }, revenge: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:tyrant_mask" }
+				id: "3834FA47E2838A63"
+				item: { count: 1, id: "morerelics:tyrant_mask" }
 				type: "item"
 			}]
 			x: -2.4d
 			y: 19.5d
 		}
 		{
-			id: "0855D10C1F01C076"
+			id: "711AC54C23736C5F"
 			rewards: [{
-				id: "432A123D52E5DEC3"
+				id: "754845395AA4895B"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "6FE477983D5CAC60"
-				item: { components: { "relics:data": { abilities: { abilities: { epitaph: { stats: { cooldown: { initialQuality: 6 } } }, talk_to_the_wind: { stats: { chance: { }, seconds: { initialQuality: 1 } } }, the_court: { stats: { threshold: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:king_crimson" }
+				id: "632282A6F7587566"
+				item: { count: 1, id: "morerelics:king_crimson" }
 				type: "item"
 			}]
 			x: -0.8d
 			y: 19.5d
 		}
 		{
-			id: "7E25EDE8D43E9B5E"
+			id: "08B2EB42FC774BEF"
 			rewards: [{
-				id: "4FC3B76DE24DBCAC"
+				id: "19F70AFC8F266E96"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "0E28DC3386A1668E"
-				item: { components: { "relics:data": { abilities: { abilities: { never_die: { stats: { potency: { initialQuality: 5 } } }, pig_king: { stats: { perch: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:crown_of_the_legend" }
+				id: "0D57EC94D4FE7A85"
+				item: { count: 1, id: "morerelics:crown_of_the_legend" }
 				type: "item"
 			}]
 			x: 0.8d
 			y: 19.5d
 		}
 		{
-			id: "41F7C17C6D824B52"
+			id: "21C0AC0289C5FBED"
 			rewards: [{
-				id: "1FC168BEFB5788C7"
+				id: "28DCBA6548A0426C"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "22C2C5595D275AE8"
-				item: { components: { "relics:data": { abilities: { abilities: { cyberpsychosis: { stats: { chance: { initialQuality: 5 }, duration: { initialQuality: 5 } } }, seeker: { stats: { cooldown: { initialQuality: 1 }, duration: { initialQuality: 5 }, range: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:bionic_eye" }
+				id: "40074EDC96004CC8"
+				item: { count: 1, id: "morerelics:bionic_eye" }
 				type: "item"
 			}]
 			x: 2.4d
 			y: 19.5d
 		}
 		{
-			id: "5CC84210E3C2D8C8"
+			id: "69B83CCCAD2262CA"
 			rewards: [{
-				id: "2F131CDB0911DA24"
+				id: "5C0CAF37EC9D0FE2"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "2E866DADB880C252"
-				item: { components: { "relics:data": { abilities: { abilities: { cyberpsychosis: { stats: { chance: { }, duration: { initialQuality: 2 } } }, pyromania: { stats: { duration: { initialQuality: 4 } } }, thermal_discharge: { stats: { damage: { }, radius: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:thermoseismic_heart" }
+				id: "63BD237E08229960"
+				item: { count: 1, id: "morerelics:thermoseismic_heart" }
 				type: "item"
 			}]
 			x: 4.0d
 			y: 19.5d
 		}
 		{
-			id: "3BB0880CA00D840B"
+			id: "12CE6D7897340461"
 			rewards: [{
-				id: "4DCB5E0C4232A782"
+				id: "0B072B929292EDA5"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "24CFDB88E8B5E3E6"
-				item: { components: { "relics:data": { abilities: { abilities: { cyberpsychosis: { stats: { chance: { initialQuality: 7 }, duration: { initialQuality: 4 } } }, suspension: { stats: { max_reduction: { initialQuality: 2 }, min_reduction: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:biojoint" }
+				id: "546577067F0F7357"
+				item: { count: 1, id: "morerelics:biojoint" }
 				type: "item"
 			}]
 			x: 5.6d
 			y: 19.5d
 		}
 		{
-			id: "55AD0589FB5321DA"
+			id: "28013C7ACDF263B2"
 			rewards: [{
-				id: "2FFD612E8CAEC3FD"
+				id: "5C03630C6C3BB93A"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "2F22F9BF8578CD8E"
-				item: { components: { "relics:data": { abilities: { abilities: { just_one_more: { stats: { damage_reduction_per: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:whims_of_fate" }
+				id: "34BCCBE5AB3F0365"
+				item: { count: 1, id: "morerelics:whims_of_fate" }
 				type: "item"
 			}]
 			x: -5.6d
 			y: 21.1d
 		}
 		{
-			id: "16BD8A693C6C4EF7"
+			id: "21C2C091784BA9A9"
 			rewards: [{
-				id: "638BB2B7B60AAEF8"
+				id: "243A93156951F5A4"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "07123219A82EFF64"
-				item: { components: { "relics:data": { abilities: { abilities: { restoration: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:depleted_spool" }
+				id: "5DA18E636A542FDA"
+				item: { count: 1, id: "morerelics:depleted_spool" }
 				type: "item"
 			}]
 			x: -4.0d
 			y: 21.1d
 		}
 		{
-			id: "07733DBA154C3FE8"
+			id: "53D605F05AE08621"
 			rewards: [{
-				id: "170073E31D45E95A"
+				id: "31D7F48F9CB4EBD7"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "3471A5C1E9D1E12C"
-				item: { components: { "relics:data": { abilities: { abilities: { bind: { stats: { healing_amount: { initialQuality: 7 } } }, soar: { stats: { leap_power: { initialQuality: 3 }, speed_duration: { initialQuality: 6 } } }, unravel: { stats: { damage: { }, slow_duration: { initialQuality: 6 } } }, weaver: { stats: { passive_regen_time: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:weavers_spool" }
+				id: "0E698A01B9DAB8AF"
+				item: { count: 1, id: "morerelics:weavers_spool" }
 				type: "item"
 			}]
 			x: -2.4d
 			y: 21.1d
 		}
 		{
-			id: "4838B6DF0913A37E"
+			id: "12AD5599B5519140"
 			rewards: [{
-				id: "3CA2EDE349559665"
+				id: "3E85A23A8EDAA245"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "7E7AB8AF14ED058C"
-				item: { components: { "relics:data": { abilities: { abilities: { moody: { stats: { multip: { initialQuality: 10 }, reduction: { initialQuality: 3 } } }, tranquillity: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:moodworm" }
+				id: "1C45D6307C389C32"
+				item: { count: 1, id: "morerelics:moodworm" }
 				type: "item"
 			}]
 			x: -0.8d
 			y: 21.1d
 		}
 		{
-			id: "26C2B1A1FBF559E6"
+			id: "6E15C71629BAC7C3"
 			rewards: [{
-				id: "3736E6983C876CD5"
+				id: "53F7B792BD8315C6"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "5A7BA865089E96F4"
-				item: { components: { "relics:data": { abilities: { abilities: { convergence: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:converging_orb" }
+				id: "4E025C8304EE1518"
+				item: { count: 1, id: "morerelics:converging_orb" }
 				type: "item"
 			}]
 			x: 0.8d
 			y: 21.1d
 		}
 		{
-			id: "65EB3B6B4C30B45E"
+			id: "2D159AA4C3863E36"
 			rewards: [{
-				id: "0E5263BA336AC36B"
+				id: "711E5B249F9953A6"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "5D0144D2EF451090"
-				item: { components: { "relics:data": { abilities: { abilities: { entropy: { stats: { perch: { initialQuality: 7 } } }, event_horizon: { stats: { cooldown: { initialQuality: 7 }, duration: { initialQuality: 9 } } }, flow_of_calamity: { stats: { cooldown: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:wonder_of_u" }
+				id: "472453E62F730A27"
+				item: { count: 1, id: "morerelics:wonder_of_u" }
 				type: "item"
 			}]
 			x: 2.4d
 			y: 21.1d
 		}
 		{
-			id: "3A0BA17186D8E109"
+			id: "7A35146CEFBE43A7"
 			rewards: [{
-				id: "30CBCE56D8219D3D"
+				id: "58C351A2AB8A0494"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "28941FFD365B1603"
-				item: { components: { "relics:data": { abilities: { abilities: { all_in: { stats: { damage_boost: { initialQuality: 10 } } }, bonk: { stats: { chance: { initialQuality: 4 }, duration: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:gravitum_glove" }
+				id: "0C3DB3C1F4E02934"
+				item: { count: 1, id: "morerelics:gravitum_glove" }
 				type: "item"
 			}]
 			x: 4.0d
 			y: 21.1d
 		}
 		{
-			id: "1C94D46AE20263B1"
+			id: "42EEFF6F2B3F7E7E"
 			rewards: [{
-				id: "20FD3B219F9C7555"
+				id: "61861FDC2B6FC208"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "47DDD111EE980C00"
-				item: { components: { "relics:data": { abilities: { abilities: { acquired_immunity: { }, cyberpsychosis: { stats: { chance: { initialQuality: 3 }, duration: { initialQuality: 8 } } }, fortification: { stats: { increase: { initialQuality: 6 }, reduction: { initialQuality: 3 } } }, inoculation: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:vertebrax" }
+				id: "694A457F627E22E3"
+				item: { count: 1, id: "morerelics:vertebrax" }
 				type: "item"
 			}]
 			x: 5.6d
 			y: 21.1d
 		}
 		{
-			id: "0C68CCE02F011420"
+			id: "4536A5E95381709F"
 			rewards: [{
-				id: "37B8A25CD62EA619"
+				id: "417D6F8E0916F74E"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "1BE47A32DCE70050"
-				item: { components: { "relics:data": { abilities: { abilities: { persistent: { stats: { cooldown: { initialQuality: 5 } } }, ripen: { stats: { cooldown: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:epoch_apple" }
+				id: "24707FC6556F1A1C"
+				item: { count: 1, id: "morerelics:epoch_apple" }
 				type: "item"
 			}]
-			x: -4.8d
+			x: -5.6d
 			y: 22.7d
 		}
 		{
-			id: "6739A2FAC75FB809"
+			id: "4169EA2F717B274A"
 			rewards: [{
-				id: "18D6A82BA78BA8A3"
+				id: "18375559A04EF2CB"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "0426146C7C705D02"
-				item: { components: { "relics:data": { abilities: { abilities: { elevated_steps: { stats: { gravity_reduction: { initialQuality: 2 } } }, leap: { stats: { jump_force: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:gravitum_strider" }
+				id: "58A41EF6FF8DB7CF"
+				item: { count: 1, id: "morerelics:gravitum_strider" }
 				type: "item"
 			}]
-			x: -3.2d
+			x: -4.0d
 			y: 22.7d
 		}
 		{
-			id: "6B476362E1397034"
+			id: "4AB128B16B5ED9B9"
 			rewards: [{
-				id: "1C75823145A29C35"
+				id: "0C3C15C07C04885D"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "2227344148F1A1B9"
-				item: { components: { "relics:data": { abilities: { abilities: { blindside: { }, two_fold: { stats: { bigger_strike_per: { initialQuality: 4 }, smaller_strike_per: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:twin_fangs" }
+				id: "3CBCCBFE139D32C0"
+				item: { count: 1, id: "morerelics:twin_fangs" }
 				type: "item"
 			}]
-			x: -1.6d
+			x: -2.4d
 			y: 22.7d
 		}
 		{
-			id: "64C74FD40F2CFCD3"
+			id: "1E6560667D36F8FA"
 			rewards: [{
-				id: "6B7476DAABDA4EC0"
+				id: "6D57E359A97B8FAC"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "5EF1F51CEF6758B9"
-				item: { components: { "relics:data": { abilities: { abilities: { blood_bond: { }, head_start: { stats: { damage_perch: { initialQuality: 2 }, hit_count: { initialQuality: 1 } } }, modal_soul: { stats: { speed_perch: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:swiftedge" }
+				id: "0DB71C9C83851E2B"
+				item: { count: 1, id: "morerelics:swiftedge" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -0.8d
 			y: 22.7d
 		}
 		{
-			id: "7F703319FE52CC9B"
+			id: "62B60156B4B770FB"
 			rewards: [{
-				id: "510573A50BB0B43C"
+				id: "18CF7BE588FD9F27"
 				type: "xp"
 				xp: 30
 			}]
 			tasks: [{
-				id: "6EFC7B5DFFFA2F38"
-				item: { components: { "relics:data": { abilities: { abilities: { fading: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:homesick" }
+				id: "2B4B81D40D221F7C"
+				item: { count: 1, id: "morerelics:runic_plate" }
 				type: "item"
 			}]
-			x: 1.6d
-			y: 22.7d
-		}
-		{
-			id: "49B652F0CFB1463E"
-			rewards: [{
-				id: "2E10098901526E5D"
-				type: "xp"
-				xp: 30
-			}]
-			tasks: [{
-				id: "76EBE34D071AED1C"
-				item: { components: { "relics:data": { abilities: { abilities: { home_1: { stats: { cooldown: { initialQuality: 6 } } }, home_2: { stats: { cooldown: { } } }, keepsake: { }, petal_pouch: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:homeward" }
-				type: "item"
-			}]
-			x: 3.2d
-			y: 22.7d
-		}
-		{
-			id: "0B7555FAE3AE0668"
-			rewards: [{
-				id: "3D9719AF4E9EF1C7"
-				type: "xp"
-				xp: 30
-			}]
-			tasks: [{
-				id: "3D54A22133C60A3E"
-				item: { components: { "relics:data": { abilities: { abilities: { blood_bond: { }, head_start: { stats: { damage_reduction: { initialQuality: 6 }, hit_count: { initialQuality: 6 } } }, peaceland: { stats: { heal_amount: { initialQuality: 5 }, overheal_amount: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:runic_plate" }
-				type: "item"
-			}]
-			x: 4.8d
+			x: 0.8d
 			y: 22.7d
 		}
 	]

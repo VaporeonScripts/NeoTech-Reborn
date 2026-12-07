@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "dungeons_delight"
 	group: "5C913BC4F177E1BC"
-	icon: {
-		id: "dungeonsdelight:monster_burger"
-	}
+	icon: { id: "dungeonsdelight:monster_burger" }
 	id: "67B834B9D2001DB2"
 	images: [{
 		height: 3.28d
@@ -16,16 +14,11 @@
 		x: 0.0d
 		y: -15.6d
 	}]
-	order_index: 13
+	order_index: 15
 	quest_links: [ ]
 	quests: [
 		{
 			id: "120F3801BD3C81D3"
-			rewards: [{
-				id: "234808F92EBCB2C4"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "73B4ADB02D450933"
 				item: { count: 1, id: "dungeonsdelight:amber_e_olio" }
@@ -33,14 +26,14 @@
 			}]
 			x: -8.0d
 			y: -12.8d
+			rewards: [{
+				id: "234808F92EBCB2C4"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "0C31B114B09656E2"
-			rewards: [{
-				id: "419DFBDAE84C411D"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "1529970E9464B21C"
 				item: { count: 1, id: "dungeonsdelight:ambrosia_ring" }
@@ -48,14 +41,14 @@
 			}]
 			x: -6.0d
 			y: -12.8d
+			rewards: [{
+				id: "419DFBDAE84C411D"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "03C1048610F66B6C"
-			rewards: [{
-				id: "32DAB4DF2B0B5D81"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "39B044388B5AE7E7"
 				item: { count: 1, id: "dungeonsdelight:ancient_egg" }
@@ -63,14 +56,14 @@
 			}]
 			x: -4.0d
 			y: -12.8d
+			rewards: [{
+				id: "32DAB4DF2B0B5D81"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "6B799E7644DB0B0F"
-			rewards: [{
-				id: "1E57DB5BF65E2FD2"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "357CA8718C0ADADD"
 				item: { count: 1, id: "dungeonsdelight:arcane_chili" }
@@ -78,14 +71,14 @@
 			}]
 			x: -2.0d
 			y: -12.8d
+			rewards: [{
+				id: "1E57DB5BF65E2FD2"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "35574B760C0038B9"
-			rewards: [{
-				id: "29C153E4A1411107"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "7FD5284C46A9641C"
 				item: { count: 1, id: "dungeonsdelight:aurora_ice_cream" }
@@ -93,14 +86,14 @@
 			}]
 			x: 0.0d
 			y: -12.8d
+			rewards: [{
+				id: "29C153E4A1411107"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "2416ECB6A4E7FCD1"
-			rewards: [{
-				id: "7E1D35E01B151D96"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "339365714F173493"
 				item: { count: 1, id: "dungeonsdelight:blazing_blood_sausage" }
@@ -108,14 +101,14 @@
 			}]
 			x: 2.0d
 			y: -12.8d
-		}
-		{
-			id: "53C8C57CA83090C1"
 			rewards: [{
-				id: "28D62CC26C433A56"
+				id: "7E1D35E01B151D96"
 				type: "xp"
 				xp: 13
 			}]
+		}
+		{
+			id: "53C8C57CA83090C1"
 			tasks: [{
 				id: "61822D2E91DF6B55"
 				item: { count: 1, id: "dungeonsdelight:bogged_brain" }
@@ -123,14 +116,14 @@
 			}]
 			x: 4.0d
 			y: -12.8d
+			rewards: [{
+				id: "28D62CC26C433A56"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "64D63C7EFF34E853"
-			rewards: [{
-				id: "1753ABFCF11F6FE3"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "2A98325AD3DFC5A9"
 				item: { count: 1, id: "dungeonsdelight:brined_flesh" }
@@ -138,14 +131,14 @@
 			}]
 			x: 6.0d
 			y: -12.8d
+			rewards: [{
+				id: "1753ABFCF11F6FE3"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "48EEAD07E1880CF9"
-			rewards: [{
-				id: "39CC77C0848D61EB"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "6FDE0677F7F74F93"
 				item: { count: 1, id: "dungeonsdelight:bug_chops" }
@@ -153,14 +146,14 @@
 			}]
 			x: 8.0d
 			y: -12.8d
-		}
-		{
-			id: "5FC74458A335B109"
 			rewards: [{
-				id: "7D9A3CA857B58C62"
+				id: "39CC77C0848D61EB"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "5FC74458A335B109"
 			tasks: [{
 				id: "1B45D2D5037C180D"
 				item: { count: 1, id: "dungeonsdelight:candied_silverfish_sucker" }
@@ -168,14 +161,14 @@
 			}]
 			x: -8.0d
 			y: -11.2d
+			rewards: [{
+				id: "7D9A3CA857B58C62"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "0332718761F846D8"
-			rewards: [{
-				id: "3B60FE92288A2AA6"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "7DB787426693DC2D"
 				item: { count: 1, id: "dungeonsdelight:candied_vex_sucker" }
@@ -183,14 +176,14 @@
 			}]
 			x: -6.0d
 			y: -11.2d
+			rewards: [{
+				id: "3B60FE92288A2AA6"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "560AA121D4D25BDF"
-			rewards: [{
-				id: "675A3193AB597B00"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "2EE16B24A51EFDFA"
 				item: { count: 1, id: "dungeonsdelight:carved_rotgourd" }
@@ -198,14 +191,14 @@
 			}]
 			x: -4.0d
 			y: -11.2d
-		}
-		{
-			id: "59BA19589A26BD6B"
 			rewards: [{
-				id: "2DCE4E3F994B4E52"
+				id: "675A3193AB597B00"
 				type: "xp"
 				xp: 14
 			}]
+		}
+		{
+			id: "59BA19589A26BD6B"
 			tasks: [{
 				id: "768C493F292C673B"
 				item: { count: 1, id: "dungeonsdelight:cleaved_ancient_egg" }
@@ -213,14 +206,14 @@
 			}]
 			x: -2.0d
 			y: -11.2d
+			rewards: [{
+				id: "2DCE4E3F994B4E52"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "76BEE6FA896B7D21"
-			rewards: [{
-				id: "281A7D163A71D2DE"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "03C8C88BF20E3C9D"
 				item: { count: 1, id: "dungeonsdelight:cooked_marbled_meat" }
@@ -228,14 +221,14 @@
 			}]
 			x: 0.0d
 			y: -11.2d
+			rewards: [{
+				id: "281A7D163A71D2DE"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "7133DA290FFC0604"
-			rewards: [{
-				id: "519525BD9C79FB0E"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "7D26CA1F6124D330"
 				item: { count: 1, id: "dungeonsdelight:cooked_sniffer_shank" }
@@ -243,14 +236,14 @@
 			}]
 			x: 2.0d
 			y: -11.2d
+			rewards: [{
+				id: "519525BD9C79FB0E"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "279D8C00E1959143"
-			rewards: [{
-				id: "1B2AA899DD9CA4B6"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "509BD952F563C1B7"
 				item: { count: 1, id: "dungeonsdelight:cooked_snifferwurst" }
@@ -258,14 +251,14 @@
 			}]
 			x: 4.0d
 			y: -11.2d
+			rewards: [{
+				id: "1B2AA899DD9CA4B6"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "6038052DDDADB895"
-			rewards: [{
-				id: "34BE8E0E1F53BF68"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "63BD44DCC6E17C83"
 				item: { count: 1, id: "dungeonsdelight:creeperilla" }
@@ -273,14 +266,14 @@
 			}]
 			x: 6.0d
 			y: -11.2d
+			rewards: [{
+				id: "34BE8E0E1F53BF68"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "3FDBACA11EED6136"
-			rewards: [{
-				id: "3E9EAACFD0E37285"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "54A268BA3CFF48BA"
 				item: { count: 1, id: "dungeonsdelight:creeperilla_squib" }
@@ -288,14 +281,14 @@
 			}]
 			x: 8.0d
 			y: -11.2d
+			rewards: [{
+				id: "3E9EAACFD0E37285"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "795BCBE144025E90"
-			rewards: [{
-				id: "689B5E5395CA12EA"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "72B9AC79305024F6"
 				item: { count: 1, id: "dungeonsdelight:fiery_cleaver" }
@@ -303,14 +296,14 @@
 			}]
 			x: -8.0d
 			y: -9.6d
-		}
-		{
-			id: "64C211BC380CDCAA"
 			rewards: [{
-				id: "2D60108447CE42BE"
+				id: "689B5E5395CA12EA"
 				type: "xp"
 				xp: 13
 			}]
+		}
+		{
+			id: "64C211BC380CDCAA"
 			tasks: [{
 				id: "175131A9704CCCE3"
 				item: { count: 1, id: "dungeonsdelight:fiery_knife" }
@@ -318,14 +311,14 @@
 			}]
 			x: -6.0d
 			y: -9.6d
+			rewards: [{
+				id: "2D60108447CE42BE"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "44609715A1DC3E3C"
-			rewards: [{
-				id: "77FB606629443E46"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "054CC161E71B6B50"
 				item: { count: 1, id: "dungeonsdelight:fluffy_floss" }
@@ -333,14 +326,14 @@
 			}]
 			x: -4.0d
 			y: -9.6d
+			rewards: [{
+				id: "77FB606629443E46"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "7593CEC551C9B4DC"
-			rewards: [{
-				id: "579C74E63E7BA77C"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "110EF1F3A64E522A"
 				item: { count: 1, id: "dungeonsdelight:fried_bug_chops" }
@@ -348,14 +341,14 @@
 			}]
 			x: -2.0d
 			y: -9.6d
-		}
-		{
-			id: "11BEBFD3350C3EBC"
 			rewards: [{
-				id: "7D89A80DE62DA22F"
+				id: "579C74E63E7BA77C"
 				type: "xp"
 				xp: 13
 			}]
+		}
+		{
+			id: "11BEBFD3350C3EBC"
 			tasks: [{
 				id: "4F7EF7A881208E8F"
 				item: { count: 1, id: "dungeonsdelight:fried_ghast_calamari" }
@@ -363,14 +356,14 @@
 			}]
 			x: 0.0d
 			y: -9.6d
-		}
-		{
-			id: "3FFA7D970B28BA93"
 			rewards: [{
-				id: "1FE34B52DA0DE8AD"
+				id: "7D89A80DE62DA22F"
 				type: "xp"
 				xp: 13
 			}]
+		}
+		{
+			id: "3FFA7D970B28BA93"
 			tasks: [{
 				id: "2C01403A590FFEDC"
 				item: { count: 1, id: "dungeonsdelight:ghast_calamari" }
@@ -378,14 +371,14 @@
 			}]
 			x: 2.0d
 			y: -9.6d
+			rewards: [{
+				id: "1FE34B52DA0DE8AD"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "55B4A9E4FCA214E6"
-			rewards: [{
-				id: "30762CEC762E3F0C"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "190AB1B23991D5C0"
 				item: { count: 1, id: "dungeonsdelight:ghast_tentacle" }
@@ -393,14 +386,14 @@
 			}]
 			x: 4.0d
 			y: -9.6d
+			rewards: [{
+				id: "30762CEC762E3F0C"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "32A816246C50B000"
-			rewards: [{
-				id: "53B749CBDCE7E450"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "176A9F420460EEB7"
 				item: { count: 1, id: "dungeonsdelight:gluttony_pottery_sherd" }
@@ -408,14 +401,14 @@
 			}]
 			x: 6.0d
 			y: -9.6d
+			rewards: [{
+				id: "53B749CBDCE7E450"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "7934916649EF18F0"
-			rewards: [{
-				id: "04EE518225A29CCE"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "19E396FB6F81844A"
 				item: { count: 1, id: "dungeonsdelight:gravitite_cleaver" }
@@ -423,14 +416,14 @@
 			}]
 			x: 8.0d
 			y: -9.6d
+			rewards: [{
+				id: "04EE518225A29CCE"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "2DF7846E79560A4D"
-			rewards: [{
-				id: "65CDE6091BB9B2A9"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "3740FEDDA4FF4723"
 				item: { count: 1, id: "dungeonsdelight:gravitite_knife" }
@@ -438,14 +431,14 @@
 			}]
 			x: -8.0d
 			y: -8.0d
+			rewards: [{
+				id: "65CDE6091BB9B2A9"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "712A0C78685507A1"
-			rewards: [{
-				id: "6F3DD8A542B73016"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "37EE3EB2CB817950"
 				item: { count: 1, id: "dungeonsdelight:gritty_flesh" }
@@ -453,14 +446,14 @@
 			}]
 			x: -6.0d
 			y: -8.0d
+			rewards: [{
+				id: "6F3DD8A542B73016"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "195CAB5BDE4211AC"
-			rewards: [{
-				id: "0B4A86C324517E66"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "490F314079012694"
 				item: { count: 1, id: "dungeonsdelight:guardian_angel" }
@@ -468,14 +461,14 @@
 			}]
 			x: -4.0d
 			y: -8.0d
+			rewards: [{
+				id: "0B4A86C324517E66"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "47753ABAADDED885"
-			rewards: [{
-				id: "6215410AC2B06325"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "263F009D3D0C7827"
 				item: { count: 1, id: "dungeonsdelight:gunk" }
@@ -483,14 +476,14 @@
 			}]
 			x: -2.0d
 			y: -8.0d
-		}
-		{
-			id: "56F6A2BEE4B935FC"
 			rewards: [{
-				id: "362A4E433EC756B0"
+				id: "6215410AC2B06325"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			id: "56F6A2BEE4B935FC"
 			tasks: [{
 				id: "5951D7B8114AC91C"
 				item: { count: 1, id: "dungeonsdelight:heap_of_ancient_eggs" }
@@ -498,14 +491,14 @@
 			}]
 			x: 0.0d
 			y: -8.0d
+			rewards: [{
+				id: "362A4E433EC756B0"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "227F6DA4103E4F30"
-			rewards: [{
-				id: "18E8E1A2889EC456"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "332821053F2F4BCA"
 				item: { count: 1, id: "dungeonsdelight:hydra_fricassee" }
@@ -513,14 +506,14 @@
 			}]
 			x: 2.0d
 			y: -8.0d
+			rewards: [{
+				id: "18E8E1A2889EC456"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "005146A9348D466F"
-			rewards: [{
-				id: "4601CFF8ED862FB5"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "36B4ECD495565D8A"
 				item: { count: 1, id: "dungeonsdelight:ironwood_cleaver" }
@@ -528,14 +521,14 @@
 			}]
 			x: 4.0d
 			y: -8.0d
+			rewards: [{
+				id: "4601CFF8ED862FB5"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "7437E6E1316AC8E0"
-			rewards: [{
-				id: "28FADB26DA3D25C9"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "2C9EEC8651C1AEBB"
 				item: { count: 1, id: "dungeonsdelight:ironwood_knife" }
@@ -543,14 +536,14 @@
 			}]
 			x: 6.0d
 			y: -8.0d
+			rewards: [{
+				id: "28FADB26DA3D25C9"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "3C857440E4C7045E"
-			rewards: [{
-				id: "3B2AC9EDFB1488E4"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "0892D61BA32C1144"
 				item: { count: 1, id: "dungeonsdelight:knightmetal_cleaver" }
@@ -558,14 +551,14 @@
 			}]
 			x: 8.0d
 			y: -8.0d
+			rewards: [{
+				id: "3B2AC9EDFB1488E4"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "52660A792F5642AE"
-			rewards: [{
-				id: "512FA93DEA8F8DF9"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "094D3AA0B4D7770D"
 				item: { count: 1, id: "dungeonsdelight:knightmetal_knife" }
@@ -573,14 +566,14 @@
 			}]
 			x: -8.0d
 			y: -6.4d
-		}
-		{
-			id: "51576BB5805EB5FF"
 			rewards: [{
-				id: "0844CF021D1CAEA3"
+				id: "512FA93DEA8F8DF9"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "51576BB5805EB5FF"
 			tasks: [{
 				id: "23045FE2093E7375"
 				item: { count: 1, id: "dungeonsdelight:liveroot_beer" }
@@ -588,14 +581,14 @@
 			}]
 			x: -6.0d
 			y: -6.4d
+			rewards: [{
+				id: "0844CF021D1CAEA3"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "6CB189955D61D207"
-			rewards: [{
-				id: "25CC4EA113B1782B"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "665087A443C4A2AB"
 				item: { count: 1, id: "dungeonsdelight:lutefisk" }
@@ -603,14 +596,14 @@
 			}]
 			x: -4.0d
 			y: -6.4d
+			rewards: [{
+				id: "25CC4EA113B1782B"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "6A2D2FFC6114678D"
-			rewards: [{
-				id: "6FB20D172F7DC337"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "5FE4236524F9F41E"
 				item: { count: 1, id: "dungeonsdelight:marbled_meat" }
@@ -618,14 +611,14 @@
 			}]
 			x: -2.0d
 			y: -6.4d
+			rewards: [{
+				id: "6FB20D172F7DC337"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "016F04623FA22489"
-			rewards: [{
-				id: "5C5DAE114EFA5E19"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "07663933B41FC7CD"
 				item: { count: 1, id: "dungeonsdelight:maze_roll" }
@@ -633,14 +626,14 @@
 			}]
 			x: 0.0d
 			y: -6.4d
+			rewards: [{
+				id: "5C5DAE114EFA5E19"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "3FCFEC0FDD6B7054"
-			rewards: [{
-				id: "6FAC0BB75346A0FC"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "50EA0F7F2B6AF559"
 				item: { count: 1, id: "dungeonsdelight:maze_smore" }
@@ -648,14 +641,14 @@
 			}]
 			x: 2.0d
 			y: -6.4d
+			rewards: [{
+				id: "6FAC0BB75346A0FC"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "7145779D502D3E7C"
-			rewards: [{
-				id: "5E14C88F57DA60BB"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "58FF7777863CFD2E"
 				item: { count: 1, id: "dungeonsdelight:meef_wellington" }
@@ -663,14 +656,14 @@
 			}]
 			x: 4.0d
 			y: -6.4d
+			rewards: [{
+				id: "5E14C88F57DA60BB"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "6A3C212B11933F43"
-			rewards: [{
-				id: "412BF12A0DF2E812"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "583A82475AF3E270"
 				item: { count: 1, id: "dungeonsdelight:monster_cake_slice" }
@@ -678,14 +671,14 @@
 			}]
 			x: 6.0d
 			y: -6.4d
+			rewards: [{
+				id: "412BF12A0DF2E812"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "719A3C1D6115382E"
-			rewards: [{
-				id: "3E767E4C456B5631"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "6F9DF18D7EC503C4"
 				item: { count: 1, id: "dungeonsdelight:monster_mousse" }
@@ -693,14 +686,14 @@
 			}]
 			x: 8.0d
 			y: -6.4d
+			rewards: [{
+				id: "3E767E4C456B5631"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "43030DF147D66EF0"
-			rewards: [{
-				id: "651FFA3A5DB47C41"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "37D5F2BCA8256507"
 				item: { count: 1, id: "dungeonsdelight:music_disc_malady" }
@@ -708,14 +701,14 @@
 			}]
 			x: -8.0d
 			y: -4.8d
+			rewards: [{
+				id: "651FFA3A5DB47C41"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "49713A806D03A9E8"
-			rewards: [{
-				id: "4378E2047E3D587A"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "2D8A315B21173EC6"
 				item: { count: 1, id: "dungeonsdelight:netherite_cleaver" }
@@ -723,14 +716,14 @@
 			}]
 			x: -6.0d
 			y: -4.8d
+			rewards: [{
+				id: "4378E2047E3D587A"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "57A4557BEBFF8A21"
-			rewards: [{
-				id: "2415C8D72924946C"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "7026319E33B1829C"
 				item: { count: 1, id: "dungeonsdelight:ossobuco" }
@@ -738,14 +731,14 @@
 			}]
 			x: -4.0d
 			y: -4.8d
+			rewards: [{
+				id: "2415C8D72924946C"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "356C022840289639"
-			rewards: [{
-				id: "56EA390277D2FF63"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "0A63B9D986F2B94C"
 				item: { count: 1, id: "dungeonsdelight:polterghast_pizza_slice" }
@@ -753,14 +746,14 @@
 			}]
 			x: -2.0d
 			y: -4.8d
+			rewards: [{
+				id: "56EA390277D2FF63"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "63DA04357C736811"
-			rewards: [{
-				id: "7D63E0E2400FBBE2"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "6E10961406B865BC"
 				item: { count: 1, id: "dungeonsdelight:rotbulb" }
@@ -768,14 +761,14 @@
 			}]
 			x: 0.0d
 			y: -4.8d
+			rewards: [{
+				id: "7D63E0E2400FBBE2"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "0CB77B30CE20E46C"
-			rewards: [{
-				id: "646EAEBBEAE1FB1D"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "70B8DF1E7DE269DA"
 				item: { count: 1, id: "dungeonsdelight:rotgourd" }
@@ -783,14 +776,14 @@
 			}]
 			x: 2.0d
 			y: -4.8d
+			rewards: [{
+				id: "646EAEBBEAE1FB1D"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "32E26921F7F60FA9"
-			rewards: [{
-				id: "6F534CF2D5E8950E"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "42D78C217E5D0A1C"
 				item: { count: 1, id: "dungeonsdelight:rotgourd_slice" }
@@ -798,14 +791,14 @@
 			}]
 			x: 4.0d
 			y: -4.8d
+			rewards: [{
+				id: "6F534CF2D5E8950E"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "637F8800A2C134B4"
-			rewards: [{
-				id: "7BE95014B68F14F1"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "3FFC49BC14987E92"
 				item: { count: 1, id: "dungeonsdelight:rotten_tripe" }
@@ -813,14 +806,14 @@
 			}]
 			x: 6.0d
 			y: -4.8d
+			rewards: [{
+				id: "7BE95014B68F14F1"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "07677F9860107F4B"
-			rewards: [{
-				id: "7614DA71E1D663AE"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "580982B833BA6DAD"
 				item: { count: 1, id: "dungeonsdelight:scaly_fiddlehead_risotto" }
@@ -828,14 +821,14 @@
 			}]
 			x: 8.0d
 			y: -4.8d
+			rewards: [{
+				id: "7614DA71E1D663AE"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "0084DE6804E3F578"
-			rewards: [{
-				id: "7B5C1CD5A65157A1"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "4708B8D7BD5C5968"
 				item: { count: 1, id: "dungeonsdelight:sculk_catblueberry" }
@@ -843,14 +836,14 @@
 			}]
 			x: -8.0d
 			y: -3.2d
-		}
-		{
-			id: "11E55DFE983A43DD"
 			rewards: [{
-				id: "53CE797D2B9A1B57"
+				id: "7B5C1CD5A65157A1"
 				type: "xp"
 				xp: 13
 			}]
+		}
+		{
+			id: "11E55DFE983A43DD"
 			tasks: [{
 				id: "12AA1C9EABA90FEA"
 				item: { count: 1, id: "dungeonsdelight:sculk_dogapple" }
@@ -858,14 +851,14 @@
 			}]
 			x: -6.0d
 			y: -3.2d
+			rewards: [{
+				id: "53CE797D2B9A1B57"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "2F35FA3DB1527E72"
-			rewards: [{
-				id: "7BABD0C09764387A"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "614412C3029CF4CF"
 				item: { count: 1, id: "dungeonsdelight:sculk_polyp" }
@@ -873,14 +866,14 @@
 			}]
 			x: -4.0d
 			y: -3.2d
+			rewards: [{
+				id: "7BABD0C09764387A"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "294AD31E343BB117"
-			rewards: [{
-				id: "45B8A796EDD28477"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "5802639E19F2706C"
 				item: { count: 1, id: "dungeonsdelight:sculk_tart_slice" }
@@ -888,14 +881,14 @@
 			}]
 			x: -2.0d
 			y: -3.2d
+			rewards: [{
+				id: "45B8A796EDD28477"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "440B53815ECD30C5"
-			rewards: [{
-				id: "2DE316465AB733D8"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "64A4C4C75DD602C0"
 				item: { count: 1, id: "dungeonsdelight:silverfish_abdomen" }
@@ -903,14 +896,14 @@
 			}]
 			x: 0.0d
 			y: -3.2d
+			rewards: [{
+				id: "2DE316465AB733D8"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "310EC129F0E0F9E2"
-			rewards: [{
-				id: "24119E538E10C8E1"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "34FB1AC64DA7C6B1"
 				item: { count: 1, id: "dungeonsdelight:silverfish_and_chips" }
@@ -918,14 +911,14 @@
 			}]
 			x: 2.0d
 			y: -3.2d
+			rewards: [{
+				id: "24119E538E10C8E1"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "672754454E1AF791"
-			rewards: [{
-				id: "4FE1AB8516B344CB"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "798654FC7CE7E27B"
 				item: { count: 1, id: "dungeonsdelight:skyberry_brew" }
@@ -933,14 +926,14 @@
 			}]
 			x: 4.0d
 			y: -3.2d
+			rewards: [{
+				id: "4FE1AB8516B344CB"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "4BC8D43B6DE186CB"
-			rewards: [{
-				id: "01480C99AB51A6D0"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "7BC6C779C0330F32"
 				item: { count: 1, id: "dungeonsdelight:slime_noodles" }
@@ -948,14 +941,14 @@
 			}]
 			x: 6.0d
 			y: -3.2d
+			rewards: [{
+				id: "01480C99AB51A6D0"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "0FA5E056C24C8F78"
-			rewards: [{
-				id: "2CD5B20373A19C93"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "1633836A6EC3FB10"
 				item: { count: 1, id: "dungeonsdelight:smoked_spider_meat" }
@@ -963,14 +956,14 @@
 			}]
 			x: 8.0d
 			y: -3.2d
+			rewards: [{
+				id: "2CD5B20373A19C93"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "6CA70AC774B79566"
-			rewards: [{
-				id: "5B644F1EA003E8A9"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "5448377E8F119D37"
 				item: { count: 1, id: "dungeonsdelight:sniffer_shank" }
@@ -978,14 +971,14 @@
 			}]
 			x: -8.0d
 			y: -1.6d
+			rewards: [{
+				id: "5B644F1EA003E8A9"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "597EDC7E801963B2"
-			rewards: [{
-				id: "4BE033EBDECA5324"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "0B938B75F0E053D3"
 				item: { count: 1, id: "dungeonsdelight:soft_serve_sniffer_egg" }
@@ -993,14 +986,14 @@
 			}]
 			x: -6.0d
 			y: -1.6d
+			rewards: [{
+				id: "4BE033EBDECA5324"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "7CB07DE1767562D8"
-			rewards: [{
-				id: "48F9E773C71AE6BF"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "06FAAEB2E6A432B8"
 				item: { count: 1, id: "dungeonsdelight:spider_meat" }
@@ -1008,14 +1001,14 @@
 			}]
 			x: -4.0d
 			y: -1.6d
+			rewards: [{
+				id: "48F9E773C71AE6BF"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "5E7536B59B4FAD59"
-			rewards: [{
-				id: "29A9993135BABDBA"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "0ACEB13C0D6636B8"
 				item: { count: 1, id: "dungeonsdelight:spider_pie_slice" }
@@ -1023,14 +1016,14 @@
 			}]
 			x: -2.0d
 			y: -1.6d
+			rewards: [{
+				id: "29A9993135BABDBA"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "657730F96D1F49E0"
-			rewards: [{
-				id: "4227E9F52EB4F17D"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "2C7336631C4B30EE"
 				item: { count: 1, id: "dungeonsdelight:stained_cleaver" }
@@ -1038,14 +1031,14 @@
 			}]
 			x: 0.0d
 			y: -1.6d
-		}
-		{
-			id: "79087E0596EA7D70"
 			rewards: [{
-				id: "3B3F5A9DFCB3F5AC"
+				id: "4227E9F52EB4F17D"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			id: "79087E0596EA7D70"
 			tasks: [{
 				id: "7386C1F64098F921"
 				item: { count: 1, id: "dungeonsdelight:stained_knife" }
@@ -1053,14 +1046,14 @@
 			}]
 			x: 2.0d
 			y: -1.6d
+			rewards: [{
+				id: "3B3F5A9DFCB3F5AC"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "03A169E5443DB85E"
-			rewards: [{
-				id: "4EFCAE89C685EC76"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "4CAABC9648AE220D"
 				item: { count: 1, id: "dungeonsdelight:stained_scrap" }
@@ -1068,14 +1061,14 @@
 			}]
 			x: 4.0d
 			y: -1.6d
+			rewards: [{
+				id: "4EFCAE89C685EC76"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "74CB9F25B0731F99"
-			rewards: [{
-				id: "71968BE291E06F99"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "46774194AAB0A97E"
 				item: { count: 1, id: "dungeonsdelight:steel_cleaver" }
@@ -1083,14 +1076,14 @@
 			}]
 			x: 6.0d
 			y: -1.6d
+			rewards: [{
+				id: "71968BE291E06F99"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "4F2F44567F54F21F"
-			rewards: [{
-				id: "6214B7629E4E0663"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "2E9240DDE33EB657"
 				item: { count: 1, id: "dungeonsdelight:steeleaf_cleaver" }
@@ -1098,14 +1091,14 @@
 			}]
 			x: 8.0d
 			y: -1.6d
+			rewards: [{
+				id: "6214B7629E4E0663"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "170E7CDA53858234"
-			rewards: [{
-				id: "0DE8F89AE79E9BC1"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "0C2C90CD6983D160"
 				item: { count: 1, id: "dungeonsdelight:steeleaf_knife" }
@@ -1113,14 +1106,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
+			rewards: [{
+				id: "0DE8F89AE79E9BC1"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "21D4AAB4BDA52F3D"
-			rewards: [{
-				id: "6F5F0B871FAD0B0D"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "69B25F1B8C59BA50"
 				item: { count: 1, id: "dungeonsdelight:sweetbread" }
@@ -1128,14 +1121,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
+			rewards: [{
+				id: "6F5F0B871FAD0B0D"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "16B4A9DCEDB5EADB"
-			rewards: [{
-				id: "0AF0CD35FE6C4A8C"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "6B1CFF57C89FFADB"
 				item: { count: 1, id: "dungeonsdelight:torchberry_raisins" }
@@ -1143,14 +1136,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
+			rewards: [{
+				id: "0AF0CD35FE6C4A8C"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "7B20717FB8CEE2C1"
-			rewards: [{
-				id: "70719FEB5279C2E9"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "010EE8A7C066B7D7"
 				item: { count: 1, id: "dungeonsdelight:tower_boreito" }
@@ -1158,14 +1151,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
+			rewards: [{
+				id: "70719FEB5279C2E9"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "282BF92798962D38"
-			rewards: [{
-				id: "68BECB28C503F5B6"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "115A3AE1A8C43A8D"
 				item: { count: 1, id: "dungeonsdelight:trollber_chutney" }
@@ -1173,14 +1166,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
+			rewards: [{
+				id: "68BECB28C503F5B6"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "063814BC9D6BCC5A"
-			rewards: [{
-				id: "277D4EF4E027501B"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "7303FC7953F0CBDC"
 				item: { count: 1, id: "dungeonsdelight:venomous_onigiri" }
@@ -1188,14 +1181,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
+			rewards: [{
+				id: "277D4EF4E027501B"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "24E7C5E58F778584"
-			rewards: [{
-				id: "58DADFCB124BEAB6"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "547CB7A5A56B1D60"
 				item: { count: 1, id: "dungeonsdelight:volaille" }
@@ -1203,14 +1196,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
+			rewards: [{
+				id: "58DADFCB124BEAB6"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "731EB7C1D7B1EC96"
-			rewards: [{
-				id: "4DCD5FFF663FFE3A"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "1BA48E0A8190E196"
 				item: { count: 1, id: "dungeonsdelight:wardenzola_crumbles" }
@@ -1218,14 +1211,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
+			rewards: [{
+				id: "4DCD5FFF663FFE3A"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "044EAC3E1D081CFC"
-			rewards: [{
-				id: "4C3A92EC8768CCD1"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "2F84808C026B23E6"
 				item: { count: 1, id: "dungeonsdelight:wilderness_luncheon" }
@@ -1233,14 +1226,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
-		}
-		{
-			id: "35AFA81027D9D9C1"
 			rewards: [{
-				id: "05DAA59B485810ED"
+				id: "4C3A92EC8768CCD1"
 				type: "xp"
 				xp: 13
 			}]
+		}
+		{
+			id: "35AFA81027D9D9C1"
 			tasks: [{
 				id: "4226211916AB6A71"
 				item: { count: 1, id: "dungeonsdelight:wormouth" }
@@ -1248,14 +1241,14 @@
 			}]
 			x: -8.0d
 			y: 1.6d
+			rewards: [{
+				id: "05DAA59B485810ED"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "307A7B53AE816687"
-			rewards: [{
-				id: "4844FDEA7150EE6F"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "73858CD7314F8936"
 				item: { count: 1, id: "dungeonsdelight:zanite_cleaver" }
@@ -1263,14 +1256,14 @@
 			}]
 			x: -6.0d
 			y: 1.6d
+			rewards: [{
+				id: "4844FDEA7150EE6F"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "22774980BD336A9C"
-			rewards: [{
-				id: "223FC9945BA46139"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "587016611AF0321E"
 				item: { count: 1, id: "dungeonsdelight:zanite_knife" }
@@ -1278,14 +1271,14 @@
 			}]
 			x: -4.0d
 			y: 1.6d
+			rewards: [{
+				id: "223FC9945BA46139"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "6C67E891F98740D1"
-			rewards: [{
-				id: "1A2678EA201FF83E"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "05F61AE3151D7E2C"
 				item: { count: 1, id: "dungeonsdelight:amethyst_rock_candy" }
@@ -1293,14 +1286,14 @@
 			}]
 			x: -2.0d
 			y: 1.6d
-		}
-		{
-			id: "0599F67B36550038"
 			rewards: [{
-				id: "2EEF304DF06E4429"
+				id: "1A2678EA201FF83E"
 				type: "xp"
 				xp: 14
 			}]
+		}
+		{
+			id: "0599F67B36550038"
 			tasks: [{
 				id: "329E956154478639"
 				item: { count: 1, id: "dungeonsdelight:au_rotten_potatoes" }
@@ -1308,14 +1301,14 @@
 			}]
 			x: 0.0d
 			y: 1.6d
+			rewards: [{
+				id: "2EEF304DF06E4429"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "7573DCEE254AEC5B"
-			rewards: [{
-				id: "0C6E6B1127C3A362"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "60CC281DD1B910DC"
 				item: { count: 1, id: "dungeonsdelight:bloated_baked_potato" }
@@ -1323,14 +1316,14 @@
 			}]
 			x: 2.0d
 			y: 1.6d
+			rewards: [{
+				id: "0C6E6B1127C3A362"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "15480D0E718BF50D"
-			rewards: [{
-				id: "50E50DB16855519E"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "36A9399C496B5CC9"
 				item: { count: 1, id: "dungeonsdelight:brains_in_a_brick" }
@@ -1338,14 +1331,14 @@
 			}]
 			x: 4.0d
 			y: 1.6d
+			rewards: [{
+				id: "50E50DB16855519E"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "0BF774BC551731F3"
-			rewards: [{
-				id: "5F81CD1ECD6D774E"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "6434269CEB4AD335"
 				item: { count: 1, id: "dungeonsdelight:breeze_cream_cone" }
@@ -1353,14 +1346,14 @@
 			}]
 			x: 6.0d
 			y: 1.6d
+			rewards: [{
+				id: "5F81CD1ECD6D774E"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "0558B1601EBDB4AE"
-			rewards: [{
-				id: "0EF536A7D8BEC28F"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "4C28BEC7ABC4AC3C"
 				item: { count: 1, id: "dungeonsdelight:bubblegunk" }
@@ -1368,14 +1361,14 @@
 			}]
 			x: 8.0d
 			y: 1.6d
+			rewards: [{
+				id: "0EF536A7D8BEC28F"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "1925B086078F013E"
-			rewards: [{
-				id: "15AE009614AA62B4"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "5B2D3BBEF36835C7"
 				item: { count: 1, id: "dungeonsdelight:chicken_jockey_sandwich" }
@@ -1383,14 +1376,14 @@
 			}]
 			x: -8.0d
 			y: 3.2d
+			rewards: [{
+				id: "15AE009614AA62B4"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "658BF14BA0955C70"
-			rewards: [{
-				id: "369761936B737AB5"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "11BF735769DB4FA2"
 				item: { count: 1, id: "dungeonsdelight:chloropasta" }
@@ -1398,14 +1391,14 @@
 			}]
 			x: -6.0d
 			y: 3.2d
+			rewards: [{
+				id: "369761936B737AB5"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "69B7B4B103D7D5F7"
-			rewards: [{
-				id: "150DD27201265529"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "555F2244A3FB9A00"
 				item: { count: 1, id: "dungeonsdelight:cob_n_candy" }
@@ -1413,14 +1406,14 @@
 			}]
 			x: -4.0d
 			y: 3.2d
+			rewards: [{
+				id: "150DD27201265529"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "1126193C3D53D773"
-			rewards: [{
-				id: "58332A92AA6CD8E4"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "637117258223E5DE"
 				item: { count: 1, id: "dungeonsdelight:croak_monster" }
@@ -1428,14 +1421,14 @@
 			}]
 			x: -2.0d
 			y: 3.2d
+			rewards: [{
+				id: "58332A92AA6CD8E4"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "1444701F4701D978"
-			rewards: [{
-				id: "1B5F7CF1198EB872"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "03DCB789F7AB8771"
 				item: { count: 1, id: "dungeonsdelight:devilish_eggs" }
@@ -1443,14 +1436,14 @@
 			}]
 			x: 0.0d
 			y: 3.2d
+			rewards: [{
+				id: "1B5F7CF1198EB872"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "4190B6533E7EEE2D"
-			rewards: [{
-				id: "7D9CE0EAB8B3343F"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "472F6C110A942351"
 				item: { count: 1, id: "dungeonsdelight:diamond_cleaver" }
@@ -1458,14 +1451,14 @@
 			}]
 			x: 2.0d
 			y: 3.2d
+			rewards: [{
+				id: "7D9CE0EAB8B3343F"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "6827BD81F4B455A2"
-			rewards: [{
-				id: "3BAC293A3CDF950C"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "042FEE5677AAA2A2"
 				item: { count: 1, id: "dungeonsdelight:echo_rock_candy" }
@@ -1473,14 +1466,14 @@
 			}]
 			x: 4.0d
 			y: 3.2d
-		}
-		{
-			id: "7061A4A775215491"
 			rewards: [{
-				id: "3D1CE9B00078040E"
+				id: "3BAC293A3CDF950C"
 				type: "xp"
 				xp: 11
 			}]
+		}
+		{
+			id: "7061A4A775215491"
 			tasks: [{
 				id: "0E6FD7A1397C8CA7"
 				item: { count: 1, id: "dungeonsdelight:embedded_eggs" }
@@ -1488,14 +1481,14 @@
 			}]
 			x: 6.0d
 			y: 3.2d
+			rewards: [{
+				id: "3D1CE9B00078040E"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "733C9B42B32B5455"
-			rewards: [{
-				id: "7C53AC1B4FBAF2FA"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "4CE95EE13A3D45BC"
 				item: { count: 1, id: "dungeonsdelight:flint_cleaver" }
@@ -1503,14 +1496,14 @@
 			}]
 			x: 8.0d
 			y: 3.2d
+			rewards: [{
+				id: "7C53AC1B4FBAF2FA"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "591AF3ECA16A53ED"
-			rewards: [{
-				id: "0380461BC44439F2"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "1FB0AF12DA8056F8"
 				item: { count: 1, id: "dungeonsdelight:gelled_salad" }
@@ -1518,14 +1511,14 @@
 			}]
 			x: -8.0d
 			y: 4.8d
+			rewards: [{
+				id: "0380461BC44439F2"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "42FFB9F7640F7DC2"
-			rewards: [{
-				id: "68ED4E351EC98608"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "291EFE32A3A36BD3"
 				item: { count: 1, id: "dungeonsdelight:ghast_roll" }
@@ -1533,14 +1526,14 @@
 			}]
 			x: -6.0d
 			y: 4.8d
+			rewards: [{
+				id: "68ED4E351EC98608"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "3C19C3EBE639C1E4"
-			rewards: [{
-				id: "26D829CC9ECBADA7"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "6E11FF787D1581B5"
 				item: { count: 1, id: "dungeonsdelight:ghastly_spirits" }
@@ -1548,14 +1541,14 @@
 			}]
 			x: -4.0d
 			y: 4.8d
+			rewards: [{
+				id: "26D829CC9ECBADA7"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "78DB53A234AB2366"
-			rewards: [{
-				id: "002091390F1B9A7E"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "1BFB50F6BA84FF3F"
 				item: { count: 1, id: "dungeonsdelight:ghoulash" }
@@ -1563,14 +1556,14 @@
 			}]
 			x: -2.0d
 			y: 4.8d
+			rewards: [{
+				id: "002091390F1B9A7E"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "2BCF1E4F9898DB5E"
-			rewards: [{
-				id: "382C7D9A641B4BDF"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "597FBE56A60A257F"
 				item: { count: 1, id: "dungeonsdelight:golden_cleaver" }
@@ -1578,14 +1571,14 @@
 			}]
 			x: 0.0d
 			y: 4.8d
+			rewards: [{
+				id: "382C7D9A641B4BDF"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "76A9646980C997BE"
-			rewards: [{
-				id: "0F3A9CAB8A4ACB84"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "79C3CE4A7E6301B2"
 				item: { count: 1, id: "dungeonsdelight:gunk_arrow" }
@@ -1593,14 +1586,14 @@
 			}]
 			x: 2.0d
 			y: 4.8d
+			rewards: [{
+				id: "0F3A9CAB8A4ACB84"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "3258BAC78359B391"
-			rewards: [{
-				id: "2EC1FF6216059FF0"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "4E628F7E43B4132E"
 				item: { count: 1, id: "dungeonsdelight:gyudon" }
@@ -1608,14 +1601,14 @@
 			}]
 			x: 4.0d
 			y: 4.8d
-		}
-		{
-			id: "1AA39F8F36BFA613"
 			rewards: [{
-				id: "2B59A844E3849C71"
+				id: "2EC1FF6216059FF0"
 				type: "xp"
 				xp: 10
 			}]
+		}
+		{
+			id: "1AA39F8F36BFA613"
 			tasks: [{
 				id: "5DEDA51E1ACD4A40"
 				item: { count: 1, id: "dungeonsdelight:haggis" }
@@ -1623,14 +1616,14 @@
 			}]
 			x: 6.0d
 			y: 4.8d
+			rewards: [{
+				id: "2B59A844E3849C71"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "665474954002C131"
-			rewards: [{
-				id: "5D903ECE50361562"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "5900FC642A16C57C"
 				item: { count: 1, id: "dungeonsdelight:iron_cleaver" }
@@ -1638,14 +1631,14 @@
 			}]
 			x: 8.0d
 			y: 4.8d
+			rewards: [{
+				id: "5D903ECE50361562"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "005A2BEA6880B4D2"
-			rewards: [{
-				id: "5E7720BE8B1A1D0C"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "13E9947D514BCD8A"
 				item: { count: 1, id: "dungeonsdelight:jelly_beans" }
@@ -1653,14 +1646,14 @@
 			}]
 			x: -8.0d
 			y: 6.4d
+			rewards: [{
+				id: "5E7720BE8B1A1D0C"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "024ACCF93A37EE9F"
-			rewards: [{
-				id: "5B5E7D8C36F35EE1"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "7C29A503B953EE10"
 				item: { count: 1, id: "dungeonsdelight:malicious_sandwich" }
@@ -1668,14 +1661,14 @@
 			}]
 			x: -6.0d
 			y: 6.4d
+			rewards: [{
+				id: "5B5E7D8C36F35EE1"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "3BC8D6AA70AE0A3B"
-			rewards: [{
-				id: "79A8A24A8A661C08"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "0BBE15436DC969A4"
 				item: { count: 1, id: "dungeonsdelight:marshbellow" }
@@ -1683,14 +1676,14 @@
 			}]
 			x: -4.0d
 			y: 6.4d
-		}
-		{
-			id: "7F6448665655C164"
 			rewards: [{
-				id: "176167FC4A5A57CC"
+				id: "79A8A24A8A661C08"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "7F6448665655C164"
 			tasks: [{
 				id: "428082818C34602A"
 				item: { count: 1, id: "dungeonsdelight:monster_burger" }
@@ -1698,14 +1691,14 @@
 			}]
 			x: -2.0d
 			y: 6.4d
-		}
-		{
-			id: "1314638175EEA49A"
 			rewards: [{
-				id: "10CD230C5BDB7F1F"
+				id: "176167FC4A5A57CC"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "1314638175EEA49A"
 			tasks: [{
 				id: "4547F27BEAF99B80"
 				item: { count: 1, id: "dungeonsdelight:monster_cake" }
@@ -1713,14 +1706,14 @@
 			}]
 			x: 0.0d
 			y: 6.4d
+			rewards: [{
+				id: "10CD230C5BDB7F1F"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "062A5CD051BCC1AA"
-			rewards: [{
-				id: "62012CCBE6AF49B8"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "33631F3798341139"
 				item: { count: 1, id: "dungeonsdelight:monster_muffin" }
@@ -1728,14 +1721,14 @@
 			}]
 			x: 2.0d
 			y: 6.4d
+			rewards: [{
+				id: "62012CCBE6AF49B8"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "0F1B28561EE3FB88"
-			rewards: [{
-				id: "4F3324FA73EB4115"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "6FB0EFB3D1808F21"
 				item: { count: 1, id: "dungeonsdelight:monster_pot" }
@@ -1743,14 +1736,14 @@
 			}]
 			x: 4.0d
 			y: 6.4d
+			rewards: [{
+				id: "4F3324FA73EB4115"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "2ABF367212F57396"
-			rewards: [{
-				id: "312CD3160A8A3172"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "7F2BF528E5B45DFF"
 				item: { count: 1, id: "dungeonsdelight:necronog" }
@@ -1758,14 +1751,14 @@
 			}]
 			x: 6.0d
 			y: 6.4d
+			rewards: [{
+				id: "312CD3160A8A3172"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "7F93EED540F8F629"
-			rewards: [{
-				id: "3B3665212762E946"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "3A9DEE7D4958D2EA"
 				item: { count: 1, id: "dungeonsdelight:poi" }
@@ -1773,14 +1766,14 @@
 			}]
 			x: 8.0d
 			y: 6.4d
+			rewards: [{
+				id: "3B3665212762E946"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "49EA22477273BAC4"
-			rewards: [{
-				id: "38A6AC446056F624"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "0B56203F75506A60"
 				item: { count: 1, id: "dungeonsdelight:poisonous_poutine" }
@@ -1788,14 +1781,14 @@
 			}]
 			x: -8.0d
 			y: 8.0d
-		}
-		{
-			id: "3673A2D313EC4109"
 			rewards: [{
-				id: "4758E42E44878107"
+				id: "38A6AC446056F624"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			id: "3673A2D313EC4109"
 			tasks: [{
 				id: "3B6B039F84CB31F8"
 				item: { count: 1, id: "dungeonsdelight:polterghast_pizza" }
@@ -1803,14 +1796,14 @@
 			}]
 			x: -6.0d
 			y: 8.0d
+			rewards: [{
+				id: "4758E42E44878107"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "672DFA9D5180B1FC"
-			rewards: [{
-				id: "5316C8BF139D8962"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "3048638B3D2C1D91"
 				item: { count: 1, id: "dungeonsdelight:putrid_spice_latte" }
@@ -1818,14 +1811,14 @@
 			}]
 			x: -4.0d
 			y: 8.0d
-		}
-		{
-			id: "2726999E6A07C70F"
 			rewards: [{
-				id: "55AF07E228803616"
+				id: "5316C8BF139D8962"
 				type: "xp"
 				xp: 14
 			}]
+		}
+		{
+			id: "2726999E6A07C70F"
 			tasks: [{
 				id: "6AB81116D4F976A8"
 				item: { count: 1, id: "dungeonsdelight:rancid_reduction" }
@@ -1833,14 +1826,14 @@
 			}]
 			x: -2.0d
 			y: 8.0d
+			rewards: [{
+				id: "55AF07E228803616"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "798450BACAD82161"
-			rewards: [{
-				id: "7FD6FEE6D7B7D5BD"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "7C3D74E617CF0C2E"
 				item: { count: 1, id: "dungeonsdelight:rot_and_steel" }
@@ -1848,14 +1841,14 @@
 			}]
 			x: 0.0d
 			y: 8.0d
+			rewards: [{
+				id: "7FD6FEE6D7B7D5BD"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "51BDD5D1CBDBFCBC"
-			rewards: [{
-				id: "1EC118B2903111DA"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "37724B118E76CD72"
 				item: { count: 1, id: "dungeonsdelight:rot_roast" }
@@ -1863,14 +1856,14 @@
 			}]
 			x: 2.0d
 			y: 8.0d
+			rewards: [{
+				id: "1EC118B2903111DA"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "5B8A0C86FB908780"
-			rewards: [{
-				id: "1F003444A88B9EB0"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "16C986B3F5008F41"
 				item: { count: 1, id: "dungeonsdelight:rotpop" }
@@ -1878,14 +1871,14 @@
 			}]
 			x: 4.0d
 			y: 8.0d
+			rewards: [{
+				id: "1F003444A88B9EB0"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "0A85EFAC1DB8A692"
-			rewards: [{
-				id: "3A6722BEB56BBCB8"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "51B6386ABD9D9ADA"
 				item: { count: 1, id: "dungeonsdelight:rubaboo" }
@@ -1893,14 +1886,14 @@
 			}]
 			x: 6.0d
 			y: 8.0d
+			rewards: [{
+				id: "3A6722BEB56BBCB8"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "5AC19C1BDDC85921"
-			rewards: [{
-				id: "6201D7FE0B7AE1DA"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "7BD1A0A7B1B5028E"
 				item: { count: 1, id: "dungeonsdelight:salt_soaked_stew" }
@@ -1908,14 +1901,14 @@
 			}]
 			x: 8.0d
 			y: 8.0d
+			rewards: [{
+				id: "6201D7FE0B7AE1DA"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "04C5B1E0F705D042"
-			rewards: [{
-				id: "606F97F7CBE9D878"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "47D211DE7C6E838F"
 				item: { count: 1, id: "dungeonsdelight:sculk_apple" }
@@ -1923,14 +1916,14 @@
 			}]
 			x: -8.0d
 			y: 9.6d
+			rewards: [{
+				id: "606F97F7CBE9D878"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "24C8AE9C31B352D6"
-			rewards: [{
-				id: "1E8E6E2D5E5F5188"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "7DED5DD25CEDED68"
 				item: { count: 1, id: "dungeonsdelight:sculk_mayo" }
@@ -1938,14 +1931,14 @@
 			}]
 			x: -6.0d
 			y: 9.6d
+			rewards: [{
+				id: "1E8E6E2D5E5F5188"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "62B7ED3DA8A36265"
-			rewards: [{
-				id: "3E715017D900DDE3"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "2B2976D6AFEDDE55"
 				item: { count: 1, id: "dungeonsdelight:sculk_tart" }
@@ -1953,14 +1946,14 @@
 			}]
 			x: -4.0d
 			y: 9.6d
+			rewards: [{
+				id: "3E715017D900DDE3"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "725911B6AE883856"
-			rewards: [{
-				id: "11635A137673EF91"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "2756D7E6D13583E5"
 				item: { count: 1, id: "dungeonsdelight:shiokara" }
@@ -1968,14 +1961,14 @@
 			}]
 			x: -2.0d
 			y: 9.6d
+			rewards: [{
+				id: "11635A137673EF91"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "45AB5524722BA112"
-			rewards: [{
-				id: "6ED29EE543D322C4"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "169CFEBDD4BE238E"
 				item: { count: 1, id: "dungeonsdelight:silverfish_fried_rice" }
@@ -1983,14 +1976,14 @@
 			}]
 			x: 0.0d
 			y: 9.6d
-		}
-		{
-			id: "35E49C4BAB4B382C"
 			rewards: [{
-				id: "0FCC268A1D64D4FA"
+				id: "6ED29EE543D322C4"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "35E49C4BAB4B382C"
 			tasks: [{
 				id: "3FA0A38F48F73CE9"
 				item: { count: 1, id: "dungeonsdelight:sinigang" }
@@ -1998,14 +1991,14 @@
 			}]
 			x: 2.0d
 			y: 9.6d
-		}
-		{
-			id: "66E8CF082A2BB7C4"
 			rewards: [{
-				id: "736C2F6055045C09"
+				id: "0FCC268A1D64D4FA"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "66E8CF082A2BB7C4"
 			tasks: [{
 				id: "35CEC7A26BBC1B3F"
 				item: { count: 1, id: "dungeonsdelight:slicorice" }
@@ -2013,14 +2006,14 @@
 			}]
 			x: 4.0d
 			y: 9.6d
+			rewards: [{
+				id: "736C2F6055045C09"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "5FC56A5049E018FC"
-			rewards: [{
-				id: "4E96AFBA2F460B7B"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "696DE0427C2F8C1E"
 				item: { count: 1, id: "dungeonsdelight:slime_bar" }
@@ -2028,14 +2021,14 @@
 			}]
 			x: 6.0d
 			y: 9.6d
+			rewards: [{
+				id: "4E96AFBA2F460B7B"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "740951FBE185128C"
-			rewards: [{
-				id: "2A978A35CE12E192"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "0FAF61494B6D94DC"
 				item: { count: 1, id: "dungeonsdelight:snifferwurst" }
@@ -2043,14 +2036,14 @@
 			}]
 			x: 8.0d
 			y: 9.6d
+			rewards: [{
+				id: "2A978A35CE12E192"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "7E61F7E45907DA65"
-			rewards: [{
-				id: "6573EAD54DC33FB3"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "03622E8489B48AEA"
 				item: { count: 1, id: "dungeonsdelight:snuffledog" }
@@ -2058,14 +2051,14 @@
 			}]
 			x: -8.0d
 			y: 11.2d
+			rewards: [{
+				id: "6573EAD54DC33FB3"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "2278C962E7FD6A7A"
-			rewards: [{
-				id: "28C23BD630913417"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "0AB4673C88FDB93A"
 				item: { count: 1, id: "dungeonsdelight:soaked_skewer" }
@@ -2073,14 +2066,14 @@
 			}]
 			x: -6.0d
 			y: 11.2d
+			rewards: [{
+				id: "28C23BD630913417"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "361D44118C4AE15C"
-			rewards: [{
-				id: "12147D3B1FAD04DB"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "7664301ACDCCDCAB"
 				item: { count: 1, id: "dungeonsdelight:spider_bisque" }
@@ -2088,14 +2081,14 @@
 			}]
 			x: -4.0d
 			y: 11.2d
+			rewards: [{
+				id: "12147D3B1FAD04DB"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "2BEEEC431CC0D1E9"
-			rewards: [{
-				id: "41CCE5628AFBC765"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "6F8E41888A459766"
 				item: { count: 1, id: "dungeonsdelight:spider_bubble_tea" }
@@ -2103,14 +2096,14 @@
 			}]
 			x: -2.0d
 			y: 11.2d
+			rewards: [{
+				id: "41CCE5628AFBC765"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "69B4DA1F342B48D9"
-			rewards: [{
-				id: "77BB0E946A5521EE"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "6C13544CAA38353E"
 				item: { count: 1, id: "dungeonsdelight:spider_donut" }
@@ -2118,14 +2111,14 @@
 			}]
 			x: 0.0d
 			y: 11.2d
+			rewards: [{
+				id: "77BB0E946A5521EE"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "20385049D34172FE"
-			rewards: [{
-				id: "2029709D592BA741"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "09F11419867DF2E0"
 				item: { count: 1, id: "dungeonsdelight:spider_extract" }
@@ -2133,14 +2126,14 @@
 			}]
 			x: 2.0d
 			y: 11.2d
-		}
-		{
-			id: "6C7EE8D10A9AA3A9"
 			rewards: [{
-				id: "6E396B06956D1916"
+				id: "2029709D592BA741"
 				type: "xp"
 				xp: 11
 			}]
+		}
+		{
+			id: "6C7EE8D10A9AA3A9"
 			tasks: [{
 				id: "1769A7113788F903"
 				item: { count: 1, id: "dungeonsdelight:spider_pie" }
@@ -2148,14 +2141,14 @@
 			}]
 			x: 4.0d
 			y: 11.2d
-		}
-		{
-			id: "42DA6904F9F55A44"
 			rewards: [{
-				id: "4BBBB5939F1B54C0"
+				id: "6E396B06956D1916"
 				type: "xp"
 				xp: 11
 			}]
+		}
+		{
+			id: "42DA6904F9F55A44"
 			tasks: [{
 				id: "38D0876CFD805E18"
 				item: { count: 1, id: "dungeonsdelight:spider_salmagundi" }
@@ -2163,14 +2156,14 @@
 			}]
 			x: 6.0d
 			y: 11.2d
+			rewards: [{
+				id: "4BBBB5939F1B54C0"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "70497530D34D2803"
-			rewards: [{
-				id: "1C3DFD2CCC362945"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "322DFA246FE85AB8"
 				item: { count: 1, id: "dungeonsdelight:spider_tanghulu" }
@@ -2178,14 +2171,14 @@
 			}]
 			x: 8.0d
 			y: 11.2d
-		}
-		{
-			id: "70504A1F1293A63A"
 			rewards: [{
-				id: "0F62EDFAE5E77B18"
+				id: "1C3DFD2CCC362945"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			id: "70504A1F1293A63A"
 			tasks: [{
 				id: "7B245E70A23A3C7A"
 				item: { count: 1, id: "dungeonsdelight:stained_lantern" }
@@ -2193,14 +2186,14 @@
 			}]
 			x: -7.0d
 			y: 12.8d
+			rewards: [{
+				id: "0F62EDFAE5E77B18"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "7E5C0FC530AD62CB"
-			rewards: [{
-				id: "5D13FBEE334BA2CE"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "77F70422E14A96FC"
 				item: { count: 1, id: "dungeonsdelight:takoyaki" }
@@ -2208,14 +2201,14 @@
 			}]
 			x: -5.0d
 			y: 12.8d
+			rewards: [{
+				id: "5D13FBEE334BA2CE"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "73D4C6A5874EF48F"
-			rewards: [{
-				id: "31B90680CB618388"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "239ACA5363ECB552"
 				item: { count: 1, id: "dungeonsdelight:taro_milk_tea" }
@@ -2223,14 +2216,14 @@
 			}]
 			x: -3.0d
 			y: 12.8d
-		}
-		{
-			id: "71581E926CE4C5D2"
 			rewards: [{
-				id: "51675108365B4E31"
+				id: "31B90680CB618388"
 				type: "xp"
 				xp: 14
 			}]
+		}
+		{
+			id: "71581E926CE4C5D2"
 			tasks: [{
 				id: "1BACBEEF7D4A5DC2"
 				item: { count: 1, id: "dungeonsdelight:terrine_loaf" }
@@ -2238,14 +2231,14 @@
 			}]
 			x: -1.0d
 			y: 12.8d
+			rewards: [{
+				id: "51675108365B4E31"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "2479EC4581D780D0"
-			rewards: [{
-				id: "3567FBF3E8F708D4"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "59C13F1BE119579B"
 				item: { count: 1, id: "dungeonsdelight:trial_freakshake" }
@@ -2253,14 +2246,14 @@
 			}]
 			x: 1.0d
 			y: 12.8d
+			rewards: [{
+				id: "3567FBF3E8F708D4"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "3E4202F487E812F7"
-			rewards: [{
-				id: "1FE0CC0AEEDBEE63"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "7053DD01F4B55678"
 				item: { count: 1, id: "dungeonsdelight:wardenzola" }
@@ -2268,14 +2261,14 @@
 			}]
 			x: 3.0d
 			y: 12.8d
+			rewards: [{
+				id: "1FE0CC0AEEDBEE63"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "3B4FC5ACC5143427"
-			rewards: [{
-				id: "1622EBB77D0205BF"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "7E3244DE9A066F2D"
 				item: { count: 1, id: "dungeonsdelight:wispy_rice_ball" }
@@ -2283,14 +2276,14 @@
 			}]
 			x: 5.0d
 			y: 12.8d
-		}
-		{
-			id: "240A54D2B049BCEB"
 			rewards: [{
-				id: "7E98C649A5C1B5C4"
+				id: "1622EBB77D0205BF"
 				type: "xp"
 				xp: 10
 			}]
+		}
+		{
+			id: "240A54D2B049BCEB"
 			tasks: [{
 				id: "5F6CF4BE223756FB"
 				item: { count: 1, id: "dungeonsdelight:bloody_mary" }
@@ -2298,6 +2291,11 @@
 			}]
 			x: 7.0d
 			y: 12.8d
+			rewards: [{
+				id: "7E98C649A5C1B5C4"
+				type: "xp"
+				xp: 10
+			}]
 		}
 	]
 }

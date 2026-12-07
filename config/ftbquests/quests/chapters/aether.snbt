@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "aether"
 	group: "49288E17E9D90688"
-	icon: {
-		id: "minecraft:glowstone"
-	}
+	icon: { id: "minecraft:glowstone" }
 	id: "3FD2CE58197FEEC5"
 	images: [{
 		height: 3.8d
@@ -25,10 +23,7 @@
 				{
 					count: 4
 					id: "68E74946A779AA1C"
-					item: {
-						count: 1
-						id: "minecraft:glowstone"
-					}
+					item: { count: 1, id: "minecraft:glowstone" }
 					type: "item"
 				}
 				{
@@ -51,10 +46,7 @@
 			rewards: [
 				{
 					id: "083EF6D9D203B1C4"
-					item: {
-						count: 1
-						id: "aether:zanite_gemstone"
-					}
+					item: { count: 1, id: "aether:zanite_gemstone" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -78,10 +70,7 @@
 			rewards: [
 				{
 					id: "14234AD8060AD603"
-					item: {
-						count: 1
-						id: "minecraft:book"
-					}
+					item: { count: 1, id: "minecraft:book" }
 					type: "item"
 				}
 				{
@@ -105,10 +94,7 @@
 				{
 					count: 3
 					id: "3AB6F0508562D90B"
-					item: {
-						count: 1
-						id: "minecraft:book"
-					}
+					item: { count: 1, id: "minecraft:book" }
 					type: "item"
 				}
 				{
@@ -132,10 +118,7 @@
 				{
 					count: 6
 					id: "3A2E905F7C0CFFE4"
-					item: {
-						count: 1
-						id: "aether:holystone"
-					}
+					item: { count: 1, id: "aether:holystone" }
 					type: "item"
 				}
 				{
@@ -158,10 +141,7 @@
 				{
 					count: 2
 					id: "69AFFC7BF1826067"
-					item: {
-						count: 1
-						id: "minecraft:ice"
-					}
+					item: { count: 1, id: "minecraft:ice" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -185,19 +165,13 @@
 				{
 					count: 2
 					id: "52D9E546A8601BFB"
-					item: {
-						count: 1
-						id: "minecraft:packed_ice"
-					}
+					item: { count: 1, id: "minecraft:packed_ice" }
 					type: "item"
 				}
 				{
 					count: 2
 					id: "5CA9274187346BA1"
-					item: {
-						count: 1
-						id: "minecraft:gold_ingot"
-					}
+					item: { count: 1, id: "minecraft:gold_ingot" }
 					random_bonus: 3
 					type: "item"
 				}
@@ -227,10 +201,7 @@
 				{
 					count: 2
 					id: "2E26ABBF82FB490C"
-					item: {
-						count: 1
-						id: "mekanism:ingot_bronze"
-					}
+					item: { count: 1, id: "mekanism:ingot_bronze" }
 					type: "item"
 				}
 				{
@@ -254,9 +225,7 @@
 			y: -5.6d
 		}
 		{
-			icon: {
-				id: "aether:gravitite_chestplate"
-			}
+			icon: { id: "aether:gravitite_chestplate" }
 			id: "16A30377B0DB77A3"
 			rewards: [
 				{
@@ -350,10 +319,7 @@
 				{
 					count: 3
 					id: "7E15DCFAA2729803"
-					item: {
-						count: 1
-						id: "minecraft:snow_block"
-					}
+					item: { count: 1, id: "minecraft:snow_block" }
 					type: "item"
 				}
 				{
@@ -381,10 +347,7 @@
 			rewards: [
 				{
 					id: "7B1DE778B171216A"
-					item: {
-						count: 1
-						id: "occultism:silver_block"
-					}
+					item: { count: 1, id: "occultism:silver_block" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -415,9 +378,7 @@
 					id: "5132BD36219052B3"
 					item: {
 						components: {
-							"minecraft:potion_contents": {
-								potion: "minecraft:long_regeneration"
-							}
+							"minecraft:potion_contents": { potion: "minecraft:long_regeneration" }
 						}
 						count: 1
 						id: "minecraft:potion"
@@ -448,10 +409,7 @@
 			rewards: [
 				{
 					id: "468F791FB2162852"
-					item: {
-						count: 1
-						id: "ascended_quark:valkyrie_pickarang"
-					}
+					item: { count: 1, id: "ascended_quark:valkyrie_pickarang" }
 					type: "item"
 				}
 				{
@@ -479,10 +437,7 @@
 			rewards: [
 				{
 					id: "30EB9703D8A3C5CA"
-					item: {
-						count: 1
-						id: "minecraft:gold_block"
-					}
+					item: { count: 1, id: "minecraft:gold_block" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -511,10 +466,7 @@
 			rewards: [
 				{
 					id: "75DDC6C2E853B361"
-					item: {
-						count: 1
-						id: "mekanismtools:osmium_hoe"
-					}
+					item: { count: 1, id: "mekanismtools:osmium_hoe" }
 					type: "item"
 				}
 				{
@@ -542,10 +494,7 @@
 			rewards: [
 				{
 					id: "54E6B970A587B319"
-					item: {
-						count: 1
-						id: "comforts:sleeping_bag_orange"
-					}
+					item: { count: 1, id: "comforts:sleeping_bag_orange" }
 					type: "item"
 				}
 				{
@@ -609,6 +558,7 @@
 			y: -5.6d
 		}
 		{
+			dependencies: [ ]
 			id: "133C331AA268B845"
 			optional: true
 			rewards: [{
@@ -662,19 +612,13 @@
 			y: -5.6d
 		}
 		{
-			dependencies: [
-				"23B151AB16FF6FD0"
-				"5FA04FD81B534CB4"
-			]
+			dependencies: ["23B151AB16FF6FD0" "5FA04FD81B534CB4"]
 			id: "4B415299FF7EA8B6"
 			optional: true
 			rewards: [
 				{
 					id: "5693239251D957D2"
-					item: {
-						count: 1
-						id: "aether:obsidian_gloves"
-					}
+					item: { count: 1, id: "aether:obsidian_gloves" }
 					type: "item"
 				}
 				{
@@ -703,10 +647,7 @@
 				{
 					count: 3
 					id: "301B728ECC4BE892"
-					item: {
-						count: 1
-						id: "aether:blue_aercloud"
-					}
+					item: { count: 1, id: "aether:blue_aercloud" }
 					type: "item"
 				}
 				{
@@ -758,18 +699,13 @@
 							"minecraft:fireworks": {
 								explosions: [
 									{
-										colors: [I;
-											16351261
-											13464641
-										]
-										fade_colors: [I;16383998]
+										colors: [I; 16351261, 13464641]
+										fade_colors: [I; 16383998]
 										has_trail: 1b
 										has_twinkle: 1b
 										shape: "small_ball"
 									}
-									{
-										shape: "star"
-									}
+									{ shape: "star" }
 								]
 							}
 						}
@@ -798,10 +734,7 @@
 			rewards: [
 				{
 					id: "47A68B85F550A15D"
-					item: {
-						count: 1
-						id: "aether:aechor_petal"
-					}
+					item: { count: 1, id: "aether:aechor_petal" }
 					type: "item"
 				}
 				{
@@ -824,10 +757,7 @@
 				{
 					count: 2
 					id: "23E7BCD4C5D8CC15"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
+					item: { count: 1, id: "minecraft:iron_ingot" }
 					type: "item"
 				}
 				{
@@ -852,11 +782,6 @@
 		}
 		{
 			id: "72E0EC631DAC1513"
-			rewards: [{
-				id: "02371AF3AF9B6AAF"
-				type: "xp"
-				xp: 20
-			}]
 			tasks: [{
 				advancement: "aether:black_moa"
 				criterion: ""
@@ -865,19 +790,19 @@
 			}]
 			x: 10.0d
 			y: -7.2d
+			rewards: [{
+				id: "02371AF3AF9B6AAF"
+				type: "xp"
+				xp: 20
+			}]
 		}
 		{
-			icon: {
-				id: "deep_aether:stratus_chestplate"
-			}
+			icon: { id: "deep_aether:stratus_chestplate" }
 			id: "421F14535BF99CEF"
 			rewards: [
 				{
 					id: "4E8896A08BB839A5"
-					item: {
-						count: 1
-						id: "deep_aether:stratus_sword"
-					}
+					item: { count: 1, id: "deep_aether:stratus_sword" }
 					type: "item"
 				}
 				{
@@ -928,9 +853,7 @@
 					id: "6975D819E1AA6921"
 					item: {
 						components: {
-							"minecraft:potion_contents": {
-								potion: "minecraft:swiftness"
-							}
+							"minecraft:potion_contents": { potion: "minecraft:swiftness" }
 						}
 						count: 1
 						id: "apotheosis:potion_charm"
@@ -957,18 +880,12 @@
 			rewards: [
 				{
 					id: "0E7FDB51FC11711B"
-					item: {
-						count: 1
-						id: "aether:netherite_gloves"
-					}
+					item: { count: 1, id: "aether:netherite_gloves" }
 					type: "item"
 				}
 				{
 					id: "5EBD62BC5934AB0D"
-					item: {
-						count: 1
-						id: "mysticalagriculture:glowstone_seeds"
-					}
+					item: { count: 1, id: "mysticalagriculture:glowstone_seeds" }
 					type: "item"
 				}
 				{
@@ -998,9 +915,7 @@
 					id: "24482409473BE54D"
 					item: {
 						components: {
-							"minecraft:potion_contents": {
-								potion: "minecraft:poison"
-							}
+							"minecraft:potion_contents": { potion: "minecraft:poison" }
 						}
 						count: 1
 						id: "minecraft:potion"
@@ -1028,10 +943,7 @@
 				{
 					count: 12
 					id: "256C48D528488C29"
-					item: {
-						count: 1
-						id: "minecraft:bone_meal"
-					}
+					item: { count: 1, id: "minecraft:bone_meal" }
 					type: "item"
 				}
 				{
@@ -1055,10 +967,7 @@
 				{
 					count: 2
 					id: "68441067AA9B373A"
-					item: {
-						count: 1
-						id: "aether:swet_ball"
-					}
+					item: { count: 1, id: "aether:swet_ball" }
 					type: "item"
 				}
 				{
@@ -1081,10 +990,7 @@
 			rewards: [
 				{
 					id: "49762EBCF88F6D19"
-					item: {
-						count: 1
-						id: "aether:gravitite_ore"
-					}
+					item: { count: 1, id: "aether:gravitite_ore" }
 					type: "item"
 				}
 				{
@@ -1126,9 +1032,7 @@
 			y: -5.6d
 		}
 		{
-			icon: {
-				id: "aether:aether_grass_block"
-			}
+			icon: { id: "aether:aether_grass_block" }
 			id: "3EFD58C434DC6DEB"
 			rewards: [
 				{
@@ -1154,15 +1058,8 @@
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:skyroot_log"
-			}
+			icon: { id: "aether:skyroot_log" }
 			id: "590ED7A64EC4553F"
-			rewards: [{
-				id: "04AA5E3678156796"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
 				biome: "aether:skyroot_forest"
 				id: "653D37FB82C983F6"
@@ -1170,15 +1067,15 @@
 			}]
 			x: -14.0d
 			y: -2.4d
+			rewards: [{
+				id: "04AA5E3678156796"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["590ED7A64EC4553F"]
 			id: "33C748670C30CF82"
-			rewards: [{
-				id: "1061EA6648350266"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [
 				{
 					id: "4729BBE96EF66112"
@@ -1198,15 +1095,15 @@
 			]
 			x: -14.0d
 			y: -0.8d
+			rewards: [{
+				id: "1061EA6648350266"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["590ED7A64EC4553F"]
 			id: "7E7364AFEA4A9230"
-			rewards: [{
-				id: "361AD482C2557690"
-				type: "xp"
-				xp: 31
-			}]
 			tasks: [
 				{
 					id: "4A5376ABBF9AFF5D"
@@ -1236,15 +1133,15 @@
 			]
 			x: -12.0d
 			y: -4.0d
+			rewards: [{
+				id: "361AD482C2557690"
+				type: "xp"
+				xp: 31
+			}]
 		}
 		{
 			dependencies: ["33C748670C30CF82"]
 			id: "2EBB084177CAF417"
-			rewards: [{
-				id: "1D64E0A66F781854"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [
 				{
 					id: "3B8AC28814725AAF"
@@ -1264,6 +1161,11 @@
 			]
 			x: -14.0d
 			y: 0.8d
+			rewards: [{
+				id: "1D64E0A66F781854"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["7E7364AFEA4A9230"]
@@ -1307,15 +1209,8 @@
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:aether_grass_block"
-			}
+			icon: { id: "aether:aether_grass_block" }
 			id: "784DA99BC7176758"
-			rewards: [{
-				id: "774F7FBF6E24F5CE"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
 				biome: "aether:skyroot_grove"
 				id: "745E575FEFA5F781"
@@ -1323,15 +1218,15 @@
 			}]
 			x: -18.0d
 			y: 5.6d
+			rewards: [{
+				id: "774F7FBF6E24F5CE"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["784DA99BC7176758"]
 			id: "7347B1AE41032946"
-			rewards: [{
-				id: "2D4563756C4472FB"
-				type: "xp"
-				xp: 23
-			}]
 			tasks: [
 				{
 					id: "6FB1A6DDA95BC482"
@@ -1351,6 +1246,11 @@
 			]
 			x: -18.0d
 			y: 8.8d
+			rewards: [{
+				id: "2D4563756C4472FB"
+				type: "xp"
+				xp: 23
+			}]
 		}
 		{
 			dependencies: ["784DA99BC7176758"]
@@ -1389,15 +1289,8 @@
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:purple_flower"
-			}
+			icon: { id: "aether:purple_flower" }
 			id: "0DFD9C8B400CD00D"
-			rewards: [{
-				id: "785541DAAC620FE6"
-				type: "xp"
-				xp: 21
-			}]
 			tasks: [{
 				biome: "aether:skyroot_meadow"
 				id: "0A51E9D3729A851D"
@@ -1405,15 +1298,15 @@
 			}]
 			x: -18.0d
 			y: 0.8d
+			rewards: [{
+				id: "785541DAAC620FE6"
+				type: "xp"
+				xp: 21
+			}]
 		}
 		{
 			dependencies: ["0DFD9C8B400CD00D"]
 			id: "73914A4B21012AF8"
-			rewards: [{
-				id: "01317BDDE24038EA"
-				type: "xp"
-				xp: 23
-			}]
 			tasks: [
 				{
 					id: "154A74F62D9BCB0F"
@@ -1438,12 +1331,15 @@
 			]
 			x: -18.0d
 			y: -0.8d
+			rewards: [{
+				id: "01317BDDE24038EA"
+				type: "xp"
+				xp: 23
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:skyroot_leaves"
-			}
+			icon: { id: "aether:skyroot_leaves" }
 			id: "113ABBCFC00371A3"
 			rewards: [
 				{
@@ -1468,11 +1364,6 @@
 		{
 			dependencies: ["113ABBCFC00371A3"]
 			id: "56942503D1301F2A"
-			rewards: [{
-				id: "22CB98E0EF5E092F"
-				type: "xp"
-				xp: 23
-			}]
 			tasks: [
 				{
 					id: "0B08C8DD5FCDAEB8"
@@ -1492,15 +1383,15 @@
 			]
 			x: -22.0d
 			y: 2.4d
+			rewards: [{
+				id: "22CB98E0EF5E092F"
+				type: "xp"
+				xp: 23
+			}]
 		}
 		{
 			dependencies: ["113ABBCFC00371A3"]
 			id: "3274A1E208B4593A"
-			rewards: [{
-				id: "4C217E8B53B466FD"
-				type: "xp"
-				xp: 22
-			}]
 			tasks: [
 				{
 					id: "615682F41DA672B9"
@@ -1520,18 +1411,16 @@
 			]
 			x: -22.0d
 			y: 4.0d
+			rewards: [{
+				id: "4C217E8B53B466FD"
+				type: "xp"
+				xp: 22
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:lightcap_mushrooms"
-			}
+			icon: { id: "deep_aether:lightcap_mushrooms" }
 			id: "7982B6773DC055DD"
-			rewards: [{
-				id: "09EB7567AF96E3BA"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [{
 				biome: "deep_aether:luminescent_forest"
 				id: "277207C024782942"
@@ -1539,15 +1428,15 @@
 			}]
 			x: -20.0d
 			y: 0.8d
+			rewards: [{
+				id: "09EB7567AF96E3BA"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["153168D80FC57655"]
 			id: "40E4B7A2CBDB3B82"
-			rewards: [{
-				id: "407BEBF4007B0161"
-				type: "xp"
-				xp: 21
-			}]
 			tasks: [
 				{
 					id: "4B3B1D7D9A18AEE7"
@@ -1562,18 +1451,16 @@
 			]
 			x: -16.0d
 			y: 5.6d
+			rewards: [{
+				id: "407BEBF4007B0161"
+				type: "xp"
+				xp: 21
+			}]
 		}
 		{
 			dependencies: ["7982B6773DC055DD"]
-			icon: {
-				id: "deep_aether:glowing_spores"
-			}
+			icon: { id: "deep_aether:glowing_spores" }
 			id: "0A25244553F79D33"
-			rewards: [{
-				id: "3942F8F4DA300525"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [{
 				id: "6982797E2FDF7611"
 				item: { count: 1, id: "deep_aether:glowing_spores" }
@@ -1581,18 +1468,16 @@
 			}]
 			x: -24.0d
 			y: 0.8d
+			rewards: [{
+				id: "3942F8F4DA300525"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:roseroot_log"
-			}
+			icon: { id: "deep_aether:roseroot_log" }
 			id: "745F6CC3917528C6"
-			rewards: [{
-				id: "6E4F0BBE41451996"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [{
 				biome: "deep_aether:aerglow_forest"
 				id: "589E2E631224590D"
@@ -1600,15 +1485,15 @@
 			}]
 			x: -12.0d
 			y: 0.8d
+			rewards: [{
+				id: "6E4F0BBE41451996"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["745F6CC3917528C6"]
 			id: "7997A618A665A71D"
-			rewards: [{
-				id: "48CDA62FC933E781"
-				type: "xp"
-				xp: 32
-			}]
 			tasks: [
 				{
 					id: "0682E49F383BB4CA"
@@ -1628,15 +1513,15 @@
 			]
 			x: -8.0d
 			y: 2.4d
+			rewards: [{
+				id: "48CDA62FC933E781"
+				type: "xp"
+				xp: 32
+			}]
 		}
 		{
 			dependencies: ["745F6CC3917528C6"]
 			id: "4A34727933A1E0B7"
-			rewards: [{
-				id: "2F7054225C754095"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [
 				{
 					id: "0FF023A938CE6819"
@@ -1651,6 +1536,11 @@
 			]
 			x: -12.0d
 			y: -0.8d
+			rewards: [{
+				id: "2F7054225C754095"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
 			dependencies: ["7997A618A665A71D"]
@@ -1662,11 +1552,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "1FE30486C533576E"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -1699,15 +1587,8 @@
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:blue_roseroot_leaves"
-			}
+			icon: { id: "deep_aether:blue_roseroot_leaves" }
 			id: "6D51DCB856B6AF76"
-			rewards: [{
-				id: "60705FC45AF47FDD"
-				type: "xp"
-				xp: 22
-			}]
 			tasks: [{
 				biome: "deep_aether:blue_aerglow_forest"
 				id: "14E3465D45235431"
@@ -1715,15 +1596,15 @@
 			}]
 			x: -16.0d
 			y: 0.8d
+			rewards: [{
+				id: "60705FC45AF47FDD"
+				type: "xp"
+				xp: 22
+			}]
 		}
 		{
 			dependencies: ["6D51DCB856B6AF76"]
 			id: "192A2FB53D5A730B"
-			rewards: [{
-				id: "0E1BFB54CE119096"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [
 				{
 					id: "604EF47F4673C39F"
@@ -1743,18 +1624,16 @@
 			]
 			x: -14.0d
 			y: 2.4d
+			rewards: [{
+				id: "0E1BFB54CE119096"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:cold_aercloud"
-			}
+			icon: { id: "aether:cold_aercloud" }
 			id: "5841858CE73634E1"
-			rewards: [{
-				id: "25CC403D8D7E9209"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
 				biome: "deep_aether:cloud"
 				id: "12FB960363FF74F4"
@@ -1762,6 +1641,11 @@
 			}]
 			x: -12.0d
 			y: 4.0d
+			rewards: [{
+				id: "25CC403D8D7E9209"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["5841858CE73634E1"]
@@ -1801,11 +1685,6 @@
 		{
 			dependencies: ["5841858CE73634E1"]
 			id: "3073C9B9125322A8"
-			rewards: [{
-				id: "034953B3B3FF890C"
-				type: "xp"
-				xp: 16
-			}]
 			tasks: [
 				{
 					id: "17ED0DFE23ABE705"
@@ -1820,15 +1699,15 @@
 			]
 			x: -14.0d
 			y: 5.6d
+			rewards: [{
+				id: "034953B3B3FF890C"
+				type: "xp"
+				xp: 16
+			}]
 		}
 		{
 			dependencies: ["433358D049FBF825"]
 			id: "19960FA934F5F863"
-			rewards: [{
-				id: "4CB2F9AF29395523"
-				type: "xp"
-				xp: 23
-			}]
 			tasks: [
 				{
 					id: "23E5BAA1BAC9D85B"
@@ -1843,18 +1722,16 @@
 			]
 			x: -8.0d
 			y: 5.6d
+			rewards: [{
+				id: "4CB2F9AF29395523"
+				type: "xp"
+				xp: 23
+			}]
 		}
 		{
 			dependencies: ["433358D049FBF825"]
-			icon: {
-				id: "aether:blue_aercloud"
-			}
+			icon: { id: "aether:blue_aercloud" }
 			id: "1BF52BB1EB90F6A3"
-			rewards: [{
-				id: "006862385044B3A9"
-				type: "xp"
-				xp: 37
-			}]
 			tasks: [{
 				id: "0234CC8D8C721F0A"
 				structure: "aether:large_aercloud"
@@ -1862,18 +1739,16 @@
 			}]
 			x: -6.0d
 			y: 4.0d
+			rewards: [{
+				id: "006862385044B3A9"
+				type: "xp"
+				xp: 37
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:aercloud_grass_block"
-			}
+			icon: { id: "deep_aether:aercloud_grass_block" }
 			id: "505DF474CD5E7D86"
-			rewards: [{
-				id: "04106ED1DB1F9AF9"
-				type: "xp"
-				xp: 23
-			}]
 			tasks: [{
 				biome: "deep_aether:overgrown_cloud"
 				id: "6FE035C46B388123"
@@ -1881,15 +1756,15 @@
 			}]
 			x: -10.0d
 			y: 4.0d
+			rewards: [{
+				id: "04106ED1DB1F9AF9"
+				type: "xp"
+				xp: 23
+			}]
 		}
 		{
 			dependencies: ["505DF474CD5E7D86"]
 			id: "75C49DDB3442B18C"
-			rewards: [{
-				id: "6F2336CAE99CF2B0"
-				type: "xp"
-				xp: 33
-			}]
 			tasks: [
 				{
 					id: "41B3877D6D8C5CD4"
@@ -1914,12 +1789,15 @@
 			]
 			x: -6.0d
 			y: 5.6d
+			rewards: [{
+				id: "6F2336CAE99CF2B0"
+				type: "xp"
+				xp: 33
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:radiant_orchid"
-			}
+			icon: { id: "deep_aether:radiant_orchid" }
 			id: "153168D80FC57655"
 			rewards: [
 				{
@@ -1944,11 +1822,6 @@
 		{
 			dependencies: ["153168D80FC57655"]
 			id: "7955AAA351F52223"
-			rewards: [{
-				id: "06FEF156AB294C60"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [
 				{
 					id: "0725DD0E4F8EFF5C"
@@ -1963,12 +1836,15 @@
 			]
 			x: -16.0d
 			y: 7.2d
+			rewards: [{
+				id: "06FEF156AB294C60"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:aerlavender"
-			}
+			icon: { id: "deep_aether:aerlavender" }
 			id: "07E01A619CE1A2E0"
 			rewards: [
 				{
@@ -1993,11 +1869,6 @@
 		{
 			dependencies: ["07E01A619CE1A2E0"]
 			id: "2FACE7D4168757F7"
-			rewards: [{
-				id: "2B26BE886C5BE94E"
-				type: "xp"
-				xp: 21
-			}]
 			tasks: [
 				{
 					id: "77499C0A88B93A95"
@@ -2012,6 +1883,11 @@
 			]
 			x: -20.0d
 			y: 7.2d
+			rewards: [{
+				id: "2B26BE886C5BE94E"
+				type: "xp"
+				xp: 21
+			}]
 		}
 		{
 			dependencies: ["07E01A619CE1A2E0"]
@@ -2056,15 +1932,8 @@
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:yagroot_log"
-			}
+			icon: { id: "deep_aether:yagroot_log" }
 			id: "3936F8FCBBC25C4A"
-			rewards: [{
-				id: "27385458D2D5C98B"
-				type: "xp"
-				xp: 27
-			}]
 			tasks: [{
 				biome: "deep_aether:yagroot_swamp"
 				id: "4D2EEB6A01E6F364"
@@ -2072,15 +1941,15 @@
 			}]
 			x: -14.0d
 			y: 4.0d
+			rewards: [{
+				id: "27385458D2D5C98B"
+				type: "xp"
+				xp: 27
+			}]
 		}
 		{
 			dependencies: ["3936F8FCBBC25C4A"]
 			id: "502FEA490F347F0A"
-			rewards: [{
-				id: "169F780BA570B32B"
-				type: "xp"
-				xp: 29
-			}]
 			tasks: [
 				{
 					id: "1C0DE3D9C303C607"
@@ -2100,15 +1969,15 @@
 			]
 			x: -10.0d
 			y: 0.8d
+			rewards: [{
+				id: "169F780BA570B32B"
+				type: "xp"
+				xp: 29
+			}]
 		}
 		{
 			dependencies: ["3936F8FCBBC25C4A"]
 			id: "1C2070692A10E86D"
-			rewards: [{
-				id: "721026CB865E54C6"
-				type: "xp"
-				xp: 33
-			}]
 			tasks: [
 				{
 					entity: "deep_aether:venomite"
@@ -2124,15 +1993,15 @@
 			]
 			x: -12.0d
 			y: 2.4d
+			rewards: [{
+				id: "721026CB865E54C6"
+				type: "xp"
+				xp: 33
+			}]
 		}
 		{
 			dependencies: ["502FEA490F347F0A"]
 			id: "24ABA6D038B9A04B"
-			rewards: [{
-				id: "49B4364A6EF1874A"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [
 				{
 					id: "5527F3C58AD58241"
@@ -2152,15 +2021,15 @@
 			]
 			x: -10.0d
 			y: -0.8d
+			rewards: [{
+				id: "49B4364A6EF1874A"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["1C2070692A10E86D"]
 			id: "3B4D84D20FD65402"
-			rewards: [{
-				id: "54F2AE43904E9444"
-				type: "xp"
-				xp: 21
-			}]
 			tasks: [
 				{
 					id: "7DEAF30201AF515C"
@@ -2175,18 +2044,16 @@
 			]
 			x: -10.0d
 			y: 2.4d
+			rewards: [{
+				id: "54F2AE43904E9444"
+				type: "xp"
+				xp: 21
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:golden_heights_grass_block"
-			}
+			icon: { id: "deep_aether:golden_heights_grass_block" }
 			id: "7C2B0F9855E90D75"
-			rewards: [{
-				id: "7BBD911D400DFD4A"
-				type: "xp"
-				xp: 30
-			}]
 			tasks: [{
 				biome: "deep_aether:golden_heights"
 				id: "553C45BA7A348FDB"
@@ -2194,6 +2061,11 @@
 			}]
 			x: -16.0d
 			y: -0.8d
+			rewards: [{
+				id: "7BBD911D400DFD4A"
+				type: "xp"
+				xp: 30
+			}]
 		}
 		{
 			dependencies: ["7C2B0F9855E90D75"]
@@ -2233,11 +2105,6 @@
 		{
 			dependencies: ["7C2B0F9855E90D75"]
 			id: "7D96B24597F0FB17"
-			rewards: [{
-				id: "7004DAFB26AC811B"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [
 				{
 					id: "5782F95626FB7E1B"
@@ -2252,18 +2119,16 @@
 			]
 			x: -16.0d
 			y: -2.4d
+			rewards: [{
+				id: "7004DAFB26AC811B"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:sunroot_log"
-			}
+			icon: { id: "deep_aether:sunroot_log" }
 			id: "6EDB3B36D4375D17"
-			rewards: [{
-				id: "5E7D8213AAC06338"
-				type: "xp"
-				xp: 23
-			}]
 			tasks: [{
 				biome: "deep_aether:golden_grove"
 				id: "1D3D5930395C2135"
@@ -2271,15 +2136,15 @@
 			}]
 			x: -18.0d
 			y: 2.4d
+			rewards: [{
+				id: "5E7D8213AAC06338"
+				type: "xp"
+				xp: 23
+			}]
 		}
 		{
 			dependencies: ["6EDB3B36D4375D17"]
 			id: "25A8198D17183FCA"
-			rewards: [{
-				id: "0514C9554A48D6EB"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [
 				{
 					id: "1F34BBE1CC20FBEF"
@@ -2299,15 +2164,15 @@
 			]
 			x: -18.0d
 			y: 4.0d
+			rewards: [{
+				id: "0514C9554A48D6EB"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
 			dependencies: ["7982B6773DC055DD"]
 			id: "41E228A03E34FF0D"
-			rewards: [{
-				id: "322FBB06C915A984"
-				type: "xp"
-				xp: 23
-			}]
 			tasks: [
 				{
 					id: "1B21BE88BFE1BCCE"
@@ -2332,18 +2197,16 @@
 			]
 			x: -22.0d
 			y: 0.8d
+			rewards: [{
+				id: "322FBB06C915A984"
+				type: "xp"
+				xp: 23
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "deep_aether:skyjade_ore"
-			}
+			icon: { id: "deep_aether:skyjade_ore" }
 			id: "6C308A4B5A887DE4"
-			rewards: [{
-				id: "51D4293E2E3E4C99"
-				type: "xp"
-				xp: 31
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -2353,15 +2216,15 @@
 			}]
 			x: -20.0d
 			y: -0.8d
+			rewards: [{
+				id: "51D4293E2E3E4C99"
+				type: "xp"
+				xp: 31
+			}]
 		}
 		{
 			dependencies: ["6C308A4B5A887DE4"]
 			id: "5E1113E81309989B"
-			rewards: [{
-				id: "1600D99024074A65"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [
 				{
 					id: "3A5C05DA7CE7A1CC"
@@ -2376,15 +2239,15 @@
 			]
 			x: -24.0d
 			y: -0.8d
+			rewards: [{
+				id: "1600D99024074A65"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["6C308A4B5A887DE4"]
 			id: "4295FBA283399391"
-			rewards: [{
-				id: "66D8BCDDD6EF479D"
-				type: "xp"
-				xp: 30
-			}]
 			tasks: [
 				{
 					id: "52B7D23AF4570BDF"
@@ -2414,15 +2277,15 @@
 			]
 			x: -22.0d
 			y: -2.4d
+			rewards: [{
+				id: "66D8BCDDD6EF479D"
+				type: "xp"
+				xp: 30
+			}]
 		}
 		{
 			dependencies: ["5E1113E81309989B"]
 			id: "667C58A641E05F36"
-			rewards: [{
-				id: "0DF6D75195DEAA1F"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [
 				{
 					id: "22504D6FE174AA3E"
@@ -2452,15 +2315,15 @@
 			]
 			x: -26.0d
 			y: 0.8d
+			rewards: [{
+				id: "0DF6D75195DEAA1F"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["4295FBA283399391"]
 			id: "6F2B38EEF216EF53"
-			rewards: [{
-				id: "6229AFAA6BDD25CA"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [
 				{
 					id: "1854B6A7F7109E80"
@@ -2480,23 +2343,20 @@
 			]
 			x: -24.0d
 			y: -2.4d
+			rewards: [{
+				id: "6229AFAA6BDD25CA"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
-			dependencies: [
-				"1BF52BB1EB90F6A3"
-				"75C49DDB3442B18C"
-			]
-			icon: {
-				id: "deep_aether:brass_dungeon_key"
-			}
+			dependencies: ["1BF52BB1EB90F6A3" "75C49DDB3442B18C"]
+			icon: { id: "deep_aether:brass_dungeon_key" }
 			id: "2BBAE69C3948EAAF"
 			rewards: [
 				{
 					id: "5A74E04421962DD5"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -2528,15 +2388,8 @@
 		}
 		{
 			dependencies: ["2BBAE69C3948EAAF"]
-			icon: {
-				id: "deep_aether:brass_dungeon_key"
-			}
+			icon: { id: "deep_aether:brass_dungeon_key" }
 			id: "608BB92174D909E9"
-			rewards: [{
-				id: "3CEDC06DF0147D98"
-				type: "xp"
-				xp: 32
-			}]
 			tasks: [{
 				id: "50B69A2DF12BB7A7"
 				item: { count: 1, id: "deep_aether:brass_dungeon_key" }
@@ -2544,26 +2397,15 @@
 			}]
 			x: -2.0d
 			y: 7.2d
+			rewards: [{
+				id: "3CEDC06DF0147D98"
+				type: "xp"
+				xp: 32
+			}]
 		}
 		{
 			dependencies: ["2BBAE69C3948EAAF"]
 			id: "22014F96D0088477"
-			rewards: [
-				{
-					id: "13AD0DB0BBF7F8E9"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
-					random_bonus: 1
-					type: "item"
-				}
-				{
-					id: "587394F905D84B76"
-					type: "xp"
-					xp: 35
-				}
-			]
 			tasks: [
 				{
 					id: "099B432575C860D3"
@@ -2593,26 +2435,24 @@
 			]
 			x: -4.0d
 			y: 7.2d
-		}
-		{
-			dependencies: ["22014F96D0088477"]
-			id: "1BB8659517497D03"
 			rewards: [
 				{
-					id: "2BAFCAF1828E9D86"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					count: 1
+					id: "13AD0DB0BBF7F8E9"
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
 				{
-					id: "43163E7FF3A2B09B"
+					id: "587394F905D84B76"
 					type: "xp"
-					xp: 33
+					xp: 35
 				}
 			]
+		}
+		{
+			dependencies: ["22014F96D0088477"]
+			id: "1BB8659517497D03"
 			tasks: [
 				{
 					id: "6644DD6901240226"
@@ -2637,26 +2477,24 @@
 			]
 			x: -4.0d
 			y: 8.8d
-		}
-		{
-			dependencies: ["608BB92174D909E9"]
-			id: "360199E3CE252D62"
 			rewards: [
 				{
-					id: "59B7466F3E192FF8"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					count: 1
+					id: "2BAFCAF1828E9D86"
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
 				{
-					id: "2383565BBABAB15C"
+					id: "43163E7FF3A2B09B"
 					type: "xp"
-					xp: 35
+					xp: 33
 				}
 			]
+		}
+		{
+			dependencies: ["608BB92174D909E9"]
+			id: "360199E3CE252D62"
 			tasks: [
 				{
 					id: "28592CC122441C9F"
@@ -2676,18 +2514,25 @@
 			]
 			x: -2.0d
 			y: 5.6d
+			rewards: [
+				{
+					count: 1
+					id: "59B7466F3E192FF8"
+					item: { count: 1, id: "randomore:random_ore" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "2383565BBABAB15C"
+					type: "xp"
+					xp: 35
+				}
+			]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:ambrosium_shard"
-			}
+			icon: { id: "aether:ambrosium_shard" }
 			id: "66558AE5AE6851BB"
-			rewards: [{
-				id: "634E4B01B122FA32"
-				type: "xp"
-				xp: 39
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -2697,18 +2542,16 @@
 			}]
 			x: -14.0d
 			y: 7.2d
+			rewards: [{
+				id: "634E4B01B122FA32"
+				type: "xp"
+				xp: 39
+			}]
 		}
 		{
 			dependencies: ["66558AE5AE6851BB"]
-			icon: {
-				id: "aether:ambrosium_torch"
-			}
+			icon: { id: "aether:ambrosium_torch" }
 			id: "427E55D8298EC0E8"
-			rewards: [{
-				id: "4E08D9233A26A75A"
-				type: "xp"
-				xp: 16
-			}]
 			tasks: [{
 				id: "65059A1FC903C033"
 				item: { count: 1, id: "aether:ambrosium_torch" }
@@ -2716,18 +2559,16 @@
 			}]
 			x: -16.0d
 			y: 8.8d
+			rewards: [{
+				id: "4E08D9233A26A75A"
+				type: "xp"
+				xp: 16
+			}]
 		}
 		{
 			dependencies: ["01017FB6CCFB3C1A"]
-			icon: {
-				id: "aether:ambrosium_block"
-			}
+			icon: { id: "aether:ambrosium_block" }
 			id: "2686EB6AD320EF69"
-			rewards: [{
-				id: "457200DAE81CD432"
-				type: "xp"
-				xp: 21
-			}]
 			tasks: [{
 				id: "09B7652D5FE04890"
 				item: { count: 1, id: "aether:ambrosium_block" }
@@ -2735,18 +2576,16 @@
 			}]
 			x: -10.0d
 			y: 12.0d
+			rewards: [{
+				id: "457200DAE81CD432"
+				type: "xp"
+				xp: 21
+			}]
 		}
 		{
 			dependencies: ["66558AE5AE6851BB"]
-			icon: {
-				id: "aether:ambrosium_ore"
-			}
+			icon: { id: "aether:ambrosium_ore" }
 			id: "01017FB6CCFB3C1A"
-			rewards: [{
-				id: "3964E995DC4220C7"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
 				id: "2FC5AA50618CBC4D"
 				item: { count: 1, id: "aether:ambrosium_ore" }
@@ -2754,18 +2593,16 @@
 			}]
 			x: -10.0d
 			y: 10.4d
+			rewards: [{
+				id: "3964E995DC4220C7"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["66558AE5AE6851BB"]
-			icon: {
-				id: "aether:enchanted_berry"
-			}
+			icon: { id: "aether:enchanted_berry" }
 			id: "7064F6601A647572"
-			rewards: [{
-				id: "667A06DF10A5C87B"
-				type: "xp"
-				xp: 23
-			}]
 			tasks: [{
 				id: "7B9CE5AC0F135AE6"
 				item: { count: 1, id: "aether:enchanted_berry" }
@@ -2773,15 +2610,15 @@
 			}]
 			x: -16.0d
 			y: 10.4d
+			rewards: [{
+				id: "667A06DF10A5C87B"
+				type: "xp"
+				xp: 23
+			}]
 		}
 		{
 			dependencies: ["7064F6601A647572"]
 			id: "199913FCF46AE2F9"
-			rewards: [{
-				id: "6789AB75C7D34963"
-				type: "xp"
-				xp: 30
-			}]
 			tasks: [
 				{
 					id: "3E110B9CF3AA3128"
@@ -2801,15 +2638,15 @@
 			]
 			x: -16.0d
 			y: 12.0d
+			rewards: [{
+				id: "6789AB75C7D34963"
+				type: "xp"
+				xp: 30
+			}]
 		}
 		{
 			dependencies: ["6CF6CDE9D0CA976C"]
 			id: "4B58BD0D81355584"
-			rewards: [{
-				id: "4F0BD5F506E61B6E"
-				type: "xp"
-				xp: 22
-			}]
 			tasks: [
 				{
 					id: "199AC6E0F8F2DD05"
@@ -2824,18 +2661,16 @@
 			]
 			x: -14.0d
 			y: 10.4d
+			rewards: [{
+				id: "4F0BD5F506E61B6E"
+				type: "xp"
+				xp: 22
+			}]
 		}
 		{
 			dependencies: ["66558AE5AE6851BB"]
-			icon: {
-				id: "aether:healing_stone"
-			}
+			icon: { id: "aether:healing_stone" }
 			id: "6CF6CDE9D0CA976C"
-			rewards: [{
-				id: "0F9B7F8BFE2FA66D"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
 				id: "14B6FB3E84C6C5DE"
 				item: { count: 1, id: "aether:healing_stone" }
@@ -2843,18 +2678,16 @@
 			}]
 			x: -14.0d
 			y: 8.8d
+			rewards: [{
+				id: "0F9B7F8BFE2FA66D"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["66558AE5AE6851BB"]
-			icon: {
-				id: "aether:enchanted_gravitite"
-			}
+			icon: { id: "aether:enchanted_gravitite" }
 			id: "6AB852DFD8F7CEA8"
-			rewards: [{
-				id: "40445C3E2EA7FDB9"
-				type: "xp"
-				xp: 39
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -2864,15 +2697,15 @@
 			}]
 			x: -10.0d
 			y: 5.6d
+			rewards: [{
+				id: "40445C3E2EA7FDB9"
+				type: "xp"
+				xp: 39
+			}]
 		}
 		{
 			dependencies: ["6AB852DFD8F7CEA8"]
 			id: "7F818247989B67A1"
-			rewards: [{
-				id: "706EE3B1EF2C10AA"
-				type: "xp"
-				xp: 27
-			}]
 			tasks: [
 				{
 					id: "5B23ABDB6427F8CE"
@@ -2902,18 +2735,16 @@
 			]
 			x: -8.0d
 			y: 7.2d
+			rewards: [{
+				id: "706EE3B1EF2C10AA"
+				type: "xp"
+				xp: 27
+			}]
 		}
 		{
 			dependencies: ["6AB852DFD8F7CEA8"]
-			icon: {
-				id: "deep_aether:gravitite_ring"
-			}
+			icon: { id: "deep_aether:gravitite_ring" }
 			id: "0336D64CEE9E2136"
-			rewards: [{
-				id: "0B319828709480A1"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [{
 				id: "33E3D824352DA78C"
 				item: { count: 1, id: "deep_aether:gravitite_ring" }
@@ -2921,18 +2752,16 @@
 			}]
 			x: -8.0d
 			y: 8.8d
+			rewards: [{
+				id: "0B319828709480A1"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
 			dependencies: ["6AB852DFD8F7CEA8"]
-			icon: {
-				id: "deep_aether:stratus_ingot"
-			}
+			icon: { id: "deep_aether:stratus_ingot" }
 			id: "491E43C84D59711A"
-			rewards: [{
-				id: "607D8DD47771413E"
-				type: "xp"
-				xp: 34
-			}]
 			tasks: [{
 				id: "10A6960CE3D2C64D"
 				item: { count: 1, id: "deep_aether:stratus_ingot" }
@@ -2940,18 +2769,16 @@
 			}]
 			x: -8.0d
 			y: 0.8d
+			rewards: [{
+				id: "607D8DD47771413E"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			dependencies: ["491E43C84D59711A"]
-			icon: {
-				id: "deep_aether:stratus_smithing_template"
-			}
+			icon: { id: "deep_aether:stratus_smithing_template" }
 			id: "6534C5F6116C995B"
-			rewards: [{
-				id: "708EC535E7EFEAF5"
-				type: "xp"
-				xp: 32
-			}]
 			tasks: [{
 				id: "7E907C5B8BD67D71"
 				item: { count: 1, id: "deep_aether:stratus_smithing_template" }
@@ -2959,26 +2786,15 @@
 			}]
 			x: -8.0d
 			y: -2.4d
+			rewards: [{
+				id: "708EC535E7EFEAF5"
+				type: "xp"
+				xp: 32
+			}]
 		}
 		{
 			dependencies: ["6534C5F6116C995B"]
 			id: "2E746E51F7EA7461"
-			rewards: [
-				{
-					id: "13448B1F53263DA9"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
-					random_bonus: 1
-					type: "item"
-				}
-				{
-					id: "6FF5A44108CCCE27"
-					type: "xp"
-					xp: 30
-				}
-			]
 			tasks: [
 				{
 					id: "231F3CE185C7665D"
@@ -3008,15 +2824,24 @@
 			]
 			x: -8.0d
 			y: -4.0d
+			rewards: [
+				{
+					count: 1
+					id: "13448B1F53263DA9"
+					item: { count: 1, id: "randomore:random_ore" }
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "6FF5A44108CCCE27"
+					type: "xp"
+					xp: 30
+				}
+			]
 		}
 		{
 			dependencies: ["491E43C84D59711A"]
 			id: "63F4F54DAC712915"
-			rewards: [{
-				id: "6251D5A1DADD8B83"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [
 				{
 					id: "23ADE09605AF345E"
@@ -3031,18 +2856,16 @@
 			]
 			x: -8.0d
 			y: -0.8d
+			rewards: [{
+				id: "6251D5A1DADD8B83"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:holystone"
-			}
+			icon: { id: "aether:holystone" }
 			id: "47A4476D31D6290F"
-			rewards: [{
-				id: "012626DEAFED1E71"
-				type: "xp"
-				xp: 33
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -3052,6 +2875,11 @@
 			}]
 			x: -6.0d
 			y: -2.4d
+			rewards: [{
+				id: "012626DEAFED1E71"
+				type: "xp"
+				xp: 33
+			}]
 		}
 		{
 			dependencies: ["47A4476D31D6290F"]
@@ -3101,11 +2929,6 @@
 		{
 			dependencies: ["1770B97DCE904BCD"]
 			id: "09F33D2B9C9F88EE"
-			rewards: [{
-				id: "6B029AFBF6882335"
-				type: "xp"
-				xp: 20
-			}]
 			tasks: [
 				{
 					id: "43C8BE4BFA3F88B4"
@@ -3120,18 +2943,16 @@
 			]
 			x: -4.0d
 			y: -4.0d
+			rewards: [{
+				id: "6B029AFBF6882335"
+				type: "xp"
+				xp: 20
+			}]
 		}
 		{
 			dependencies: ["47A4476D31D6290F"]
-			icon: {
-				id: "aether:book_of_lore"
-			}
+			icon: { id: "aether:book_of_lore" }
 			id: "2A4FC8364E94E203"
-			rewards: [{
-				id: "30632E9E41784B31"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [{
 				id: "74C219EBCDDD82E8"
 				item: { count: 1, id: "aether:book_of_lore" }
@@ -3139,12 +2960,15 @@
 			}]
 			x: -6.0d
 			y: -4.0d
+			rewards: [{
+				id: "30632E9E41784B31"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
 			dependencies: ["47A4476D31D6290F"]
-			icon: {
-				id: "aether:zanite_gemstone"
-			}
+			icon: { id: "aether:zanite_gemstone" }
 			id: "0C98E1A593FC9CED"
 			rewards: [
 				{
@@ -3171,11 +2995,6 @@
 		{
 			dependencies: ["0C98E1A593FC9CED"]
 			id: "791A555E9FAEED69"
-			rewards: [{
-				id: "18560B28BAD11608"
-				type: "xp"
-				xp: 31
-			}]
 			tasks: [
 				{
 					id: "73DB3093E9778C56"
@@ -3205,15 +3024,15 @@
 			]
 			x: 0.0d
 			y: -4.0d
+			rewards: [{
+				id: "18560B28BAD11608"
+				type: "xp"
+				xp: 31
+			}]
 		}
 		{
 			dependencies: ["0C98E1A593FC9CED"]
 			id: "1E703205090B5DA3"
-			rewards: [{
-				id: "6EA170482947BC58"
-				type: "xp"
-				xp: 34
-			}]
 			tasks: [
 				{
 					id: "061484046473653E"
@@ -3243,15 +3062,15 @@
 			]
 			x: -2.0d
 			y: -5.6d
+			rewards: [{
+				id: "6EA170482947BC58"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			dependencies: ["791A555E9FAEED69"]
 			id: "059C24F7EB238B1E"
-			rewards: [{
-				id: "551FFAB78F131E84"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [
 				{
 					id: "579412B04EB71E94"
@@ -3266,18 +3085,16 @@
 			]
 			x: 0.0d
 			y: -2.4d
+			rewards: [{
+				id: "551FFAB78F131E84"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["1E703205090B5DA3"]
-			icon: {
-				id: "aether:zanite_block"
-			}
+			icon: { id: "aether:zanite_block" }
 			id: "649A20676F3871D5"
-			rewards: [{
-				id: "15F0488458B33E8C"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [{
 				id: "45D6DD31D592E68D"
 				item: { count: 1, id: "aether:zanite_block" }
@@ -3285,18 +3102,16 @@
 			}]
 			x: -2.0d
 			y: -7.2d
+			rewards: [{
+				id: "15F0488458B33E8C"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
 			dependencies: ["0C98E1A593FC9CED"]
-			icon: {
-				id: "aether:freezer"
-			}
+			icon: { id: "aether:freezer" }
 			id: "5FB0E10B1EFA95D4"
-			rewards: [{
-				id: "182BCD46001D0B4A"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [{
 				id: "19873A412CCDEEEE"
 				item: { count: 1, id: "aether:freezer" }
@@ -3304,15 +3119,15 @@
 			}]
 			x: 0.0d
 			y: -5.6d
+			rewards: [{
+				id: "182BCD46001D0B4A"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["0C98E1A593FC9CED"]
 			id: "1DA17F14D9A75752"
-			rewards: [{
-				id: "47224F442B43FDAF"
-				type: "xp"
-				xp: 22
-			}]
 			tasks: [
 				{
 					id: "1722B7D67AFD5E21"
@@ -3327,15 +3142,15 @@
 			]
 			x: -2.0d
 			y: -2.4d
+			rewards: [{
+				id: "47224F442B43FDAF"
+				type: "xp"
+				xp: 22
+			}]
 		}
 		{
 			dependencies: ["5FB0E10B1EFA95D4"]
 			id: "440F1E7437CD250B"
-			rewards: [{
-				id: "506FE762FB1340C1"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [
 				{
 					id: "340A026859A36C8C"
@@ -3350,12 +3165,15 @@
 			]
 			x: 0.0d
 			y: -7.2d
+			rewards: [{
+				id: "506FE762FB1340C1"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:moa_spawn_egg"
-			}
+			icon: { id: "aether:moa_spawn_egg" }
 			id: "295E71032309D789"
 			rewards: [
 				{
@@ -3420,15 +3238,8 @@
 		}
 		{
 			dependencies: ["295E71032309D789"]
-			icon: {
-				id: "aether:aerbunny_spawn_egg"
-			}
+			icon: { id: "aether:aerbunny_spawn_egg" }
 			id: "41A0A1672A431A9A"
-			rewards: [{
-				id: "56E2D8782A139E1F"
-				type: "xp"
-				xp: 27
-			}]
 			tasks: [{
 				entity: "aether:aerbunny"
 				id: "692CBF0342367F5F"
@@ -3437,18 +3248,16 @@
 			}]
 			x: -6.0d
 			y: -0.8d
+			rewards: [{
+				id: "56E2D8782A139E1F"
+				type: "xp"
+				xp: 27
+			}]
 		}
 		{
 			dependencies: ["252C5DEB08685ED0"]
-			icon: {
-				id: "aether:aerwhale_spawn_egg"
-			}
+			icon: { id: "aether:aerwhale_spawn_egg" }
 			id: "79E40B46BE7EE39E"
-			rewards: [{
-				id: "3D4DFA0F55CCAC35"
-				type: "xp"
-				xp: 34
-			}]
 			tasks: [{
 				entity: "aether:aerwhale"
 				id: "1E39E9775FDB0FCD"
@@ -3457,18 +3266,16 @@
 			}]
 			x: -4.0d
 			y: 2.4d
+			rewards: [{
+				id: "3D4DFA0F55CCAC35"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			dependencies: ["295E71032309D789"]
-			icon: {
-				id: "aether:incubator"
-			}
+			icon: { id: "aether:incubator" }
 			id: "554093AB24884A2B"
-			rewards: [{
-				id: "0618C9E3339ADF0C"
-				type: "xp"
-				xp: 32
-			}]
 			tasks: [{
 				id: "66C674313482359D"
 				item: { count: 1, id: "aether:incubator" }
@@ -3476,15 +3283,15 @@
 			}]
 			x: -2.0d
 			y: 2.4d
+			rewards: [{
+				id: "0618C9E3339ADF0C"
+				type: "xp"
+				xp: 32
+			}]
 		}
 		{
 			dependencies: ["554093AB24884A2B"]
 			id: "2B83398F96F04C78"
-			rewards: [{
-				id: "24EC259913B3F1C2"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [
 				{
 					id: "24162D777AA8550F"
@@ -3504,15 +3311,15 @@
 			]
 			x: 0.0d
 			y: 2.4d
+			rewards: [{
+				id: "24EC259913B3F1C2"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["554093AB24884A2B"]
 			id: "6DA3AADD523C7C17"
-			rewards: [{
-				id: "6F4AC0F50D6D771E"
-				type: "xp"
-				xp: 20
-			}]
 			tasks: [
 				{
 					id: "65BE23FF4C60FDAF"
@@ -3527,12 +3334,15 @@
 			]
 			x: -2.0d
 			y: 0.8d
+			rewards: [{
+				id: "6F4AC0F50D6D771E"
+				type: "xp"
+				xp: 20
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:cockatrice_spawn_egg"
-			}
+			icon: { id: "aether:cockatrice_spawn_egg" }
 			id: "02F5B9FDE3ED802E"
 			rewards: [
 				{
@@ -3641,11 +3451,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "50345418A5DE45E5"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -3680,17 +3488,12 @@
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:bronze_dungeon_key"
-			}
+			icon: { id: "aether:bronze_dungeon_key" }
 			id: "2B3FB867B5B40A5D"
 			rewards: [
 				{
 					id: "38946A34BB70A987"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -3724,15 +3527,8 @@
 		}
 		{
 			dependencies: ["2B3FB867B5B40A5D"]
-			icon: {
-				id: "aether:bronze_dungeon_key"
-			}
+			icon: { id: "aether:bronze_dungeon_key" }
 			id: "087C58FBCA1DC125"
-			rewards: [{
-				id: "516FE2A83B20CC3A"
-				type: "xp"
-				xp: 27
-			}]
 			tasks: [{
 				id: "586B4B2FCE80F2AB"
 				item: { count: 1, id: "aether:bronze_dungeon_key" }
@@ -3740,15 +3536,15 @@
 			}]
 			x: -14.0d
 			y: -7.2d
+			rewards: [{
+				id: "516FE2A83B20CC3A"
+				type: "xp"
+				xp: 27
+			}]
 		}
 		{
 			dependencies: ["2B3FB867B5B40A5D"]
 			id: "3110457102D58B0E"
-			rewards: [{
-				id: "27F6DA7707CDDFD6"
-				type: "xp"
-				xp: 30
-			}]
 			tasks: [
 				{
 					id: "3E8C0899B3BC4DB8"
@@ -3778,15 +3574,15 @@
 			]
 			x: -12.0d
 			y: -2.4d
+			rewards: [{
+				id: "27F6DA7707CDDFD6"
+				type: "xp"
+				xp: 30
+			}]
 		}
 		{
 			dependencies: ["087C58FBCA1DC125"]
 			id: "494082242143C402"
-			rewards: [{
-				id: "69410F46687E14DF"
-				type: "xp"
-				xp: 36
-			}]
 			tasks: [
 				{
 					id: "3D661E412D7A2DA9"
@@ -3806,15 +3602,15 @@
 			]
 			x: -14.0d
 			y: -10.4d
+			rewards: [{
+				id: "69410F46687E14DF"
+				type: "xp"
+				xp: 36
+			}]
 		}
 		{
 			dependencies: ["3110457102D58B0E"]
 			id: "406BD4BF00D08DF8"
-			rewards: [{
-				id: "791C2C96D29B05C3"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [
 				{
 					id: "7C09A10AFEF4CF91"
@@ -3839,6 +3635,11 @@
 			]
 			x: -10.0d
 			y: -2.4d
+			rewards: [{
+				id: "791C2C96D29B05C3"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["494082242143C402"]
@@ -3850,11 +3651,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "5D71C4C8DD5DE7D6"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -3886,17 +3685,12 @@
 		}
 		{
 			dependencies: ["2B3FB867B5B40A5D"]
-			icon: {
-				id: "aether:silver_dungeon_key"
-			}
+			icon: { id: "aether:silver_dungeon_key" }
 			id: "602F0725B5E31F11"
 			rewards: [
 				{
 					id: "44C193829ED09E74"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -3928,15 +3722,8 @@
 		}
 		{
 			dependencies: ["201CE2A682C832E9"]
-			icon: {
-				id: "aether:victory_medal"
-			}
+			icon: { id: "aether:victory_medal" }
 			id: "702698CA000F4099"
-			rewards: [{
-				id: "3936CEC6CF0044D9"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [{
 				id: "5CF439763D0CAEC5"
 				item: { count: 1, id: "aether:victory_medal" }
@@ -3944,18 +3731,16 @@
 			}]
 			x: -18.0d
 			y: -5.6d
+			rewards: [{
+				id: "3936CEC6CF0044D9"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["602F0725B5E31F11"]
-			icon: {
-				id: "aether:silver_dungeon_key"
-			}
+			icon: { id: "aether:silver_dungeon_key" }
 			id: "0A9B4DDEA9A30185"
-			rewards: [{
-				id: "05F723D62985FD53"
-				type: "xp"
-				xp: 27
-			}]
 			tasks: [{
 				id: "7EC0615523850FD4"
 				item: { count: 1, id: "aether:silver_dungeon_key" }
@@ -3963,15 +3748,15 @@
 			}]
 			x: -16.0d
 			y: -8.8d
+			rewards: [{
+				id: "05F723D62985FD53"
+				type: "xp"
+				xp: 27
+			}]
 		}
 		{
 			dependencies: ["602F0725B5E31F11"]
 			id: "24ADC5CD4233E3E3"
-			rewards: [{
-				id: "3A519FEEE70C0113"
-				type: "xp"
-				xp: 35
-			}]
 			tasks: [
 				{
 					id: "0DC8D933DD6D56A3"
@@ -4001,15 +3786,15 @@
 			]
 			x: -18.0d
 			y: -8.8d
+			rewards: [{
+				id: "3A519FEEE70C0113"
+				type: "xp"
+				xp: 35
+			}]
 		}
 		{
 			dependencies: ["24ADC5CD4233E3E3"]
 			id: "3E87B03A1B1F6D52"
-			rewards: [{
-				id: "626B0A9BC287551F"
-				type: "xp"
-				xp: 31
-			}]
 			tasks: [
 				{
 					id: "62E1B8F125211EDC"
@@ -4034,15 +3819,15 @@
 			]
 			x: -18.0d
 			y: -10.4d
+			rewards: [{
+				id: "626B0A9BC287551F"
+				type: "xp"
+				xp: 31
+			}]
 		}
 		{
 			dependencies: ["0A9B4DDEA9A30185"]
 			id: "201CE2A682C832E9"
-			rewards: [{
-				id: "47ED6AE2A5C41625"
-				type: "xp"
-				xp: 36
-			}]
 			tasks: [
 				{
 					id: "58DD7B79D693CCBC"
@@ -4072,30 +3857,27 @@
 			]
 			x: -18.0d
 			y: -7.2d
+			rewards: [{
+				id: "47ED6AE2A5C41625"
+				type: "xp"
+				xp: 36
+			}]
 		}
 		{
 			dependencies: ["2B3FB867B5B40A5D"]
-			icon: {
-				id: "aether:gold_dungeon_key"
-			}
+			icon: { id: "aether:gold_dungeon_key" }
 			id: "655907ED5DA31454"
 			rewards: [
 				{
 					count: 2
 					id: "6832D8BD7C564539"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
 					count: 4
 					id: "564029C6CE65530E"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
+					item: { count: 1, id: "minecraft:diamond" }
 					type: "item"
 				}
 				{
@@ -4128,11 +3910,6 @@
 		{
 			dependencies: ["655907ED5DA31454"]
 			id: "34476AAE9C141291"
-			rewards: [{
-				id: "15A5C6F207C222F8"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [
 				{
 					id: "04B2E17DA7DEC0C0"
@@ -4147,6 +3924,11 @@
 			]
 			x: -10.0d
 			y: -8.8d
+			rewards: [{
+				id: "15A5C6F207C222F8"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["655907ED5DA31454"]
@@ -4196,11 +3978,6 @@
 		{
 			dependencies: ["0BA5E6DAA8501374"]
 			id: "6D1642153BBEBBFD"
-			rewards: [{
-				id: "72EADF33892F7132"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [
 				{
 					id: "54197BA14C670E12"
@@ -4230,15 +4007,15 @@
 			]
 			x: -10.0d
 			y: -12.0d
+			rewards: [{
+				id: "72EADF33892F7132"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["34476AAE9C141291"]
 			id: "1B4D5A17D66DFB62"
-			rewards: [{
-				id: "03E2D25A90967BD3"
-				type: "xp"
-				xp: 34
-			}]
 			tasks: [
 				{
 					id: "24E834184C2D8332"
@@ -4263,20 +4040,29 @@
 			]
 			x: -8.0d
 			y: -7.2d
+			rewards: [{
+				id: "03E2D25A90967BD3"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			dependencies: ["1B4D5A17D66DFB62"]
-			icon: {
-				id: "aether:fire_minion_spawn_egg"
-			}
+			icon: { id: "aether:fire_minion_spawn_egg" }
 			id: "19E422863C606289"
+			tasks: [{
+				entity: "aether:fire_minion"
+				id: "4137DC226FD4E5B2"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: -8.8d
 			rewards: [
 				{
+					count: 1
 					id: "634B84B0CD311F46"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -4286,26 +4072,11 @@
 					xp: 36
 				}
 			]
-			tasks: [{
-				entity: "aether:fire_minion"
-				id: "4137DC226FD4E5B2"
-				type: "kill"
-				value: 1L
-			}]
-			x: -8.0d
-			y: -8.8d
 		}
 		{
 			dependencies: ["2B3FB867B5B40A5D"]
-			icon: {
-				id: "deep_aether:slider_eye"
-			}
+			icon: { id: "deep_aether:slider_eye" }
 			id: "7D92D5E0D1C95AD3"
-			rewards: [{
-				id: "310A83FBFAAFC3AB"
-				type: "xp"
-				xp: 31
-			}]
 			tasks: [{
 				id: "69708A1FF2929104"
 				item: { count: 1, id: "deep_aether:slider_eye" }
@@ -4313,18 +4084,16 @@
 			}]
 			x: -16.0d
 			y: -5.6d
+			rewards: [{
+				id: "310A83FBFAAFC3AB"
+				type: "xp"
+				xp: 31
+			}]
 		}
 		{
 			dependencies: ["7D92D5E0D1C95AD3"]
-			icon: {
-				id: "deep_aether:medal_of_honor"
-			}
+			icon: { id: "deep_aether:medal_of_honor" }
 			id: "446F47A036BC55AA"
-			rewards: [{
-				id: "5F39505619AC3B63"
-				type: "xp"
-				xp: 30
-			}]
 			tasks: [{
 				id: "48281555118387BF"
 				item: { count: 1, id: "deep_aether:medal_of_honor" }
@@ -4332,15 +4101,15 @@
 			}]
 			x: -14.0d
 			y: -5.6d
+			rewards: [{
+				id: "5F39505619AC3B63"
+				type: "xp"
+				xp: 30
+			}]
 		}
 		{
 			dependencies: ["7D92D5E0D1C95AD3"]
 			id: "2C02A906345F0E2C"
-			rewards: [{
-				id: "53E225FB13801A64"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [
 				{
 					id: "6F3A4B1250685DD8"
@@ -4355,18 +4124,16 @@
 			]
 			x: -16.0d
 			y: -4.0d
+			rewards: [{
+				id: "53E225FB13801A64"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
 			dependencies: ["446F47A036BC55AA"]
-			icon: {
-				id: "deep_aether:floaty_scarf"
-			}
+			icon: { id: "deep_aether:floaty_scarf" }
 			id: "7A7C4DBBCBD27E04"
-			rewards: [{
-				id: "1085E606A832333D"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [{
 				id: "4E8668205EFA5104"
 				item: { count: 1, id: "deep_aether:floaty_scarf" }
@@ -4374,18 +4141,16 @@
 			}]
 			x: -12.0d
 			y: -5.6d
+			rewards: [{
+				id: "1085E606A832333D"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:golden_ring"
-			}
+			icon: { id: "aether:golden_ring" }
 			id: "7D3A559AEDDDEA66"
-			rewards: [{
-				id: "7BF04347EDFA5B5A"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [{
 				id: "0FC4F5A4C13F5C67"
 				item: { count: 1, id: "aether:iron_ring" }
@@ -4393,6 +4158,11 @@
 			}]
 			x: -20.0d
 			y: 4.0d
+			rewards: [{
+				id: "7BF04347EDFA5B5A"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["7D3A559AEDDDEA66"]
@@ -4497,11 +4267,6 @@
 		{
 			dependencies: ["01EA19CB873DE819"]
 			id: "19EDC426397AC33E"
-			rewards: [{
-				id: "5A84C6BB06DF1279"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [
 				{
 					id: "7EE6DC5E0741F3CE"
@@ -4551,15 +4316,15 @@
 			]
 			x: -24.0d
 			y: 7.2d
+			rewards: [{
+				id: "5A84C6BB06DF1279"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["0665B1481A154BBB"]
 			id: "234A1C09EEBEAD42"
-			rewards: [{
-				id: "1078AA8A5895015E"
-				type: "xp"
-				xp: 27
-			}]
 			tasks: [
 				{
 					id: "6C89B64452B90010"
@@ -4594,18 +4359,16 @@
 			]
 			x: -24.0d
 			y: 5.6d
+			rewards: [{
+				id: "1078AA8A5895015E"
+				type: "xp"
+				xp: 27
+			}]
 		}
 		{
 			dependencies: ["3EFD58C434DC6DEB"]
-			icon: {
-				id: "aether:music_disc_aether_tune"
-			}
+			icon: { id: "aether:music_disc_aether_tune" }
 			id: "230E08AD16FB3384"
-			rewards: [{
-				id: "1F54212EC4B4C5CB"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [{
 				id: "6C6BB81164791819"
 				item: { count: 1, id: "aether:music_disc_aether_tune" }
@@ -4613,15 +4376,15 @@
 			}]
 			x: -20.0d
 			y: -2.4d
+			rewards: [{
+				id: "1F54212EC4B4C5CB"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["230E08AD16FB3384"]
 			id: "4115FAD56583D0CF"
-			rewards: [{
-				id: "09BD2CFB00060288"
-				type: "xp"
-				xp: 22
-			}]
 			tasks: [
 				{
 					id: "5B1901C0C64C6536"
@@ -4636,15 +4399,15 @@
 			]
 			x: -22.0d
 			y: -4.0d
+			rewards: [{
+				id: "09BD2CFB00060288"
+				type: "xp"
+				xp: 22
+			}]
 		}
 		{
 			dependencies: ["230E08AD16FB3384"]
 			id: "7B84262411366E38"
-			rewards: [{
-				id: "566E58E399CBD4B5"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [
 				{
 					id: "150813C1DC2CA588"
@@ -4664,15 +4427,15 @@
 			]
 			x: -20.0d
 			y: -4.0d
+			rewards: [{
+				id: "566E58E399CBD4B5"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["4115FAD56583D0CF"]
 			id: "192412062ADF774D"
-			rewards: [{
-				id: "5F944A4F3A4B6DC8"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [
 				{
 					id: "325F22DFA1F77E71"
@@ -4692,18 +4455,16 @@
 			]
 			x: -20.0d
 			y: -5.6d
+			rewards: [{
+				id: "5F944A4F3A4B6DC8"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["6C308A4B5A887DE4"]
-			icon: {
-				id: "deep_aether:combiner"
-			}
+			icon: { id: "deep_aether:combiner" }
 			id: "3A444400E556B5FE"
-			rewards: [{
-				id: "4317752CE9E67B8D"
-				type: "xp"
-				xp: 20
-			}]
 			tasks: [{
 				id: "42D94D18D3048515"
 				item: { count: 1, id: "deep_aether:combiner" }
@@ -4711,6 +4472,11 @@
 			}]
 			x: -22.0d
 			y: -0.8d
+			rewards: [{
+				id: "4317752CE9E67B8D"
+				type: "xp"
+				xp: 20
+			}]
 		}
 		{
 			id: "4100CC3C40D313A1"
@@ -4740,11 +4506,6 @@
 		{
 			dependencies: ["4100CC3C40D313A1"]
 			id: "39F6D42A8A2690AB"
-			rewards: [{
-				id: "1AD568C91FC99A3C"
-				type: "xp"
-				xp: 34
-			}]
 			tasks: [{
 				advancement: "aether:gravitite_armor"
 				criterion: ""
@@ -4753,15 +4514,15 @@
 			}]
 			x: 12.0d
 			y: -12.0d
+			rewards: [{
+				id: "1AD568C91FC99A3C"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			dependencies: ["4100CC3C40D313A1"]
 			id: "5A4D95FD88678D02"
-			rewards: [{
-				id: "294867AD3F28400A"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [{
 				advancement: "aether:hammer_loot"
 				criterion: ""
@@ -4770,15 +4531,15 @@
 			}]
 			x: 12.0d
 			y: -8.8d
+			rewards: [{
+				id: "294867AD3F28400A"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["4100CC3C40D313A1"]
 			id: "4BC001D67CCC8738"
-			rewards: [{
-				id: "66611CA343A697B7"
-				type: "xp"
-				xp: 33
-			}]
 			tasks: [{
 				advancement: "aether:lance_loot"
 				criterion: ""
@@ -4787,15 +4548,15 @@
 			}]
 			x: 12.0d
 			y: -10.4d
+			rewards: [{
+				id: "66611CA343A697B7"
+				type: "xp"
+				xp: 33
+			}]
 		}
 		{
 			dependencies: ["4BC001D67CCC8738"]
 			id: "514BD2F28B985CD5"
-			rewards: [{
-				id: "42953C55CFDFD15C"
-				type: "xp"
-				xp: 34
-			}]
 			tasks: [{
 				advancement: "aether:regen_stone"
 				criterion: ""
@@ -4804,15 +4565,15 @@
 			}]
 			x: 14.0d
 			y: -10.4d
+			rewards: [{
+				id: "42953C55CFDFD15C"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			dependencies: ["514BD2F28B985CD5"]
 			id: "5865F576F894485A"
-			rewards: [{
-				id: "0C2FB36203451425"
-				type: "xp"
-				xp: 33
-			}]
 			tasks: [{
 				advancement: "aether:obsidian_armor"
 				criterion: ""
@@ -4821,15 +4582,15 @@
 			}]
 			x: 18.0d
 			y: -10.4d
+			rewards: [{
+				id: "0C2FB36203451425"
+				type: "xp"
+				xp: 33
+			}]
 		}
 		{
 			dependencies: ["39F6D42A8A2690AB"]
 			id: "1F8BFA36DB75E59F"
-			rewards: [{
-				id: "63B00E3F603179DA"
-				type: "xp"
-				xp: 30
-			}]
 			tasks: [{
 				advancement: "deep_aether:stratus_armor"
 				criterion: ""
@@ -4838,6 +4599,11 @@
 			}]
 			x: 14.0d
 			y: -12.0d
+			rewards: [{
+				id: "63B00E3F603179DA"
+				type: "xp"
+				xp: 30
+			}]
 		}
 	]
 }

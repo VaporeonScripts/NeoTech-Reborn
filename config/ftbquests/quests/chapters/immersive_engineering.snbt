@@ -4,9 +4,7 @@
 	filename: "immersive_engineering"
 	group: "10788EC10FFABF2A"
 	icon: {
-		components: {
-			"immersiveengineering:blueprint": "bannerpatterns"
-		}
+		components: { "immersiveengineering:blueprint": "bannerpatterns" }
 		id: "immersiveengineering:blueprint"
 	}
 	id: "3DEF43FE6C5951AF"
@@ -19,17 +17,12 @@
 		x: -7.0d
 		y: -13.4d
 	}]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
 			id: "25D18AEB0F3247E5"
 			optional: true
-			rewards: [{
-				id: "62B4DE69CC648780"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "42A874AB38AACD32"
 				item: { count: 1, id: "immersiveengineering:screwdriver" }
@@ -37,6 +30,11 @@
 			}]
 			x: 9.0d
 			y: -9.6d
+			rewards: [{
+				id: "62B4DE69CC648780"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "267EF67CCDE6D2C6"
@@ -44,10 +42,7 @@
 				{
 					count: 4
 					id: "0AC9351761B5D0CB"
-					item: {
-						count: 1
-						id: "modern_industrialization:coke"
-					}
+					item: { count: 1, id: "modern_industrialization:coke" }
 					type: "item"
 				}
 				{
@@ -76,10 +71,7 @@
 				{
 					count: 2
 					id: "1ED8B1E5A337566A"
-					item: {
-						count: 1
-						id: "mekanism:ingot_steel"
-					}
+					item: { count: 1, id: "mekanism:ingot_steel" }
 					type: "item"
 				}
 				{
@@ -104,11 +96,6 @@
 		}
 		{
 			id: "313E5D7958A2BC77"
-			rewards: [{
-				id: "5FA59525E1E1397B"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "4AE0223DBEC94F13"
 				item: { count: 1, id: "immersiveengineering:hammer" }
@@ -116,6 +103,11 @@
 			}]
 			x: 7.0d
 			y: -9.6d
+			rewards: [{
+				id: "5FA59525E1E1397B"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "2553E9331113FD0A"
@@ -123,10 +115,7 @@
 				{
 					count: 8
 					id: "3CE6D6AA442F96AC"
-					item: {
-						count: 1
-						id: "immersiveengineering:hemp_fiber"
-					}
+					item: { count: 1, id: "immersiveengineering:hemp_fiber" }
 					type: "item"
 				}
 				{
@@ -158,10 +147,7 @@
 				{
 					count: 3
 					id: "19BBDFA29B5B5179"
-					item: {
-						count: 1
-						id: "immersiveengineering:hemp_fabric"
-					}
+					item: { count: 1, id: "immersiveengineering:hemp_fabric" }
 					type: "item"
 				}
 				{
@@ -214,10 +200,7 @@
 			rewards: [
 				{
 					id: "2F17BFA40AEB09BF"
-					item: {
-						count: 1
-						id: "immersiveengineering:windmill_sail"
-					}
+					item: { count: 1, id: "immersiveengineering:windmill_sail" }
 					type: "item"
 				}
 				{
@@ -245,10 +228,7 @@
 			rewards: [
 				{
 					id: "05CB34E939D22AF9"
-					item: {
-						count: 1
-						id: "immersiveengineering:creosote_bucket"
-					}
+					item: { count: 1, id: "immersiveengineering:creosote_bucket" }
 					type: "item"
 				}
 				{
@@ -276,10 +256,7 @@
 			rewards: [
 				{
 					id: "1EDE1013E8FD61B6"
-					item: {
-						count: 1
-						id: "immersiveengineering:creosote_bucket"
-					}
+					item: { count: 1, id: "immersiveengineering:creosote_bucket" }
 					type: "item"
 				}
 				{
@@ -311,10 +288,7 @@
 				{
 					count: 4
 					id: "5DD31A7742453A90"
-					item: {
-						count: 1
-						id: "immersiveengineering:windmill_blade"
-					}
+					item: { count: 1, id: "immersiveengineering:windmill_blade" }
 					type: "item"
 				}
 				{
@@ -344,10 +318,7 @@
 				{
 					count: 2
 					id: "40A599E5059DEF32"
-					item: {
-						count: 1
-						id: "immersiveengineering:windmill_blade"
-					}
+					item: { count: 1, id: "immersiveengineering:windmill_blade" }
 					type: "item"
 				}
 				{
@@ -376,10 +347,7 @@
 				{
 					count: 2
 					id: "5780A622086844DB"
-					item: {
-						count: 1
-						id: "immersiveengineering:waterwheel_segment"
-					}
+					item: { count: 1, id: "immersiveengineering:waterwheel_segment" }
 					type: "item"
 				}
 				{
@@ -403,10 +371,7 @@
 			y: -3.2d
 		}
 		{
-			dependencies: [
-				"36ACC12F1A2913CD"
-				"6EDAA5067E208646"
-			]
+			dependencies: ["36ACC12F1A2913CD" "6EDAA5067E208646"]
 			id: "5AB02C8BF55AB237"
 			rewards: [
 				{
@@ -430,11 +395,6 @@
 		}
 		{
 			id: "05FD010B07B3C6C4"
-			rewards: [{
-				id: "3E2A83EBAF6AB8AA"
-				type: "xp"
-				xp: 29
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -444,32 +404,28 @@
 			}]
 			x: -9.0d
 			y: 6.4d
+			rewards: [{
+				id: "3E2A83EBAF6AB8AA"
+				type: "xp"
+				xp: 29
+			}]
 		}
 		{
 			id: "2E5EB499D7FE1C18"
 			rewards: [
 				{
 					id: "4C96133955C958FE"
-					item: {
-						count: 1
-						id: "immersiveengineering:connector_lv"
-					}
+					item: { count: 1, id: "immersiveengineering:connector_lv" }
 					type: "item"
 				}
 				{
 					id: "5F0625C326DC8333"
-					item: {
-						count: 1
-						id: "immersiveengineering:connector_mv"
-					}
+					item: { count: 1, id: "immersiveengineering:connector_mv" }
 					type: "item"
 				}
 				{
 					id: "5039ECDD4D02D370"
-					item: {
-						count: 1
-						id: "immersiveengineering:connector_hv"
-					}
+					item: { count: 1, id: "immersiveengineering:connector_hv" }
 					type: "item"
 				}
 				{
@@ -508,26 +464,17 @@
 			rewards: [
 				{
 					id: "75107AC589D5050C"
-					item: {
-						count: 1
-						id: "immersiveengineering:connector_lv_relay"
-					}
+					item: { count: 1, id: "immersiveengineering:connector_lv_relay" }
 					type: "item"
 				}
 				{
 					id: "418F492DD101EA0B"
-					item: {
-						count: 1
-						id: "immersiveengineering:connector_mv_relay"
-					}
+					item: { count: 1, id: "immersiveengineering:connector_mv_relay" }
 					type: "item"
 				}
 				{
 					id: "75DAFED928C57DD4"
-					item: {
-						count: 1
-						id: "immersiveengineering:connector_hv_relay"
-					}
+					item: { count: 1, id: "immersiveengineering:connector_hv_relay" }
 					type: "item"
 				}
 				{
@@ -567,10 +514,7 @@
 			rewards: [
 				{
 					id: "518AB8C1D6ED2D2A"
-					item: {
-						count: 1
-						id: "immersiveengineering:dynamo"
-					}
+					item: { count: 1, id: "immersiveengineering:dynamo" }
 					type: "item"
 				}
 				{
@@ -599,10 +543,7 @@
 				{
 					count: 4
 					id: "4E3649ADA21CE334"
-					item: {
-						count: 1
-						id: "immersiveengineering:wirecoil_copper"
-					}
+					item: { count: 1, id: "immersiveengineering:wirecoil_copper" }
 					type: "item"
 				}
 				{
@@ -631,10 +572,7 @@
 				{
 					count: 3
 					id: "70DBCE755AA65E68"
-					item: {
-						count: 1
-						id: "immersiveengineering:wirecoil_electrum"
-					}
+					item: { count: 1, id: "immersiveengineering:wirecoil_electrum" }
 					type: "item"
 				}
 				{
@@ -663,10 +601,7 @@
 				{
 					count: 2
 					id: "7D314B9525E791BF"
-					item: {
-						count: 1
-						id: "immersiveengineering:wirecoil_steel"
-					}
+					item: { count: 1, id: "immersiveengineering:wirecoil_steel" }
 					type: "item"
 				}
 				{
@@ -695,10 +630,7 @@
 				{
 					count: 3
 					id: "6A00E25E530EB2AF"
-					item: {
-						count: 1
-						id: "immersiveengineering:wirecoil_copper"
-					}
+					item: { count: 1, id: "immersiveengineering:wirecoil_copper" }
 					type: "item"
 				}
 				{
@@ -729,10 +661,7 @@
 				{
 					count: 2
 					id: "73D2541A09E273D1"
-					item: {
-						count: 1
-						id: "immersiveengineering:wirecoil_copper_ins"
-					}
+					item: { count: 1, id: "immersiveengineering:wirecoil_copper_ins" }
 					type: "item"
 				}
 				{
@@ -762,10 +691,7 @@
 				{
 					count: 2
 					id: "0AC81D9223E2F58C"
-					item: {
-						count: 1
-						id: "immersiveengineering:wirecoil_electrum_ins"
-					}
+					item: { count: 1, id: "immersiveengineering:wirecoil_electrum_ins" }
 					type: "item"
 				}
 				{
@@ -794,10 +720,7 @@
 			rewards: [
 				{
 					id: "14A6F34A486691D2"
-					item: {
-						count: 1
-						id: "minecraft:grass_block"
-					}
+					item: { count: 1, id: "minecraft:grass_block" }
 					type: "item"
 				}
 				{
@@ -806,11 +729,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "1BF95603F3921B60"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -847,7 +768,11 @@
 			]
 			tasks: [{
 				id: "21001C0230F7FE65"
-				item: { components: { "immersiveengineering:blueprint": "molds" }, count: 1, id: "immersiveengineering:blueprint" }
+				item: {
+					components: { "immersiveengineering:blueprint": "molds" }
+					count: 1
+					id: "immersiveengineering:blueprint"
+				}
 				type: "item"
 			}]
 			x: -3.0d
@@ -860,10 +785,7 @@
 				{
 					count: 4
 					id: "24A1BBAE9885C4DF"
-					item: {
-						count: 1
-						id: "mekanism:ingot_steel"
-					}
+					item: { count: 1, id: "mekanism:ingot_steel" }
 					type: "item"
 				}
 				{
@@ -872,11 +794,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "342E804DB1D3A074"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -918,10 +838,7 @@
 				{
 					count: 4
 					id: "77C4B978D41955D9"
-					item: {
-						count: 1
-						id: "mekanism:ingot_steel"
-					}
+					item: { count: 1, id: "mekanism:ingot_steel" }
 					type: "item"
 				}
 				{
@@ -952,19 +869,13 @@
 			y: -3.2d
 		}
 		{
-			dependencies: [
-				"1B2B09B22DFF5336"
-				"325B68626F132E68"
-			]
+			dependencies: ["1B2B09B22DFF5336" "325B68626F132E68"]
 			id: "091D5EC66A61F451"
 			rewards: [
 				{
 					count: 8
 					id: "61AB29DEAAEC6467"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
+					item: { count: 1, id: "minecraft:iron_ingot" }
 					type: "item"
 				}
 				{
@@ -993,10 +904,7 @@
 			rewards: [
 				{
 					id: "3F762019016371D3"
-					item: {
-						count: 1
-						id: "immersiveengineering:furnace_heater"
-					}
+					item: { count: 1, id: "immersiveengineering:furnace_heater" }
 					type: "item"
 				}
 				{
@@ -1070,10 +978,7 @@
 			rewards: [
 				{
 					id: "2CA662DF1954A08D"
-					item: {
-						count: 1
-						id: "immersiveengineering:capacitor_hv"
-					}
+					item: { count: 1, id: "immersiveengineering:capacitor_hv" }
 					type: "item"
 				}
 				{
@@ -1098,11 +1003,6 @@
 		{
 			id: "6CD536084D807B99"
 			optional: true
-			rewards: [{
-				id: "67A4E009311DFAA5"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "27406B13399105B8"
 				item: { count: 1, id: "immersiveengineering:voltmeter" }
@@ -1110,21 +1010,20 @@
 			}]
 			x: 11.0d
 			y: -9.6d
+			rewards: [{
+				id: "67A4E009311DFAA5"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
-			dependencies: [
-				"346F8ACE0AE44FBC"
-				"7D76213346646EAD"
-			]
+			dependencies: ["346F8ACE0AE44FBC" "7D76213346646EAD"]
 			id: "7A23CAFFDF33BEA7"
 			rewards: [
 				{
 					count: 2
 					id: "7E46B9FD3A3CCB9C"
-					item: {
-						count: 1
-						id: "immersiveengineering:electron_tube"
-					}
+					item: { count: 1, id: "immersiveengineering:electron_tube" }
 					type: "item"
 				}
 				{
@@ -1153,10 +1052,7 @@
 				{
 					count: 3
 					id: "51555754A348076E"
-					item: {
-						count: 1
-						id: "immersiveengineering:plate_constantan"
-					}
+					item: { count: 1, id: "immersiveengineering:plate_constantan" }
 					type: "item"
 				}
 				{
@@ -1186,10 +1082,7 @@
 				{
 					count: 2
 					id: "13D789F39D422408"
-					item: {
-						count: 1
-						id: "immersiveengineering:component_iron"
-					}
+					item: { count: 1, id: "immersiveengineering:component_iron" }
 					type: "item"
 				}
 				{
@@ -1217,10 +1110,7 @@
 				{
 					count: 8
 					id: "5822DECAF1920330"
-					item: {
-						count: 1
-						id: "minecraft:brick"
-					}
+					item: { count: 1, id: "minecraft:brick" }
 					type: "item"
 				}
 				{
@@ -1250,10 +1140,7 @@
 				{
 					count: 8
 					id: "4A48223EB460F44F"
-					item: {
-						count: 1
-						id: "mekanism:ingot_steel"
-					}
+					item: { count: 1, id: "mekanism:ingot_steel" }
 					type: "item"
 				}
 				{
@@ -1306,10 +1193,7 @@
 				{
 					count: 8
 					id: "4875BEEFB1698964"
-					item: {
-						count: 1
-						id: "mekanism:ingot_steel"
-					}
+					item: { count: 1, id: "mekanism:ingot_steel" }
 					type: "item"
 				}
 				{

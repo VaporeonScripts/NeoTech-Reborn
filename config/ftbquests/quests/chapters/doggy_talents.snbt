@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "doggy_talents"
 	group: "3F9A7C21D5B80E46"
-	icon: {
-		id: "doggytalents:breeding_bone"
-	}
+	icon: { id: "doggytalents:breeding_bone" }
 	id: "1444E827DE809BE6"
 	images: [{
 		height: 3.8d
@@ -21,22 +19,16 @@
 	quests: [
 		{
 			id: "223B00D5D106F75E"
-			tasks: [{
-				id: "537F4D8EDD2466F3"
-				type: "checkmark"
-			}]
-			x: 0.0d
+			tasks: [{ id: "537F4D8EDD2466F3", type: "checkmark" }]
+			x: 0d
 			y: -2.4d
 		}
 		{
 			id: "43E08BBFB8DE5414"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "7084AC22D6231CFE"
-				type: "checkmark"
-			}]
-			x: -15.0d
+			tasks: [{ id: "7084AC22D6231CFE", type: "checkmark" }]
+			x: -15d
 			y: 0.0d
 		}
 		{
@@ -51,7 +43,7 @@
 				item: { count: 1, id: "doggytalents:doggy_charm" }
 				type: "item"
 			}]
-			x: -18.0d
+			x: -18d
 			y: 1.9d
 		}
 		{
@@ -66,7 +58,7 @@
 				item: { count: 1, id: "doggytalents:training_treat" }
 				type: "item"
 			}]
-			x: -16.0d
+			x: -16d
 			y: 1.9d
 		}
 		{
@@ -81,7 +73,7 @@
 				item: { count: 1, id: "doggytalents:super_treat" }
 				type: "item"
 			}]
-			x: -14.0d
+			x: -14d
 			y: 1.9d
 		}
 		{
@@ -96,7 +88,7 @@
 				item: { count: 1, id: "doggytalents:master_treat" }
 				type: "item"
 			}]
-			x: -12.0d
+			x: -12d
 			y: 1.9d
 		}
 		{
@@ -111,7 +103,7 @@
 				item: { count: 1, id: "doggytalents:kami_treat" }
 				type: "item"
 			}]
-			x: -18.0d
+			x: -18d
 			y: 3.5d
 		}
 		{
@@ -126,7 +118,7 @@
 				item: { count: 1, id: "doggytalents:scent_treat" }
 				type: "item"
 			}]
-			x: -16.0d
+			x: -16d
 			y: 3.5d
 		}
 		{
@@ -141,7 +133,7 @@
 				item: { count: 1, id: "doggytalents:drool_scent_treat" }
 				type: "item"
 			}]
-			x: -14.0d
+			x: -14d
 			y: 3.5d
 		}
 		{
@@ -156,18 +148,15 @@
 				item: { count: 1, id: "doggytalents:treat_bag" }
 				type: "item"
 			}]
-			x: -12.0d
+			x: -12d
 			y: 3.5d
 		}
 		{
 			id: "4F1FE6A80CB0B0C2"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "766E6D654BF4C8B6"
-				type: "checkmark"
-			}]
-			x: -5.0d
+			tasks: [{ id: "766E6D654BF4C8B6", type: "checkmark" }]
+			x: -5d
 			y: 0.0d
 		}
 		{
@@ -182,7 +171,7 @@
 				item: { count: 1, id: "doggytalents:whistle" }
 				type: "item"
 			}]
-			x: -8.0d
+			x: -8d
 			y: 1.9d
 		}
 		{
@@ -197,7 +186,7 @@
 				item: { count: 1, id: "doggytalents:canine_tracker" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -6d
 			y: 1.9d
 		}
 		{
@@ -212,7 +201,7 @@
 				item: { count: 1, id: "doggytalents:creative_canine_tracker" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 1.9d
 		}
 		{
@@ -227,7 +216,7 @@
 				item: { count: 1, id: "doggytalents:bandaid" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 1.9d
 		}
 		{
@@ -242,7 +231,7 @@
 				item: { count: 1, id: "doggytalents:amnesia_bone" }
 				type: "item"
 			}]
-			x: -8.0d
+			x: -8d
 			y: 3.5d
 		}
 		{
@@ -257,7 +246,7 @@
 				item: { count: 1, id: "doggytalents:gender_bone" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -6d
 			y: 3.5d
 		}
 		{
@@ -272,7 +261,7 @@
 				item: { count: 1, id: "doggytalents:breeding_bone" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 3.5d
 		}
 		{
@@ -287,7 +276,7 @@
 				item: { count: 1, id: "doggytalents:conducting_bone" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 3.5d
 		}
 		{
@@ -302,7 +291,7 @@
 				item: { count: 1, id: "doggytalents:shrinking_mallet" }
 				type: "item"
 			}]
-			x: -8.0d
+			x: -8d
 			y: 5.1d
 		}
 		{
@@ -317,7 +306,7 @@
 				item: { count: 1, id: "doggytalents:magnifying_bone" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -6d
 			y: 5.1d
 		}
 		{
@@ -332,7 +321,7 @@
 				item: { count: 1, id: "doggytalents:dog_bath" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 5.1d
 		}
 		{
@@ -347,18 +336,15 @@
 				item: { count: 1, id: "doggytalents:food_bowl" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 5.1d
 		}
 		{
 			id: "1BD05376B7749A3D"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "6FC52DC3BFB24922"
-				type: "checkmark"
-			}]
-			x: 5.0d
+			tasks: [{ id: "6FC52DC3BFB24922", type: "checkmark" }]
+			x: 5d
 			y: 0.0d
 		}
 		{
@@ -373,7 +359,7 @@
 				item: { count: 1, id: "doggytalents:throw_bone" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2d
 			y: 1.9d
 		}
 		{
@@ -388,7 +374,7 @@
 				item: { count: 1, id: "doggytalents:throw_bone_wet" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4d
 			y: 1.9d
 		}
 		{
@@ -403,7 +389,7 @@
 				item: { count: 1, id: "doggytalents:throw_stick" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6d
 			y: 1.9d
 		}
 		{
@@ -418,7 +404,7 @@
 				item: { count: 1, id: "doggytalents:throw_stick_wet" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8d
 			y: 1.9d
 		}
 		{
@@ -433,7 +419,7 @@
 				item: { count: 1, id: "doggytalents:frisbee" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2d
 			y: 3.5d
 		}
 		{
@@ -448,7 +434,7 @@
 				item: { count: 1, id: "doggytalents:frisbee_wet" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4d
 			y: 3.5d
 		}
 		{
@@ -463,7 +449,7 @@
 				item: { count: 1, id: "doggytalents:energizer_stick" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6d
 			y: 3.5d
 		}
 		{
@@ -478,7 +464,7 @@
 				item: { count: 1, id: "doggytalents:giant_stick" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8d
 			y: 3.5d
 		}
 		{
@@ -493,7 +479,7 @@
 				item: { count: 1, id: "doggytalents:dog_plushie_toy_item" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4d
 			y: 5.1d
 		}
 		{
@@ -508,18 +494,15 @@
 				item: { count: 1, id: "doggytalents:samoyed_plushie_toy_item" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6d
 			y: 5.1d
 		}
 		{
 			id: "2D1F519D4816D238"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "4DD7949FAFC0CA4A"
-				type: "checkmark"
-			}]
-			x: 15.0d
+			tasks: [{ id: "4DD7949FAFC0CA4A", type: "checkmark" }]
+			x: 15d
 			y: 0.0d
 		}
 		{
@@ -534,7 +517,7 @@
 				item: { count: 1, id: "doggytalents:birthday_hat" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12d
 			y: 1.9d
 		}
 		{
@@ -549,7 +532,7 @@
 				item: { count: 1, id: "doggytalents:baker_hat" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 14d
 			y: 1.9d
 		}
 		{
@@ -564,7 +547,7 @@
 				item: { count: 1, id: "doggytalents:chef_hat" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 16d
 			y: 1.9d
 		}
 		{
@@ -579,7 +562,7 @@
 				item: { count: 1, id: "doggytalents:flatcap" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 18d
 			y: 1.9d
 		}
 		{
@@ -594,7 +577,7 @@
 				item: { count: 1, id: "doggytalents:fedora" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12d
 			y: 3.5d
 		}
 		{
@@ -609,7 +592,7 @@
 				item: { count: 1, id: "doggytalents:witch_hat" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 14d
 			y: 3.5d
 		}
 		{
@@ -624,7 +607,7 @@
 				item: { count: 1, id: "doggytalents:propeller_hat" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 16d
 			y: 3.5d
 		}
 		{
@@ -639,7 +622,7 @@
 				item: { count: 1, id: "doggytalents:bach_wig" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 18d
 			y: 3.5d
 		}
 		{
@@ -654,7 +637,7 @@
 				item: { count: 1, id: "doggytalents:wig" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 14d
 			y: 5.1d
 		}
 		{
@@ -676,18 +659,15 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
+			x: 16d
 			y: 5.1d
 		}
 		{
 			id: "222949762D544A62"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "597A7AFF1D2EB57E"
-				type: "checkmark"
-			}]
-			x: -15.0d
+			tasks: [{ id: "597A7AFF1D2EB57E", type: "checkmark" }]
+			x: -15d
 			y: 7.9d
 		}
 		{
@@ -702,7 +682,7 @@
 				item: { count: 1, id: "doggytalents:wool_collar" }
 				type: "item"
 			}]
-			x: -18.0d
+			x: -18d
 			y: 9.8d
 		}
 		{
@@ -717,7 +697,7 @@
 				item: { count: 1, id: "doggytalents:wool_collar_thicc" }
 				type: "item"
 			}]
-			x: -16.0d
+			x: -16d
 			y: 9.8d
 		}
 		{
@@ -732,7 +712,7 @@
 				item: { count: 1, id: "doggytalents:radio_collar" }
 				type: "item"
 			}]
-			x: -14.0d
+			x: -14d
 			y: 9.8d
 		}
 		{
@@ -747,7 +727,7 @@
 				item: { count: 1, id: "doggytalents:creative_collar" }
 				type: "item"
 			}]
-			x: -12.0d
+			x: -12d
 			y: 9.8d
 		}
 		{
@@ -762,7 +742,7 @@
 				item: { count: 1, id: "doggytalents:spotted_collar" }
 				type: "item"
 			}]
-			x: -18.0d
+			x: -18d
 			y: 11.4d
 		}
 		{
@@ -777,7 +757,7 @@
 				item: { count: 1, id: "doggytalents:multicoloured_collar" }
 				type: "item"
 			}]
-			x: -16.0d
+			x: -16d
 			y: 11.4d
 		}
 		{
@@ -792,7 +772,7 @@
 				item: { count: 1, id: "doggytalents:striped_scarf" }
 				type: "item"
 			}]
-			x: -14.0d
+			x: -14d
 			y: 11.4d
 		}
 		{
@@ -807,18 +787,15 @@
 				item: { count: 1, id: "doggytalents:bowtie" }
 				type: "item"
 			}]
-			x: -12.0d
+			x: -12d
 			y: 11.4d
 		}
 		{
 			id: "6F335B4972609F24"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "1D261E11D9A9A06D"
-				type: "checkmark"
-			}]
-			x: -5.0d
+			tasks: [{ id: "1D261E11D9A9A06D", type: "checkmark" }]
+			x: -5d
 			y: 7.9d
 		}
 		{
@@ -833,7 +810,7 @@
 				item: { count: 1, id: "doggytalents:sunglasses" }
 				type: "item"
 			}]
-			x: -8.0d
+			x: -8d
 			y: 9.8d
 		}
 		{
@@ -848,7 +825,7 @@
 				item: { count: 1, id: "doggytalents:smarty_glasses" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -6d
 			y: 9.8d
 		}
 		{
@@ -863,7 +840,7 @@
 				item: { count: 1, id: "doggytalents:doggy_contacts" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 9.8d
 		}
 		{
@@ -878,7 +855,7 @@
 				item: { count: 1, id: "doggytalents:snorkel" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 9.8d
 		}
 		{
@@ -893,7 +870,7 @@
 				item: { count: 1, id: "doggytalents:head_band_blank" }
 				type: "item"
 			}]
-			x: -8.0d
+			x: -8d
 			y: 11.4d
 		}
 		{
@@ -908,7 +885,7 @@
 				item: { count: 1, id: "doggytalents:head_band_mystery" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -6d
 			y: 11.4d
 		}
 		{
@@ -923,7 +900,7 @@
 				item: { count: 1, id: "doggytalents:head_band_highhh" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 11.4d
 		}
 		{
@@ -938,7 +915,7 @@
 				item: { count: 1, id: "doggytalents:kitsune_mask" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 11.4d
 		}
 		{
@@ -953,7 +930,7 @@
 				item: { count: 1, id: "doggytalents:tengu_mask" }
 				type: "item"
 			}]
-			x: -8.0d
+			x: -8d
 			y: 13.0d
 		}
 		{
@@ -968,7 +945,7 @@
 				item: { count: 1, id: "doggytalents:demon_horns" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -6d
 			y: 13.0d
 		}
 		{
@@ -983,7 +960,7 @@
 				item: { count: 1, id: "doggytalents:deer_antlers" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 13.0d
 		}
 		{
@@ -998,18 +975,15 @@
 				item: { count: 1, id: "doggytalents:angel_halo" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 13.0d
 		}
 		{
 			id: "23A4ECE105CF7F81"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "6B92DD29CBD9A3BB"
-				type: "checkmark"
-			}]
-			x: 5.0d
+			tasks: [{ id: "6B92DD29CBD9A3BB", type: "checkmark" }]
+			x: 5d
 			y: 7.9d
 		}
 		{
@@ -1024,7 +998,7 @@
 				item: { count: 1, id: "doggytalents:crow_wings" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2d
 			y: 9.8d
 		}
 		{
@@ -1039,7 +1013,7 @@
 				item: { count: 1, id: "doggytalents:bat_wings" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4d
 			y: 9.8d
 		}
 		{
@@ -1054,7 +1028,7 @@
 				item: { count: 1, id: "doggytalents:angel_wings" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6d
 			y: 9.8d
 		}
 		{
@@ -1069,7 +1043,7 @@
 				item: { count: 1, id: "doggytalents:flying_cape" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8d
 			y: 9.8d
 		}
 		{
@@ -1084,7 +1058,7 @@
 				item: { count: 1, id: "doggytalents:cape_coloured" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 3d
 			y: 11.4d
 		}
 		{
@@ -1099,7 +1073,7 @@
 				item: { count: 1, id: "doggytalents:tantan_cape" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5d
 			y: 11.4d
 		}
 		{
@@ -1114,18 +1088,15 @@
 				item: { count: 1, id: "doggytalents:feathered_mantle" }
 				type: "item"
 			}]
-			x: 7.0d
+			x: 7d
 			y: 11.4d
 		}
 		{
 			id: "6308B05EA771A9DD"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "5DE0D3090ED21902"
-				type: "checkmark"
-			}]
-			x: 15.0d
+			tasks: [{ id: "5DE0D3090ED21902", type: "checkmark" }]
+			x: 15d
 			y: 7.9d
 		}
 		{
@@ -1140,7 +1111,7 @@
 				item: { count: 1, id: "doggytalents:leather_jacket" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12d
 			y: 9.8d
 		}
 		{
@@ -1155,7 +1126,7 @@
 				item: { count: 1, id: "doggytalents:lab_coat" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 14d
 			y: 9.8d
 		}
 		{
@@ -1170,7 +1141,7 @@
 				item: { count: 1, id: "doggytalents:hot_dog" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 16d
 			y: 9.8d
 		}
 		{
@@ -1185,7 +1156,7 @@
 				item: { count: 1, id: "doggytalents:guard_suit" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 18d
 			y: 9.8d
 		}
 		{
@@ -1200,7 +1171,7 @@
 				item: { count: 1, id: "doggytalents:death_hood" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12d
 			y: 11.4d
 		}
 		{
@@ -1215,7 +1186,7 @@
 				item: { count: 1, id: "doggytalents:pianist_suit" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 14d
 			y: 11.4d
 		}
 		{
@@ -1230,7 +1201,7 @@
 				item: { count: 1, id: "doggytalents:beastars_uniform_male" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 16d
 			y: 11.4d
 		}
 		{
@@ -1245,7 +1216,7 @@
 				item: { count: 1, id: "doggytalents:beastars_uniform_female" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 18d
 			y: 11.4d
 		}
 		{
@@ -1260,7 +1231,7 @@
 				item: { count: 1, id: "doggytalents:conan_suit" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12d
 			y: 13.0d
 		}
 		{
@@ -1275,7 +1246,7 @@
 				item: { count: 1, id: "doggytalents:ceremonial_garb" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 14d
 			y: 13.0d
 		}
 		{
@@ -1307,7 +1278,7 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
+			x: 16d
 			y: 13.0d
 		}
 		{
@@ -1322,18 +1293,15 @@
 				item: { count: 1, id: "doggytalents:superdog_suit" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 18d
 			y: 13.0d
 		}
 		{
 			id: "19C32571E18D4A8D"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "3A3A43752BA3A01E"
-				type: "checkmark"
-			}]
-			x: -15.0d
+			tasks: [{ id: "3A3A43752BA3A01E", type: "checkmark" }]
+			x: -15d
 			y: 15.8d
 		}
 		{
@@ -1348,7 +1316,7 @@
 				item: { count: 1, id: "doggytalents:empty_locator_orb" }
 				type: "item"
 			}]
-			x: -18.0d
+			x: -18d
 			y: 17.7d
 		}
 		{
@@ -1363,7 +1331,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_dyable" }
 				type: "item"
 			}]
-			x: -16.0d
+			x: -16d
 			y: 17.7d
 		}
 		{
@@ -1378,7 +1346,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_jin" }
 				type: "item"
 			}]
-			x: -14.0d
+			x: -14d
 			y: 17.7d
 		}
 		{
@@ -1393,7 +1361,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_tei" }
 				type: "item"
 			}]
-			x: -12.0d
+			x: -12d
 			y: 17.7d
 		}
 		{
@@ -1408,7 +1376,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_rei" }
 				type: "item"
 			}]
-			x: -18.0d
+			x: -18d
 			y: 19.3d
 		}
 		{
@@ -1423,7 +1391,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_shin" }
 				type: "item"
 			}]
-			x: -16.0d
+			x: -16d
 			y: 19.3d
 		}
 		{
@@ -1438,7 +1406,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_chu" }
 				type: "item"
 			}]
-			x: -14.0d
+			x: -14d
 			y: 19.3d
 		}
 		{
@@ -1453,7 +1421,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_gi" }
 				type: "item"
 			}]
-			x: -12.0d
+			x: -12d
 			y: 19.3d
 		}
 		{
@@ -1468,7 +1436,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_ko" }
 				type: "item"
 			}]
-			x: -18.0d
+			x: -18d
 			y: 20.9d
 		}
 		{
@@ -1483,7 +1451,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_chi" }
 				type: "item"
 			}]
-			x: -16.0d
+			x: -16d
 			y: 20.9d
 		}
 		{
@@ -1498,7 +1466,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_ka" }
 				type: "item"
 			}]
-			x: -14.0d
+			x: -14d
 			y: 20.9d
 		}
 		{
@@ -1513,7 +1481,7 @@
 				item: { count: 1, id: "doggytalents:locator_orb_moku" }
 				type: "item"
 			}]
-			x: -12.0d
+			x: -12d
 			y: 20.9d
 		}
 		{
@@ -1528,18 +1496,15 @@
 				item: { count: 1, id: "doggytalents:locator_orb_sui" }
 				type: "item"
 			}]
-			x: -15.0d
+			x: -15d
 			y: 22.5d
 		}
 		{
 			id: "1EBF933284DFF448"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "4B42C860F99A5390"
-				type: "checkmark"
-			}]
-			x: -5.0d
+			tasks: [{ id: "4B42C860F99A5390", type: "checkmark" }]
+			x: -5d
 			y: 15.8d
 		}
 		{
@@ -1554,7 +1519,7 @@
 				item: { count: 1, id: "doggytalents:divine_retribution" }
 				type: "item"
 			}]
-			x: -8.0d
+			x: -8d
 			y: 17.7d
 		}
 		{
@@ -1569,7 +1534,7 @@
 				item: { count: 1, id: "doggytalents:soul_reflector" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -6d
 			y: 17.7d
 		}
 		{
@@ -1584,7 +1549,7 @@
 				item: { count: 1, id: "doggytalents:goose" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 17.7d
 		}
 		{
@@ -1599,7 +1564,7 @@
 				item: { count: 1, id: "doggytalents:midi_keyboard" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 17.7d
 		}
 		{
@@ -1614,7 +1579,7 @@
 				item: { count: 1, id: "doggytalents:disc_chopin_op64_no1" }
 				type: "item"
 			}]
-			x: -8.0d
+			x: -8d
 			y: 19.3d
 		}
 		{
@@ -1629,7 +1594,7 @@
 				item: { count: 1, id: "doggytalents:grand_piano_white_item" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -6d
 			y: 19.3d
 		}
 		{
@@ -1644,7 +1609,7 @@
 				item: { count: 1, id: "doggytalents:grand_piano_black_item" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 19.3d
 		}
 		{
@@ -1659,7 +1624,7 @@
 				item: { count: 1, id: "doggytalents:upright_piano_black_item" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 19.3d
 		}
 		{
@@ -1674,7 +1639,7 @@
 				item: { count: 1, id: "doggytalents:upright_piano_brown_item" }
 				type: "item"
 			}]
-			x: -7.0d
+			x: -7d
 			y: 20.9d
 		}
 		{
@@ -1689,7 +1654,7 @@
 				item: { count: 1, id: "doggytalents:upright_piano_white_item" }
 				type: "item"
 			}]
-			x: -5.0d
+			x: -5d
 			y: 20.9d
 		}
 		{
@@ -1704,18 +1669,15 @@
 				item: { count: 1, id: "doggytalents:dog_bed" }
 				type: "item"
 			}]
-			x: -3.0d
+			x: -3d
 			y: 20.9d
 		}
 		{
 			id: "5F7ABF5F97B19533"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "7F631B44C6ED697A"
-				type: "checkmark"
-			}]
-			x: 5.0d
+			tasks: [{ id: "7F631B44C6ED697A", type: "checkmark" }]
+			x: 5d
 			y: 15.8d
 		}
 		{
@@ -1730,7 +1692,7 @@
 				item: { count: 1, id: "doggytalents:soy_beans" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2d
 			y: 17.7d
 		}
 		{
@@ -1745,7 +1707,7 @@
 				item: { count: 1, id: "doggytalents:soy_pods" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4d
 			y: 17.7d
 		}
 		{
@@ -1760,7 +1722,7 @@
 				item: { count: 1, id: "doggytalents:rice_wheat" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6d
 			y: 17.7d
 		}
 		{
@@ -1775,7 +1737,7 @@
 				item: { count: 1, id: "doggytalents:rice_mill" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8d
 			y: 17.7d
 		}
 		{
@@ -1790,7 +1752,7 @@
 				item: { count: 1, id: "doggytalents:rice_grains" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2d
 			y: 19.3d
 		}
 		{
@@ -1805,7 +1767,7 @@
 				item: { count: 1, id: "doggytalents:uncooked_rice" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4d
 			y: 19.3d
 		}
 		{
@@ -1820,7 +1782,7 @@
 				item: { count: 1, id: "doggytalents:uncooked_rice_bowl" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6d
 			y: 19.3d
 		}
 		{
@@ -1835,7 +1797,7 @@
 				item: { count: 1, id: "doggytalents:koji" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8d
 			y: 19.3d
 		}
 		{
@@ -1850,18 +1812,15 @@
 				item: { count: 1, id: "doggytalents:miso_paste" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5d
 			y: 20.9d
 		}
 		{
 			id: "1706E86199BC18D0"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "4ADD6C4E6E3CDF91"
-				type: "checkmark"
-			}]
-			x: 15.0d
+			tasks: [{ id: "4ADD6C4E6E3CDF91", type: "checkmark" }]
+			x: 15d
 			y: 15.8d
 		}
 		{
@@ -1876,7 +1835,7 @@
 				item: { count: 1, id: "doggytalents:christmas_hat" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12d
 			y: 17.7d
 		}
 		{
@@ -1891,7 +1850,7 @@
 				item: { count: 1, id: "doggytalents:dog_christmas_star" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 14d
 			y: 17.7d
 		}
 		{
@@ -1906,7 +1865,7 @@
 				item: { count: 1, id: "doggytalents:dog_christmas_tree" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 16d
 			y: 17.7d
 		}
 		{
@@ -1921,7 +1880,7 @@
 				item: { count: 1, id: "doggytalents:dog_gift_costume" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 18d
 			y: 17.7d
 		}
 		{
@@ -1936,7 +1895,7 @@
 				item: { count: 1, id: "doggytalents:bunny_ears" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 14d
 			y: 19.3d
 		}
 		{
@@ -1951,18 +1910,15 @@
 				item: { count: 1, id: "doggytalents:easter_egg_candy" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 16d
 			y: 19.3d
 		}
 		{
 			id: "651CD98986A5A334"
 			shape: "hexagon"
 			size: 1.4d
-			tasks: [{
-				id: "54E8A0ED88E3CAA8"
-				type: "checkmark"
-			}]
-			x: 0.0d
+			tasks: [{ id: "54E8A0ED88E3CAA8", type: "checkmark" }]
+			x: 0d
 			y: 25.3d
 		}
 		{
@@ -1977,7 +1933,7 @@
 				item: { count: 1, id: "doggytalents:onigiri" }
 				type: "item"
 			}]
-			x: -5.0d
+			x: -5d
 			y: 27.2d
 		}
 		{
@@ -1992,7 +1948,7 @@
 				item: { count: 1, id: "doggytalents:rice_bowl" }
 				type: "item"
 			}]
-			x: -3.0d
+			x: -3d
 			y: 27.2d
 		}
 		{
@@ -2007,7 +1963,7 @@
 				item: { count: 1, id: "doggytalents:natto" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -1d
 			y: 27.2d
 		}
 		{
@@ -2022,7 +1978,7 @@
 				item: { count: 1, id: "doggytalents:natto_rice" }
 				type: "item"
 			}]
-			x: 1.0d
+			x: 1d
 			y: 27.2d
 		}
 		{
@@ -2037,7 +1993,7 @@
 				item: { count: 1, id: "doggytalents:tofu" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 3d
 			y: 27.2d
 		}
 		{
@@ -2052,7 +2008,7 @@
 				item: { count: 1, id: "doggytalents:aburaage" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5d
 			y: 27.2d
 		}
 		{
@@ -2067,7 +2023,7 @@
 				item: { count: 1, id: "doggytalents:edamame" }
 				type: "item"
 			}]
-			x: -5.0d
+			x: -5d
 			y: 28.8d
 		}
 		{
@@ -2082,11 +2038,11 @@
 				item: { count: 1, id: "doggytalents:miso_soup" }
 				type: "item"
 			}]
-			x: -3.0d
+			x: -3d
 			y: 28.8d
 		}
 		{
-			id: "7AEF4BB395282E80"
+			id: "9DD8904F07489671"
 			rewards: [{
 				id: "6E74F0B83CB98F3E"
 				type: "xp"
@@ -2097,7 +2053,7 @@
 				item: { count: 1, id: "doggytalents:egg_sandwich" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -1d
 			y: 28.8d
 		}
 		{
@@ -2112,7 +2068,7 @@
 				item: { count: 1, id: "doggytalents:gyudon" }
 				type: "item"
 			}]
-			x: 1.0d
+			x: 1d
 			y: 28.8d
 		}
 		{
@@ -2127,7 +2083,7 @@
 				item: { count: 1, id: "doggytalents:oyakodon" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 3d
 			y: 28.8d
 		}
 		{
@@ -2142,7 +2098,7 @@
 				item: { count: 1, id: "doggytalents:onsen_tamago" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 5d
 			y: 28.8d
 		}
 		{
@@ -2157,7 +2113,7 @@
 				item: { count: 1, id: "doggytalents:salmon_sushi" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 30.4d
 		}
 		{
@@ -2172,7 +2128,7 @@
 				item: { count: 1, id: "doggytalents:sausage" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 30.4d
 		}
 		{
@@ -2187,7 +2143,7 @@
 				item: { count: 1, id: "doggytalents:golden_a_five_wagyu" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 0d
 			y: 30.4d
 		}
 		{
@@ -2202,7 +2158,7 @@
 				item: { count: 1, id: "doggytalents:sake" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2d
 			y: 30.4d
 		}
 		{
@@ -2217,7 +2173,7 @@
 				item: { count: 1, id: "doggytalents:soy_milk" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4d
 			y: 30.4d
 		}
 	]

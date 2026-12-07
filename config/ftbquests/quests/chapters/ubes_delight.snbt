@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "ubes_delight"
 	group: "5C913BC4F177E1BC"
-	icon: {
-		id: "ubesdelight:ube"
-	}
+	icon: { id: "ubesdelight:ube" }
 	id: "7E8341CAAE0A8634"
 	images: [{
 		height: 3.8d
@@ -16,16 +14,11 @@
 		x: 0.0d
 		y: -6.9d
 	}]
-	order_index: 9
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
 			id: "4436EDAC2E96D628"
-			rewards: [{
-				id: "5F434BC7EB5CBF4B"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "1B83FCBB780A8757"
 				item: { count: 1, id: "ubesdelight:ensaymada" }
@@ -33,14 +26,14 @@
 			}]
 			x: -8.0d
 			y: -4.0d
-		}
-		{
-			id: "6ED7F96629AF3E96"
 			rewards: [{
-				id: "550F77C7620CA485"
+				id: "5F434BC7EB5CBF4B"
 				type: "xp"
 				xp: 10
 			}]
+		}
+		{
+			id: "6ED7F96629AF3E96"
 			tasks: [{
 				id: "73CBA9368FC3916E"
 				item: { count: 1, id: "ubesdelight:ensaymada_ube" }
@@ -48,14 +41,14 @@
 			}]
 			x: -6.0d
 			y: -4.0d
+			rewards: [{
+				id: "550F77C7620CA485"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "797DF31ADEBED59E"
-			rewards: [{
-				id: "0DB0E60DBE3DA7AC"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "1D06BEE4BB602916"
 				item: { count: 1, id: "ubesdelight:garlic_chop" }
@@ -63,14 +56,14 @@
 			}]
 			x: -4.0d
 			y: -4.0d
+			rewards: [{
+				id: "0DB0E60DBE3DA7AC"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "16F8F55848CD4428"
-			rewards: [{
-				id: "3F4BEF22B0FC8713"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "17A73CB531482BE4"
 				item: { count: 1, id: "ubesdelight:ginger_chop" }
@@ -78,14 +71,14 @@
 			}]
 			x: -2.0d
 			y: -4.0d
+			rewards: [{
+				id: "3F4BEF22B0FC8713"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "2F1E98B6EE9E90A0"
-			rewards: [{
-				id: "527B9B32463B9046"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "7CEB83382B560E05"
 				item: { count: 1, id: "ubesdelight:hopia_munggo" }
@@ -93,14 +86,14 @@
 			}]
 			x: 0.0d
 			y: -4.0d
+			rewards: [{
+				id: "527B9B32463B9046"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "79257FA443170175"
-			rewards: [{
-				id: "4F205128501FB4B5"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "2BE78BA9F4FC85D0"
 				item: { count: 1, id: "ubesdelight:hopia_ube" }
@@ -108,14 +101,14 @@
 			}]
 			x: 2.0d
 			y: -4.0d
+			rewards: [{
+				id: "4F205128501FB4B5"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "41C107688DE3F894"
-			rewards: [{
-				id: "662F7BCDB94FC63B"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "5864C4665A5AB30B"
 				item: { count: 1, id: "ubesdelight:lemongrass" }
@@ -123,14 +116,14 @@
 			}]
 			x: 4.0d
 			y: -4.0d
-		}
-		{
-			id: "4D1DDAA01DA9CFDA"
 			rewards: [{
-				id: "77331DD23A253EB0"
+				id: "662F7BCDB94FC63B"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			id: "4D1DDAA01DA9CFDA"
 			tasks: [{
 				id: "4DD221F6BC467E7E"
 				item: { count: 1, id: "ubesdelight:pandesal" }
@@ -138,14 +131,14 @@
 			}]
 			x: 6.0d
 			y: -4.0d
+			rewards: [{
+				id: "77331DD23A253EB0"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "2E5D5D5C454EFF50"
-			rewards: [{
-				id: "507F783A295DD86A"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "7918AF0315086D46"
 				item: { count: 1, id: "ubesdelight:pandesal_ube" }
@@ -153,14 +146,14 @@
 			}]
 			x: 8.0d
 			y: -4.0d
+			rewards: [{
+				id: "507F783A295DD86A"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "10EBBE853D8B2195"
-			rewards: [{
-				id: "571CB7E69EA67D49"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "03498D3022D05FD0"
 				item: { count: 1, id: "ubesdelight:poisonous_ube" }
@@ -168,14 +161,14 @@
 			}]
 			x: -8.0d
 			y: -2.4d
+			rewards: [{
+				id: "571CB7E69EA67D49"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "6176429D4BCA5E2F"
-			rewards: [{
-				id: "704999C8B13C50B6"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "2662BCF521EDDBA0"
 				item: { count: 1, id: "ubesdelight:ube" }
@@ -183,14 +176,14 @@
 			}]
 			x: -6.0d
 			y: -2.4d
+			rewards: [{
+				id: "704999C8B13C50B6"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "37CD4FBC2B9DA674"
-			rewards: [{
-				id: "06A8276697D70313"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "2D2EE722F937DE8D"
 				item: { count: 1, id: "ubesdelight:ube_cake_slice" }
@@ -198,14 +191,14 @@
 			}]
 			x: -4.0d
 			y: -2.4d
+			rewards: [{
+				id: "06A8276697D70313"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "1EB6FAFE930E4923"
-			rewards: [{
-				id: "37B3B46E1C3644E5"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "7E88A55C6120DF75"
 				item: { count: 1, id: "ubesdelight:arroz_caldo" }
@@ -213,14 +206,14 @@
 			}]
 			x: -2.0d
 			y: -2.4d
-		}
-		{
-			id: "01C2C4C9A28F9BE4"
 			rewards: [{
-				id: "5DF430EEED54583D"
+				id: "37B3B46E1C3644E5"
 				type: "xp"
 				xp: 14
 			}]
+		}
+		{
+			id: "01C2C4C9A28F9BE4"
 			tasks: [{
 				id: "351A363D9DF28CB9"
 				item: { count: 1, id: "ubesdelight:bangsilog" }
@@ -228,14 +221,14 @@
 			}]
 			x: 0.0d
 			y: -2.4d
+			rewards: [{
+				id: "5DF430EEED54583D"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "211FC86D9B400CBF"
-			rewards: [{
-				id: "227491B47CF65417"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "46386566BA8746F0"
 				item: { count: 1, id: "ubesdelight:bulalo" }
@@ -243,14 +236,14 @@
 			}]
 			x: 2.0d
 			y: -2.4d
-		}
-		{
-			id: "1DCB9DBFFBB577D7"
 			rewards: [{
-				id: "20F01682150C9E45"
+				id: "227491B47CF65417"
 				type: "xp"
 				xp: 11
 			}]
+		}
+		{
+			id: "1DCB9DBFFBB577D7"
 			tasks: [{
 				id: "4D37E7BD04CEA0C1"
 				item: { count: 1, id: "ubesdelight:chicken_inasal" }
@@ -258,14 +251,14 @@
 			}]
 			x: 4.0d
 			y: -2.4d
+			rewards: [{
+				id: "20F01682150C9E45"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "1FAE1B7C677C2AA3"
-			rewards: [{
-				id: "2AEF9F15FE3B7040"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "7E0C1602F66E530A"
 				item: { count: 1, id: "ubesdelight:chicken_inasal_rice" }
@@ -273,14 +266,14 @@
 			}]
 			x: 6.0d
 			y: -2.4d
+			rewards: [{
+				id: "2AEF9F15FE3B7040"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "1AEEFC3AA1FF5AF0"
-			rewards: [{
-				id: "61D47319C3EBA72A"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "3BBC8BE329706736"
 				item: { count: 1, id: "ubesdelight:condensed_milk_bottle" }
@@ -288,14 +281,14 @@
 			}]
 			x: 8.0d
 			y: -2.4d
-		}
-		{
-			id: "19BE6559CBF3A91C"
 			rewards: [{
-				id: "4B32C5E2158296F3"
+				id: "61D47319C3EBA72A"
 				type: "xp"
 				xp: 14
 			}]
+		}
+		{
+			id: "19BE6559CBF3A91C"
 			tasks: [{
 				id: "5359B97BAA5AC117"
 				item: { count: 1, id: "ubesdelight:cookie_ginger" }
@@ -303,14 +296,14 @@
 			}]
 			x: -8.0d
 			y: -0.8d
-		}
-		{
-			id: "3BE2353A598E6060"
 			rewards: [{
-				id: "4E3AB7212B1F5492"
+				id: "4B32C5E2158296F3"
 				type: "xp"
 				xp: 14
 			}]
+		}
+		{
+			id: "3BE2353A598E6060"
 			tasks: [{
 				id: "24D723B0657481CE"
 				item: { count: 1, id: "ubesdelight:cookie_ube" }
@@ -318,14 +311,14 @@
 			}]
 			x: -6.0d
 			y: -0.8d
+			rewards: [{
+				id: "4E3AB7212B1F5492"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "2D6DE722B283B3C7"
-			rewards: [{
-				id: "02C5DFD3696A3DB9"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "6CC57E0DC4C154ED"
 				item: { count: 1, id: "ubesdelight:fish_sauce_bottle" }
@@ -333,14 +326,14 @@
 			}]
 			x: -4.0d
 			y: -0.8d
+			rewards: [{
+				id: "02C5DFD3696A3DB9"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "50A87F4AC7A80854"
-			rewards: [{
-				id: "72D59E9D36775C9F"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "4ABED01583F7F7E0"
 				item: { count: 1, id: "ubesdelight:garlic" }
@@ -348,14 +341,14 @@
 			}]
 			x: -2.0d
 			y: -0.8d
+			rewards: [{
+				id: "72D59E9D36775C9F"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "0FD741AE368EF877"
-			rewards: [{
-				id: "5A6EB348E1708782"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "3DA27D843DEA7439"
 				item: { count: 1, id: "ubesdelight:ginger" }
@@ -363,14 +356,14 @@
 			}]
 			x: 0.0d
 			y: -0.8d
+			rewards: [{
+				id: "5A6EB348E1708782"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "1699BF160A42F215"
-			rewards: [{
-				id: "0C9178B536FD06FA"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "46421D6602D1A651"
 				item: { count: 1, id: "ubesdelight:halo_halo" }
@@ -378,14 +371,14 @@
 			}]
 			x: 2.0d
 			y: -0.8d
-		}
-		{
-			id: "07E1BFD3201E418B"
 			rewards: [{
-				id: "0F2A1074096467FD"
+				id: "0C9178B536FD06FA"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			id: "07E1BFD3201E418B"
 			tasks: [{
 				id: "2C50AE6F6EFC7E84"
 				item: { count: 1, id: "ubesdelight:kinilaw" }
@@ -393,14 +386,14 @@
 			}]
 			x: 4.0d
 			y: -0.8d
+			rewards: [{
+				id: "0F2A1074096467FD"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "13FAC8946EA400C6"
-			rewards: [{
-				id: "2AEFA2BE8926194D"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "71E64E9C1A4D7DBF"
 				item: { count: 1, id: "ubesdelight:leche_flan" }
@@ -408,14 +401,14 @@
 			}]
 			x: 6.0d
 			y: -0.8d
+			rewards: [{
+				id: "2AEFA2BE8926194D"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "01DA66B8F1F8B8C6"
-			rewards: [{
-				id: "1B44A0E6CF2BCCBD"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "21E3F783056D78B0"
 				item: { count: 1, id: "ubesdelight:lemongrass_seeds" }
@@ -423,14 +416,14 @@
 			}]
 			x: 8.0d
 			y: -0.8d
-		}
-		{
-			id: "3288ABA1454C5EF7"
 			rewards: [{
-				id: "614FCFA2374EA59A"
+				id: "1B44A0E6CF2BCCBD"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			id: "3288ABA1454C5EF7"
 			tasks: [{
 				id: "42D697AA9EB9A423"
 				item: { count: 1, id: "ubesdelight:lumpia" }
@@ -438,14 +431,14 @@
 			}]
 			x: -8.0d
 			y: 0.8d
+			rewards: [{
+				id: "614FCFA2374EA59A"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "5254F93557092CC1"
-			rewards: [{
-				id: "7E607782EACD0B46"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "2F092D78E811A292"
 				item: { count: 1, id: "ubesdelight:lumpia_wrapper" }
@@ -453,14 +446,14 @@
 			}]
 			x: -6.0d
 			y: 0.8d
+			rewards: [{
+				id: "7E607782EACD0B46"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "4052665EF2C2E2EB"
-			rewards: [{
-				id: "3CDFD89B5DE24A95"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "7AB1DFEF334FDFB8"
 				item: { count: 1, id: "ubesdelight:mechado" }
@@ -468,14 +461,14 @@
 			}]
 			x: -4.0d
 			y: 0.8d
+			rewards: [{
+				id: "3CDFD89B5DE24A95"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "4CE353DD65260DA2"
-			rewards: [{
-				id: "0E38973F62ECA8C7"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "19F4CF0F3C2AE7E3"
 				item: { count: 1, id: "ubesdelight:milk_powder" }
@@ -483,14 +476,14 @@
 			}]
 			x: -2.0d
 			y: 0.8d
+			rewards: [{
+				id: "0E38973F62ECA8C7"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "44A369D4CFF1C0EF"
-			rewards: [{
-				id: "1CAC608D25F4582E"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "20FFE05D4816A557"
 				item: { count: 1, id: "ubesdelight:polvorone" }
@@ -498,14 +491,14 @@
 			}]
 			x: 0.0d
 			y: 0.8d
-		}
-		{
-			id: "240C3581817781DA"
 			rewards: [{
-				id: "0A04DB391F11A9E4"
+				id: "1CAC608D25F4582E"
 				type: "xp"
 				xp: 10
 			}]
+		}
+		{
+			id: "240C3581817781DA"
 			tasks: [{
 				id: "718271C917E5F507"
 				item: { count: 1, id: "ubesdelight:polvorone_cc" }
@@ -513,14 +506,14 @@
 			}]
 			x: 2.0d
 			y: 0.8d
+			rewards: [{
+				id: "0A04DB391F11A9E4"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "1CC7FB27EF2C6A54"
-			rewards: [{
-				id: "539FA02822E22DE0"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "0172AA1B42D8F8A4"
 				item: { count: 1, id: "ubesdelight:polvorone_pinipig" }
@@ -528,14 +521,14 @@
 			}]
 			x: 4.0d
 			y: 0.8d
+			rewards: [{
+				id: "539FA02822E22DE0"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "49E07B8B33875845"
-			rewards: [{
-				id: "3A30B439E8B37A4A"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "6C1816BF051C00B7"
 				item: { count: 1, id: "ubesdelight:polvorone_ube" }
@@ -543,14 +536,14 @@
 			}]
 			x: 6.0d
 			y: 0.8d
+			rewards: [{
+				id: "3A30B439E8B37A4A"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "75B76E90FD5D5BC2"
-			rewards: [{
-				id: "0E36E095E34CAE9E"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "768F93E53B59106F"
 				item: { count: 1, id: "ubesdelight:sinangag" }
@@ -558,14 +551,14 @@
 			}]
 			x: 8.0d
 			y: 0.8d
+			rewards: [{
+				id: "0E36E095E34CAE9E"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "33A0588081BC1733"
-			rewards: [{
-				id: "1EC20A8BD9176FB5"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "02DFDB1F960A6770"
 				item: { count: 1, id: "ubesdelight:sisig" }
@@ -573,14 +566,14 @@
 			}]
 			x: -8.0d
 			y: 2.4d
+			rewards: [{
+				id: "1EC20A8BD9176FB5"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "35F56B17B9748808"
-			rewards: [{
-				id: "734BAF01E7C28FBB"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "522AA55FC5D25DF2"
 				item: { count: 1, id: "ubesdelight:sugar_brown" }
@@ -588,14 +581,14 @@
 			}]
 			x: -6.0d
 			y: 2.4d
+			rewards: [{
+				id: "734BAF01E7C28FBB"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "6034865A9BDC5C29"
-			rewards: [{
-				id: "07DDE12BC0D47047"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "13B11ADF45604E8D"
 				item: { count: 1, id: "ubesdelight:tocino" }
@@ -603,14 +596,14 @@
 			}]
 			x: -4.0d
 			y: 2.4d
+			rewards: [{
+				id: "07DDE12BC0D47047"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "4AC48489F58F9FF8"
-			rewards: [{
-				id: "0386BD47373E0BFC"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "2C3F4B3CB224CDE2"
 				item: { count: 1, id: "ubesdelight:tosilog" }
@@ -618,14 +611,14 @@
 			}]
 			x: -2.0d
 			y: 2.4d
+			rewards: [{
+				id: "0386BD47373E0BFC"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "261EEBD2E94AB43C"
-			rewards: [{
-				id: "2CB89342C8C4B334"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "2F5BDFCBFD8EBAAD"
 				item: { count: 1, id: "ubesdelight:ube_cake" }
@@ -633,14 +626,14 @@
 			}]
 			x: 0.0d
 			y: 2.4d
+			rewards: [{
+				id: "2CB89342C8C4B334"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "60B5B1314CB7C3EF"
-			rewards: [{
-				id: "57AE154972BA925E"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "5A003DEAD93D2725"
 				item: { count: 1, id: "ubesdelight:milk_tea_ube" }
@@ -648,14 +641,14 @@
 			}]
 			x: 2.0d
 			y: 2.4d
+			rewards: [{
+				id: "57AE154972BA925E"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "697812E1977B59C2"
-			rewards: [{
-				id: "3679E4C4D47E1378"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "7299ECB8AA3816BE"
 				item: { count: 1, id: "ubesdelight:baking_mat_bamboo" }
@@ -663,14 +656,14 @@
 			}]
 			x: 4.0d
 			y: 2.4d
+			rewards: [{
+				id: "3679E4C4D47E1378"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "3E9A18B19687ED58"
-			rewards: [{
-				id: "23F92D0DE6015AE8"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "5C955B9551924620"
 				item: { count: 1, id: "ubesdelight:kalan" }
@@ -678,14 +671,14 @@
 			}]
 			x: 6.0d
 			y: 2.4d
+			rewards: [{
+				id: "23F92D0DE6015AE8"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "50D1370A048E35A5"
-			rewards: [{
-				id: "7C593EBC43714618"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "4A25D068D87F5262"
 				item: { count: 1, id: "ubesdelight:rolling_pin_diamond" }
@@ -693,14 +686,14 @@
 			}]
 			x: 8.0d
 			y: 2.4d
+			rewards: [{
+				id: "7C593EBC43714618"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "610D29268BE9F9F9"
-			rewards: [{
-				id: "4629A09D38267082"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "604FB1A3997B4EAB"
 				item: { count: 1, id: "ubesdelight:rolling_pin_gold" }
@@ -708,14 +701,14 @@
 			}]
 			x: -3.0d
 			y: 4.0d
-		}
-		{
-			id: "4C0AD86AE33B3F63"
 			rewards: [{
-				id: "4BE0B49F7949A4CB"
+				id: "4629A09D38267082"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "4C0AD86AE33B3F63"
 			tasks: [{
 				id: "01E6D972915DC4B3"
 				item: { count: 1, id: "ubesdelight:rolling_pin_iron" }
@@ -723,14 +716,14 @@
 			}]
 			x: -1.0d
 			y: 4.0d
+			rewards: [{
+				id: "4BE0B49F7949A4CB"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "7C133A7062C73147"
-			rewards: [{
-				id: "27AB255DE91DF175"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "7E75F249CED7BE4A"
 				item: { count: 1, id: "ubesdelight:rolling_pin_netherite" }
@@ -738,14 +731,14 @@
 			}]
 			x: 1.0d
 			y: 4.0d
+			rewards: [{
+				id: "27AB255DE91DF175"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "1F0A8E3F7D4AA801"
-			rewards: [{
-				id: "32DD53B5B36038DF"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "170F8737A0047697"
 				item: { count: 1, id: "ubesdelight:rolling_pin_wood" }
@@ -753,6 +746,11 @@
 			}]
 			x: 3.0d
 			y: 4.0d
+			rewards: [{
+				id: "32DD53B5B36038DF"
+				type: "xp"
+				xp: 12
+			}]
 		}
 	]
 }

@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "divinerpg"
 	group: "49288E17E9D90688"
-	icon: {
-		id: "divinerpg:divine_sword"
-	}
+	icon: { id: "divinerpg:divine_sword" }
 	id: "1A302E5F7A2CF262"
 	images: [{
 		height: 3.8d
@@ -16,19 +14,12 @@
 		x: -9.0d
 		y: -13.3d
 	}]
-	order_index: 7
+	order_index: 16
 	quest_links: [ ]
 	quests: [
 		{
-			icon: {
-				id: "divinerpg:divine_sword"
-			}
+			icon: { id: "divinerpg:divine_sword" }
 			id: "6709A2A415F3C9C2"
-			rewards: [{
-				id: "63F8C7C9ED9E02DA"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [{
 				advancement: "divinerpg:divine/root"
 				criterion: ""
@@ -37,18 +28,16 @@
 			}]
 			x: -53.0d
 			y: 0.8d
+			rewards: [{
+				id: "63F8C7C9ED9E02DA"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["6709A2A415F3C9C2"]
-			icon: {
-				id: "divinerpg:realmite_ingot"
-			}
+			icon: { id: "divinerpg:realmite_ingot" }
 			id: "5F59C3BF4D36221E"
-			rewards: [{
-				id: "7A7C1FA522221D7F"
-				type: "xp"
-				xp: 38
-			}]
 			tasks: [
 				{
 					id: "2A4A6D8C4B4E069A"
@@ -69,15 +58,15 @@
 			]
 			x: -53.0d
 			y: -0.8d
+			rewards: [{
+				id: "7A7C1FA522221D7F"
+				type: "xp"
+				xp: 38
+			}]
 		}
 		{
 			dependencies: ["5F59C3BF4D36221E"]
 			id: "2D203ED624113371"
-			rewards: [{
-				id: "57D7BC27C9B5733F"
-				type: "xp"
-				xp: 46
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
@@ -114,12 +103,15 @@
 			]
 			x: -51.0d
 			y: -2.4d
+			rewards: [{
+				id: "57D7BC27C9B5733F"
+				type: "xp"
+				xp: 46
+			}]
 		}
 		{
 			dependencies: ["2D203ED624113371"]
-			icon: {
-				id: "divinerpg:realmite_maul"
-			}
+			icon: { id: "divinerpg:realmite_maul" }
 			id: "1F93CF3A4E1CEDED"
 			rewards: [
 				{
@@ -151,9 +143,7 @@
 		}
 		{
 			dependencies: ["1F93CF3A4E1CEDED"]
-			icon: {
-				id: "divinerpg:arlemite_ingot"
-			}
+			icon: { id: "divinerpg:arlemite_ingot" }
 			id: "134D58116AA73096"
 			rewards: [
 				{
@@ -191,11 +181,6 @@
 		{
 			dependencies: ["134D58116AA73096"]
 			id: "000A64A46E1FF1F4"
-			rewards: [{
-				id: "71FBC95F9068764D"
-				type: "xp"
-				xp: 31
-			}]
 			tasks: [
 				{
 					id: "23553CB1C2E1F8D9"
@@ -235,12 +220,15 @@
 			]
 			x: -45.0d
 			y: -0.8d
+			rewards: [{
+				id: "71FBC95F9068764D"
+				type: "xp"
+				xp: 31
+			}]
 		}
 		{
 			dependencies: ["1F93CF3A4E1CEDED"]
-			icon: {
-				id: "divinerpg:rupee_ingot"
-			}
+			icon: { id: "divinerpg:rupee_ingot" }
 			id: "781E5A36AAD1C962"
 			rewards: [
 				{
@@ -278,11 +266,6 @@
 		{
 			dependencies: ["781E5A36AAD1C962"]
 			id: "52CF7ADF0CC89AF8"
-			rewards: [{
-				id: "395894AD06E3CA6F"
-				type: "xp"
-				xp: 36
-			}]
 			tasks: [
 				{
 					id: "702302B850E19DE2"
@@ -322,15 +305,15 @@
 			]
 			x: -43.0d
 			y: -0.8d
+			rewards: [{
+				id: "395894AD06E3CA6F"
+				type: "xp"
+				xp: 36
+			}]
 		}
 		{
-			dependencies: [
-				"134D58116AA73096"
-				"781E5A36AAD1C962"
-			]
-			icon: {
-				id: "divinerpg:shadow_dust"
-			}
+			dependencies: ["134D58116AA73096" "781E5A36AAD1C962"]
+			icon: { id: "divinerpg:shadow_dust" }
 			id: "18988694191E5862"
 			rewards: [
 				{
@@ -373,11 +356,6 @@
 		{
 			dependencies: ["5A01BD3AD57537C2"]
 			id: "129AF4BE68FF7E53"
-			rewards: [{
-				id: "0DBBE7FE65A1C8FD"
-				type: "xp"
-				xp: 45
-			}]
 			tasks: [
 				{
 					id: "02B287A28F0EE9E5"
@@ -417,19 +395,17 @@
 			]
 			x: -39.0d
 			y: -4.0d
+			rewards: [{
+				id: "0DBBE7FE65A1C8FD"
+				type: "xp"
+				xp: 45
+			}]
 		}
 		{
 			dependencies: ["129AF4BE68FF7E53"]
-			icon: {
-				id: "divinerpg:shadow_coins"
-			}
+			icon: { id: "divinerpg:shadow_coins" }
 			id: "31ACBC8982932A8D"
 			optional: true
-			rewards: [{
-				id: "64F7AE1C6D36D626"
-				type: "xp"
-				xp: 44
-			}]
 			tasks: [
 				{
 					id: "0C10B9AEC432C246"
@@ -445,15 +421,15 @@
 			]
 			x: -39.0d
 			y: -5.6d
+			rewards: [{
+				id: "64F7AE1C6D36D626"
+				type: "xp"
+				xp: 44
+			}]
 		}
 		{
 			dependencies: ["18988694191E5862"]
 			id: "5A01BD3AD57537C2"
-			rewards: [{
-				id: "1D655F265300E1F9"
-				type: "xp"
-				xp: 45
-			}]
 			tasks: [
 				{
 					id: "386CB3B7E06F4CF5"
@@ -468,18 +444,16 @@
 			]
 			x: -39.0d
 			y: -2.4d
+			rewards: [{
+				id: "1D655F265300E1F9"
+				type: "xp"
+				xp: 45
+			}]
 		}
 		{
 			dependencies: ["18988694191E5862"]
-			icon: {
-				id: "divinerpg:smoldering_tar_bucket"
-			}
+			icon: { id: "divinerpg:smoldering_tar_bucket" }
 			id: "0A440E3F6DC59F86"
-			rewards: [{
-				id: "10FFFC9E33FE109D"
-				type: "xp"
-				xp: 36
-			}]
 			tasks: [{
 				id: "04CADEAD2BA7A05E"
 				item: { count: 1, id: "divinerpg:smoldering_tar_bucket" }
@@ -487,15 +461,15 @@
 			}]
 			x: -39.0d
 			y: -0.8d
+			rewards: [{
+				id: "10FFFC9E33FE109D"
+				type: "xp"
+				xp: 36
+			}]
 		}
 		{
-			dependencies: [
-				"5A01BD3AD57537C2"
-				"0A440E3F6DC59F86"
-			]
-			icon: {
-				id: "divinerpg:shadow_stone"
-			}
+			dependencies: ["5A01BD3AD57537C2" "0A440E3F6DC59F86"]
+			icon: { id: "divinerpg:shadow_stone" }
 			id: "13FDC3D664759A4C"
 			rewards: [
 				{
@@ -529,15 +503,8 @@
 		}
 		{
 			dependencies: ["13FDC3D664759A4C"]
-			icon: {
-				id: "divinerpg:bedrock_chunk"
-			}
+			icon: { id: "divinerpg:bedrock_chunk" }
 			id: "06942C59645E20B2"
-			rewards: [{
-				id: "1FABDED917A3F59A"
-				type: "xp"
-				xp: 46
-			}]
 			tasks: [
 				{
 					id: "7A522DE2F53501CD"
@@ -553,6 +520,11 @@
 			]
 			x: -37.0d
 			y: -4.0d
+			rewards: [{
+				id: "1FABDED917A3F59A"
+				type: "xp"
+				xp: 46
+			}]
 		}
 		{
 			dependencies: ["2D203ED624113371"]
@@ -607,11 +579,6 @@
 		{
 			dependencies: ["6DA5E61C4C338CF3"]
 			id: "2F710A0C25F23CD3"
-			rewards: [{
-				id: "77549013D7EEF3D5"
-				type: "xp"
-				xp: 30
-			}]
 			tasks: [
 				{
 					id: "3BED649DDDB941AF"
@@ -626,15 +593,15 @@
 			]
 			x: -49.0d
 			y: -5.6d
+			rewards: [{
+				id: "77549013D7EEF3D5"
+				type: "xp"
+				xp: 30
+			}]
 		}
 		{
 			dependencies: ["2F710A0C25F23CD3"]
 			id: "558A9733F683F58D"
-			rewards: [{
-				id: "784DF21D6CE5436D"
-				type: "xp"
-				xp: 42
-			}]
 			tasks: [
 				{
 					id: "5759FCF23FA1BE3F"
@@ -674,18 +641,16 @@
 			]
 			x: -49.0d
 			y: -7.2d
+			rewards: [{
+				id: "784DF21D6CE5436D"
+				type: "xp"
+				xp: 42
+			}]
 		}
 		{
 			dependencies: ["558A9733F683F58D"]
-			icon: {
-				id: "divinerpg:altar_of_corruption"
-			}
+			icon: { id: "divinerpg:altar_of_corruption" }
 			id: "664B84090A08FE16"
-			rewards: [{
-				id: "4EB1100FE526CA1A"
-				type: "xp"
-				xp: 46
-			}]
 			tasks: [
 				{
 					id: "44F945DC5F2659AB"
@@ -707,6 +672,11 @@
 			]
 			x: -47.0d
 			y: -7.2d
+			rewards: [{
+				id: "4EB1100FE526CA1A"
+				type: "xp"
+				xp: 46
+			}]
 		}
 		{
 			dependencies: ["6DA5E61C4C338CF3"]
@@ -753,15 +723,8 @@
 		}
 		{
 			dependencies: ["2C619FA56A3E9C80"]
-			icon: {
-				id: "divinerpg:terran_stone"
-			}
+			icon: { id: "divinerpg:terran_stone" }
 			id: "5FDB83A96285E51D"
-			rewards: [{
-				id: "4F64702B11B71306"
-				type: "xp"
-				xp: 43
-			}]
 			tasks: [
 				{
 					id: "26A06976BE9E338E"
@@ -798,12 +761,15 @@
 			]
 			x: -47.0d
 			y: -4.0d
+			rewards: [{
+				id: "4F64702B11B71306"
+				type: "xp"
+				xp: 43
+			}]
 		}
 		{
 			dependencies: ["2C619FA56A3E9C80"]
-			icon: {
-				id: "divinerpg:jungle_shards"
-			}
+			icon: { id: "divinerpg:jungle_shards" }
 			id: "10FCA9ADFEBD4BD1"
 			rewards: [
 				{
@@ -853,15 +819,8 @@
 		}
 		{
 			dependencies: ["10FCA9ADFEBD4BD1"]
-			icon: {
-				id: "divinerpg:jungle_hook"
-			}
+			icon: { id: "divinerpg:jungle_hook" }
 			id: "4B3BD3D05A660AD4"
-			rewards: [{
-				id: "7AC181BAA4A1E848"
-				type: "xp"
-				xp: 48
-			}]
 			tasks: [
 				{
 					id: "5B9FB74D31FA0955"
@@ -892,6 +851,11 @@
 			]
 			x: -45.0d
 			y: -5.6d
+			rewards: [{
+				id: "7AC181BAA4A1E848"
+				type: "xp"
+				xp: 48
+			}]
 		}
 		{
 			dependencies: ["10FCA9ADFEBD4BD1"]
@@ -939,11 +903,6 @@
 		{
 			dependencies: ["6DDC7C73BE11B648"]
 			id: "56274B911A6376E5"
-			rewards: [{
-				id: "4EAE819BE71AA1C8"
-				type: "xp"
-				xp: 43
-			}]
 			tasks: [
 				{
 					id: "13282D8F59154E76"
@@ -963,12 +922,15 @@
 			]
 			x: -43.0d
 			y: -10.4d
+			rewards: [{
+				id: "4EAE819BE71AA1C8"
+				type: "xp"
+				xp: 43
+			}]
 		}
 		{
 			dependencies: ["56274B911A6376E5"]
-			icon: {
-				id: "divinerpg:scythe"
-			}
+			icon: { id: "divinerpg:scythe" }
 			id: "02BE62F96BD7A3C3"
 			rewards: [
 				{
@@ -1015,9 +977,7 @@
 		}
 		{
 			dependencies: ["6DDC7C73BE11B648"]
-			icon: {
-				id: "divinerpg:shark_fin"
-			}
+			icon: { id: "divinerpg:shark_fin" }
 			id: "050E3E5646ADAD0F"
 			rewards: [
 				{
@@ -1078,11 +1038,6 @@
 			dependencies: ["050E3E5646ADAD0F"]
 			id: "54E17E228C104C42"
 			optional: true
-			rewards: [{
-				id: "76826FD69A653C26"
-				type: "xp"
-				xp: 53
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:liopleurodon"
@@ -1103,6 +1058,11 @@
 			]
 			x: -39.0d
 			y: -8.8d
+			rewards: [{
+				id: "76826FD69A653C26"
+				type: "xp"
+				xp: 53
+			}]
 		}
 		{
 			dependencies: ["050E3E5646ADAD0F"]
@@ -1147,15 +1107,8 @@
 		}
 		{
 			dependencies: ["2D203ED624113371"]
-			icon: {
-				id: "divinerpg:bedrock_minibricks"
-			}
+			icon: { id: "divinerpg:bedrock_minibricks" }
 			id: "7A8B83EC82A9446C"
-			rewards: [{
-				id: "2AFADD7BD084CF5B"
-				type: "xp"
-				xp: 43
-			}]
 			tasks: [
 				{
 					id: "1C0A45EE65085CF2"
@@ -1175,18 +1128,16 @@
 			]
 			x: -51.0d
 			y: -0.8d
-		}
-		{
-			dependencies: ["7A8B83EC82A9446C"]
-			icon: {
-				id: "minecraft:amethyst_shard"
-			}
-			id: "6D0FF20AD1F455A9"
 			rewards: [{
-				id: "3EB17C22527D91D5"
+				id: "2AFADD7BD084CF5B"
 				type: "xp"
 				xp: 43
 			}]
+		}
+		{
+			dependencies: ["7A8B83EC82A9446C"]
+			icon: { id: "minecraft:amethyst_shard" }
+			id: "6D0FF20AD1F455A9"
 			tasks: [
 				{
 					id: "55AEEBAEC7D82650"
@@ -1201,18 +1152,16 @@
 			]
 			x: -51.0d
 			y: 0.8d
+			rewards: [{
+				id: "3EB17C22527D91D5"
+				type: "xp"
+				xp: 43
+			}]
 		}
 		{
 			dependencies: ["6D0FF20AD1F455A9"]
-			icon: {
-				id: "minecraft:snow_block"
-			}
+			icon: { id: "minecraft:snow_block" }
 			id: "3AA8769DF4350F2F"
-			rewards: [{
-				id: "7F0CA542C06BEA16"
-				type: "xp"
-				xp: 41
-			}]
 			tasks: [{
 				id: "5AC7734B7752C431"
 				structure: "divinerpg:igloo"
@@ -1220,12 +1169,15 @@
 			}]
 			x: -49.0d
 			y: 0.8d
+			rewards: [{
+				id: "7F0CA542C06BEA16"
+				type: "xp"
+				xp: 41
+			}]
 		}
 		{
 			dependencies: ["3AA8769DF4350F2F"]
-			icon: {
-				id: "divinerpg:ehu_spawn_egg"
-			}
+			icon: { id: "divinerpg:ehu_spawn_egg" }
 			id: "298DACE37B696D1A"
 			rewards: [
 				{
@@ -1270,11 +1222,6 @@
 			dependencies: ["298DACE37B696D1A"]
 			id: "0D48609E6B4E6C20"
 			optional: true
-			rewards: [{
-				id: "5F19C68D1CDE1DEC"
-				type: "xp"
-				xp: 38
-			}]
 			tasks: [
 				{
 					id: "01E971A29C44AC5D"
@@ -1309,19 +1256,17 @@
 			]
 			x: -47.0d
 			y: 2.4d
+			rewards: [{
+				id: "5F19C68D1CDE1DEC"
+				type: "xp"
+				xp: 38
+			}]
 		}
 		{
 			dependencies: ["298DACE37B696D1A"]
-			icon: {
-				id: "divinerpg:chicken_dinner"
-			}
+			icon: { id: "divinerpg:chicken_dinner" }
 			id: "10D5E1C38CF51660"
 			optional: true
-			rewards: [{
-				id: "17F92E1E2EF874D8"
-				type: "xp"
-				xp: 42
-			}]
 			tasks: [
 				{
 					id: "123689EE53809F84"
@@ -1337,19 +1282,17 @@
 			]
 			x: -47.0d
 			y: -0.8d
+			rewards: [{
+				id: "17F92E1E2EF874D8"
+				type: "xp"
+				xp: 42
+			}]
 		}
 		{
 			dependencies: ["2D203ED624113371"]
-			icon: {
-				id: "divinerpg:palavence"
-			}
+			icon: { id: "divinerpg:palavence" }
 			id: "110EDFDF47E5420C"
 			optional: true
-			rewards: [{
-				id: "7CB00AE092522C40"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [{
 				id: "2AF69F88F571D334"
 				item: { count: 1, id: "divinerpg:palavence" }
@@ -1357,6 +1300,11 @@
 			}]
 			x: -53.0d
 			y: -4.0d
+			rewards: [{
+				id: "7CB00AE092522C40"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["110EDFDF47E5420C"]
@@ -1413,10 +1361,7 @@
 			y: -5.6d
 		}
 		{
-			dependencies: [
-				"480A1447A1338C98"
-				"01CD702D84514C98"
-			]
+			dependencies: ["480A1447A1338C98" "01CD702D84514C98"]
 			id: "3CF234E10EA71353"
 			optional: true
 			rewards: [{
@@ -1435,16 +1380,9 @@
 		}
 		{
 			dependencies: ["2D203ED624113371"]
-			icon: {
-				id: "divinerpg:slime_sword"
-			}
+			icon: { id: "divinerpg:slime_sword" }
 			id: "6803ACAF8F1B096D"
 			optional: true
-			rewards: [{
-				id: "31515A96FF63EE86"
-				type: "xp"
-				xp: 22
-			}]
 			tasks: [{
 				id: "04FAB6484A05BC68"
 				item: { count: 1, id: "divinerpg:slime_sword" }
@@ -1452,15 +1390,15 @@
 			}]
 			x: -51.0d
 			y: -4.0d
+			rewards: [{
+				id: "31515A96FF63EE86"
+				type: "xp"
+				xp: 22
+			}]
 		}
 		{
 			dependencies: ["050E3E5646ADAD0F"]
 			id: "637FED6BB025A220"
-			rewards: [{
-				id: "1475BBC972B2AB96"
-				type: "xp"
-				xp: 40
-			}]
 			tasks: [
 				{
 					id: "685FB8EAAA03E136"
@@ -1475,15 +1413,15 @@
 			]
 			x: -41.0d
 			y: -10.4d
+			rewards: [{
+				id: "1475BBC972B2AB96"
+				type: "xp"
+				xp: 40
+			}]
 		}
 		{
 			dependencies: ["637FED6BB025A220"]
 			id: "7C15EAD9FCCE54AA"
-			rewards: [{
-				id: "138CF94411A517EC"
-				type: "xp"
-				xp: 43
-			}]
 			tasks: [
 				{
 					id: "043D195EA81B5240"
@@ -1498,16 +1436,16 @@
 			]
 			x: -41.0d
 			y: -12.0d
+			rewards: [{
+				id: "138CF94411A517EC"
+				type: "xp"
+				xp: 43
+			}]
 		}
 		{
 			dependencies: ["7C15EAD9FCCE54AA"]
 			id: "5198C41D74F62FF9"
 			optional: true
-			rewards: [{
-				id: "3E4CE19D77D7AC27"
-				type: "xp"
-				xp: 43
-			}]
 			tasks: [
 				{
 					id: "4F16CB17DDD7F1E7"
@@ -1522,15 +1460,15 @@
 			]
 			x: -41.0d
 			y: -13.6d
+			rewards: [{
+				id: "3E4CE19D77D7AC27"
+				type: "xp"
+				xp: 43
+			}]
 		}
 		{
 			dependencies: ["1C58E92FEAEA4F2D"]
 			id: "35ECC08167F30F94"
-			rewards: [{
-				id: "67810EDDBEBB6AC7"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					id: "184E9BCD926DADC7"
@@ -1550,12 +1488,15 @@
 			]
 			x: -25.0d
 			y: -0.8d
+			rewards: [{
+				id: "67810EDDBEBB6AC7"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["35ECC08167F30F94"]
-			icon: {
-				id: "divinerpg:torridite_ingot"
-			}
+			icon: { id: "divinerpg:torridite_ingot" }
 			id: "725C77DC8FA4CEDD"
 			rewards: [
 				{
@@ -1647,10 +1588,7 @@
 			y: -0.8d
 		}
 		{
-			dependencies: [
-				"79EE285ED5098F14"
-				"27004B41AF443801"
-			]
+			dependencies: ["79EE285ED5098F14" "27004B41AF443801"]
 			id: "067E7F88129D7903"
 			rewards: [{
 				id: "645BC5D0FC300C6B"
@@ -1668,15 +1606,8 @@
 		}
 		{
 			dependencies: ["725C77DC8FA4CEDD"]
-			icon: {
-				id: "divinerpg:hellfire"
-			}
+			icon: { id: "divinerpg:hellfire" }
 			id: "6294E7BD3CC336F8"
-			rewards: [{
-				id: "0CD90CA4B8A781A8"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					advancement: "divinerpg:nether/tormented_souls"
@@ -1692,12 +1623,15 @@
 			]
 			x: -19.0d
 			y: 0.8d
+			rewards: [{
+				id: "0CD90CA4B8A781A8"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["6294E7BD3CC336F8"]
-			icon: {
-				id: "divinerpg:hellstone_ingot"
-			}
+			icon: { id: "divinerpg:hellstone_ingot" }
 			id: "1C46F33F382AA256"
 			rewards: [
 				{
@@ -1739,11 +1673,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "06B1E7362A90EAC4"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -1785,15 +1717,8 @@
 		}
 		{
 			dependencies: ["5F0ADE202FD93846"]
-			icon: {
-				id: "divinerpg:molten_stone"
-			}
+			icon: { id: "divinerpg:molten_stone" }
 			id: "02691D5A2738352B"
-			rewards: [{
-				id: "533C792B5576E23E"
-				type: "xp"
-				xp: 48
-			}]
 			tasks: [{
 				id: "3FAE6F87862D083D"
 				item: { count: 1, id: "divinerpg:molten_stone" }
@@ -1801,19 +1726,17 @@
 			}]
 			x: -25.0d
 			y: -2.4d
+			rewards: [{
+				id: "533C792B5576E23E"
+				type: "xp"
+				xp: 48
+			}]
 		}
 		{
 			dependencies: ["5F0ADE202FD93846"]
-			icon: {
-				id: "divinerpg:sound_of_music"
-			}
+			icon: { id: "divinerpg:sound_of_music" }
 			id: "35FA9E057F1A09D5"
 			optional: true
-			rewards: [{
-				id: "10875066CD490AC2"
-				type: "xp"
-				xp: 56
-			}]
 			tasks: [
 				{
 					id: "204E7E57C1B5929E"
@@ -1829,12 +1752,15 @@
 			]
 			x: -25.0d
 			y: -5.6d
+			rewards: [{
+				id: "10875066CD490AC2"
+				type: "xp"
+				xp: 56
+			}]
 		}
 		{
 			dependencies: ["35ECC08167F30F94"]
-			icon: {
-				id: "divinerpg:purple_blaze"
-			}
+			icon: { id: "divinerpg:purple_blaze" }
 			id: "1490AF27FC5DD700"
 			rewards: [
 				{
@@ -1843,11 +1769,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "5A8B5CC0E22E7C39"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -1884,11 +1808,6 @@
 		{
 			dependencies: ["1490AF27FC5DD700"]
 			id: "7E27FC3E4C7138BE"
-			rewards: [{
-				id: "0001B460A7490017"
-				type: "xp"
-				xp: 56
-			}]
 			tasks: [
 				{
 					id: "59A1D1815EFF37F0"
@@ -1903,20 +1822,20 @@
 			]
 			x: -19.0d
 			y: -2.4d
+			rewards: [{
+				id: "0001B460A7490017"
+				type: "xp"
+				xp: 56
+			}]
 		}
 		{
 			dependencies: ["7E27FC3E4C7138BE"]
-			icon: {
-				id: "divinerpg:king_of_scorchers_statue"
-			}
+			icon: { id: "divinerpg:king_of_scorchers_statue" }
 			id: "32D5493E7CE42BB8"
 			rewards: [
 				{
 					id: "01B9B39D73D5BA5F"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -1961,11 +1880,6 @@
 			dependencies: ["32D5493E7CE42BB8"]
 			id: "150025E4C3B19834"
 			optional: true
-			rewards: [{
-				id: "2525AEED866B50DE"
-				type: "xp"
-				xp: 56
-			}]
 			tasks: [
 				{
 					id: "06D77AAE9E02BAA4"
@@ -1990,15 +1904,15 @@
 			]
 			x: -17.0d
 			y: -5.6d
+			rewards: [{
+				id: "2525AEED866B50DE"
+				type: "xp"
+				xp: 56
+			}]
 		}
 		{
 			dependencies: ["5F0ADE202FD93846"]
 			id: "3EBB7425B902B21B"
-			rewards: [{
-				id: "1465684498F36BED"
-				type: "xp"
-				xp: 73
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:ender_scrounge"
@@ -2031,15 +1945,15 @@
 			]
 			x: -23.0d
 			y: -5.6d
+			rewards: [{
+				id: "1465684498F36BED"
+				type: "xp"
+				xp: 73
+			}]
 		}
 		{
 			dependencies: ["3EBB7425B902B21B"]
 			id: "24CD42AA4B2770AE"
-			rewards: [{
-				id: "6A6FE93CB504103A"
-				type: "xp"
-				xp: 69
-			}]
 			tasks: [
 				{
 					id: "0E98C5C6734758D2"
@@ -2059,16 +1973,16 @@
 			]
 			x: -21.0d
 			y: -5.6d
+			rewards: [{
+				id: "6A6FE93CB504103A"
+				type: "xp"
+				xp: 69
+			}]
 		}
 		{
 			dependencies: ["24CD42AA4B2770AE"]
 			id: "22899DB7AAF992FE"
 			optional: true
-			rewards: [{
-				id: "7966E4C2DB6FFBFA"
-				type: "xp"
-				xp: 52
-			}]
 			tasks: [
 				{
 					id: "4943CA1F4551CECC"
@@ -2103,18 +2017,16 @@
 			]
 			x: -21.0d
 			y: -7.2d
+			rewards: [{
+				id: "7966E4C2DB6FFBFA"
+				type: "xp"
+				xp: 52
+			}]
 		}
 		{
 			dependencies: ["24CD42AA4B2770AE"]
-			icon: {
-				id: "divinerpg:ender_triplets_spawn_egg"
-			}
+			icon: { id: "divinerpg:ender_triplets_spawn_egg" }
 			id: "112588AFA9F998AD"
-			rewards: [{
-				id: "0A518BD224A5F751"
-				type: "xp"
-				xp: 67
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:ender_triplets"
@@ -2131,12 +2043,15 @@
 			]
 			x: -19.0d
 			y: -5.6d
+			rewards: [{
+				id: "0A518BD224A5F751"
+				type: "xp"
+				xp: 67
+			}]
 		}
 		{
 			dependencies: ["112588AFA9F998AD"]
-			icon: {
-				id: "divinerpg:angelic_chestplate"
-			}
+			icon: { id: "divinerpg:angelic_chestplate" }
 			id: "1489FBE67F71A668"
 			optional: true
 			rewards: [
@@ -2184,17 +2099,12 @@
 		}
 		{
 			dependencies: ["1C46F33F382AA256"]
-			icon: {
-				id: "divinerpg:the_watcher_statue"
-			}
+			icon: { id: "divinerpg:the_watcher_statue" }
 			id: "37D7EEAA175010F3"
 			rewards: [
 				{
 					id: "5B91B618EEAB28CC"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -2232,17 +2142,12 @@
 		}
 		{
 			dependencies: ["1C46F33F382AA256"]
-			icon: {
-				id: "divinerpg:ancient_entity_statue"
-			}
+			icon: { id: "divinerpg:ancient_entity_statue" }
 			id: "02F044CCB54685E4"
 			rewards: [
 				{
 					id: "73FCE31E89C58759"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -2280,17 +2185,12 @@
 		}
 		{
 			dependencies: ["1C46F33F382AA256"]
-			icon: {
-				id: "divinerpg:ayeraco_statue"
-			}
+			icon: { id: "divinerpg:ayeraco_statue" }
 			id: "7A794D5D7F0767ED"
 			rewards: [
 				{
 					id: "5678DAC854FB333A"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -2352,17 +2252,8 @@
 			y: 0.8d
 		}
 		{
-			dependencies: [
-				"37D7EEAA175010F3"
-				"02F044CCB54685E4"
-				"7A794D5D7F0767ED"
-			]
+			dependencies: ["37D7EEAA175010F3" "02F044CCB54685E4" "7A794D5D7F0767ED"]
 			id: "49528506BF09A88D"
-			rewards: [{
-				id: "59958E3F7B86C5BD"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					id: "629DDEA3EE32065F"
@@ -2377,18 +2268,16 @@
 			]
 			x: -11.0d
 			y: -0.8d
+			rewards: [{
+				id: "59958E3F7B86C5BD"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["49528506BF09A88D"]
-			icon: {
-				id: "divinerpg:divine_chestplate"
-			}
+			icon: { id: "divinerpg:divine_chestplate" }
 			id: "6336286EC8422F0E"
-			rewards: [{
-				id: "2008DDEAA4935191"
-				type: "xp"
-				xp: 69
-			}]
 			tasks: [
 				{
 					id: "3CBE7F0593040D19"
@@ -2435,19 +2324,17 @@
 			]
 			x: -11.0d
 			y: -2.4d
+			rewards: [{
+				id: "2008DDEAA4935191"
+				type: "xp"
+				xp: 69
+			}]
 		}
 		{
 			dependencies: ["1490AF27FC5DD700"]
-			icon: {
-				id: "divinerpg:scorching_sword"
-			}
+			icon: { id: "divinerpg:scorching_sword" }
 			id: "559D2A91EAE71D8B"
 			optional: true
-			rewards: [{
-				id: "4F766429A0B809AB"
-				type: "xp"
-				xp: 48
-			}]
 			tasks: [{
 				id: "6B5DA96B85E3D459"
 				item: { count: 1, id: "divinerpg:scorching_sword" }
@@ -2455,16 +2342,16 @@
 			}]
 			x: -21.0d
 			y: -2.4d
+			rewards: [{
+				id: "4F766429A0B809AB"
+				type: "xp"
+				xp: 48
+			}]
 		}
 		{
 			dependencies: ["1490AF27FC5DD700"]
 			id: "6B702F8FF1C08296"
 			optional: true
-			rewards: [{
-				id: "71B1C4FF79DD8C04"
-				type: "xp"
-				xp: 50
-			}]
 			tasks: [
 				{
 					id: "5DCDECBA70E1B477"
@@ -2479,19 +2366,17 @@
 			]
 			x: -19.0d
 			y: -0.8d
+			rewards: [{
+				id: "71B1C4FF79DD8C04"
+				type: "xp"
+				xp: 50
+			}]
 		}
 		{
 			dependencies: ["6336286EC8422F0E"]
-			icon: {
-				id: "divinerpg:divine_rock"
-			}
+			icon: { id: "divinerpg:divine_rock" }
 			id: "425542381477F021"
 			optional: true
-			rewards: [{
-				id: "1D75C9AF3402FAFF"
-				type: "xp"
-				xp: 47
-			}]
 			tasks: [{
 				id: "7FD323A1E616FFE0"
 				item: { count: 1, id: "divinerpg:divine_rock" }
@@ -2499,18 +2384,16 @@
 			}]
 			x: -11.0d
 			y: -4.0d
+			rewards: [{
+				id: "1D75C9AF3402FAFF"
+				type: "xp"
+				xp: 47
+			}]
 		}
 		{
 			dependencies: ["13FDC3D664759A4C"]
-			icon: {
-				id: "divinerpg:snow_globe"
-			}
+			icon: { id: "divinerpg:snow_globe" }
 			id: "2BE972D73D17034E"
-			rewards: [{
-				id: "1EFBE52621AF166C"
-				type: "xp"
-				xp: 45
-			}]
 			tasks: [
 				{
 					id: "7FCF3E5EE6661C8E"
@@ -2526,15 +2409,15 @@
 			]
 			x: -37.0d
 			y: -0.8d
+			rewards: [{
+				id: "1EFBE52621AF166C"
+				type: "xp"
+				xp: 45
+			}]
 		}
 		{
 			dependencies: ["13FDC3D664759A4C"]
 			id: "735B640B983BDC85"
-			rewards: [{
-				id: "683A95D4FD630ADF"
-				type: "xp"
-				xp: 61
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:frost"
@@ -2555,12 +2438,15 @@
 			]
 			x: -35.0d
 			y: -0.8d
+			rewards: [{
+				id: "683A95D4FD630ADF"
+				type: "xp"
+				xp: 61
+			}]
 		}
 		{
 			dependencies: ["735B640B983BDC85"]
-			icon: {
-				id: "divinerpg:icy_fire"
-			}
+			icon: { id: "divinerpg:icy_fire" }
 			id: "2A9060EAFF34ED79"
 			rewards: [
 				{
@@ -2569,11 +2455,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "278CFE7779751932"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -2608,15 +2492,8 @@
 		}
 		{
 			dependencies: ["2A9060EAFF34ED79"]
-			icon: {
-				id: "divinerpg:frozen_clock"
-			}
+			icon: { id: "divinerpg:frozen_clock" }
 			id: "1C58E92FEAEA4F2D"
-			rewards: [{
-				id: "1A00E1929DFF6838"
-				type: "xp"
-				xp: 60
-			}]
 			tasks: [
 				{
 					id: "44049F31FAE78ECB"
@@ -2632,12 +2509,15 @@
 			]
 			x: -27.0d
 			y: -0.8d
+			rewards: [{
+				id: "1A00E1929DFF6838"
+				type: "xp"
+				xp: 60
+			}]
 		}
 		{
 			dependencies: ["2A9060EAFF34ED79"]
-			icon: {
-				id: "divinerpg:iceika_portal"
-			}
+			icon: { id: "divinerpg:iceika_portal" }
 			id: "2586D0EC8C8EF70C"
 			rewards: [
 				{
@@ -2646,11 +2526,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "75F3C0AD95A35792"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -2685,15 +2563,8 @@
 		}
 		{
 			dependencies: ["2586D0EC8C8EF70C"]
-			icon: {
-				id: "divinerpg:frozen_grass"
-			}
+			icon: { id: "divinerpg:frozen_grass" }
 			id: "627BF3D61E7FC82E"
-			rewards: [{
-				id: "12889D2CDDED9FA5"
-				type: "xp"
-				xp: 70
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
@@ -2715,12 +2586,15 @@
 			]
 			x: -25.0d
 			y: 4.0d
+			rewards: [{
+				id: "12889D2CDDED9FA5"
+				type: "xp"
+				xp: 70
+			}]
 		}
 		{
 			dependencies: ["627BF3D61E7FC82E"]
-			icon: {
-				id: "divinerpg:ice_stone"
-			}
+			icon: { id: "divinerpg:ice_stone" }
 			id: "04A9DBEBB01ADFC4"
 			rewards: [
 				{
@@ -2756,15 +2630,8 @@
 		}
 		{
 			dependencies: ["04A9DBEBB01ADFC4"]
-			icon: {
-				id: "divinerpg:cozybark_log"
-			}
+			icon: { id: "divinerpg:cozybark_log" }
 			id: "461DCFB2F9C9767E"
-			rewards: [{
-				id: "22CA66D6E7D043E3"
-				type: "xp"
-				xp: 69
-			}]
 			tasks: [
 				{
 					biome: "divinerpg:iceika/shiverspine_forest"
@@ -2789,18 +2656,16 @@
 			]
 			x: -19.0d
 			y: 7.2d
+			rewards: [{
+				id: "22CA66D6E7D043E3"
+				type: "xp"
+				xp: 69
+			}]
 		}
 		{
 			dependencies: ["461DCFB2F9C9767E"]
-			icon: {
-				id: "divinerpg:gravestone"
-			}
+			icon: { id: "divinerpg:gravestone" }
 			id: "31D46F49BBA04C4D"
-			rewards: [{
-				id: "2DD6F94222CEFE75"
-				type: "xp"
-				xp: 64
-			}]
 			tasks: [
 				{
 					biome: "divinerpg:iceika/morgue_marsh"
@@ -2820,18 +2685,16 @@
 			]
 			x: -15.0d
 			y: 7.2d
+			rewards: [{
+				id: "2DD6F94222CEFE75"
+				type: "xp"
+				xp: 64
+			}]
 		}
 		{
 			dependencies: ["31D46F49BBA04C4D"]
-			icon: {
-				id: "divinerpg:whale_fin"
-			}
+			icon: { id: "divinerpg:whale_fin" }
 			id: "7D4D6CDACFD6F26B"
-			rewards: [{
-				id: "11DE0820712D637D"
-				type: "xp"
-				xp: 68
-			}]
 			tasks: [
 				{
 					biome: "divinerpg:iceika/ice_sheet"
@@ -2856,18 +2719,16 @@
 			]
 			x: -13.0d
 			y: 7.2d
+			rewards: [{
+				id: "11DE0820712D637D"
+				type: "xp"
+				xp: 68
+			}]
 		}
 		{
 			dependencies: ["7D4D6CDACFD6F26B"]
-			icon: {
-				id: "divinerpg:olivine"
-			}
+			icon: { id: "divinerpg:olivine" }
 			id: "691BF17FB58DEAEE"
-			rewards: [{
-				id: "476B6EEAAD4D1BFA"
-				type: "xp"
-				xp: 69
-			}]
 			tasks: [
 				{
 					biome: "divinerpg:iceika/chilly_cavern"
@@ -2892,15 +2753,15 @@
 			]
 			x: -11.0d
 			y: 8.8d
+			rewards: [{
+				id: "476B6EEAAD4D1BFA"
+				type: "xp"
+				xp: 69
+			}]
 		}
 		{
 			dependencies: ["627BF3D61E7FC82E"]
 			id: "7A5225697255A558"
-			rewards: [{
-				id: "521F62287BCDA90E"
-				type: "xp"
-				xp: 70
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:mamoth"
@@ -2959,18 +2820,16 @@
 			]
 			x: -25.0d
 			y: 2.4d
+			rewards: [{
+				id: "521F62287BCDA90E"
+				type: "xp"
+				xp: 70
+			}]
 		}
 		{
 			dependencies: ["7A5225697255A558"]
-			icon: {
-				id: "divinerpg:seng_fur_chestplate"
-			}
+			icon: { id: "divinerpg:seng_fur_chestplate" }
 			id: "38DF0D10FAEC9365"
-			rewards: [{
-				id: "435DC0E9C3822B52"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					id: "6B2D1D4F8D35C55B"
@@ -3012,18 +2871,16 @@
 			]
 			x: -25.0d
 			y: 0.8d
+			rewards: [{
+				id: "435DC0E9C3822B52"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["5497585DFB8296F6"]
-			icon: {
-				id: "divinerpg:capacitor"
-			}
+			icon: { id: "divinerpg:capacitor" }
 			id: "3C539A31097A6E1A"
-			rewards: [{
-				id: "35DC5DC86C50A3D3"
-				type: "xp"
-				xp: 73
-			}]
 			tasks: [
 				{
 					id: "35AB75E29DFC5AEB"
@@ -3044,15 +2901,15 @@
 			]
 			x: -31.0d
 			y: 4.0d
+			rewards: [{
+				id: "35DC5DC86C50A3D3"
+				type: "xp"
+				xp: 73
+			}]
 		}
 		{
 			dependencies: ["04A9DBEBB01ADFC4"]
 			id: "654F618409EBA2CA"
-			rewards: [{
-				id: "58328E58D10979B2"
-				type: "xp"
-				xp: 66
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:fractite"
@@ -3105,15 +2962,15 @@
 			]
 			x: -21.0d
 			y: 5.6d
+			rewards: [{
+				id: "58328E58D10979B2"
+				type: "xp"
+				xp: 66
+			}]
 		}
 		{
 			dependencies: ["461DCFB2F9C9767E"]
 			id: "140B813B60FE87C5"
-			rewards: [{
-				id: "197F27E2B275FA06"
-				type: "xp"
-				xp: 54
-			}]
 			tasks: [
 				{
 					id: "228FDC628C9FEF4B"
@@ -3138,15 +2995,15 @@
 			]
 			x: -19.0d
 			y: 8.8d
+			rewards: [{
+				id: "197F27E2B275FA06"
+				type: "xp"
+				xp: 54
+			}]
 		}
 		{
 			dependencies: ["31D46F49BBA04C4D"]
 			id: "58200F035A8BF3C8"
-			rewards: [{
-				id: "15E1A1594E1160CC"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					id: "6001FA87DCE3CAA6"
@@ -3181,6 +3038,11 @@
 			]
 			x: -17.0d
 			y: 7.2d
+			rewards: [{
+				id: "15E1A1594E1160CC"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["7D4D6CDACFD6F26B"]
@@ -3229,11 +3091,6 @@
 		{
 			dependencies: ["4C3A7EA8BF2B0751"]
 			id: "6D6D9AF084BC2316"
-			rewards: [{
-				id: "6FB54398D9BBE41A"
-				type: "xp"
-				xp: 57
-			}]
 			tasks: [
 				{
 					id: "5EA071661E20907E"
@@ -3253,18 +3110,16 @@
 			]
 			x: -13.0d
 			y: 4.0d
+			rewards: [{
+				id: "6FB54398D9BBE41A"
+				type: "xp"
+				xp: 57
+			}]
 		}
 		{
 			dependencies: ["691BF17FB58DEAEE"]
-			icon: {
-				id: "divinerpg:glowsprout"
-			}
+			icon: { id: "divinerpg:glowsprout" }
 			id: "7254D36ADC892CBA"
-			rewards: [{
-				id: "13B97F959804134E"
-				type: "xp"
-				xp: 69
-			}]
 			tasks: [
 				{
 					id: "545EB8132AAAFF97"
@@ -3295,15 +3150,15 @@
 			]
 			x: -9.0d
 			y: 7.2d
+			rewards: [{
+				id: "13B97F959804134E"
+				type: "xp"
+				xp: 69
+			}]
 		}
 		{
 			dependencies: ["7254D36ADC892CBA"]
 			id: "44ED6164A453A58D"
-			rewards: [{
-				id: "233ED26C79A9990C"
-				type: "xp"
-				xp: 57
-			}]
 			tasks: [
 				{
 					id: "644691FAD48D1D6C"
@@ -3328,18 +3183,16 @@
 			]
 			x: -9.0d
 			y: 8.8d
+			rewards: [{
+				id: "233ED26C79A9990C"
+				type: "xp"
+				xp: 57
+			}]
 		}
 		{
 			dependencies: ["627BF3D61E7FC82E"]
-			icon: {
-				id: "divinerpg:frozen_bricks"
-			}
+			icon: { id: "divinerpg:frozen_bricks" }
 			id: "3D14126BCB17C5EF"
-			rewards: [{
-				id: "7F423E19299D9C5A"
-				type: "xp"
-				xp: 68
-			}]
 			tasks: [{
 				id: "4908648D683748FD"
 				structure: "divinerpg:iceika/village"
@@ -3347,18 +3200,16 @@
 			}]
 			x: -23.0d
 			y: 8.8d
+			rewards: [{
+				id: "7F423E19299D9C5A"
+				type: "xp"
+				xp: 68
+			}]
 		}
 		{
 			dependencies: ["3D14126BCB17C5EF"]
-			icon: {
-				id: "divinerpg:oxdrite_lamp"
-			}
+			icon: { id: "divinerpg:oxdrite_lamp" }
 			id: "014463FD44BB60B8"
-			rewards: [{
-				id: "184A94A51A2750DC"
-				type: "xp"
-				xp: 65
-			}]
 			tasks: [{
 				id: "4DE86B7DBD2006E4"
 				structure: "divinerpg:iceika/surface_workshop"
@@ -3366,18 +3217,16 @@
 			}]
 			x: -21.0d
 			y: 8.8d
+			rewards: [{
+				id: "184A94A51A2750DC"
+				type: "xp"
+				xp: 65
+			}]
 		}
 		{
 			dependencies: ["014463FD44BB60B8"]
-			icon: {
-				id: "divinerpg:snowflake"
-			}
+			icon: { id: "divinerpg:snowflake" }
 			id: "7BF49C9B92D3337F"
-			rewards: [{
-				id: "186B2AD077F8BBB4"
-				type: "xp"
-				xp: 69
-			}]
 			tasks: [
 				{
 					advancement: "divinerpg:iceika/a_lil_gift"
@@ -3393,18 +3242,16 @@
 			]
 			x: -19.0d
 			y: 10.4d
+			rewards: [{
+				id: "186B2AD077F8BBB4"
+				type: "xp"
+				xp: 69
+			}]
 		}
 		{
 			dependencies: ["7BF49C9B92D3337F"]
-			icon: {
-				id: "divinerpg:frostking_sword"
-			}
+			icon: { id: "divinerpg:frostking_sword" }
 			id: "446175AD5E43882F"
-			rewards: [{
-				id: "2096134EB704FF76"
-				type: "xp"
-				xp: 58
-			}]
 			tasks: [
 				{
 					id: "524C79BE72B40BD7"
@@ -3420,16 +3267,16 @@
 			]
 			x: -17.0d
 			y: 10.4d
+			rewards: [{
+				id: "2096134EB704FF76"
+				type: "xp"
+				xp: 58
+			}]
 		}
 		{
 			dependencies: ["7BF49C9B92D3337F"]
 			id: "0EA587B396BB0BF1"
 			optional: true
-			rewards: [{
-				id: "11F8F584F04065DC"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					id: "28FF3845CE251D80"
@@ -3464,12 +3311,15 @@
 			]
 			x: -19.0d
 			y: 12.0d
+			rewards: [{
+				id: "11F8F584F04065DC"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["0EA587B396BB0BF1"]
-			icon: {
-				id: "divinerpg:santa_helmet"
-			}
+			icon: { id: "divinerpg:santa_helmet" }
 			id: "070FCCA08F5FC9EF"
 			optional: true
 			rewards: [
@@ -3517,15 +3367,8 @@
 		}
 		{
 			dependencies: ["3D14126BCB17C5EF"]
-			icon: {
-				id: "divinerpg:sabear_sabre"
-			}
+			icon: { id: "divinerpg:sabear_sabre" }
 			id: "2B653B3D9C75C010"
-			rewards: [{
-				id: "70238B3AD52834E1"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					id: "4211F3C6E8B9102F"
@@ -3540,18 +3383,16 @@
 			]
 			x: -23.0d
 			y: 10.4d
+			rewards: [{
+				id: "70238B3AD52834E1"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["2B653B3D9C75C010"]
-			icon: {
-				id: "divinerpg:frost_sword"
-			}
+			icon: { id: "divinerpg:frost_sword" }
 			id: "41A2A24B6DC5E5DE"
-			rewards: [{
-				id: "19A2748B1F300C11"
-				type: "xp"
-				xp: 62
-			}]
 			tasks: [
 				{
 					id: "1CBCA4AEA1BBC682"
@@ -3566,18 +3407,16 @@
 			]
 			x: -23.0d
 			y: 7.2d
+			rewards: [{
+				id: "19A2748B1F300C11"
+				type: "xp"
+				xp: 62
+			}]
 		}
 		{
 			dependencies: ["41A2A24B6DC5E5DE"]
-			icon: {
-				id: "divinerpg:anthracite"
-			}
+			icon: { id: "divinerpg:anthracite" }
 			id: "1E57DB1113BF30B6"
-			rewards: [{
-				id: "014E17AC1FE360DF"
-				type: "xp"
-				xp: 58
-			}]
 			tasks: [
 				{
 					id: "758268B02AF04F6A"
@@ -3592,18 +3431,16 @@
 			]
 			x: -21.0d
 			y: 7.2d
-		}
-		{
-			dependencies: ["58200F035A8BF3C8"]
-			icon: {
-				id: "minecraft:bone_block"
-			}
-			id: "630ECAA9A63B10B4"
 			rewards: [{
-				id: "20909E394E46699B"
+				id: "014E17AC1FE360DF"
 				type: "xp"
 				xp: 58
 			}]
+		}
+		{
+			dependencies: ["58200F035A8BF3C8"]
+			icon: { id: "minecraft:bone_block" }
+			id: "630ECAA9A63B10B4"
 			tasks: [
 				{
 					id: "42B7EB462C89ADBE"
@@ -3619,20 +3456,20 @@
 			]
 			x: -17.0d
 			y: 5.6d
+			rewards: [{
+				id: "20909E394E46699B"
+				type: "xp"
+				xp: 58
+			}]
 		}
 		{
 			dependencies: ["4C3A7EA8BF2B0751"]
-			icon: {
-				id: "divinerpg:kitra_statue"
-			}
+			icon: { id: "divinerpg:kitra_statue" }
 			id: "5844D986834B9C3E"
 			rewards: [
 				{
 					id: "261F48E3F355B3C4"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -3675,15 +3512,8 @@
 		}
 		{
 			dependencies: ["2586D0EC8C8EF70C"]
-			icon: {
-				id: "divinerpg:icy_bricks"
-			}
+			icon: { id: "divinerpg:icy_bricks" }
 			id: "1764332A15649D4A"
-			rewards: [{
-				id: "0EC0F23D37613682"
-				type: "xp"
-				xp: 60
-			}]
 			tasks: [
 				{
 					id: "1B721FB59D4432DB"
@@ -3699,15 +3529,15 @@
 			]
 			x: -29.0d
 			y: -0.8d
+			rewards: [{
+				id: "0EC0F23D37613682"
+				type: "xp"
+				xp: 60
+			}]
 		}
 		{
 			dependencies: ["1764332A15649D4A"]
 			id: "2EF971A15E8EC10A"
-			rewards: [{
-				id: "572BE03AF79A6FDA"
-				type: "xp"
-				xp: 54
-			}]
 			tasks: [
 				{
 					id: "6543D7BF13CC849E"
@@ -3742,18 +3572,16 @@
 			]
 			x: -29.0d
 			y: -2.4d
+			rewards: [{
+				id: "572BE03AF79A6FDA"
+				type: "xp"
+				xp: 54
+			}]
 		}
 		{
 			dependencies: ["2586D0EC8C8EF70C"]
-			icon: {
-				id: "divinerpg:oxdrite_ingot"
-			}
+			icon: { id: "divinerpg:oxdrite_ingot" }
 			id: "5497585DFB8296F6"
-			rewards: [{
-				id: "146D478B55658DD8"
-				type: "xp"
-				xp: 70
-			}]
 			tasks: [
 				{
 					id: "7E636804DF50BA62"
@@ -3779,15 +3607,15 @@
 			]
 			x: -29.0d
 			y: 2.4d
+			rewards: [{
+				id: "146D478B55658DD8"
+				type: "xp"
+				xp: 70
+			}]
 		}
 		{
 			dependencies: ["3C539A31097A6E1A"]
 			id: "461BB6218FA5CEB1"
-			rewards: [{
-				id: "2F8C176589728397"
-				type: "xp"
-				xp: 58
-			}]
 			tasks: [
 				{
 					id: "0C13FC9EE9623852"
@@ -3812,18 +3640,16 @@
 			]
 			x: -33.0d
 			y: 4.0d
+			rewards: [{
+				id: "2F8C176589728397"
+				type: "xp"
+				xp: 58
+			}]
 		}
 		{
 			dependencies: ["461BB6218FA5CEB1"]
-			icon: {
-				id: "divinerpg:frosted_chest"
-			}
+			icon: { id: "divinerpg:frosted_chest" }
 			id: "0F02D3879F76336D"
-			rewards: [{
-				id: "13D19D6E63E23C95"
-				type: "xp"
-				xp: 56
-			}]
 			tasks: [
 				{
 					id: "1A152BA481749217"
@@ -3839,18 +3665,16 @@
 			]
 			x: -33.0d
 			y: 2.4d
+			rewards: [{
+				id: "13D19D6E63E23C95"
+				type: "xp"
+				xp: 56
+			}]
 		}
 		{
 			dependencies: ["691BF17FB58DEAEE"]
-			icon: {
-				id: "divinerpg:frozen_grass"
-			}
+			icon: { id: "divinerpg:frozen_grass" }
 			id: "4E3E106A3A19A039"
-			rewards: [{
-				id: "431F84E57E7567B9"
-				type: "xp"
-				xp: 57
-			}]
 			tasks: [{
 				advancement: "divinerpg:iceika/explore_iceika"
 				criterion: ""
@@ -3859,19 +3683,17 @@
 			}]
 			x: -11.0d
 			y: 10.4d
+			rewards: [{
+				id: "431F84E57E7567B9"
+				type: "xp"
+				xp: 57
+			}]
 		}
 		{
 			dependencies: ["2A9060EAFF34ED79"]
-			icon: {
-				id: "divinerpg:teleportation_crystal"
-			}
+			icon: { id: "divinerpg:teleportation_crystal" }
 			id: "3EF7BFE77486E411"
 			optional: true
-			rewards: [{
-				id: "6E047B139C6E6538"
-				type: "xp"
-				xp: 47
-			}]
 			tasks: [{
 				id: "675FA576019CEEC7"
 				item: { count: 1, id: "divinerpg:teleportation_crystal" }
@@ -3879,19 +3701,17 @@
 			}]
 			x: -33.0d
 			y: 0.8d
+			rewards: [{
+				id: "6E047B139C6E6538"
+				type: "xp"
+				xp: 47
+			}]
 		}
 		{
 			dependencies: ["3EF7BFE77486E411"]
-			icon: {
-				id: "divinerpg:teleportation_star"
-			}
+			icon: { id: "divinerpg:teleportation_star" }
 			id: "295BB1E09AD3AB19"
 			optional: true
-			rewards: [{
-				id: "7BB6C61AB5A71FB4"
-				type: "xp"
-				xp: 44
-			}]
 			tasks: [{
 				id: "76D21BC3C4B5F1EC"
 				item: { count: 1, id: "divinerpg:teleportation_star" }
@@ -3899,12 +3719,15 @@
 			}]
 			x: -33.0d
 			y: -0.8d
+			rewards: [{
+				id: "7BB6C61AB5A71FB4"
+				type: "xp"
+				xp: 44
+			}]
 		}
 		{
 			dependencies: ["49528506BF09A88D"]
-			icon: {
-				id: "divinerpg:eden_portal"
-			}
+			icon: { id: "divinerpg:eden_portal" }
 			id: "52020B19D9F14A18"
 			rewards: [
 				{
@@ -3913,11 +3736,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "695EAE9200E7544C"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -3969,15 +3790,8 @@
 		}
 		{
 			dependencies: ["52020B19D9F14A18"]
-			icon: {
-				id: "divinerpg:shining_obsidian"
-			}
+			icon: { id: "divinerpg:shining_obsidian" }
 			id: "7B86DDE936703879"
-			rewards: [{
-				id: "0EFD116A45E8254E"
-				type: "xp"
-				xp: 60
-			}]
 			tasks: [
 				{
 					id: "01F60A9D292B3CB1"
@@ -3993,18 +3807,16 @@
 			]
 			x: -5.0d
 			y: -4.0d
+			rewards: [{
+				id: "0EFD116A45E8254E"
+				type: "xp"
+				xp: 60
+			}]
 		}
 		{
 			dependencies: ["52020B19D9F14A18"]
-			icon: {
-				id: "divinerpg:eden_brush"
-			}
+			icon: { id: "divinerpg:eden_brush" }
 			id: "3FAD4D5E24787B84"
-			rewards: [{
-				id: "51288D6DE02AB487"
-				type: "xp"
-				xp: 75
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
@@ -4031,15 +3843,15 @@
 			]
 			x: -7.0d
 			y: -5.6d
+			rewards: [{
+				id: "51288D6DE02AB487"
+				type: "xp"
+				xp: 75
+			}]
 		}
 		{
 			dependencies: ["3FAD4D5E24787B84"]
 			id: "521F62CBECA431C5"
-			rewards: [{
-				id: "319EDB1D7A89717E"
-				type: "xp"
-				xp: 54
-			}]
 			tasks: [
 				{
 					id: "22D9F7089A46D6CB"
@@ -4059,18 +3871,16 @@
 			]
 			x: -5.0d
 			y: -5.6d
+			rewards: [{
+				id: "319EDB1D7A89717E"
+				type: "xp"
+				xp: 54
+			}]
 		}
 		{
 			dependencies: ["3FAD4D5E24787B84"]
-			icon: {
-				id: "divinerpg:eden_chest"
-			}
+			icon: { id: "divinerpg:eden_chest" }
 			id: "61CBAB6EF80F9664"
-			rewards: [{
-				id: "514280D405915D47"
-				type: "xp"
-				xp: 70
-			}]
 			tasks: [{
 				id: "31A3CFCD714671B4"
 				structure: "divinerpg:eden_structures"
@@ -4078,15 +3888,15 @@
 			}]
 			x: -7.0d
 			y: -7.2d
+			rewards: [{
+				id: "514280D405915D47"
+				type: "xp"
+				xp: 70
+			}]
 		}
 		{
 			dependencies: ["61CBAB6EF80F9664"]
 			id: "7D222622F9181019"
-			rewards: [{
-				id: "679982E45EEAB38F"
-				type: "xp"
-				xp: 53
-			}]
 			tasks: [
 				{
 					id: "4CFEA9272DD8FBD2"
@@ -4111,18 +3921,16 @@
 			]
 			x: -9.0d
 			y: -7.2d
-		}
-		{
-			dependencies: ["3FAD4D5E24787B84"]
-			icon: {
-				id: "divinerpg:budding_dravite"
-			}
-			id: "6B2A72AC82FFC316"
 			rewards: [{
-				id: "36764A126A7F6ECC"
+				id: "679982E45EEAB38F"
 				type: "xp"
 				xp: 53
 			}]
+		}
+		{
+			dependencies: ["3FAD4D5E24787B84"]
+			icon: { id: "divinerpg:budding_dravite" }
+			id: "6B2A72AC82FFC316"
 			tasks: [
 				{
 					biome: "divinerpg:eden/dravite_hills"
@@ -4137,15 +3945,15 @@
 			]
 			x: -7.0d
 			y: -8.8d
+			rewards: [{
+				id: "36764A126A7F6ECC"
+				type: "xp"
+				xp: 53
+			}]
 		}
 		{
 			dependencies: ["6B2A72AC82FFC316"]
 			id: "65D86DE34B8DF7FE"
-			rewards: [{
-				id: "2A372A94B5C788A8"
-				type: "xp"
-				xp: 46
-			}]
 			tasks: [
 				{
 					id: "1D22AEAB1B8A5007"
@@ -4160,6 +3968,11 @@
 			]
 			x: -7.0d
 			y: -10.4d
+			rewards: [{
+				id: "2A372A94B5C788A8"
+				type: "xp"
+				xp: 46
+			}]
 		}
 		{
 			dependencies: ["52020B19D9F14A18"]
@@ -4201,11 +4014,6 @@
 		{
 			dependencies: ["18BBB10334AE8E4F"]
 			id: "5905D929FD5F07F2"
-			rewards: [{
-				id: "51B23A5A97CEEB70"
-				type: "xp"
-				xp: 57
-			}]
 			tasks: [
 				{
 					id: "08E2A7B78239E51B"
@@ -4255,12 +4063,15 @@
 			]
 			x: -1.0d
 			y: -2.4d
+			rewards: [{
+				id: "51B23A5A97CEEB70"
+				type: "xp"
+				xp: 57
+			}]
 		}
 		{
 			dependencies: ["18BBB10334AE8E4F"]
-			icon: {
-				id: "divinerpg:eden_block"
-			}
+			icon: { id: "divinerpg:eden_block" }
 			id: "1EB98BA5F9058EFB"
 			rewards: [
 				{
@@ -4353,15 +4164,8 @@
 		}
 		{
 			dependencies: ["715FF46ACD59558E"]
-			icon: {
-				id: "divinerpg:eden_sparkles"
-			}
+			icon: { id: "divinerpg:eden_sparkles" }
 			id: "1FEC48228E525221"
-			rewards: [{
-				id: "1CD27937C4EF6CBB"
-				type: "xp"
-				xp: 67
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:glinthop"
@@ -4378,18 +4182,16 @@
 			]
 			x: -5.0d
 			y: -10.4d
+			rewards: [{
+				id: "1CD27937C4EF6CBB"
+				type: "xp"
+				xp: 67
+			}]
 		}
 		{
 			dependencies: ["715FF46ACD59558E"]
-			icon: {
-				id: "divinerpg:eden_soul"
-			}
+			icon: { id: "divinerpg:eden_soul" }
 			id: "11313D008D5F2984"
-			rewards: [{
-				id: "5E42089AE4C73720"
-				type: "xp"
-				xp: 46
-			}]
 			tasks: [{
 				id: "22EA5BA815DCDEC0"
 				item: { count: 1, id: "divinerpg:eden_soul" }
@@ -4397,19 +4199,17 @@
 			}]
 			x: -5.0d
 			y: -7.2d
+			rewards: [{
+				id: "5E42089AE4C73720"
+				type: "xp"
+				xp: 46
+			}]
 		}
 		{
 			dependencies: ["1FEC48228E525221"]
-			icon: {
-				id: "divinerpg:forbidden_fruit"
-			}
+			icon: { id: "divinerpg:forbidden_fruit" }
 			id: "1038C4C123AD9385"
 			optional: true
-			rewards: [{
-				id: "23C1281902A57959"
-				type: "xp"
-				xp: 58
-			}]
 			tasks: [
 				{
 					id: "2C86E6B7A4541546"
@@ -4425,20 +4225,20 @@
 			]
 			x: -3.0d
 			y: -10.4d
+			rewards: [{
+				id: "23C1281902A57959"
+				type: "xp"
+				xp: 58
+			}]
 		}
 		{
 			dependencies: ["18BBB10334AE8E4F"]
-			icon: {
-				id: "divinerpg:sunstorm_statue"
-			}
+			icon: { id: "divinerpg:sunstorm_statue" }
 			id: "74EF9A9D51EAEAAE"
 			rewards: [
 				{
 					id: "6EB5A00AF861E6A4"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -4481,9 +4281,7 @@
 		}
 		{
 			dependencies: ["74EF9A9D51EAEAAE"]
-			icon: {
-				id: "divinerpg:wildwood_portal"
-			}
+			icon: { id: "divinerpg:wildwood_portal" }
 			id: "7B4D66506654D083"
 			rewards: [
 				{
@@ -4492,11 +4290,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "40EA621234E29BAA"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -4580,11 +4376,6 @@
 		{
 			dependencies: ["141E9099B313D73C"]
 			id: "45E603B9B749949A"
-			rewards: [{
-				id: "5079C6A0384E9A07"
-				type: "xp"
-				xp: 49
-			}]
 			tasks: [
 				{
 					id: "3A9224ED4F37A89B"
@@ -4599,15 +4390,15 @@
 			]
 			x: 9.0d
 			y: -5.6d
+			rewards: [{
+				id: "5079C6A0384E9A07"
+				type: "xp"
+				xp: 49
+			}]
 		}
 		{
 			dependencies: ["141E9099B313D73C"]
 			id: "5A0A2B5156B4D1FD"
-			rewards: [{
-				id: "6BCD6128C171A95A"
-				type: "xp"
-				xp: 54
-			}]
 			tasks: [
 				{
 					id: "4A6360B7ECC43240"
@@ -4657,15 +4448,15 @@
 			]
 			x: 9.0d
 			y: -2.4d
+			rewards: [{
+				id: "6BCD6128C171A95A"
+				type: "xp"
+				xp: 54
+			}]
 		}
 		{
 			dependencies: ["7B4D66506654D083"]
 			id: "4761BF9536ABE63C"
-			rewards: [{
-				id: "67A9A13F51F9F7F9"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					id: "670DD5B5AA163E03"
@@ -4700,18 +4491,16 @@
 			]
 			x: 5.0d
 			y: -2.4d
+			rewards: [{
+				id: "67A9A13F51F9F7F9"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["4761BF9536ABE63C"]
-			icon: {
-				id: "divinerpg:wildwood_bricks"
-			}
+			icon: { id: "divinerpg:wildwood_bricks" }
 			id: "438A30BE89CAE21A"
-			rewards: [{
-				id: "10656E9B4FC5B929"
-				type: "xp"
-				xp: 66
-			}]
 			tasks: [{
 				id: "1C7FF7ACC3F3B7A7"
 				structure: "divinerpg:wildwood_structures"
@@ -4719,15 +4508,15 @@
 			}]
 			x: 5.0d
 			y: -4.0d
+			rewards: [{
+				id: "10656E9B4FC5B929"
+				type: "xp"
+				xp: 66
+			}]
 		}
 		{
 			dependencies: ["438A30BE89CAE21A"]
 			id: "6AAF82B589BEFDA9"
-			rewards: [{
-				id: "3710FAB618BEE23B"
-				type: "xp"
-				xp: 68
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:wildwood_cadillion"
@@ -4786,18 +4575,16 @@
 			]
 			x: 5.0d
 			y: -5.6d
+			rewards: [{
+				id: "3710FAB618BEE23B"
+				type: "xp"
+				xp: 68
+			}]
 		}
 		{
 			dependencies: ["6AAF82B589BEFDA9"]
-			icon: {
-				id: "divinerpg:wildwood_soul"
-			}
+			icon: { id: "divinerpg:wildwood_soul" }
 			id: "5451DE47BC119986"
-			rewards: [{
-				id: "5FF8686B8E48B277"
-				type: "xp"
-				xp: 46
-			}]
 			tasks: [{
 				id: "42648D39E11A426C"
 				item: { count: 1, id: "divinerpg:wildwood_soul" }
@@ -4805,20 +4592,20 @@
 			}]
 			x: 5.0d
 			y: -7.2d
+			rewards: [{
+				id: "5FF8686B8E48B277"
+				type: "xp"
+				xp: 46
+			}]
 		}
 		{
 			dependencies: ["141E9099B313D73C"]
-			icon: {
-				id: "divinerpg:termasect_statue"
-			}
+			icon: { id: "divinerpg:termasect_statue" }
 			id: "761C006C9573A3B9"
 			rewards: [
 				{
 					id: "41BA03E762E6EE81"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -4861,15 +4648,8 @@
 		}
 		{
 			dependencies: ["7B4D66506654D083"]
-			icon: {
-				id: "divinerpg:seeping_obsidian"
-			}
+			icon: { id: "divinerpg:seeping_obsidian" }
 			id: "0E9952DED79E6952"
-			rewards: [{
-				id: "508B76E1DEC3AE30"
-				type: "xp"
-				xp: 50
-			}]
 			tasks: [{
 				id: "073A95CBF865C2E3"
 				item: { count: 1, id: "divinerpg:seeping_obsidian" }
@@ -4877,18 +4657,16 @@
 			}]
 			x: 7.0d
 			y: -4.0d
+			rewards: [{
+				id: "508B76E1DEC3AE30"
+				type: "xp"
+				xp: 50
+			}]
 		}
 		{
 			dependencies: ["761C006C9573A3B9"]
-			icon: {
-				id: "divinerpg:wildwood_blitz"
-			}
+			icon: { id: "divinerpg:wildwood_blitz" }
 			id: "21D231E0795A9962"
-			rewards: [{
-				id: "0BD574D992C90F1F"
-				type: "xp"
-				xp: 47
-			}]
 			tasks: [{
 				id: "519D1163AF9E7AF3"
 				item: { count: 1, id: "divinerpg:wildwood_blitz" }
@@ -4896,12 +4674,15 @@
 			}]
 			x: 11.0d
 			y: -4.0d
+			rewards: [{
+				id: "0BD574D992C90F1F"
+				type: "xp"
+				xp: 47
+			}]
 		}
 		{
 			dependencies: ["761C006C9573A3B9"]
-			icon: {
-				id: "divinerpg:apalachia_portal"
-			}
+			icon: { id: "divinerpg:apalachia_portal" }
 			id: "2413DF45775E3A6C"
 			rewards: [
 				{
@@ -4910,11 +4691,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "0013FFE9A79745E5"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -4961,11 +4740,6 @@
 		{
 			dependencies: ["2413DF45775E3A6C"]
 			id: "6272944F924A93A3"
-			rewards: [{
-				id: "06C841240440FCAE"
-				type: "xp"
-				xp: 73
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
@@ -4987,15 +4761,15 @@
 			]
 			x: 11.0d
 			y: -7.2d
+			rewards: [{
+				id: "06C841240440FCAE"
+				type: "xp"
+				xp: 73
+			}]
 		}
 		{
 			dependencies: ["6272944F924A93A3"]
 			id: "069848B41EB0A2DC"
-			rewards: [{
-				id: "0F38C8AF12A13E6E"
-				type: "xp"
-				xp: 50
-			}]
 			tasks: [
 				{
 					id: "7C96A186460B9D8F"
@@ -5010,15 +4784,15 @@
 			]
 			x: 9.0d
 			y: -7.2d
+			rewards: [{
+				id: "0F38C8AF12A13E6E"
+				type: "xp"
+				xp: 50
+			}]
 		}
 		{
 			dependencies: ["6272944F924A93A3"]
 			id: "1C0218650F6E7E91"
-			rewards: [{
-				id: "0F2729FAD975E991"
-				type: "xp"
-				xp: 57
-			}]
 			tasks: [
 				{
 					id: "24DC226478CA2250"
@@ -5068,15 +4842,15 @@
 			]
 			x: 13.0d
 			y: -7.2d
+			rewards: [{
+				id: "0F2729FAD975E991"
+				type: "xp"
+				xp: 57
+			}]
 		}
 		{
 			dependencies: ["2413DF45775E3A6C"]
 			id: "7143130260F6B83F"
-			rewards: [{
-				id: "42C57A5E08EACD44"
-				type: "xp"
-				xp: 59
-			}]
 			tasks: [
 				{
 					id: "6237A78CC3165C13"
@@ -5106,18 +4880,16 @@
 			]
 			x: 13.0d
 			y: -10.4d
+			rewards: [{
+				id: "42C57A5E08EACD44"
+				type: "xp"
+				xp: 59
+			}]
 		}
 		{
 			dependencies: ["7143130260F6B83F"]
-			icon: {
-				id: "divinerpg:apalachia_bricks"
-			}
+			icon: { id: "divinerpg:apalachia_bricks" }
 			id: "5400570A669B3DB1"
-			rewards: [{
-				id: "44B20AD21C522837"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [{
 				id: "29FE63FA72604270"
 				structure: "divinerpg:apalachia_structures"
@@ -5125,15 +4897,15 @@
 			}]
 			x: 13.0d
 			y: -8.8d
+			rewards: [{
+				id: "44B20AD21C522837"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["5400570A669B3DB1"]
 			id: "79C5536B5A44B367"
-			rewards: [{
-				id: "5C3C983B2B91BF89"
-				type: "xp"
-				xp: 71
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:apalachia_cadillion"
@@ -5174,18 +4946,16 @@
 			]
 			x: 15.0d
 			y: -10.4d
+			rewards: [{
+				id: "5C3C983B2B91BF89"
+				type: "xp"
+				xp: 71
+			}]
 		}
 		{
 			dependencies: ["79C5536B5A44B367"]
-			icon: {
-				id: "divinerpg:apalachia_soul"
-			}
+			icon: { id: "divinerpg:apalachia_soul" }
 			id: "4548C7C6A63B0D12"
-			rewards: [{
-				id: "3BD55411AA2636BC"
-				type: "xp"
-				xp: 47
-			}]
 			tasks: [{
 				id: "54D6A29B00BF31A1"
 				item: { count: 1, id: "divinerpg:apalachia_soul" }
@@ -5193,20 +4963,20 @@
 			}]
 			x: 15.0d
 			y: -12.0d
+			rewards: [{
+				id: "3BD55411AA2636BC"
+				type: "xp"
+				xp: 47
+			}]
 		}
 		{
 			dependencies: ["6272944F924A93A3"]
-			icon: {
-				id: "divinerpg:eternal_archer_statue"
-			}
+			icon: { id: "divinerpg:eternal_archer_statue" }
 			id: "2810C6461279876F"
 			rewards: [
 				{
 					id: "3979BE8C40DD28C7"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -5254,15 +5024,8 @@
 		}
 		{
 			dependencies: ["2413DF45775E3A6C"]
-			icon: {
-				id: "divinerpg:vwooping_obsidian"
-			}
+			icon: { id: "divinerpg:vwooping_obsidian" }
 			id: "52AF2D7F0FBA4DD2"
-			rewards: [{
-				id: "369FC081655AD9DC"
-				type: "xp"
-				xp: 50
-			}]
 			tasks: [{
 				id: "7D4A2303870D9E3B"
 				item: { count: 1, id: "divinerpg:vwooping_obsidian" }
@@ -5270,18 +5033,16 @@
 			}]
 			x: 11.0d
 			y: -10.4d
+			rewards: [{
+				id: "369FC081655AD9DC"
+				type: "xp"
+				xp: 50
+			}]
 		}
 		{
 			dependencies: ["2810C6461279876F"]
-			icon: {
-				id: "divinerpg:halite_bow"
-			}
+			icon: { id: "divinerpg:halite_bow" }
 			id: "2A3BEFE04276CE40"
-			rewards: [{
-				id: "1DD2D57DFF3E4937"
-				type: "xp"
-				xp: 51
-			}]
 			tasks: [{
 				id: "701B5CF0049E72BA"
 				item: { count: 1, id: "divinerpg:halite_bow" }
@@ -5289,12 +5050,15 @@
 			}]
 			x: 15.0d
 			y: -7.2d
+			rewards: [{
+				id: "1DD2D57DFF3E4937"
+				type: "xp"
+				xp: 51
+			}]
 		}
 		{
 			dependencies: ["2810C6461279876F"]
-			icon: {
-				id: "divinerpg:skythern_portal"
-			}
+			icon: { id: "divinerpg:skythern_portal" }
 			id: "1E2B80DDFB1F4A11"
 			rewards: [
 				{
@@ -5303,11 +5067,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "7D7D808275F6A950"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -5391,11 +5153,6 @@
 		{
 			dependencies: ["1350E43DBFDA243D"]
 			id: "4EC8DD3008D6F0FC"
-			rewards: [{
-				id: "6F37C3E25934FF75"
-				type: "xp"
-				xp: 47
-			}]
 			tasks: [
 				{
 					id: "059DE0C2081FFEBA"
@@ -5410,15 +5167,15 @@
 			]
 			x: 21.0d
 			y: -4.0d
+			rewards: [{
+				id: "6F37C3E25934FF75"
+				type: "xp"
+				xp: 47
+			}]
 		}
 		{
 			dependencies: ["1350E43DBFDA243D"]
 			id: "7CF7C2051B801499"
-			rewards: [{
-				id: "18A7541B5B7DC99D"
-				type: "xp"
-				xp: 57
-			}]
 			tasks: [
 				{
 					id: "3B5C7D7762B1796C"
@@ -5468,15 +5225,15 @@
 			]
 			x: 19.0d
 			y: -5.6d
+			rewards: [{
+				id: "18A7541B5B7DC99D"
+				type: "xp"
+				xp: 57
+			}]
 		}
 		{
 			dependencies: ["1E2B80DDFB1F4A11"]
 			id: "36183B4DCD79ADCC"
-			rewards: [{
-				id: "0689B5B6BCE9277F"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					id: "207690ACE8018DAB"
@@ -5506,18 +5263,16 @@
 			]
 			x: 21.0d
 			y: -5.6d
-		}
-		{
-			dependencies: ["36183B4DCD79ADCC"]
-			icon: {
-				id: "divinerpg:skythern_bricks"
-			}
-			id: "551BCA65BE972739"
 			rewards: [{
-				id: "03916EACFE56FC29"
+				id: "0689B5B6BCE9277F"
 				type: "xp"
 				xp: 63
 			}]
+		}
+		{
+			dependencies: ["36183B4DCD79ADCC"]
+			icon: { id: "divinerpg:skythern_bricks" }
+			id: "551BCA65BE972739"
 			tasks: [{
 				id: "06469F08C361E2A4"
 				structure: "divinerpg:skythern_structures"
@@ -5525,15 +5280,15 @@
 			}]
 			x: 23.0d
 			y: -5.6d
+			rewards: [{
+				id: "03916EACFE56FC29"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["551BCA65BE972739"]
 			id: "5EA1FC4AF4C347C3"
-			rewards: [{
-				id: "1841E4748BE3986A"
-				type: "xp"
-				xp: 70
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:skythern_golem"
@@ -5580,18 +5335,16 @@
 			]
 			x: 23.0d
 			y: -7.2d
+			rewards: [{
+				id: "1841E4748BE3986A"
+				type: "xp"
+				xp: 70
+			}]
 		}
 		{
 			dependencies: ["5EA1FC4AF4C347C3"]
-			icon: {
-				id: "divinerpg:skythern_soul"
-			}
+			icon: { id: "divinerpg:skythern_soul" }
 			id: "616B066536C05A61"
-			rewards: [{
-				id: "0A946BF073B38D76"
-				type: "xp"
-				xp: 46
-			}]
 			tasks: [{
 				id: "347D69464B9250A2"
 				item: { count: 1, id: "divinerpg:skythern_soul" }
@@ -5599,20 +5352,20 @@
 			}]
 			x: 25.0d
 			y: -7.2d
+			rewards: [{
+				id: "0A946BF073B38D76"
+				type: "xp"
+				xp: 46
+			}]
 		}
 		{
 			dependencies: ["1350E43DBFDA243D"]
-			icon: {
-				id: "divinerpg:experienced_cori_statue"
-			}
+			icon: { id: "divinerpg:experienced_cori_statue" }
 			id: "61A3AD033F77CCBF"
 			rewards: [
 				{
 					id: "147ACB5DCF39F147"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -5660,15 +5413,8 @@
 		}
 		{
 			dependencies: ["1E2B80DDFB1F4A11"]
-			icon: {
-				id: "divinerpg:brooding_obsidian"
-			}
+			icon: { id: "divinerpg:brooding_obsidian" }
 			id: "05EBE3A14B24ACDF"
-			rewards: [{
-				id: "1B52395E8D748B36"
-				type: "xp"
-				xp: 47
-			}]
 			tasks: [{
 				id: "02EF3919B275D5C3"
 				item: { count: 1, id: "divinerpg:brooding_obsidian" }
@@ -5676,18 +5422,16 @@
 			}]
 			x: 15.0d
 			y: -5.6d
-		}
-		{
-			dependencies: ["61A3AD033F77CCBF"]
-			icon: {
-				id: "divinerpg:halite_shield"
-			}
-			id: "69A5B5A215565610"
 			rewards: [{
-				id: "56648892F32E9E58"
+				id: "1B52395E8D748B36"
 				type: "xp"
 				xp: 47
 			}]
+		}
+		{
+			dependencies: ["61A3AD033F77CCBF"]
+			icon: { id: "divinerpg:halite_shield" }
+			id: "69A5B5A215565610"
 			tasks: [{
 				id: "5A8490FA55012467"
 				item: { count: 1, id: "divinerpg:halite_shield" }
@@ -5695,18 +5439,16 @@
 			}]
 			x: 21.0d
 			y: -0.8d
+			rewards: [{
+				id: "56648892F32E9E58"
+				type: "xp"
+				xp: 47
+			}]
 		}
 		{
 			dependencies: ["54FD0D2DE018CAE0"]
-			icon: {
-				id: "divinerpg:bleeding_obsidian"
-			}
+			icon: { id: "divinerpg:bleeding_obsidian" }
 			id: "3779B4EB1C15C904"
-			rewards: [{
-				id: "3158438556F489CB"
-				type: "xp"
-				xp: 48
-			}]
 			tasks: [{
 				id: "475CFF8196A5FBE9"
 				item: { count: 1, id: "divinerpg:bleeding_obsidian" }
@@ -5714,12 +5456,15 @@
 			}]
 			x: 23.0d
 			y: -4.0d
+			rewards: [{
+				id: "3158438556F489CB"
+				type: "xp"
+				xp: 48
+			}]
 		}
 		{
 			dependencies: ["61A3AD033F77CCBF"]
-			icon: {
-				id: "divinerpg:mortum_portal"
-			}
+			icon: { id: "divinerpg:mortum_portal" }
 			id: "54FD0D2DE018CAE0"
 			rewards: [
 				{
@@ -5728,11 +5473,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "5F34855C7888B40C"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -5814,11 +5557,6 @@
 		{
 			dependencies: ["0BC2385A5E9DD184"]
 			id: "17B4F6D1FB06AE57"
-			rewards: [{
-				id: "5778DAA22C2828A5"
-				type: "xp"
-				xp: 47
-			}]
 			tasks: [
 				{
 					id: "438C2F78C2B60E5A"
@@ -5833,15 +5571,15 @@
 			]
 			x: 19.0d
 			y: 2.4d
+			rewards: [{
+				id: "5778DAA22C2828A5"
+				type: "xp"
+				xp: 47
+			}]
 		}
 		{
 			dependencies: ["0BC2385A5E9DD184"]
 			id: "48AE093D89017726"
-			rewards: [{
-				id: "454D5B658D3C0083"
-				type: "xp"
-				xp: 53
-			}]
 			tasks: [
 				{
 					id: "5D56CF44DA27197F"
@@ -5891,15 +5629,15 @@
 			]
 			x: 21.0d
 			y: 2.4d
+			rewards: [{
+				id: "454D5B658D3C0083"
+				type: "xp"
+				xp: 53
+			}]
 		}
 		{
 			dependencies: ["54FD0D2DE018CAE0"]
 			id: "7876CC9CFC307544"
-			rewards: [{
-				id: "66D7178B0012C2D3"
-				type: "xp"
-				xp: 59
-			}]
 			tasks: [
 				{
 					id: "2A3913C13C574145"
@@ -5929,18 +5667,16 @@
 			]
 			x: 25.0d
 			y: -2.4d
+			rewards: [{
+				id: "66D7178B0012C2D3"
+				type: "xp"
+				xp: 59
+			}]
 		}
 		{
 			dependencies: ["7876CC9CFC307544"]
-			icon: {
-				id: "divinerpg:mortum_bricks"
-			}
+			icon: { id: "divinerpg:mortum_bricks" }
 			id: "337789D5470A4BCE"
-			rewards: [{
-				id: "5816ACC2B3A83E66"
-				type: "xp"
-				xp: 60
-			}]
 			tasks: [{
 				id: "5E0FF44E47B90970"
 				structure: "divinerpg:mortum_structures"
@@ -5948,15 +5684,15 @@
 			}]
 			x: 25.0d
 			y: -4.0d
+			rewards: [{
+				id: "5816ACC2B3A83E66"
+				type: "xp"
+				xp: 60
+			}]
 		}
 		{
 			dependencies: ["54FD0D2DE018CAE0"]
 			id: "42D0F6C0B51EECD6"
-			rewards: [{
-				id: "3E2A5DEE88EECE0C"
-				type: "xp"
-				xp: 66
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:mortum_cadillion"
@@ -5997,18 +5733,16 @@
 			]
 			x: 23.0d
 			y: -0.8d
+			rewards: [{
+				id: "3E2A5DEE88EECE0C"
+				type: "xp"
+				xp: 66
+			}]
 		}
 		{
 			dependencies: ["54FD0D2DE018CAE0"]
-			icon: {
-				id: "divinerpg:mortum_soul"
-			}
+			icon: { id: "divinerpg:mortum_soul" }
 			id: "3EA196C8FCE208F3"
-			rewards: [{
-				id: "0BFBFE15FCA0BD74"
-				type: "xp"
-				xp: 55
-			}]
 			tasks: [{
 				id: "5DB7A88FB759EF26"
 				item: { count: 1, id: "divinerpg:mortum_soul" }
@@ -6016,18 +5750,16 @@
 			}]
 			x: 27.0d
 			y: -2.4d
+			rewards: [{
+				id: "0BFBFE15FCA0BD74"
+				type: "xp"
+				xp: 55
+			}]
 		}
 		{
 			dependencies: ["3EA196C8FCE208F3"]
-			icon: {
-				id: "divinerpg:base_spawn_crystal"
-			}
+			icon: { id: "divinerpg:base_spawn_crystal" }
 			id: "5DB5D488FB54718E"
-			rewards: [{
-				id: "026823C9FC4CABC8"
-				type: "xp"
-				xp: 56
-			}]
 			tasks: [{
 				id: "68731FF95A195635"
 				item: { count: 1, id: "divinerpg:base_spawn_crystal" }
@@ -6035,20 +5767,20 @@
 			}]
 			x: 29.0d
 			y: -4.0d
+			rewards: [{
+				id: "026823C9FC4CABC8"
+				type: "xp"
+				xp: 56
+			}]
 		}
 		{
 			dependencies: ["5DB5D488FB54718E"]
-			icon: {
-				id: "divinerpg:vamacheron_statue"
-			}
+			icon: { id: "divinerpg:vamacheron_statue" }
 			id: "0FE053814EE74B84"
 			rewards: [
 				{
 					id: "41C022DBC9378FAB"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -6096,17 +5828,12 @@
 		}
 		{
 			dependencies: ["0FE053814EE74B84"]
-			icon: {
-				id: "divinerpg:twilight_demon_statue"
-			}
+			icon: { id: "divinerpg:twilight_demon_statue" }
 			id: "1A783216A812ED1E"
 			rewards: [
 				{
 					id: "48BBE7472117FD99"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -6159,17 +5886,12 @@
 		}
 		{
 			dependencies: ["1A783216A812ED1E"]
-			icon: {
-				id: "divinerpg:reyvor_statue"
-			}
+			icon: { id: "divinerpg:reyvor_statue" }
 			id: "27537761AC082717"
 			rewards: [
 				{
 					id: "21CCD9526C6EFD84"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -6212,17 +5934,12 @@
 		}
 		{
 			dependencies: ["27537761AC082717"]
-			icon: {
-				id: "divinerpg:karot_statue"
-			}
+			icon: { id: "divinerpg:karot_statue" }
 			id: "181F0A7AF032D8B0"
 			rewards: [
 				{
 					id: "28B58BA6D7FC01AD"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -6275,17 +5992,12 @@
 		}
 		{
 			dependencies: ["181F0A7AF032D8B0"]
-			icon: {
-				id: "divinerpg:densos_statue"
-			}
+			icon: { id: "divinerpg:densos_statue" }
 			id: "7354A7D1C6A7CC27"
 			rewards: [
 				{
 					id: "5C09DF7FB8A1AC0E"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -6328,17 +6040,12 @@
 		}
 		{
 			dependencies: ["7354A7D1C6A7CC27"]
-			icon: {
-				id: "divinerpg:soul_fiend_statue"
-			}
+			icon: { id: "divinerpg:soul_fiend_statue" }
 			id: "6CC996B4FB07A672"
 			rewards: [
 				{
 					id: "1EABF1F079E1B24C"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -6386,15 +6093,8 @@
 		}
 		{
 			dependencies: ["32D5493E7CE42BB8"]
-			icon: {
-				id: "divinerpg:arcana_portal_frame"
-			}
+			icon: { id: "divinerpg:arcana_portal_frame" }
 			id: "00835D38EAA91AAB"
-			rewards: [{
-				id: "4821E577CA29086A"
-				type: "xp"
-				xp: 53
-			}]
 			tasks: [{
 				id: "66D85D038374D250"
 				item: { count: 1, id: "divinerpg:arcana_portal_frame" }
@@ -6402,18 +6102,16 @@
 			}]
 			x: -13.0d
 			y: -4.0d
+			rewards: [{
+				id: "4821E577CA29086A"
+				type: "xp"
+				xp: 53
+			}]
 		}
 		{
 			dependencies: ["00835D38EAA91AAB"]
-			icon: {
-				id: "divinerpg:arcana_portal"
-			}
+			icon: { id: "divinerpg:arcana_portal" }
 			id: "363C9D142E55A432"
-			rewards: [{
-				id: "344665DCF9902B8B"
-				type: "xp"
-				xp: 70
-			}]
 			tasks: [
 				{
 					dimension: "divinerpg:arcana"
@@ -6429,18 +6127,16 @@
 			]
 			x: -9.0d
 			y: -2.4d
+			rewards: [{
+				id: "344665DCF9902B8B"
+				type: "xp"
+				xp: 70
+			}]
 		}
 		{
 			dependencies: ["363C9D142E55A432"]
-			icon: {
-				id: "divinerpg:gem_of_the_dunes"
-			}
+			icon: { id: "divinerpg:gem_of_the_dunes" }
 			id: "6C624AA984D57974"
-			rewards: [{
-				id: "79C1E84D86642C04"
-				type: "xp"
-				xp: 52
-			}]
 			tasks: [
 				{
 					biome: "divinerpg:arcana/barren_highlands"
@@ -6455,15 +6151,15 @@
 			]
 			x: -7.0d
 			y: -0.8d
+			rewards: [{
+				id: "79C1E84D86642C04"
+				type: "xp"
+				xp: 52
+			}]
 		}
 		{
 			dependencies: ["6C624AA984D57974"]
 			id: "5D4EF3BBA77812BE"
-			rewards: [{
-				id: "70BBB6E34A5C4EFC"
-				type: "xp"
-				xp: 64
-			}]
 			tasks: [
 				{
 					id: "64DE9FD9519D24D6"
@@ -6488,18 +6184,16 @@
 			]
 			x: -5.0d
 			y: -0.8d
+			rewards: [{
+				id: "70BBB6E34A5C4EFC"
+				type: "xp"
+				xp: 64
+			}]
 		}
 		{
 			dependencies: ["5D4EF3BBA77812BE"]
-			icon: {
-				id: "divinerpg:arcanite_tiles"
-			}
+			icon: { id: "divinerpg:arcanite_tiles" }
 			id: "63442CD3AD033E26"
-			rewards: [{
-				id: "3D2FB45949720649"
-				type: "xp"
-				xp: 67
-			}]
 			tasks: [{
 				id: "7BE2A8C39141F4D8"
 				structure: "divinerpg:arcana/lord_vatticus_caravan"
@@ -6507,18 +6201,16 @@
 			}]
 			x: -3.0d
 			y: -2.4d
+			rewards: [{
+				id: "3D2FB45949720649"
+				type: "xp"
+				xp: 67
+			}]
 		}
 		{
 			dependencies: ["63442CD3AD033E26"]
-			icon: {
-				id: "divinerpg:ancient_bricks"
-			}
+			icon: { id: "divinerpg:ancient_bricks" }
 			id: "2BA394C8B2F8D881"
-			rewards: [{
-				id: "07D3FCDAD9AEC914"
-				type: "xp"
-				xp: 62
-			}]
 			tasks: [{
 				id: "173B39D929BBD2D8"
 				structure: "divinerpg:arcana/ruined_portal"
@@ -6526,15 +6218,15 @@
 			}]
 			x: -1.0d
 			y: -4.0d
+			rewards: [{
+				id: "07D3FCDAD9AEC914"
+				type: "xp"
+				xp: 62
+			}]
 		}
 		{
 			dependencies: ["2BA394C8B2F8D881"]
 			id: "64EE17C0882DA4D7"
-			rewards: [{
-				id: "236FFADFC7BE7A19"
-				type: "xp"
-				xp: 62
-			}]
 			tasks: [
 				{
 					id: "4F6C80C63CBC4E92"
@@ -6554,18 +6246,16 @@
 			]
 			x: 1.0d
 			y: -4.0d
+			rewards: [{
+				id: "236FFADFC7BE7A19"
+				type: "xp"
+				xp: 62
+			}]
 		}
 		{
 			dependencies: ["64EE17C0882DA4D7"]
-			icon: {
-				id: "divinerpg:elevantium"
-			}
+			icon: { id: "divinerpg:elevantium" }
 			id: "3A82EDF8F693FE6F"
-			rewards: [{
-				id: "0B8781FC3138CEA8"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [
 				{
 					id: "449855AA74E68D17"
@@ -6592,15 +6282,15 @@
 			]
 			x: 1.0d
 			y: -2.4d
+			rewards: [{
+				id: "0B8781FC3138CEA8"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["5D4EF3BBA77812BE"]
 			id: "7F34CB2370CCF0A5"
-			rewards: [{
-				id: "14D33D8694DFCAE9"
-				type: "xp"
-				xp: 60
-			}]
 			tasks: [
 				{
 					id: "4D4173B8D85B5A7C"
@@ -6620,18 +6310,16 @@
 			]
 			x: -5.0d
 			y: 0.8d
+			rewards: [{
+				id: "14D33D8694DFCAE9"
+				type: "xp"
+				xp: 60
+			}]
 		}
 		{
 			dependencies: ["7F34CB2370CCF0A5"]
-			icon: {
-				id: "divinerpg:demon_furnace"
-			}
+			icon: { id: "divinerpg:demon_furnace" }
 			id: "2FD043651FDD30D7"
-			rewards: [{
-				id: "387B890E3EE19AFD"
-				type: "xp"
-				xp: 72
-			}]
 			tasks: [
 				{
 					id: "17B4CA4F9C39E0E3"
@@ -6662,18 +6350,16 @@
 			]
 			x: -7.0d
 			y: 2.4d
+			rewards: [{
+				id: "387B890E3EE19AFD"
+				type: "xp"
+				xp: 72
+			}]
 		}
 		{
 			dependencies: ["2FD043651FDD30D7"]
-			icon: {
-				id: "divinerpg:weak_arcana_potion"
-			}
+			icon: { id: "divinerpg:weak_arcana_potion" }
 			id: "59AE41B6A97A51CD"
-			rewards: [{
-				id: "6612010914F556DE"
-				type: "xp"
-				xp: 64
-			}]
 			tasks: [
 				{
 					id: "5015799BE01BA3D3"
@@ -6694,15 +6380,15 @@
 			]
 			x: -7.0d
 			y: 4.0d
+			rewards: [{
+				id: "6612010914F556DE"
+				type: "xp"
+				xp: 64
+			}]
 		}
 		{
 			dependencies: ["363C9D142E55A432"]
 			id: "241F302BCD8757EB"
-			rewards: [{
-				id: "55A43E35C7BEC506"
-				type: "xp"
-				xp: 65
-			}]
 			tasks: [
 				{
 					id: "5A364B77FA3AE67F"
@@ -6737,18 +6423,16 @@
 			]
 			x: -9.0d
 			y: -0.8d
+			rewards: [{
+				id: "55A43E35C7BEC506"
+				type: "xp"
+				xp: 65
+			}]
 		}
 		{
 			dependencies: ["241F302BCD8757EB"]
-			icon: {
-				id: "divinerpg:storm_sword"
-			}
+			icon: { id: "divinerpg:storm_sword" }
 			id: "0E4E6C1B47AB731F"
-			rewards: [{
-				id: "0C9DB772041D48C5"
-				type: "xp"
-				xp: 67
-			}]
 			tasks: [
 				{
 					id: "575CA120C2619C8E"
@@ -6764,19 +6448,17 @@
 			]
 			x: -9.0d
 			y: 0.8d
+			rewards: [{
+				id: "0C9DB772041D48C5"
+				type: "xp"
+				xp: 67
+			}]
 		}
 		{
 			dependencies: ["0E4E6C1B47AB731F"]
-			icon: {
-				id: "divinerpg:seimer_spawn_egg"
-			}
+			icon: { id: "divinerpg:seimer_spawn_egg" }
 			id: "792BB436A87FFB27"
 			optional: true
-			rewards: [{
-				id: "244C0027EE8458F7"
-				type: "xp"
-				xp: 60
-			}]
 			tasks: [
 				{
 					id: "31F5D81B93510C17"
@@ -6792,18 +6474,16 @@
 			]
 			x: -9.0d
 			y: 2.4d
+			rewards: [{
+				id: "244C0027EE8458F7"
+				type: "xp"
+				xp: 60
+			}]
 		}
 		{
 			dependencies: ["241F302BCD8757EB"]
-			icon: {
-				id: "divinerpg:wizards_book"
-			}
+			icon: { id: "divinerpg:wizards_book" }
 			id: "112FEC427F4BE35C"
-			rewards: [{
-				id: "0E274FD0E9C29829"
-				type: "xp"
-				xp: 61
-			}]
 			tasks: [{
 				id: "026F24B334084991"
 				item: { count: 1, id: "divinerpg:wizards_book" }
@@ -6811,20 +6491,20 @@
 			}]
 			x: -7.0d
 			y: -2.4d
+			rewards: [{
+				id: "0E274FD0E9C29829"
+				type: "xp"
+				xp: 61
+			}]
 		}
 		{
 			dependencies: ["112FEC427F4BE35C"]
-			icon: {
-				id: "divinerpg:dramix_statue"
-			}
+			icon: { id: "divinerpg:dramix_statue" }
 			id: "35B7FB815B81F2AB"
 			rewards: [
 				{
 					id: "0DD032ED88A45E4A"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -6862,17 +6542,12 @@
 		}
 		{
 			dependencies: ["112FEC427F4BE35C"]
-			icon: {
-				id: "divinerpg:parasecta_statue"
-			}
+			icon: { id: "divinerpg:parasecta_statue" }
 			id: "6DABD24A719CDB94"
 			rewards: [
 				{
 					id: "0B0BF25D5388F1F5"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
+					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -6905,9 +6580,7 @@
 		}
 		{
 			dependencies: ["0FE053814EE74B84"]
-			icon: {
-				id: "divinerpg:vethea_portal"
-			}
+			icon: { id: "divinerpg:vethea_portal" }
 			id: "1F7F9353FA27FF8E"
 			rewards: [
 				{
@@ -6944,15 +6617,8 @@
 		}
 		{
 			dependencies: ["28A15DAE7332E8D7"]
-			icon: {
-				id: "divinerpg:dream_grass"
-			}
+			icon: { id: "divinerpg:dream_grass" }
 			id: "2542146604F689E8"
-			rewards: [{
-				id: "6A5910D368391C25"
-				type: "xp"
-				xp: 74
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -6962,15 +6628,15 @@
 			}]
 			x: 43.0d
 			y: -0.8d
+			rewards: [{
+				id: "6A5910D368391C25"
+				type: "xp"
+				xp: 74
+			}]
 		}
 		{
 			dependencies: ["2542146604F689E8"]
 			id: "3FAFEE199BC1DD3D"
-			rewards: [{
-				id: "344B873EE6E464A2"
-				type: "xp"
-				xp: 68
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:biphron"
@@ -7005,15 +6671,15 @@
 			]
 			x: 43.0d
 			y: 0.8d
+			rewards: [{
+				id: "344B873EE6E464A2"
+				type: "xp"
+				xp: 68
+			}]
 		}
 		{
 			dependencies: ["2542146604F689E8"]
 			id: "00BF283543056382"
-			rewards: [{
-				id: "21547E9E0D2BB203"
-				type: "xp"
-				xp: 60
-			}]
 			tasks: [
 				{
 					id: "41D79D7C8CF0C61E"
@@ -7048,18 +6714,16 @@
 			]
 			x: 45.0d
 			y: -2.4d
+			rewards: [{
+				id: "21547E9E0D2BB203"
+				type: "xp"
+				xp: 60
+			}]
 		}
 		{
 			dependencies: ["2542146604F689E8"]
-			icon: {
-				id: "divinerpg:hyrewood_log"
-			}
+			icon: { id: "divinerpg:hyrewood_log" }
 			id: "54975E972FD4CDEF"
-			rewards: [{
-				id: "01804296A96D979B"
-				type: "xp"
-				xp: 74
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -7069,15 +6733,15 @@
 			}]
 			x: 45.0d
 			y: 2.4d
+			rewards: [{
+				id: "01804296A96D979B"
+				type: "xp"
+				xp: 74
+			}]
 		}
 		{
 			dependencies: ["54975E972FD4CDEF"]
 			id: "2122BEB7CC94C459"
-			rewards: [{
-				id: "0D192B63307E70C7"
-				type: "xp"
-				xp: 68
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:bohemite"
@@ -7124,15 +6788,15 @@
 			]
 			x: 45.0d
 			y: 4.0d
+			rewards: [{
+				id: "0D192B63307E70C7"
+				type: "xp"
+				xp: 68
+			}]
 		}
 		{
 			dependencies: ["54975E972FD4CDEF"]
 			id: "0A57B93F0969AD33"
-			rewards: [{
-				id: "79B59314628DEB6C"
-				type: "xp"
-				xp: 55
-			}]
 			tasks: [
 				{
 					id: "1956867BF7F970AE"
@@ -7147,18 +6811,16 @@
 			]
 			x: 47.0d
 			y: 0.8d
+			rewards: [{
+				id: "79B59314628DEB6C"
+				type: "xp"
+				xp: 55
+			}]
 		}
 		{
 			dependencies: ["54975E972FD4CDEF"]
-			icon: {
-				id: "divinerpg:mintwood_log"
-			}
+			icon: { id: "divinerpg:mintwood_log" }
 			id: "1D5E759988E7CA72"
-			rewards: [{
-				id: "71801C0CC67BC911"
-				type: "xp"
-				xp: 62
-			}]
 			tasks: [{
 				biome: "divinerpg:vethea/scorched_tops"
 				id: "5948BB2A5DBDAFC1"
@@ -7166,15 +6828,15 @@
 			}]
 			x: 43.0d
 			y: 5.6d
+			rewards: [{
+				id: "71801C0CC67BC911"
+				type: "xp"
+				xp: 62
+			}]
 		}
 		{
 			dependencies: ["1D5E759988E7CA72"]
 			id: "5707F7605E78BB73"
-			rewards: [{
-				id: "35C5CFB3A5411425"
-				type: "xp"
-				xp: 66
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:dissiment"
@@ -7209,15 +6871,15 @@
 			]
 			x: 41.0d
 			y: 5.6d
+			rewards: [{
+				id: "35C5CFB3A5411425"
+				type: "xp"
+				xp: 66
+			}]
 		}
 		{
 			dependencies: ["1D5E759988E7CA72"]
 			id: "53573C65D8041B8E"
-			rewards: [{
-				id: "28D90F63235B24D3"
-				type: "xp"
-				xp: 52
-			}]
 			tasks: [
 				{
 					id: "3AFC202D02B29F6D"
@@ -7232,18 +6894,16 @@
 			]
 			x: 43.0d
 			y: 7.2d
+			rewards: [{
+				id: "28D90F63235B24D3"
+				type: "xp"
+				xp: 52
+			}]
 		}
 		{
 			dependencies: ["1F7F9353FA27FF8E"]
-			icon: {
-				id: "divinerpg:fire_crystal"
-			}
+			icon: { id: "divinerpg:fire_crystal" }
 			id: "28A15DAE7332E8D7"
-			rewards: [{
-				id: "510C5E370273FCE3"
-				type: "xp"
-				xp: 73
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -7253,15 +6913,15 @@
 			}]
 			x: 39.0d
 			y: -0.8d
+			rewards: [{
+				id: "510C5E370273FCE3"
+				type: "xp"
+				xp: 73
+			}]
 		}
 		{
 			dependencies: ["28A15DAE7332E8D7"]
 			id: "20AEDB6D8AE7D8CC"
-			rewards: [{
-				id: "715AAE4A15F43861"
-				type: "xp"
-				xp: 66
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:acid_hag"
@@ -7302,15 +6962,15 @@
 			]
 			x: 41.0d
 			y: -0.8d
+			rewards: [{
+				id: "715AAE4A15F43861"
+				type: "xp"
+				xp: 66
+			}]
 		}
 		{
 			dependencies: ["28A15DAE7332E8D7"]
 			id: "426818BA3A65ECDE"
-			rewards: [{
-				id: "547BB5B0B7F76988"
-				type: "xp"
-				xp: 53
-			}]
 			tasks: [
 				{
 					id: "4BF10350A022ECEA"
@@ -7325,18 +6985,16 @@
 			]
 			x: 39.0d
 			y: 2.4d
+			rewards: [{
+				id: "547BB5B0B7F76988"
+				type: "xp"
+				xp: 53
+			}]
 		}
 		{
 			dependencies: ["28A15DAE7332E8D7"]
-			icon: {
-				id: "divinerpg:the_hunger_spawn_egg"
-			}
+			icon: { id: "divinerpg:the_hunger_spawn_egg" }
 			id: "20B14B6289BB285C"
-			rewards: [{
-				id: "0CB68FAE1A747823"
-				type: "xp"
-				xp: 64
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:the_hunger"
@@ -7352,15 +7010,15 @@
 			]
 			x: 39.0d
 			y: 0.8d
+			rewards: [{
+				id: "0CB68FAE1A747823"
+				type: "xp"
+				xp: 64
+			}]
 		}
 		{
 			dependencies: ["20B14B6289BB285C"]
 			id: "1EF191B092273D98"
-			rewards: [{
-				id: "32A5AB44381C06F5"
-				type: "xp"
-				xp: 62
-			}]
 			tasks: [
 				{
 					id: "71BFA54270BDE775"
@@ -7380,12 +7038,15 @@
 			]
 			x: 37.0d
 			y: 0.8d
+			rewards: [{
+				id: "32A5AB44381C06F5"
+				type: "xp"
+				xp: 62
+			}]
 		}
 		{
 			dependencies: ["1EF191B092273D98"]
-			icon: {
-				id: "divinerpg:dream_cake"
-			}
+			icon: { id: "divinerpg:dream_cake" }
 			id: "0261F92BC267EC6C"
 			rewards: [
 				{
@@ -7442,9 +7103,7 @@
 		}
 		{
 			dependencies: ["00BF283543056382"]
-			icon: {
-				id: "divinerpg:dream_stone"
-			}
+			icon: { id: "divinerpg:dream_stone" }
 			id: "193BAC5A4427A3DF"
 			rewards: [
 				{
@@ -7480,15 +7139,8 @@
 		}
 		{
 			dependencies: ["193BAC5A4427A3DF"]
-			icon: {
-				id: "divinerpg:shiny_pearls"
-			}
+			icon: { id: "divinerpg:shiny_pearls" }
 			id: "6D68C53032A0E4BA"
-			rewards: [{
-				id: "35BD88FE70430ABB"
-				type: "xp"
-				xp: 66
-			}]
 			tasks: [
 				{
 					id: "371FDAF53B471171"
@@ -7519,18 +7171,16 @@
 			]
 			x: 45.0d
 			y: -4.0d
+			rewards: [{
+				id: "35BD88FE70430ABB"
+				type: "xp"
+				xp: 66
+			}]
 		}
 		{
 			dependencies: ["3FAFEE199BC1DD3D"]
-			icon: {
-				id: "divinerpg:hive_egg"
-			}
+			icon: { id: "divinerpg:hive_egg" }
 			id: "2873D6BCFFC3FC62"
-			rewards: [{
-				id: "337690F70BDA313C"
-				type: "xp"
-				xp: 67
-			}]
 			tasks: [
 				{
 					id: "00E34E4C912100DA"
@@ -7545,18 +7195,16 @@
 			]
 			x: 45.0d
 			y: 0.8d
+			rewards: [{
+				id: "337690F70BDA313C"
+				type: "xp"
+				xp: 67
+			}]
 		}
 		{
 			dependencies: ["2873D6BCFFC3FC62"]
-			icon: {
-				id: "divinerpg:honeysuckle"
-			}
+			icon: { id: "divinerpg:honeysuckle" }
 			id: "561E3D164AFC46C2"
-			rewards: [{
-				id: "21122297B957EEC2"
-				type: "xp"
-				xp: 65
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:hive_queen"
@@ -7583,18 +7231,16 @@
 			]
 			x: 45.0d
 			y: -0.8d
+			rewards: [{
+				id: "21122297B957EEC2"
+				type: "xp"
+				xp: 65
+			}]
 		}
 		{
 			dependencies: ["193BAC5A4427A3DF"]
-			icon: {
-				id: "divinerpg:teaker_lump"
-			}
+			icon: { id: "divinerpg:teaker_lump" }
 			id: "71AB187D618BE7BD"
-			rewards: [{
-				id: "5679DC90BB13069E"
-				type: "xp"
-				xp: 68
-			}]
 			tasks: [
 				{
 					id: "3A8F0BB975B4940C"
@@ -7615,18 +7261,16 @@
 			]
 			x: 47.0d
 			y: -5.6d
+			rewards: [{
+				id: "5679DC90BB13069E"
+				type: "xp"
+				xp: 68
+			}]
 		}
 		{
 			dependencies: ["71AB187D618BE7BD"]
-			icon: {
-				id: "divinerpg:infusion_table"
-			}
+			icon: { id: "divinerpg:infusion_table" }
 			id: "5FB8C40051EA67C0"
-			rewards: [{
-				id: "12F5CA5F255F4DAD"
-				type: "xp"
-				xp: 58
-			}]
 			tasks: [
 				{
 					id: "071ED35968E4D5DE"
@@ -7641,18 +7285,16 @@
 			]
 			x: 47.0d
 			y: -7.2d
+			rewards: [{
+				id: "12F5CA5F255F4DAD"
+				type: "xp"
+				xp: 58
+			}]
 		}
 		{
 			dependencies: ["2542146604F689E8"]
-			icon: {
-				id: "divinerpg:dreamwood_log"
-			}
+			icon: { id: "divinerpg:dreamwood_log" }
 			id: "27DFF840FE9CC42E"
-			rewards: [{
-				id: "488B5255B26BEAAB"
-				type: "xp"
-				xp: 65
-			}]
 			tasks: [
 				{
 					id: "56555360DB994BF9"
@@ -7667,18 +7309,16 @@
 			]
 			x: 41.0d
 			y: -4.0d
+			rewards: [{
+				id: "488B5255B26BEAAB"
+				type: "xp"
+				xp: 65
+			}]
 		}
 		{
 			dependencies: ["27DFF840FE9CC42E"]
-			icon: {
-				id: "divinerpg:dreamglow"
-			}
+			icon: { id: "divinerpg:dreamglow" }
 			id: "731F00DC78BC24D6"
-			rewards: [{
-				id: "0D4779A5FC2A36D4"
-				type: "xp"
-				xp: 63
-			}]
 			tasks: [{
 				id: "662BEF8CA7B52CD2"
 				structure: "divinerpg:vethea/evergarden"
@@ -7686,18 +7326,16 @@
 			}]
 			x: 41.0d
 			y: -7.2d
+			rewards: [{
+				id: "0D4779A5FC2A36D4"
+				type: "xp"
+				xp: 63
+			}]
 		}
 		{
 			dependencies: ["2122BEB7CC94C459"]
-			icon: {
-				id: "divinerpg:band_of_lheiva_hunting"
-			}
+			icon: { id: "divinerpg:band_of_lheiva_hunting" }
 			id: "5D3460EA1D0CE8D5"
-			rewards: [{
-				id: "35149B2940DDD853"
-				type: "xp"
-				xp: 62
-			}]
 			tasks: [
 				{
 					entity: "divinerpg:ent"
@@ -7731,18 +7369,16 @@
 			]
 			x: 45.0d
 			y: 5.6d
+			rewards: [{
+				id: "35149B2940DDD853"
+				type: "xp"
+				xp: 62
+			}]
 		}
 		{
 			dependencies: ["0A57B93F0969AD33"]
-			icon: {
-				id: "divinerpg:karos_lump"
-			}
+			icon: { id: "divinerpg:karos_lump" }
 			id: "6EDE654504C36BD2"
-			rewards: [{
-				id: "2BB4BE3E342AB0DB"
-				type: "xp"
-				xp: 70
-			}]
 			tasks: [
 				{
 					id: "75D867572D406487"
@@ -7762,19 +7398,17 @@
 			]
 			x: 49.0d
 			y: 2.4d
+			rewards: [{
+				id: "2BB4BE3E342AB0DB"
+				type: "xp"
+				xp: 70
+			}]
 		}
 		{
 			dependencies: ["53573C65D8041B8E"]
-			icon: {
-				id: "divinerpg:dream_lamp"
-			}
+			icon: { id: "divinerpg:dream_lamp" }
 			id: "414BB026C02C190A"
 			optional: true
-			rewards: [{
-				id: "4072C1FFD7CD52CC"
-				type: "xp"
-				xp: 56
-			}]
 			tasks: [
 				{
 					id: "1E00011CBD0C5CBB"
@@ -7789,18 +7423,16 @@
 			]
 			x: 43.0d
 			y: 8.8d
+			rewards: [{
+				id: "4072C1FFD7CD52CC"
+				type: "xp"
+				xp: 56
+			}]
 		}
 		{
 			dependencies: ["54975E972FD4CDEF"]
-			icon: {
-				id: "divinerpg:quadrotic_lump"
-			}
+			icon: { id: "divinerpg:quadrotic_lump" }
 			id: "78B3B9846A727316"
-			rewards: [{
-				id: "2025A8C3CAABCD86"
-				type: "xp"
-				xp: 58
-			}]
 			tasks: [
 				{
 					id: "1C6DD9FE2D1CAD7E"
@@ -7815,18 +7447,16 @@
 			]
 			x: 47.0d
 			y: 2.4d
+			rewards: [{
+				id: "2025A8C3CAABCD86"
+				type: "xp"
+				xp: 58
+			}]
 		}
 		{
 			dependencies: ["6EDE654504C36BD2"]
-			icon: {
-				id: "divinerpg:karos_dispenser"
-			}
+			icon: { id: "divinerpg:karos_dispenser" }
 			id: "3568464685AC52D9"
-			rewards: [{
-				id: "0F21D5BD28B1357A"
-				type: "xp"
-				xp: 68
-			}]
 			tasks: [
 				{
 					id: "1B8B08BF147E892C"
@@ -7853,18 +7483,16 @@
 			]
 			x: 51.0d
 			y: 2.4d
+			rewards: [{
+				id: "0F21D5BD28B1357A"
+				type: "xp"
+				xp: 68
+			}]
 		}
 		{
 			dependencies: ["3568464685AC52D9"]
-			icon: {
-				id: "divinerpg:karos_rockmaul"
-			}
+			icon: { id: "divinerpg:karos_rockmaul" }
 			id: "555F9997D6C51DD4"
-			rewards: [{
-				id: "6F97A5CCAA805EFB"
-				type: "xp"
-				xp: 59
-			}]
 			tasks: [
 				{
 					id: "6AD774DEA619AE52"
@@ -7880,18 +7508,16 @@
 			]
 			x: 51.0d
 			y: 0.8d
+			rewards: [{
+				id: "6F97A5CCAA805EFB"
+				type: "xp"
+				xp: 59
+			}]
 		}
 		{
 			dependencies: ["54975E972FD4CDEF"]
-			icon: {
-				id: "divinerpg:quadrotic_disk"
-			}
+			icon: { id: "divinerpg:quadrotic_disk" }
 			id: "66BB92664669F042"
-			rewards: [{
-				id: "5059B73C615CFD9F"
-				type: "xp"
-				xp: 71
-			}]
 			tasks: [
 				{
 					id: "00B60B9E3FDD10AC"
@@ -7913,18 +7539,16 @@
 			]
 			x: 47.0d
 			y: 5.6d
+			rewards: [{
+				id: "5059B73C615CFD9F"
+				type: "xp"
+				xp: 71
+			}]
 		}
 		{
 			dependencies: ["66BB92664669F042"]
-			icon: {
-				id: "divinerpg:heliosis_lump"
-			}
+			icon: { id: "divinerpg:heliosis_lump" }
 			id: "4776D11A79E95AD2"
-			rewards: [{
-				id: "12B682DA55B46EB0"
-				type: "xp"
-				xp: 72
-			}]
 			tasks: [
 				{
 					id: "7E76418BF038697B"
@@ -7956,18 +7580,16 @@
 			]
 			x: 49.0d
 			y: 7.2d
+			rewards: [{
+				id: "12B682DA55B46EB0"
+				type: "xp"
+				xp: 72
+			}]
 		}
 		{
 			dependencies: ["426818BA3A65ECDE"]
-			icon: {
-				id: "divinerpg:dark_dream_bricks"
-			}
+			icon: { id: "divinerpg:dark_dream_bricks" }
 			id: "7E6C18A2A0B4BFC3"
-			rewards: [{
-				id: "78168E1208BF0EDE"
-				type: "xp"
-				xp: 68
-			}]
 			tasks: [
 				{
 					id: "425BF5C87A002703"
@@ -7987,19 +7609,17 @@
 			]
 			x: 37.0d
 			y: 2.4d
+			rewards: [{
+				id: "78168E1208BF0EDE"
+				type: "xp"
+				xp: 68
+			}]
 		}
 		{
 			dependencies: ["7E6C18A2A0B4BFC3"]
-			icon: {
-				id: "divinerpg:dream_dirt"
-			}
+			icon: { id: "divinerpg:dream_dirt" }
 			id: "11D0160B45B42B97"
 			optional: true
-			rewards: [{
-				id: "1986135D0BEE6C1B"
-				type: "xp"
-				xp: 59
-			}]
 			tasks: [{
 				id: "2B4CA91A3CE3CD11"
 				structure: "divinerpg:vethea/ruined_portal"
@@ -8007,18 +7627,16 @@
 			}]
 			x: 35.0d
 			y: 2.4d
+			rewards: [{
+				id: "1986135D0BEE6C1B"
+				type: "xp"
+				xp: 59
+			}]
 		}
 		{
 			dependencies: ["731F00DC78BC24D6"]
-			icon: {
-				id: "divinerpg:moon_clock"
-			}
+			icon: { id: "divinerpg:moon_clock" }
 			id: "243A9BED784094E4"
-			rewards: [{
-				id: "58BA1B322E72A3F9"
-				type: "xp"
-				xp: 69
-			}]
 			tasks: [
 				{
 					id: "04CEF4AE6ABFB64B"
@@ -8050,18 +7668,16 @@
 			]
 			x: 41.0d
 			y: -8.8d
+			rewards: [{
+				id: "58BA1B322E72A3F9"
+				type: "xp"
+				xp: 69
+			}]
 		}
 		{
 			dependencies: ["243A9BED784094E4"]
-			icon: {
-				id: "divinerpg:everlight"
-			}
+			icon: { id: "divinerpg:everlight" }
 			id: "24E401DE880BD68C"
-			rewards: [{
-				id: "79558E45DB4B9EF1"
-				type: "xp"
-				xp: 66
-			}]
 			tasks: [
 				{
 					id: "08BB2A631592F9E2"
@@ -8097,12 +7713,15 @@
 			]
 			x: 41.0d
 			y: -10.4d
+			rewards: [{
+				id: "79558E45DB4B9EF1"
+				type: "xp"
+				xp: 66
+			}]
 		}
 		{
 			dependencies: ["4776D11A79E95AD2"]
-			icon: {
-				id: "divinerpg:arksiane_disk"
-			}
+			icon: { id: "divinerpg:arksiane_disk" }
 			id: "2335847CDB969E18"
 			rewards: [
 				{
@@ -8111,11 +7730,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "0957E878D46BAE23"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 2
 					type: "item"
 				}
@@ -8162,11 +7779,6 @@
 		{
 			dependencies: ["2335847CDB969E18"]
 			id: "51AC8272264E2BD3"
-			rewards: [{
-				id: "2251CAB77815BEBA"
-				type: "xp"
-				xp: 53
-			}]
 			tasks: [
 				{
 					id: "4EA24A3B00EA1AE4"
@@ -8201,18 +7813,16 @@
 			]
 			x: 51.0d
 			y: 5.6d
+			rewards: [{
+				id: "2251CAB77815BEBA"
+				type: "xp"
+				xp: 53
+			}]
 		}
 		{
 			dependencies: ["2335847CDB969E18"]
-			icon: {
-				id: "divinerpg:arksiane_lump"
-			}
+			icon: { id: "divinerpg:arksiane_lump" }
 			id: "79721D0D619CD84E"
-			rewards: [{
-				id: "2DA8EEB2934A6E4A"
-				type: "xp"
-				xp: 66
-			}]
 			tasks: [
 				{
 					id: "4BF8C86121688EEA"
@@ -8268,15 +7878,15 @@
 			]
 			x: 53.0d
 			y: 7.2d
+			rewards: [{
+				id: "2DA8EEB2934A6E4A"
+				type: "xp"
+				xp: 66
+			}]
 		}
 		{
 			dependencies: ["2335847CDB969E18"]
 			id: "4896AAC17765AD9C"
-			rewards: [{
-				id: "51392F5882543D68"
-				type: "xp"
-				xp: 55
-			}]
 			tasks: [
 				{
 					id: "38FA4965EFF38C52"
@@ -8326,6 +7936,11 @@
 			]
 			x: 51.0d
 			y: 8.8d
+			rewards: [{
+				id: "51392F5882543D68"
+				type: "xp"
+				xp: 55
+			}]
 		}
 	]
 }

@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "aquaculture_delight"
 	group: "5C913BC4F177E1BC"
-	icon: {
-		id: "aquaculturedelight:fish_and_chips"
-	}
+	icon: { id: "aquaculturedelight:fish_and_chips" }
 	id: "29008893DC17BD14"
 	images: [{
 		height: 5.6d
@@ -16,16 +14,11 @@
 		x: 0.0d
 		y: -5.4d
 	}]
-	order_index: 10
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
 			id: "786CAF36D87C7EA6"
-			rewards: [{
-				id: "1E855ED04107F1C2"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "7B5AF9F633C85D14"
 				item: { count: 1, id: "aquaculturedelight:cooked_small_turtle_meat" }
@@ -33,14 +26,14 @@
 			}]
 			x: -8.0d
 			y: -1.6d
-		}
-		{
-			id: "09C0F42E4F0BFAD3"
 			rewards: [{
-				id: "420EEDB1746EA876"
+				id: "1E855ED04107F1C2"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			id: "09C0F42E4F0BFAD3"
 			tasks: [{
 				id: "372B229CA1DB1704"
 				item: { count: 1, id: "aquaculturedelight:small_turtle_meat" }
@@ -48,14 +41,14 @@
 			}]
 			x: -6.0d
 			y: -1.6d
+			rewards: [{
+				id: "420EEDB1746EA876"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "2F0182AB48BC548E"
-			rewards: [{
-				id: "47BCCFE10D9BB43C"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "5682AF6327F102E1"
 				item: { count: 1, id: "aquaculturedelight:baked_pollock_with_carrots" }
@@ -63,14 +56,14 @@
 			}]
 			x: -4.0d
 			y: -1.6d
+			rewards: [{
+				id: "47BCCFE10D9BB43C"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "7D2BDA3E50A3695D"
-			rewards: [{
-				id: "13FD357CB0111C19"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "2986A5A417943C17"
 				item: { count: 1, id: "aquaculturedelight:bass_stew" }
@@ -78,14 +71,14 @@
 			}]
 			x: -2.0d
 			y: -1.6d
+			rewards: [{
+				id: "13FD357CB0111C19"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "752B107AD87A5728"
-			rewards: [{
-				id: "5C646603F08AB4B0"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "34B7D54EA2451F06"
 				item: { count: 1, id: "aquaculturedelight:buckling" }
@@ -93,14 +86,14 @@
 			}]
 			x: 0.0d
 			y: -1.6d
+			rewards: [{
+				id: "5C646603F08AB4B0"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "152F1CA00816B196"
-			rewards: [{
-				id: "6561BCF507FB97A9"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "0A653E3C57EA67E6"
 				item: { count: 1, id: "aquaculturedelight:catfish_barbecue" }
@@ -108,14 +101,14 @@
 			}]
 			x: 2.0d
 			y: -1.6d
+			rewards: [{
+				id: "6561BCF507FB97A9"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "602A24CA014706C4"
-			rewards: [{
-				id: "05D225377924AA71"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "47EC489D80069177"
 				item: { count: 1, id: "aquaculturedelight:crispy_fried_perch" }
@@ -123,14 +116,14 @@
 			}]
 			x: 4.0d
 			y: -1.6d
+			rewards: [{
+				id: "05D225377924AA71"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "6D205731B2396428"
-			rewards: [{
-				id: "6CC29DBDB37F6B16"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "1C227B2A59A7933F"
 				item: { count: 1, id: "aquaculturedelight:crispy_nori_kelp" }
@@ -138,14 +131,14 @@
 			}]
 			x: 6.0d
 			y: -1.6d
-		}
-		{
-			id: "2BECC7593FA01100"
 			rewards: [{
-				id: "0336DA983875EF05"
+				id: "6CC29DBDB37F6B16"
 				type: "xp"
 				xp: 10
 			}]
+		}
+		{
+			id: "2BECC7593FA01100"
 			tasks: [{
 				id: "7FACC90828A172ED"
 				item: { count: 1, id: "aquaculturedelight:fish_and_chips" }
@@ -153,14 +146,14 @@
 			}]
 			x: 8.0d
 			y: -1.6d
+			rewards: [{
+				id: "0336DA983875EF05"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "6DE64B778E1B45ED"
-			rewards: [{
-				id: "22EB1B139517F015"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "6E6D45D510F77ED9"
 				item: { count: 1, id: "aquaculturedelight:fish_chorba" }
@@ -168,14 +161,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
+			rewards: [{
+				id: "22EB1B139517F015"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "6935BD3CCB124FA2"
-			rewards: [{
-				id: "40114EEF8661036A"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "51B84C2F0AE91DED"
 				item: { count: 1, id: "aquaculturedelight:fish_roll_medley" }
@@ -183,14 +176,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
+			rewards: [{
+				id: "40114EEF8661036A"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "4829B1AC00B20C4E"
-			rewards: [{
-				id: "5AF02D910A67EEEA"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "35D17383C325BAC3"
 				item: { count: 1, id: "aquaculturedelight:fried_perch_roll" }
@@ -198,14 +191,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
+			rewards: [{
+				id: "5AF02D910A67EEEA"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "1A9D7E931AF57186"
-			rewards: [{
-				id: "0474A360B9BA4494"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "34419AB6C372415C"
 				item: { count: 1, id: "aquaculturedelight:halaszle" }
@@ -213,14 +206,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
+			rewards: [{
+				id: "0474A360B9BA4494"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "2A58F6D76461D15A"
-			rewards: [{
-				id: "733C8561E49A8979"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "2EED8D3D7652D9AF"
 				item: { count: 1, id: "aquaculturedelight:halibut_with_tartar_sauce" }
@@ -228,14 +221,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
+			rewards: [{
+				id: "733C8561E49A8979"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "577E45AE1C2A4B82"
-			rewards: [{
-				id: "13A33FC68DF3FE1C"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "40958AE369C4D88C"
 				item: { count: 1, id: "aquaculturedelight:jellyfish_jelly" }
@@ -243,14 +236,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
+			rewards: [{
+				id: "13A33FC68DF3FE1C"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "7A4F6BFE806E8DD1"
-			rewards: [{
-				id: "652E46C84C7378F0"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "497EE592F192BC78"
 				item: { count: 1, id: "aquaculturedelight:large_fish_with_vegetables" }
@@ -258,14 +251,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
+			rewards: [{
+				id: "652E46C84C7378F0"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "5ED77C981D3A1200"
-			rewards: [{
-				id: "56D69A644FAA1E5E"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "72E2FF9556A5B164"
 				item: { count: 1, id: "aquaculturedelight:neptunium_knife" }
@@ -273,14 +266,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
+			rewards: [{
+				id: "56D69A644FAA1E5E"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "1A9A2B1A6654CBC9"
-			rewards: [{
-				id: "2FB114D94659E8E6"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "70A0AD3B66275597"
 				item: { count: 1, id: "aquaculturedelight:poor_fisher_chowder" }
@@ -288,14 +281,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
+			rewards: [{
+				id: "2FB114D94659E8E6"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "2A55954B9F3E5EE0"
-			rewards: [{
-				id: "183DCA6CD06D4C1E"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "2837FBEE495155B4"
 				item: { count: 1, id: "aquaculturedelight:raw_fish_fillet_roll" }
@@ -303,14 +296,14 @@
 			}]
 			x: -4.0d
 			y: 1.6d
+			rewards: [{
+				id: "183DCA6CD06D4C1E"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "3894EE82806792B7"
-			rewards: [{
-				id: "170AC630EDFEE287"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "264E24AD3ECA6DFA"
 				item: { count: 1, id: "aquaculturedelight:rollmops" }
@@ -318,14 +311,14 @@
 			}]
 			x: -2.0d
 			y: 1.6d
+			rewards: [{
+				id: "170AC630EDFEE287"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "094BED4EA93E645B"
-			rewards: [{
-				id: "0CDD8C128171EE26"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "3DBB2AFA71A7286F"
 				item: { count: 1, id: "aquaculturedelight:tuna_spaghetti" }
@@ -333,14 +326,14 @@
 			}]
 			x: 0.0d
 			y: 1.6d
-		}
-		{
-			id: "41374DDA428297E3"
 			rewards: [{
-				id: "149C6B48420F1880"
+				id: "0CDD8C128171EE26"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "41374DDA428297E3"
 			tasks: [{
 				id: "285D2DB404890C15"
 				item: { count: 1, id: "aquaculturedelight:turtle_meat_dish" }
@@ -348,14 +341,14 @@
 			}]
 			x: 2.0d
 			y: 1.6d
+			rewards: [{
+				id: "149C6B48420F1880"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "34D5D3978EFCD6DC"
-			rewards: [{
-				id: "01EEBEE7483DEE9D"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "716478EE4D0499C9"
 				item: { count: 1, id: "aquaculturedelight:unusual_fish_soup" }
@@ -363,6 +356,11 @@
 			}]
 			x: 4.0d
 			y: 1.6d
+			rewards: [{
+				id: "01EEBEE7483DEE9D"
+				type: "xp"
+				xp: 10
+			}]
 		}
 	]
 }

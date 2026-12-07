@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "undergarden"
 	group: "49288E17E9D90688"
-	icon: {
-		id: "undergarden:catalyst"
-	}
+	icon: { id: "undergarden:catalyst" }
 	id: "4B6693351BB5D7E2"
 	images: [{
 		height: 3.52d
@@ -16,16 +14,11 @@
 		x: -2.0d
 		y: -14.05d
 	}]
-	order_index: 5
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{
 			id: "0EA9248275FFC53D"
-			rewards: [{
-				id: "3A633D89492D986D"
-				type: "xp"
-				xp: 18
-			}]
 			tasks: [{
 				id: "71CB136401D6A94C"
 				item: { count: 1, id: "undergarden:catalyst" }
@@ -33,18 +26,16 @@
 			}]
 			x: 6.0d
 			y: -4.8d
+			rewards: [{
+				id: "3A633D89492D986D"
+				type: "xp"
+				xp: 18
+			}]
 		}
 		{
 			dependencies: ["0EA9248275FFC53D"]
-			icon: {
-				id: "undergarden:deepturf_block"
-			}
+			icon: { id: "undergarden:deepturf_block" }
 			id: "71510A74BBE9C675"
-			rewards: [{
-				id: "44B2150095D112DC"
-				type: "xp"
-				xp: 23
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/enter_undergarden"
 				criterion: ""
@@ -53,11 +44,14 @@
 			}]
 			x: 8.0d
 			y: -4.8d
+			rewards: [{
+				id: "44B2150095D112DC"
+				type: "xp"
+				xp: 23
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:smogstem_log"
-			}
+			icon: { id: "undergarden:smogstem_log" }
 			id: "0C361CF4C7BB69F6"
 			rewards: [
 				{
@@ -214,11 +208,6 @@
 		{
 			dependencies: ["0C361CF4C7BB69F6"]
 			id: "2E11623463E968FD"
-			rewards: [{
-				id: "2778CCE571B44EA7"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [
 				{
 					id: "0619B9127B920155"
@@ -238,17 +227,15 @@
 			]
 			x: 12.0d
 			y: -8.0d
+			rewards: [{
+				id: "2778CCE571B44EA7"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:wigglewood_log"
-			}
+			icon: { id: "undergarden:wigglewood_log" }
 			id: "4632B00CEEE38DC1"
-			rewards: [{
-				id: "37063FC4EA9845E0"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				biome: "undergarden:wigglewood_forest"
 				id: "772A8405CDC9B508"
@@ -256,17 +243,15 @@
 			}]
 			x: 2.0d
 			y: -1.6d
+			rewards: [{
+				id: "37063FC4EA9845E0"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:deepturf_block"
-			}
+			icon: { id: "undergarden:deepturf_block" }
 			id: "59304D05DD2B7550"
-			rewards: [{
-				id: "01656DEA0E9A3917"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				biome: "undergarden:dense_forest"
 				id: "336B32E18FE736F1"
@@ -274,17 +259,15 @@
 			}]
 			x: -2.0d
 			y: -1.6d
+			rewards: [{
+				id: "01656DEA0E9A3917"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:grongle_log"
-			}
+			icon: { id: "undergarden:grongle_log" }
 			id: "1DCDF02E0E8E2329"
-			rewards: [{
-				id: "45DF7A93ED6FEA43"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				biome: "undergarden:gronglegrowth"
 				id: "371D85D7C64E73AF"
@@ -292,17 +275,15 @@
 			}]
 			x: 0.0d
 			y: -1.6d
-		}
-		{
-			icon: {
-				id: "undergarden:depthrock_bricks"
-			}
-			id: "2DE87A90BE84762B"
 			rewards: [{
-				id: "54C78E65F6359FA8"
+				id: "45DF7A93ED6FEA43"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			icon: { id: "undergarden:depthrock_bricks" }
+			id: "2DE87A90BE84762B"
 			tasks: [{
 				biome: "undergarden:forgotten_field"
 				id: "6B8CD79AE661BB3D"
@@ -310,17 +291,15 @@
 			}]
 			x: 10.0d
 			y: -1.6d
+			rewards: [{
+				id: "54C78E65F6359FA8"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:blood_mushroom_cap"
-			}
+			icon: { id: "undergarden:blood_mushroom_cap" }
 			id: "5270344F1888DF20"
-			rewards: [{
-				id: "3B1A27C03AC5547B"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				biome: "undergarden:blood_mushroom_bog"
 				id: "078AA8DD755892AE"
@@ -328,17 +307,15 @@
 			}]
 			x: 8.0d
 			y: -1.6d
+			rewards: [{
+				id: "3B1A27C03AC5547B"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:indigo_mushroom_cap"
-			}
+			icon: { id: "undergarden:indigo_mushroom_cap" }
 			id: "3F51F793E2E90528"
-			rewards: [{
-				id: "2CD56992A5581AFC"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				biome: "undergarden:indigo_mushroom_bog"
 				id: "5FC75529E9972E41"
@@ -346,17 +323,15 @@
 			}]
 			x: 6.0d
 			y: -1.6d
+			rewards: [{
+				id: "2CD56992A5581AFC"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:ink_mushroom_cap"
-			}
+			icon: { id: "undergarden:ink_mushroom_cap" }
 			id: "3DC0F2F0309E6043"
-			rewards: [{
-				id: "37816F30EC1FE132"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				biome: "undergarden:ink_mushroom_bog"
 				id: "72F92DB5091C547B"
@@ -364,17 +339,15 @@
 			}]
 			x: -4.0d
 			y: -1.6d
+			rewards: [{
+				id: "37816F30EC1FE132"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:veil_mushroom_cap"
-			}
+			icon: { id: "undergarden:veil_mushroom_cap" }
 			id: "2E1CC0D444AB26D8"
-			rewards: [{
-				id: "2D64CC200F6E50B0"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				biome: "undergarden:veil_mushroom_bog"
 				id: "6467202AB0686F39"
@@ -382,17 +355,15 @@
 			}]
 			x: 4.0d
 			y: -1.6d
+			rewards: [{
+				id: "2D64CC200F6E50B0"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:ashen_deepturf_block"
-			}
+			icon: { id: "undergarden:ashen_deepturf_block" }
 			id: "4CDD34ADB78D8387"
-			rewards: [{
-				id: "7501D9FC2C2F3456"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [{
 				biome: "undergarden:smog_spires"
 				id: "3C3092066E3BE66F"
@@ -400,6 +371,11 @@
 			}]
 			x: 14.0d
 			y: -11.2d
+			rewards: [{
+				id: "7501D9FC2C2F3456"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
 			dependencies: ["4CDD34ADB78D8387"]
@@ -502,15 +478,8 @@
 			y: -9.6d
 		}
 		{
-			icon: {
-				id: "undergarden:glitterkelp"
-			}
+			icon: { id: "undergarden:glitterkelp" }
 			id: "70409BF93A087EC9"
-			rewards: [{
-				id: "70DA35174C63424A"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [{
 				biome: "undergarden:ancient_sea"
 				id: "634EE3C8DE96E2B5"
@@ -518,6 +487,11 @@
 			}]
 			x: 14.0d
 			y: -4.8d
+			rewards: [{
+				id: "70DA35174C63424A"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
 			dependencies: ["70409BF93A087EC9"]
@@ -558,15 +532,8 @@
 			y: -4.8d
 		}
 		{
-			icon: {
-				id: "undergarden:sediment"
-			}
+			icon: { id: "undergarden:sediment" }
 			id: "35C40B3B6B5ACB73"
-			rewards: [{
-				id: "012AE74ADD60C4F7"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				biome: "undergarden:dead_sea"
 				id: "6762DB76169C1394"
@@ -574,17 +541,15 @@
 			}]
 			x: -4.0d
 			y: 0.0d
+			rewards: [{
+				id: "012AE74ADD60C4F7"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:depthrock"
-			}
+			icon: { id: "undergarden:depthrock" }
 			id: "2B6FE90F9D1F5C01"
-			rewards: [{
-				id: "1AE3FE2E79C2E811"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				biome: "undergarden:barren_abyss"
 				id: "7EDBCB35E5C6B860"
@@ -592,17 +557,15 @@
 			}]
 			x: 12.0d
 			y: -1.6d
+			rewards: [{
+				id: "1AE3FE2E79C2E811"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:shiverstone"
-			}
+			icon: { id: "undergarden:shiverstone" }
 			id: "64E72EEE2A52183E"
-			rewards: [{
-				id: "23A4B9CA0F92E193"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [{
 				biome: "undergarden:icy_sea"
 				id: "6A1E6FB6F2606176"
@@ -610,15 +573,15 @@
 			}]
 			x: 10.0d
 			y: -4.8d
+			rewards: [{
+				id: "23A4B9CA0F92E193"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
 			dependencies: ["64E72EEE2A52183E"]
 			id: "54C323FF161B80DE"
-			rewards: [{
-				id: "760EA9205C9EEBBA"
-				type: "xp"
-				xp: 20
-			}]
 			tasks: [
 				{
 					id: "4475E43A255960EE"
@@ -643,17 +606,15 @@
 			]
 			x: 12.0d
 			y: -4.8d
+			rewards: [{
+				id: "760EA9205C9EEBBA"
+				type: "xp"
+				xp: 20
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:frozen_deepturf_block"
-			}
+			icon: { id: "undergarden:frozen_deepturf_block" }
 			id: "7A0FD7255518983D"
-			rewards: [{
-				id: "07E371D4BFFA816A"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				biome: "undergarden:frostfields"
 				id: "25CBAF9435588ECC"
@@ -661,17 +622,15 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-		}
-		{
-			icon: {
-				id: "undergarden:shiverstone_bricks"
-			}
-			id: "1C99EFFF9F578985"
 			rewards: [{
-				id: "171887577E3BFD28"
+				id: "07E371D4BFFA816A"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			icon: { id: "undergarden:shiverstone_bricks" }
+			id: "1C99EFFF9F578985"
 			tasks: [{
 				biome: "undergarden:frosty_smogstem_forest"
 				id: "3E3FAFA1593603E6"
@@ -679,17 +638,15 @@
 			}]
 			x: 6.0d
 			y: 0.0d
+			rewards: [{
+				id: "171887577E3BFD28"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:dreadrock"
-			}
+			icon: { id: "undergarden:dreadrock" }
 			id: "3661DD2831835D1D"
-			rewards: [{
-				id: "1AC4C699160E76F0"
-				type: "xp"
-				xp: 27
-			}]
 			tasks: [{
 				biome: "undergarden:depths"
 				id: "5BFE7B2358CE0369"
@@ -697,6 +654,11 @@
 			}]
 			x: 2.0d
 			y: -4.8d
+			rewards: [{
+				id: "1AC4C699160E76F0"
+				type: "xp"
+				xp: 27
+			}]
 		}
 		{
 			dependencies: ["3661DD2831835D1D"]
@@ -763,11 +725,6 @@
 		{
 			dependencies: ["3661DD2831835D1D"]
 			id: "6DE00D9E2EA2038C"
-			rewards: [{
-				id: "448709800E5C9205"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [
 				{
 					id: "4CA87818AE276D6C"
@@ -782,17 +739,15 @@
 			]
 			x: 4.0d
 			y: -3.2d
+			rewards: [{
+				id: "448709800E5C9205"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:utherium_growth"
-			}
+			icon: { id: "undergarden:utherium_growth" }
 			id: "7E21A6B76054AA24"
-			rewards: [{
-				id: "5F1A560480198821"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				biome: "undergarden:infected_depths"
 				id: "726B15D167D616A6"
@@ -800,17 +755,15 @@
 			}]
 			x: -2.0d
 			y: 0.0d
+			rewards: [{
+				id: "5F1A560480198821"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:puff_mushroom_cap"
-			}
+			icon: { id: "undergarden:puff_mushroom_cap" }
 			id: "3059DF6EE0EC0DEA"
-			rewards: [{
-				id: "023469326A1CF387"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				biome: "undergarden:puff_mushroom_forest"
 				id: "48DA84E1FCC20B17"
@@ -818,17 +771,15 @@
 			}]
 			x: 2.0d
 			y: 0.0d
+			rewards: [{
+				id: "023469326A1CF387"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
-			icon: {
-				id: "undergarden:rogdoric_ancient_root"
-			}
+			icon: { id: "undergarden:rogdoric_ancient_root" }
 			id: "2113F410E6A60526"
-			rewards: [{
-				id: "4E0221E87DF35140"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				biome: "undergarden:rogdorium_grove"
 				id: "09E17A3D02C66D94"
@@ -836,14 +787,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
+			rewards: [{
+				id: "4E0221E87DF35140"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "5068430F4F7E2353"
-			rewards: [{
-				id: "11A776EAD09CEA5E"
-				type: "xp"
-				xp: 39
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -853,15 +804,15 @@
 			}]
 			x: 2.0d
 			y: -8.0d
+			rewards: [{
+				id: "11A776EAD09CEA5E"
+				type: "xp"
+				xp: 39
+			}]
 		}
 		{
 			dependencies: ["5068430F4F7E2353"]
 			id: "7C376942DA543B3D"
-			rewards: [{
-				id: "457A6F7ECB501B0C"
-				type: "xp"
-				xp: 18
-			}]
 			tasks: [{
 				id: "76D2A7B728B0F89F"
 				item: { count: 1, id: "undergarden:cloggrum_helmet" }
@@ -869,15 +820,15 @@
 			}]
 			x: 4.0d
 			y: -11.2d
+			rewards: [{
+				id: "457A6F7ECB501B0C"
+				type: "xp"
+				xp: 18
+			}]
 		}
 		{
 			dependencies: ["5068430F4F7E2353"]
 			id: "59E23C5B38E6D772"
-			rewards: [{
-				id: "605908A58F299B5A"
-				type: "xp"
-				xp: 16
-			}]
 			tasks: [{
 				id: "09CE49907F7DCAEF"
 				item: { count: 1, id: "undergarden:cloggrum_chestplate" }
@@ -885,15 +836,15 @@
 			}]
 			x: 4.0d
 			y: -9.6d
+			rewards: [{
+				id: "605908A58F299B5A"
+				type: "xp"
+				xp: 16
+			}]
 		}
 		{
 			dependencies: ["5068430F4F7E2353"]
 			id: "46294DA439C340B3"
-			rewards: [{
-				id: "31369137989F86BA"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "2AC84AAEAF46F7F0"
 				item: { count: 1, id: "undergarden:cloggrum_leggings" }
@@ -901,15 +852,15 @@
 			}]
 			x: 4.0d
 			y: -8.0d
+			rewards: [{
+				id: "31369137989F86BA"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			dependencies: ["5068430F4F7E2353"]
 			id: "224D58B381866856"
-			rewards: [{
-				id: "5CFA0C4A795597D5"
-				type: "xp"
-				xp: 18
-			}]
 			tasks: [{
 				id: "713AC728878C176B"
 				item: { count: 1, id: "undergarden:cloggrum_boots" }
@@ -917,14 +868,14 @@
 			}]
 			x: 4.0d
 			y: -6.4d
+			rewards: [{
+				id: "5CFA0C4A795597D5"
+				type: "xp"
+				xp: 18
+			}]
 		}
 		{
 			id: "7BC70FFDD9CF7A0C"
-			rewards: [{
-				id: "005BE0EFB0BB83CF"
-				type: "xp"
-				xp: 35
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -934,15 +885,15 @@
 			}]
 			x: 6.0d
 			y: -8.0d
+			rewards: [{
+				id: "005BE0EFB0BB83CF"
+				type: "xp"
+				xp: 35
+			}]
 		}
 		{
 			dependencies: ["7BC70FFDD9CF7A0C"]
 			id: "3C745ADEEFB73578"
-			rewards: [{
-				id: "6D43374D2BB806DE"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "16D89B5210CD2412"
 				item: { count: 1, id: "undergarden:froststeel_helmet" }
@@ -950,15 +901,15 @@
 			}]
 			x: 8.0d
 			y: -11.2d
+			rewards: [{
+				id: "6D43374D2BB806DE"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			dependencies: ["7BC70FFDD9CF7A0C"]
 			id: "7F78961BCA6CD66C"
-			rewards: [{
-				id: "7E7C30736F7FDCE1"
-				type: "xp"
-				xp: 16
-			}]
 			tasks: [{
 				id: "07FBE20611F034D4"
 				item: { count: 1, id: "undergarden:froststeel_chestplate" }
@@ -966,15 +917,15 @@
 			}]
 			x: 8.0d
 			y: -9.6d
+			rewards: [{
+				id: "7E7C30736F7FDCE1"
+				type: "xp"
+				xp: 16
+			}]
 		}
 		{
 			dependencies: ["7BC70FFDD9CF7A0C"]
 			id: "7818CC625F952F9C"
-			rewards: [{
-				id: "151E85DB4C57AB58"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "574B6D2C865A2A3E"
 				item: { count: 1, id: "undergarden:froststeel_leggings" }
@@ -982,15 +933,15 @@
 			}]
 			x: 8.0d
 			y: -8.0d
+			rewards: [{
+				id: "151E85DB4C57AB58"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			dependencies: ["7BC70FFDD9CF7A0C"]
 			id: "62588B04CEF605C9"
-			rewards: [{
-				id: "77513FF05A42B09A"
-				type: "xp"
-				xp: 17
-			}]
 			tasks: [{
 				id: "67EAFC39FB95C97F"
 				item: { count: 1, id: "undergarden:froststeel_boots" }
@@ -998,14 +949,14 @@
 			}]
 			x: 8.0d
 			y: -6.4d
+			rewards: [{
+				id: "77513FF05A42B09A"
+				type: "xp"
+				xp: 17
+			}]
 		}
 		{
 			id: "07EA9CD6359D61D6"
-			rewards: [{
-				id: "13DF287F55D80FB6"
-				type: "xp"
-				xp: 21
-			}]
 			tasks: [{
 				id: "0806D8FB87E9D220"
 				item: { count: 1, id: "undergarden:utheric_shard" }
@@ -1013,18 +964,15 @@
 			}]
 			x: -14.0d
 			y: 6.4d
+			rewards: [{
+				id: "13DF287F55D80FB6"
+				type: "xp"
+				xp: 21
+			}]
 		}
 		{
-			dependencies: [
-				"326762FF01D88FBC"
-				"07EA9CD6359D61D6"
-			]
+			dependencies: ["326762FF01D88FBC" "07EA9CD6359D61D6"]
 			id: "18501BF7D7376AB4"
-			rewards: [{
-				id: "73752398FBDE040B"
-				type: "xp"
-				xp: 27
-			}]
 			tasks: [{
 				id: "3E1CEFBB76A2EBF7"
 				item: { count: 1, id: "undergarden:infuser" }
@@ -1032,6 +980,11 @@
 			}]
 			x: -14.0d
 			y: 8.0d
+			rewards: [{
+				id: "73752398FBDE040B"
+				type: "xp"
+				xp: 27
+			}]
 		}
 		{
 			dependencies: ["18501BF7D7376AB4"]
@@ -1061,11 +1014,6 @@
 		{
 			dependencies: ["0AE0705B3ABB1E85"]
 			id: "090FB982E164F982"
-			rewards: [{
-				id: "75DD4947C6C52F73"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
 				id: "40244C179A6DB25E"
 				item: { count: 1, id: "undergarden:utherium_helmet" }
@@ -1073,15 +1021,15 @@
 			}]
 			x: -12.0d
 			y: 11.2d
+			rewards: [{
+				id: "75DD4947C6C52F73"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["0AE0705B3ABB1E85"]
 			id: "62A52AF516013892"
-			rewards: [{
-				id: "5E7892B69ACE20D3"
-				type: "xp"
-				xp: 22
-			}]
 			tasks: [{
 				id: "6F299CEE9474315D"
 				item: { count: 1, id: "undergarden:utherium_chestplate" }
@@ -1089,15 +1037,15 @@
 			}]
 			x: -16.0d
 			y: 11.2d
+			rewards: [{
+				id: "5E7892B69ACE20D3"
+				type: "xp"
+				xp: 22
+			}]
 		}
 		{
 			dependencies: ["0AE0705B3ABB1E85"]
 			id: "4C1768CE185F80D2"
-			rewards: [{
-				id: "6220879CF4853EB8"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
 				id: "3B15C5EACE8F46C4"
 				item: { count: 1, id: "undergarden:utherium_leggings" }
@@ -1105,15 +1053,15 @@
 			}]
 			x: -12.0d
 			y: 9.6d
+			rewards: [{
+				id: "6220879CF4853EB8"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["0AE0705B3ABB1E85"]
 			id: "0EB8B1EF5CF81D93"
-			rewards: [{
-				id: "4F52B42B82E9F148"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [{
 				id: "6CDEB8B77E4FB065"
 				item: { count: 1, id: "undergarden:utherium_boots" }
@@ -1121,14 +1069,14 @@
 			}]
 			x: -14.0d
 			y: 11.2d
+			rewards: [{
+				id: "4F52B42B82E9F148"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
 			id: "79CC4BEDBF44E1EC"
-			rewards: [{
-				id: "071BBAA620BD3B67"
-				type: "xp"
-				xp: 20
-			}]
 			tasks: [{
 				id: "305B75BB18A6EE54"
 				item: { count: 1, id: "undergarden:forgotten_nugget" }
@@ -1136,15 +1084,15 @@
 			}]
 			x: -18.0d
 			y: 6.4d
+			rewards: [{
+				id: "071BBAA620BD3B67"
+				type: "xp"
+				xp: 20
+			}]
 		}
 		{
 			dependencies: ["79CC4BEDBF44E1EC"]
 			id: "326762FF01D88FBC"
-			rewards: [{
-				id: "5EF4C9505AAFD6E3"
-				type: "xp"
-				xp: 29
-			}]
 			tasks: [{
 				id: "1B078D8E27BACBD6"
 				item: { count: 1, id: "undergarden:forgotten_ingot" }
@@ -1152,15 +1100,15 @@
 			}]
 			x: -16.0d
 			y: 6.4d
+			rewards: [{
+				id: "5EF4C9505AAFD6E3"
+				type: "xp"
+				xp: 29
+			}]
 		}
 		{
 			dependencies: ["326762FF01D88FBC"]
 			id: "7530133ADE5E3A9F"
-			rewards: [{
-				id: "1063F37ED6DE6186"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [
 				{
 					id: "641EBA1223063AC7"
@@ -1180,6 +1128,11 @@
 			]
 			x: -16.0d
 			y: 8.0d
+			rewards: [{
+				id: "1063F37ED6DE6186"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
 			id: "50AEA6C0716D55BD"
@@ -1209,11 +1162,6 @@
 		{
 			dependencies: ["50AEA6C0716D55BD"]
 			id: "6017B55BD1EAFE19"
-			rewards: [{
-				id: "5BF489B605D0376F"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/all_undergarden_biomes"
 				criterion: ""
@@ -1222,6 +1170,11 @@
 			}]
 			x: -14.0d
 			y: -1.6d
+			rewards: [{
+				id: "5BF489B605D0376F"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
 			dependencies: ["50AEA6C0716D55BD"]
@@ -1250,11 +1203,6 @@
 		{
 			dependencies: ["78D9929AC4434232"]
 			id: "7E57039AB38389C1"
-			rewards: [{
-				id: "7204C410635B66D1"
-				type: "xp"
-				xp: 35
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/cloggrum_battleaxe"
 				criterion: ""
@@ -1263,15 +1211,15 @@
 			}]
 			x: -6.0d
 			y: -3.2d
+			rewards: [{
+				id: "7204C410635B66D1"
+				type: "xp"
+				xp: 35
+			}]
 		}
 		{
 			dependencies: ["7E57039AB38389C1"]
 			id: "2AB1116B20A178E5"
-			rewards: [{
-				id: "333262F00D10B1DD"
-				type: "xp"
-				xp: 32
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/forgotten_battleaxe"
 				criterion: ""
@@ -1280,15 +1228,15 @@
 			}]
 			x: -6.0d
 			y: -4.8d
+			rewards: [{
+				id: "333262F00D10B1DD"
+				type: "xp"
+				xp: 32
+			}]
 		}
 		{
 			dependencies: ["50AEA6C0716D55BD"]
 			id: "5A56FB884BE66851"
-			rewards: [{
-				id: "3D999B594E733745"
-				type: "xp"
-				xp: 26
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/catch_gwibling"
 				criterion: ""
@@ -1297,15 +1245,15 @@
 			}]
 			x: -14.0d
 			y: -3.2d
+			rewards: [{
+				id: "3D999B594E733745"
+				type: "xp"
+				xp: 26
+			}]
 		}
 		{
 			dependencies: ["78D9929AC4434232"]
 			id: "7FF57B129873D589"
-			rewards: [{
-				id: "6E39568792748218"
-				type: "xp"
-				xp: 34
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/kill_forgotten_guardian"
 				criterion: ""
@@ -1314,15 +1262,15 @@
 			}]
 			x: -8.0d
 			y: -4.8d
+			rewards: [{
+				id: "6E39568792748218"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			dependencies: ["7FF57B129873D589"]
 			id: "6D47272FB2ECE87F"
-			rewards: [{
-				id: "570F7913C89887CF"
-				type: "xp"
-				xp: 39
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/forgotten_ingot"
 				criterion: ""
@@ -1331,15 +1279,15 @@
 			}]
 			x: -8.0d
 			y: -6.4d
+			rewards: [{
+				id: "570F7913C89887CF"
+				type: "xp"
+				xp: 39
+			}]
 		}
 		{
 			dependencies: ["6D47272FB2ECE87F"]
 			id: "662318423462A7E9"
-			rewards: [{
-				id: "6ACF20B437A75D34"
-				type: "xp"
-				xp: 40
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/forgotten_tools"
 				criterion: ""
@@ -1348,17 +1296,28 @@
 			}]
 			x: -10.0d
 			y: -6.4d
+			rewards: [{
+				id: "6ACF20B437A75D34"
+				type: "xp"
+				xp: 40
+			}]
 		}
 		{
 			dependencies: ["662318423462A7E9"]
 			id: "4B089F34345AC435"
+			tasks: [{
+				advancement: "undergarden:undergarden/summon_minion"
+				criterion: ""
+				id: "2C094CE4284E63E3"
+				type: "advancement"
+			}]
+			x: -10.0d
+			y: -4.8d
 			rewards: [
 				{
+					count: 1
 					id: "4F16B57F593CB3E5"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -1368,23 +1327,10 @@
 					xp: 34
 				}
 			]
-			tasks: [{
-				advancement: "undergarden:undergarden/summon_minion"
-				criterion: ""
-				id: "2C094CE4284E63E3"
-				type: "advancement"
-			}]
-			x: -10.0d
-			y: -4.8d
 		}
 		{
 			dependencies: ["50AEA6C0716D55BD"]
 			id: "50228F3545B9ACD7"
-			rewards: [{
-				id: "7185A13E2E8D4279"
-				type: "xp"
-				xp: 32
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/kill_rotling"
 				criterion: ""
@@ -1393,15 +1339,15 @@
 			}]
 			x: -12.0d
 			y: 0.0d
+			rewards: [{
+				id: "7185A13E2E8D4279"
+				type: "xp"
+				xp: 32
+			}]
 		}
 		{
 			dependencies: ["50228F3545B9ACD7"]
 			id: "5915A068125CD6C7"
-			rewards: [{
-				id: "2EAC0E932B0B72C0"
-				type: "xp"
-				xp: 34
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/kill_all_rotspawn"
 				criterion: ""
@@ -1410,15 +1356,15 @@
 			}]
 			x: -10.0d
 			y: 0.0d
+			rewards: [{
+				id: "2EAC0E932B0B72C0"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			dependencies: ["5915A068125CD6C7"]
 			id: "606C2FC906510B96"
-			rewards: [{
-				id: "3EBF8A85F7C8AA2E"
-				type: "xp"
-				xp: 34
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/shard_torch"
 				criterion: ""
@@ -1427,16 +1373,16 @@
 			}]
 			x: -8.0d
 			y: 1.6d
+			rewards: [{
+				id: "3EBF8A85F7C8AA2E"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			dependencies: ["50AEA6C0716D55BD"]
 			id: "36DDA9BD9173D7E9"
 			optional: true
-			rewards: [{
-				id: "30CCB04AF4F71F76"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/kill_scintling"
 				criterion: ""
@@ -1445,6 +1391,11 @@
 			}]
 			x: -10.0d
 			y: -3.2d
+			rewards: [{
+				id: "30CCB04AF4F71F76"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["50AEA6C0716D55BD"]
@@ -1473,11 +1424,6 @@
 		{
 			dependencies: ["1DE320EA70623873"]
 			id: "44634EA5F0529878"
-			rewards: [{
-				id: "68B2486528752B19"
-				type: "xp"
-				xp: 33
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/all_ore_blocks"
 				criterion: ""
@@ -1486,15 +1432,15 @@
 			}]
 			x: -16.0d
 			y: 0.0d
+			rewards: [{
+				id: "68B2486528752B19"
+				type: "xp"
+				xp: 33
+			}]
 		}
 		{
 			dependencies: ["44634EA5F0529878"]
 			id: "487753E044E6139F"
-			rewards: [{
-				id: "5290F2A055850301"
-				type: "xp"
-				xp: 33
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/cloggrum_armor"
 				criterion: ""
@@ -1503,6 +1449,11 @@
 			}]
 			x: -16.0d
 			y: 1.6d
+			rewards: [{
+				id: "5290F2A055850301"
+				type: "xp"
+				xp: 33
+			}]
 		}
 		{
 			dependencies: ["50AEA6C0716D55BD"]
@@ -1531,11 +1482,6 @@
 		{
 			dependencies: ["25B8BE3697803454"]
 			id: "748F06E968DA5CAD"
-			rewards: [{
-				id: "29D6F4841F368863"
-				type: "xp"
-				xp: 32
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/stack_of_gloomgourds"
 				criterion: ""
@@ -1544,6 +1490,11 @@
 			}]
 			x: -8.0d
 			y: -1.6d
+			rewards: [{
+				id: "29D6F4841F368863"
+				type: "xp"
+				xp: 32
+			}]
 		}
 		{
 			dependencies: ["748F06E968DA5CAD"]
@@ -1555,11 +1506,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "719F5EBFC21FAC5E"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -1583,11 +1532,6 @@
 		{
 			dependencies: ["14061DC7503FBA00"]
 			id: "457396C49D5ADB00"
-			rewards: [{
-				id: "1603971895C0D68A"
-				type: "xp"
-				xp: 36
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/shoot_slingshot"
 				criterion: ""
@@ -1596,6 +1540,11 @@
 			}]
 			x: -8.0d
 			y: 0.0d
+			rewards: [{
+				id: "1603971895C0D68A"
+				type: "xp"
+				xp: 36
+			}]
 		}
 		{
 			dependencies: ["14061DC7503FBA00"]
@@ -1607,11 +1556,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "5D5417472E961B45"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -1633,11 +1580,6 @@
 		{
 			dependencies: ["14061DC7503FBA00"]
 			id: "2C2D797FC0489A00"
-			rewards: [{
-				id: "16DE90EC1C42AFF5"
-				type: "xp"
-				xp: 32
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/shoot_slingshot_gronglet"
 				criterion: ""
@@ -1646,6 +1588,11 @@
 			}]
 			x: -6.0d
 			y: 1.6d
+			rewards: [{
+				id: "16DE90EC1C42AFF5"
+				type: "xp"
+				xp: 32
+			}]
 		}
 		{
 			dependencies: ["14061DC7503FBA00"]
@@ -1657,11 +1604,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "176A3FBBA7F1D668"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -1683,11 +1628,6 @@
 		{
 			dependencies: ["50AEA6C0716D55BD"]
 			id: "34BF75C8306F2CF7"
-			rewards: [{
-				id: "133A32459DE73F4B"
-				type: "xp"
-				xp: 28
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/underbeans"
 				criterion: ""
@@ -1696,15 +1636,15 @@
 			}]
 			x: -14.0d
 			y: 0.0d
+			rewards: [{
+				id: "133A32459DE73F4B"
+				type: "xp"
+				xp: 28
+			}]
 		}
 		{
 			dependencies: ["50AEA6C0716D55BD"]
 			id: "7F5523D03ACB553B"
-			rewards: [{
-				id: "70D3846A32484F62"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [{
 				advancement: "undergarden:undergarden/stoneborn_trade"
 				criterion: ""
@@ -1713,6 +1653,11 @@
 			}]
 			x: -12.0d
 			y: -3.2d
+			rewards: [{
+				id: "70D3846A32484F62"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
 			dependencies: ["50AEA6C0716D55BD"]

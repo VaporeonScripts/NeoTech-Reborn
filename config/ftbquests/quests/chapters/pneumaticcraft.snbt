@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "pneumaticcraft"
 	group: "10788EC10FFABF2A"
-	icon: {
-		id: "pneumaticcraft:compressed_iron_gear"
-	}
+	icon: { id: "pneumaticcraft:compressed_iron_gear" }
 	id: "7DEB25F143D101CC"
 	images: [{
 		height: 5.0d
@@ -16,7 +14,7 @@
 		x: -2.0d
 		y: -10.03d
 	}]
-	order_index: 4
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
@@ -199,12 +197,7 @@
 			y: -1.6d
 		}
 		{
-			dependencies: [
-				"2D12317C92E58AEC"
-				"09101C58F5EA5242"
-				"4E84C807543AFBA3"
-				"560B2C83B7DE350D"
-			]
+			dependencies: ["2D12317C92E58AEC" "09101C58F5EA5242" "4E84C807543AFBA3" "560B2C83B7DE350D"]
 			id: "6699ADB734C1C57B"
 			rewards: [
 				{
@@ -489,10 +482,7 @@
 			y: 1.6d
 		}
 		{
-			dependencies: [
-				"5C92808D99179762"
-				"121FCAED80755032"
-			]
+			dependencies: ["5C92808D99179762" "121FCAED80755032"]
 			id: "3B400A10672B862B"
 			rewards: [
 				{
@@ -616,10 +606,7 @@
 			y: 1.6d
 		}
 		{
-			dependencies: [
-				"241A984254DF5706"
-				"0C99C6407AC3FA74"
-			]
+			dependencies: ["241A984254DF5706" "0C99C6407AC3FA74"]
 			id: "5C92808D99179762"
 			rewards: [
 				{
@@ -711,11 +698,7 @@
 			y: 3.2d
 		}
 		{
-			dependencies: [
-				"025B973C8F1C68E1"
-				"1DA176B61FC02FF5"
-				"7B8CBE1F84888E6F"
-			]
+			dependencies: ["025B973C8F1C68E1" "1DA176B61FC02FF5" "7B8CBE1F84888E6F"]
 			id: "23C5DE3C94652080"
 			rewards: [
 				{
@@ -724,11 +707,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "555A205B487A5906"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -758,11 +739,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "19F610F7AC8F7385"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -978,11 +957,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "2796D6A35F72033F"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -1857,11 +1834,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "68628E4E8C28A482"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}

@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "end_remastered"
 	group: "49288E17E9D90688"
-	icon: {
-		id: "endrem:black_eye"
-	}
+	icon: { id: "endrem:black_eye" }
 	id: "2B9394F9032FA180"
 	images: [{
 		height: 5.6d
@@ -16,16 +14,13 @@
 		x: -1.28d
 		y: -14.3d
 	}]
-	order_index: 8
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{
 			id: "47A3730E13384555"
-			tasks: [{
-				id: "627FAC95776ED2A2"
-				type: "checkmark"
-			}]
-			x: 0.0d
+			tasks: [{ id: "627FAC95776ED2A2", type: "checkmark" }]
+			x: 0d
 			y: -10.5d
 		}
 		{
@@ -269,24 +264,7 @@
 			y: -6.93d
 		}
 		{
-			dependencies: [
-				"3BFB43C104E61B8B"
-				"2BA9D6F718EE0E2C"
-				"39FA841C487E43A5"
-				"014AD13428587D3C"
-				"12284FDF743FCDE2"
-				"144076FD8FAEF0A3"
-				"1E98B67B7E8A3C4B"
-				"42A446008222E32F"
-				"0F114D99DBBA3DC3"
-				"320E6412DD9108D7"
-				"147DB657B4C01331"
-				"2AA3764B6DD95F89"
-				"7ACB3B7E407EF010"
-				"1F51D5C177C88D2E"
-				"649F84B704E95DDB"
-				"6B070FADBF99D95B"
-			]
+			dependencies: ["3BFB43C104E61B8B" "2BA9D6F718EE0E2C" "39FA841C487E43A5" "014AD13428587D3C" "12284FDF743FCDE2" "144076FD8FAEF0A3" "1E98B67B7E8A3C4B" "42A446008222E32F" "0F114D99DBBA3DC3" "320E6412DD9108D7" "147DB657B4C01331" "2AA3764B6DD95F89" "7ACB3B7E407EF010" "1F51D5C177C88D2E" "649F84B704E95DDB" "6B070FADBF99D95B"]
 			id: "06EE5E4D92A40B5E"
 			rewards: [{
 				id: "28D44A019EF7CE66"
@@ -294,12 +272,9 @@
 				xp: 100
 			}]
 			shape: "hexagon"
-			tasks: [{
-				id: "6B5B141FA8C71558"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
+			tasks: [{ id: "6B5B141FA8C71558", type: "checkmark" }]
+			x: 0d
+			y: 0d
 		}
 	]
 }

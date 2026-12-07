@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "music_discs"
 	group: "7E64D61002F15440"
-	icon: {
-		id: "minecraft:jukebox"
-	}
+	icon: { id: "minecraft:jukebox" }
 	id: "6E5D34238268F0C2"
 	images: [{
 		height: 3.8d
@@ -16,16 +14,11 @@
 		x: 0.0d
 		y: -4.5d
 	}]
-	order_index: 0
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
 			id: "37136D3A987DA7C6"
-			rewards: [{
-				id: "13824F0BD7381745"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "03B63D3B6807EFA8"
 				item: { count: 1, id: "minecraft:music_disc_13" }
@@ -33,14 +26,16 @@
 			}]
 			x: -8.0d
 			y: -1.6d
-		}
-		{
-			id: "45F61C0596335D0F"
 			rewards: [{
-				id: "536E7E67D1DFA499"
+				id: "13824F0BD7381745"
 				type: "xp"
 				xp: 15
 			}]
+			subtitle: "Obtain Music Disc 13"
+			description: ["Find the &#00D9FF13&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire." "It also turns up in dungeon and mineshaft chests."]
+		}
+		{
+			id: "45F61C0596335D0F"
 			tasks: [{
 				id: "13526077CC2DE1CD"
 				item: { count: 1, id: "minecraft:music_disc_cat" }
@@ -48,14 +43,16 @@
 			}]
 			x: -6.0d
 			y: -1.6d
+			rewards: [{
+				id: "536E7E67D1DFA499"
+				type: "xp"
+				xp: 15
+			}]
+			subtitle: "Obtain Music Disc Cat"
+			description: ["Find the &#00D9FFCat&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire." "It also turns up in dungeon chests."]
 		}
 		{
 			id: "21B9DE3FF594FA45"
-			rewards: [{
-				id: "7ABEC93FECE6703E"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "66039A4009C6725E"
 				item: { count: 1, id: "minecraft:music_disc_blocks" }
@@ -63,14 +60,16 @@
 			}]
 			x: -4.0d
 			y: -1.6d
+			rewards: [{
+				id: "7ABEC93FECE6703E"
+				type: "xp"
+				xp: 12
+			}]
+			subtitle: "Obtain Music Disc Blocks"
+			description: ["Find the &#00D9FFBlocks&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
 		}
 		{
 			id: "30D6B1F91FB638C1"
-			rewards: [{
-				id: "16EE2A0D4637857F"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "6B6F94B9C9D468ED"
 				item: { count: 1, id: "minecraft:music_disc_chirp" }
@@ -78,14 +77,16 @@
 			}]
 			x: -2.0d
 			y: -1.6d
+			rewards: [{
+				id: "16EE2A0D4637857F"
+				type: "xp"
+				xp: 15
+			}]
+			subtitle: "Obtain Music Disc Chirp"
+			description: ["Find the &#00D9FFChirp&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
 		}
 		{
 			id: "001240F3EF282471"
-			rewards: [{
-				id: "498F052004CBD8A4"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "6C707A3EBBD2A6DF"
 				item: { count: 1, id: "minecraft:music_disc_far" }
@@ -93,14 +94,16 @@
 			}]
 			x: 0.0d
 			y: -1.6d
+			rewards: [{
+				id: "498F052004CBD8A4"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Obtain Music Disc Far"
+			description: ["Find the &#00D9FFFar&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
 		}
 		{
 			id: "2E2ED2FB6F533318"
-			rewards: [{
-				id: "34DB716D0E19FB68"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "015D6514B729D362"
 				item: { count: 1, id: "minecraft:music_disc_mall" }
@@ -108,14 +111,16 @@
 			}]
 			x: 2.0d
 			y: -1.6d
+			rewards: [{
+				id: "34DB716D0E19FB68"
+				type: "xp"
+				xp: 11
+			}]
+			subtitle: "Obtain Music Disc Mall"
+			description: ["Find the &#00D9FFMall&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
 		}
 		{
 			id: "3694E18A5BECA7CB"
-			rewards: [{
-				id: "49D0A247561FC44E"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "11A24E2EBF4E5CDE"
 				item: { count: 1, id: "minecraft:music_disc_mellohi" }
@@ -123,14 +128,16 @@
 			}]
 			x: 4.0d
 			y: -1.6d
-		}
-		{
-			id: "1F51BCEA863D8050"
 			rewards: [{
-				id: "52DFF69FFFCF1B54"
+				id: "49D0A247561FC44E"
 				type: "xp"
 				xp: 14
 			}]
+			subtitle: "Obtain Music Disc Mellohi"
+			description: ["Find the &#00D9FFMellohi&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
+		}
+		{
+			id: "1F51BCEA863D8050"
 			tasks: [{
 				id: "0DC721DDDF5AADBD"
 				item: { count: 1, id: "minecraft:music_disc_stal" }
@@ -138,14 +145,16 @@
 			}]
 			x: 6.0d
 			y: -1.6d
-		}
-		{
-			id: "4ED13E43CA6A963D"
 			rewards: [{
-				id: "7098F238A0F453C7"
+				id: "52DFF69FFFCF1B54"
 				type: "xp"
 				xp: 14
 			}]
+			subtitle: "Obtain Music Disc Stal"
+			description: ["Find the &#00D9FFStal&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
+		}
+		{
+			id: "4ED13E43CA6A963D"
 			tasks: [{
 				id: "5B1502662E2C492E"
 				item: { count: 1, id: "minecraft:music_disc_strad" }
@@ -153,14 +162,16 @@
 			}]
 			x: 8.0d
 			y: -1.6d
+			rewards: [{
+				id: "7098F238A0F453C7"
+				type: "xp"
+				xp: 14
+			}]
+			subtitle: "Obtain Music Disc Strad"
+			description: ["Find the &#00D9FFStrad&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
 		}
 		{
 			id: "52CB38CAD6FC7C19"
-			rewards: [{
-				id: "2C78348D9810066D"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "1B8FE0FDAD60D8EF"
 				item: { count: 1, id: "minecraft:music_disc_ward" }
@@ -168,14 +179,16 @@
 			}]
 			x: -8.0d
 			y: 0.0d
+			rewards: [{
+				id: "2C78348D9810066D"
+				type: "xp"
+				xp: 13
+			}]
+			subtitle: "Obtain Music Disc Ward"
+			description: ["Find the &#00D9FFWard&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
 		}
 		{
 			id: "15A266FD3813B256"
-			rewards: [{
-				id: "354C1A34DF8BB9D1"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "261571E6887ED869"
 				item: { count: 1, id: "minecraft:music_disc_11" }
@@ -183,14 +196,16 @@
 			}]
 			x: -6.0d
 			y: 0.0d
+			rewards: [{
+				id: "354C1A34DF8BB9D1"
+				type: "xp"
+				xp: 12
+			}]
+			subtitle: "Obtain Music Disc 11"
+			description: ["Find the &#00D9FF11&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
 		}
 		{
 			id: "2F8863FE62B8F318"
-			rewards: [{
-				id: "06EC272564BA507D"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "5A3150995591C5F0"
 				item: { count: 1, id: "minecraft:music_disc_creator_music_box" }
@@ -198,14 +213,16 @@
 			}]
 			x: -4.0d
 			y: 0.0d
-		}
-		{
-			id: "03D230EA5473B03F"
 			rewards: [{
-				id: "2632B4F5B934447E"
+				id: "06EC272564BA507D"
 				type: "xp"
 				xp: 11
 			}]
+			subtitle: "Obtain Music Disc Creator Music Box"
+			description: ["Find the &#00D9FFCreator Music Box&r music disc and play it in a jukebox." "Look in the pots lining the corridors of a &#00D9FFTrial Chamber&r. It is one of the rarest drops in the game."]
+		}
+		{
+			id: "03D230EA5473B03F"
 			tasks: [{
 				id: "15C4138A31528CED"
 				item: { count: 1, id: "minecraft:music_disc_wait" }
@@ -213,14 +230,16 @@
 			}]
 			x: -2.0d
 			y: 0.0d
+			rewards: [{
+				id: "2632B4F5B934447E"
+				type: "xp"
+				xp: 11
+			}]
+			subtitle: "Obtain Music Disc Wait"
+			description: ["Find the &#00D9FFWait&r music disc and play it in a jukebox." "Any creeper that dies to a skeleton's arrow drops one of the classic discs, so lure one into a skeleton's line of fire."]
 		}
 		{
 			id: "4E1CA3E48BAD2888"
-			rewards: [{
-				id: "467AE92A3D60CEB6"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "7333B805ED662A9D"
 				item: { count: 1, id: "minecraft:music_disc_creator" }
@@ -228,14 +247,16 @@
 			}]
 			x: 0.0d
 			y: 0.0d
+			rewards: [{
+				id: "467AE92A3D60CEB6"
+				type: "xp"
+				xp: 15
+			}]
+			subtitle: "Obtain Music Disc Creator"
+			description: ["Find the &#00D9FFCreator&r music disc and play it in a jukebox." "Open an &#00D9FFOminous Vault&r in a &#00D9FFTrial Chamber&r to have a chance at it."]
 		}
 		{
 			id: "0BD209565833C2E2"
-			rewards: [{
-				id: "7606BCD487892B33"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "0E70C6AE0151A7BC"
 				item: { count: 1, id: "minecraft:music_disc_precipice" }
@@ -243,14 +264,16 @@
 			}]
 			x: 2.0d
 			y: 0.0d
-		}
-		{
-			id: "1CE9C0DAE7FC637E"
 			rewards: [{
-				id: "20EDE4654F933548"
+				id: "7606BCD487892B33"
 				type: "xp"
 				xp: 10
 			}]
+			subtitle: "Obtain Music Disc Precipice"
+			description: ["Find the &#00D9FFPrecipice&r music disc and play it in a jukebox." "Open a regular Vault in a &#00D9FFTrial Chamber&r to have a chance at it."]
+		}
+		{
+			id: "1CE9C0DAE7FC637E"
 			tasks: [{
 				id: "394523816A974804"
 				item: { count: 1, id: "minecraft:music_disc_otherside" }
@@ -258,14 +281,16 @@
 			}]
 			x: 4.0d
 			y: 0.0d
+			rewards: [{
+				id: "20EDE4654F933548"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Obtain Music Disc Otherside"
+			description: ["Find the &#00D9FFOtherside&r music disc and play it in a jukebox." "Found in dungeons, strongholds and ancient cities."]
 		}
 		{
 			id: "2D256ACB9F5023CA"
-			rewards: [{
-				id: "7ABE61073D2A7AE5"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "1A8325CE24CC0A5C"
 				item: { count: 1, id: "minecraft:music_disc_relic" }
@@ -273,14 +298,16 @@
 			}]
 			x: 6.0d
 			y: 0.0d
+			rewards: [{
+				id: "7ABE61073D2A7AE5"
+				type: "xp"
+				xp: 11
+			}]
+			subtitle: "Obtain Music Disc Relic"
+			description: ["Find the &#00D9FFRelic&r music disc and play it in a jukebox." "Brush suspicious gravel in &#00D9FFTrail Ruins&r to uncover it."]
 		}
 		{
 			id: "04E52A67D5351CFD"
-			rewards: [{
-				id: "1F15AD5AE3184A85"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "5F594B45C5AFC055"
 				item: { count: 1, id: "minecraft:music_disc_5" }
@@ -288,14 +315,16 @@
 			}]
 			x: 8.0d
 			y: 0.0d
+			rewards: [{
+				id: "1F15AD5AE3184A85"
+				type: "xp"
+				xp: 15
+			}]
+			subtitle: "Obtain Music Disc 5"
+			description: ["Find the &#00D9FF5&r music disc and play it in a jukebox." "Collect nine &#00D9FFDisc Fragments&r from &#00D9FFAncient City&r chests and combine them in a crafting grid."]
 		}
 		{
 			id: "505ACD03E11564C3"
-			rewards: [{
-				id: "51958DAA782A6F19"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "64B1E5D5034FD512"
 				item: { count: 1, id: "minecraft:music_disc_pigstep" }
@@ -303,6 +332,13 @@
 			}]
 			x: -8.0d
 			y: 1.6d
+			rewards: [{
+				id: "51958DAA782A6F19"
+				type: "xp"
+				xp: 13
+			}]
+			subtitle: "Obtain Music Disc Pigstep"
+			description: ["Find the &#00D9FFPigstep&r music disc and play it in a jukebox." "Look in the chests of a &#00D9FFBastion Remnant&r in the Nether."]
 		}
 		{
 			id: "7222D7283AB5A383"
@@ -313,22 +349,22 @@
 			}]
 			tasks: [
 				{
-					id: "2537E46C71B2541F"
+					id: "FDEC65FE72129737"
 					item: { count: 1, id: "eternal_starlight:music_disc_whisper_of_the_stars" }
 					type: "item"
 				}
 				{
-					id: "4AFA241C99E1EADE"
+					id: "93548B905E5C7474"
 					item: { count: 1, id: "eternal_starlight:music_disc_dusk_o_ereyesterday" }
 					type: "item"
 				}
 				{
-					id: "2F77FF296C7983A8"
+					id: "D4D495104513E9A4"
 					item: { count: 1, id: "eternal_starlight:music_disc_tranquility" }
 					type: "item"
 				}
 				{
-					id: "0DA2248B81DD6243"
+					id: "89A5B1D8560D8297"
 					item: { count: 1, id: "eternal_starlight:music_disc_nest_ii" }
 					type: "item"
 				}
@@ -343,22 +379,22 @@
 					type: "item"
 				}
 				{
-					id: "456951B8C00D88F9"
+					id: "AB00CA3EE9896E77"
 					item: { count: 1, id: "eternal_starlight:music_disc_profundity" }
 					type: "item"
 				}
 				{
-					id: "23CB7D1E79BF536A"
+					id: "8C1A87369F4B56D2"
 					item: { count: 1, id: "eternal_starlight:music_disc_wailing_well" }
 					type: "item"
 				}
 				{
-					id: "0709673C7529B0D9"
+					id: "99FB6EC663BC45C1"
 					item: { count: 1, id: "eternal_starlight:music_disc_stars_shining_upon_the_sea" }
 					type: "item"
 				}
 				{
-					id: "032227DDDCEC15FF"
+					id: "E06FC89649F9B43A"
 					item: { count: 1, id: "eternal_starlight:music_disc_les_iles_du_ciel" }
 					type: "item"
 				}
@@ -383,27 +419,27 @@
 					type: "item"
 				}
 				{
-					id: "6040C2CE1C433A97"
+					id: "DB589BDD1A845F0D"
 					item: { count: 1, id: "eternal_starlight:music_disc_optimized_option" }
 					type: "item"
 				}
 				{
-					id: "70596F55054E3FB8"
+					id: "FE0733F5BD72F56D"
 					item: { count: 1, id: "eternal_starlight:music_disc_mechanical_fossil" }
 					type: "item"
 				}
 				{
-					id: "722311E4EEAF8F33"
+					id: "E99662ADEEFE4237"
 					item: { count: 1, id: "eternal_starlight:music_disc_fake_light" }
 					type: "item"
 				}
 				{
-					id: "3853BA2A524A2192"
+					id: "D637D8F2005075E8"
 					item: { count: 1, id: "eternal_starlight:music_disc_tranquility_ii" }
 					type: "item"
 				}
 				{
-					id: "1AE7247A5E6201EC"
+					id: "93A9BA74A4AE0B71"
 					item: { count: 1, id: "eternal_starlight:music_disc_sacred_desert" }
 					type: "item"
 				}
@@ -418,12 +454,12 @@
 					type: "item"
 				}
 				{
-					id: "7074D6DAE9D2D3AB"
+					id: "A17739631B6EBFDD"
 					item: { count: 1, id: "eternal_starlight:music_disc_brisk" }
 					type: "item"
 				}
 				{
-					id: "03A9BF1BADBB518A"
+					id: "DEF04B77AA8323F6"
 					item: { count: 1, id: "eternal_starlight:music_disc_moonlight" }
 					type: "item"
 				}
@@ -433,11 +469,14 @@
 					type: "item"
 				}
 			]
-			x: -8.0d
+			x: -8d
 			y: 3.2d
+			title: "Eternal Starlight Discs"
+			subtitle: "Collect all 24 discs"
+			description: ["Collect all &#00D9AA24&r music discs added by &#FFA500Eternal Starlight&r and play them in a jukebox." "Discs: &#00D9FFWhisper of the Stars&r, &#00D9FFDusk O Ereyesterday&r, &#00D9FFTranquility&r, &#00D9FFNest II&r, &#00D9FFPosterity&r, &#00D9FFThe Thorny Reign&r, &#00D9FFProfundity&r, &#00D9FFWailing Well&r, &#00D9FFStars Shining Upon the Sea&r, &#00D9FFLes Iles Du Ciel&r, &#00D9FFSolaris&r, &#00D9FFDeep Blue&r, &#00D9FFThe Dark Side&r, &#00D9FFViridescent&r, &#00D9FFOptimized Option&r, &#00D9FFMechanical Fossil&r, &#00D9FFFake Light&r, &#00D9FFTranquility II&r, &#00D9FFSacred Desert&r, &#00D9FFSpirit&r, &#00D9FFEther Rain&r, &#00D9FFBrisk&r, &#00D9FFMoonlight&r, &#00D9FFNest&r."]
 		}
 		{
-			id: "4C3C6C2A1E4D3AE3"
+			id: "CFAE3E63D07DA479"
 			rewards: [{
 				id: "621E1360907F6085"
 				type: "xp"
@@ -450,7 +489,7 @@
 					type: "item"
 				}
 				{
-					id: "3E56F5C4F338B0FC"
+					id: "CD8D4C489635F071"
 					item: { count: 1, id: "the_bumblezone:music_disc_rivers_of_honey_moserao" }
 					type: "item"
 				}
@@ -465,27 +504,27 @@
 					type: "item"
 				}
 				{
-					id: "3919D0ACB331F19C"
+					id: "86A09D76939D412C"
 					item: { count: 1, id: "the_bumblezone:music_disc_string_like_a_bee" }
 					type: "item"
 				}
 				{
-					id: "4C12F601C83E4713"
+					id: "8BEEB02E138B7D01"
 					item: { count: 1, id: "the_bumblezone:music_disc_la_bee_da_loca" }
 					type: "item"
 				}
 				{
-					id: "6D7C4364D6EA3004"
+					id: "A96E030A8BE16EAB"
 					item: { count: 1, id: "the_bumblezone:music_disc_bee_laxing_with_the_hom_bees" }
 					type: "item"
 				}
 				{
-					id: "24E43788B9020D47"
+					id: "DE6D73444660AC57"
 					item: { count: 1, id: "the_bumblezone:music_disc_bee_ware_of_the_temple" }
 					type: "item"
 				}
 				{
-					id: "4F36393EE21478A3"
+					id: "B0A52A49C6610000"
 					item: { count: 1, id: "the_bumblezone:music_disc_knowing_renren" }
 					type: "item"
 				}
@@ -510,24 +549,27 @@
 					type: "item"
 				}
 				{
-					id: "35EB3F84B4BC1118"
+					id: "A8F5FE2337DDB564"
 					item: { count: 1, id: "the_bumblezone:music_disc_beenna_box" }
 					type: "item"
 				}
 			]
-			x: -6.0d
+			x: -6d
 			y: 3.2d
+			title: "The Bumblezone Discs"
+			subtitle: "Collect all 14 discs"
+			description: ["Collect all &#00D9AA14&r music discs added by &#FFA500The Bumblezone&r and play them in a jukebox." "Discs: &#00D9FFHoney Bee Rat Faced Boy&r, &#00D9FFRivers of Honey Moserao&r, &#00D9FFHive Speed Beepop&r, &#00D9FFPerzzona Hive&r, &#00D9FFString Like A Bee&r, &#00D9FFLa Bee Da Loca&r, &#00D9FFBee Laxing With the Hom Bees&r, &#00D9FFBee Ware of the Temple&r, &#00D9FFKnowing Renren&r, &#00D9FFRadiance Renren&r, &#00D9FFLife Renren&r, &#00D9FFA Last First Last&r, &#00D9FFDrowning In Despair&r, &#00D9FFBeenna Box&r."]
 		}
 		{
 			id: "606C035116A50459"
 			rewards: [{
-				id: "148E2C6136EA131F"
+				id: "8DF317B61FB70E89"
 				type: "xp"
 				xp: 60
 			}]
 			tasks: [
 				{
-					id: "6BF7B394E72B732C"
+					id: "CFBBA0942D90FE01"
 					item: { count: 1, id: "cataclysm:music_disc_netherite_monstrosity" }
 					type: "item"
 				}
@@ -547,7 +589,7 @@
 					type: "item"
 				}
 				{
-					id: "61BC546E1DB6F3BF"
+					id: "8F9275F3E2E66B7D"
 					item: { count: 1, id: "cataclysm:music_disc_the_leviathan" }
 					type: "item"
 				}
@@ -572,11 +614,14 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
+			x: -4d
 			y: 3.2d
+			title: "Cataclysm Discs"
+			subtitle: "Collect all 9 discs"
+			description: ["Collect all &#00D9AA9&r music discs added by &#FFA500Cataclysm&r and play them in a jukebox." "Discs: &#00D9FFNetherite Monstrosity&r, &#00D9FFEnder Guardian&r, &#00D9FFIgnis&r, &#00D9FFThe Harbinger&r, &#00D9FFThe Leviathan&r, &#00D9FFAncient Remnant&r, &#00D9FFScylla&r, &#00D9FFThe Cataclysmfarer&r, &#00D9FFMaledictus&r."]
 		}
 		{
-			id: "379BD05EC92D3C7D"
+			id: "9504EB52D57FA697"
 			rewards: [{
 				id: "1FF39DC862B95685"
 				type: "xp"
@@ -594,17 +639,17 @@
 					type: "item"
 				}
 				{
-					id: "64A44ED747F404CB"
+					id: "E1E3545B9628371E"
 					item: { count: 1, id: "luminousworld:music_disc_firebugs" }
 					type: "item"
 				}
 				{
-					id: "2FEDE5803BED72A1"
+					id: "A5B063E543C31538"
 					item: { count: 1, id: "luminousworld:music_disc_aerie" }
 					type: "item"
 				}
 				{
-					id: "1A616885B4D924B2"
+					id: "D38517C1445F9D7F"
 					item: { count: 1, id: "luminousworld:music_disc_submerged" }
 					type: "item"
 				}
@@ -619,7 +664,7 @@
 					type: "item"
 				}
 				{
-					id: "3867B97B96B53FDC"
+					id: "E76D8153CDA915FF"
 					item: { count: 1, id: "luminousworld:music_disc_amethyst" }
 					type: "item"
 				}
@@ -629,19 +674,22 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
+			x: -2d
 			y: 3.2d
+			title: "Luminous World Discs"
+			subtitle: "Collect all 9 discs"
+			description: ["Collect all &#00D9AA9&r music discs added by &#FFA500Luminous World&r and play them in a jukebox." "Discs: &#00D9FFFizz&r, &#00D9FFSunrise&r, &#00D9FFFirebugs&r, &#00D9FFAerie&r, &#00D9FFSubmerged&r, &#00D9FFBlizzard&r, &#00D9FFMedieval Sands&r, &#00D9FFAmethyst&r, &#00D9FFOs Piano&r."]
 		}
 		{
-			id: "3A2193C3D89DB41D"
+			id: "A9B81F92A759EE5B"
 			rewards: [{
-				id: "768BC7027988830B"
+				id: "CE6452DB9C47F4EE"
 				type: "xp"
 				xp: 60
 			}]
 			tasks: [
 				{
-					id: "6C903146554CF8E2"
+					id: "D111122F7F6CF171"
 					item: { count: 1, id: "quark:music_disc_endermosh" }
 					type: "item"
 				}
@@ -656,27 +704,27 @@
 					type: "item"
 				}
 				{
-					id: "6E135CE023506629"
+					id: "96E78E4257D99977"
 					item: { count: 1, id: "quark:music_disc_rain" }
 					type: "item"
 				}
 				{
-					id: "1FD1958332CD0D1C"
+					id: "A3F82949AD99260E"
 					item: { count: 1, id: "quark:music_disc_wind" }
 					type: "item"
 				}
 				{
-					id: "5F3CC8BBCD5D7F85"
+					id: "8CB2BE9FA0C21AA2"
 					item: { count: 1, id: "quark:music_disc_fire" }
 					type: "item"
 				}
 				{
-					id: "2943C9AD01BC7FC3"
+					id: "AD113EB45B4DEC1E"
 					item: { count: 1, id: "quark:music_disc_clock" }
 					type: "item"
 				}
 				{
-					id: "1D146B8EE95CF1F3"
+					id: "9AE35F008A9FE779"
 					item: { count: 1, id: "quark:music_disc_crickets" }
 					type: "item"
 				}
@@ -686,13 +734,16 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: 0d
 			y: 3.2d
+			title: "Quark Discs"
+			subtitle: "Collect all 9 discs"
+			description: ["Collect all &#00D9AA9&r music discs added by &#FFA500Quark&r and play them in a jukebox." "Discs: &#00D9FFEndermosh&r, &#00D9FFDrips&r, &#00D9FFOcean&r, &#00D9FFRain&r, &#00D9FFWind&r, &#00D9FFFire&r, &#00D9FFClock&r, &#00D9FFCrickets&r, &#00D9FFChatter&r."]
 		}
 		{
-			id: "3423AA6477293ACB"
+			id: "E2A7EB3E0DAB9490"
 			rewards: [{
-				id: "5038FB4ECE501123"
+				id: "D570C5E3E7FE266B"
 				type: "xp"
 				xp: 60
 			}]
@@ -703,17 +754,17 @@
 					type: "item"
 				}
 				{
-					id: "05055ECF674354C7"
+					id: "E661B021495A31C9"
 					item: { count: 1, id: "twilightforest:music_disc_steps" }
 					type: "item"
 				}
 				{
-					id: "473A11660093170F"
+					id: "D5AFE54494DED5DF"
 					item: { count: 1, id: "twilightforest:music_disc_superstitious" }
 					type: "item"
 				}
 				{
-					id: "54C1A32946F35E45"
+					id: "82907826EE88D23A"
 					item: { count: 1, id: "twilightforest:music_disc_home" }
 					type: "item"
 				}
@@ -723,12 +774,12 @@
 					type: "item"
 				}
 				{
-					id: "7E15D55E0E076C6A"
+					id: "ADB140C2268FCFFA"
 					item: { count: 1, id: "twilightforest:music_disc_findings" }
 					type: "item"
 				}
 				{
-					id: "0C26EC9B9ACA86B6"
+					id: "B422FFBF4994EA6A"
 					item: { count: 1, id: "twilightforest:music_disc_maker" }
 					type: "item"
 				}
@@ -738,13 +789,16 @@
 					type: "item"
 				}
 				{
-					id: "4831462E5DA8E016"
+					id: "E8A52C6DAF53638F"
 					item: { count: 1, id: "twilightforest:music_disc_motion" }
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 2d
 			y: 3.2d
+			title: "The Twilight Forest Discs"
+			subtitle: "Collect all 9 discs"
+			description: ["Collect all &#00D9AA9&r music discs added by &#FFA500The Twilight Forest&r and play them in a jukebox." "Discs: &#00D9FFRadiance&r, &#00D9FFSteps&r, &#00D9FFSuperstitious&r, &#00D9FFHome&r, &#00D9FFWayfarer&r, &#00D9FFFindings&r, &#00D9FFMaker&r, &#00D9FFThread&r, &#00D9FFMotion&r."]
 		}
 		{
 			id: "654EB28DEB8799E7"
@@ -755,7 +809,7 @@
 			}]
 			tasks: [
 				{
-					id: "54CDBABEB941AFCA"
+					id: "DCE664EF03409121"
 					item: { count: 1, id: "deep_aether:music_disc_a_morning_wish" }
 					type: "item"
 				}
@@ -765,7 +819,7 @@
 					type: "item"
 				}
 				{
-					id: "014A1EA821CDB5E6"
+					id: "843725315BB2F39B"
 					item: { count: 1, id: "deep_aether:music_disc_atta" }
 					type: "item"
 				}
@@ -790,8 +844,11 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 4d
 			y: 3.2d
+			title: "Deep Aether Discs"
+			subtitle: "Collect all 7 discs"
+			description: ["Collect all &#00D9AA7&r music discs added by &#FFA500Deep Aether&r and play them in a jukebox." "Discs: &#00D9FFA Morning Wish&r, &#00D9FFAbove the Rain&r, &#00D9FFAtta&r, &#00D9FFCyclone&r, &#00D9FFFaent&r, &#00D9FFHimininn&r, &#00D9FFNabooru&r."]
 		}
 		{
 			id: "28166F6F6D288D41"
@@ -802,7 +859,7 @@
 			}]
 			tasks: [
 				{
-					id: "51A6E7E44E4D495A"
+					id: "8E9EE0A2E64FFB15"
 					item: { count: 1, id: "aether:music_disc_aether_tune" }
 					type: "item"
 				}
@@ -822,7 +879,7 @@
 					type: "item"
 				}
 				{
-					id: "7BA92C4CC3BA33AF"
+					id: "C5F34DB0FE76CC16"
 					item: { count: 1, id: "aether:music_disc_klepto" }
 					type: "item"
 				}
@@ -832,11 +889,14 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 6d
 			y: 3.2d
+			title: "The Aether Discs"
+			subtitle: "Collect all 6 discs"
+			description: ["Collect all &#00D9AA6&r music discs added by &#FFA500The Aether&r and play them in a jukebox." "Discs: &#00D9FFAether Tune&r, &#00D9FFAscending Dawn&r, &#00D9FFChinchilla&r, &#00D9FFHigh&r, &#00D9FFKlepto&r, &#00D9FFSliders Wrath&r."]
 		}
 		{
-			id: "305BA2A09C0DF848"
+			id: "AAB8999EEDC47B88"
 			rewards: [{
 				id: "6EC752569069AEF3"
 				type: "xp"
@@ -844,17 +904,17 @@
 			}]
 			tasks: [
 				{
-					id: "19F06BE50F00923D"
+					id: "BEBB09D89A1B929E"
 					item: { count: 1, id: "beachparty:overgrown_disc" }
 					type: "item"
 				}
 				{
-					id: "25A69B78C0393D0D"
+					id: "9D1852A7338025F4"
 					item: { count: 1, id: "beachparty:music_disc_beachparty" }
 					type: "item"
 				}
 				{
-					id: "12F9BCEAA4C42178"
+					id: "A48E8C66216647FA"
 					item: { count: 1, id: "beachparty:music_disc_caribbean_beach" }
 					type: "item"
 				}
@@ -869,24 +929,27 @@
 					type: "item"
 				}
 				{
-					id: "5A1D021A35EDF121"
+					id: "A98D5A4176765B47"
 					item: { count: 1, id: "beachparty:music_disc_wild_veins" }
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 8d
 			y: 3.2d
+			title: "Beachparty Discs"
+			subtitle: "Collect all 6 discs"
+			description: ["Collect all &#00D9AA6&r music discs added by &#FFA500Beachparty&r and play them in a jukebox." "Discs: &#00D9FFOvergrown Disc&r, &#00D9FFBeachparty&r, &#00D9FFCaribbean Beach&r, &#00D9FFPridelands&r, &#00D9FFVocalista&r, &#00D9FFWild Veins&r."]
 		}
 		{
-			id: "331E0B4E8892DF44"
+			id: "AE1837AD8A0EDDFB"
 			rewards: [{
-				id: "05A888430A8B9744"
+				id: "BEBA3E2F7F30C0C9"
 				type: "xp"
 				xp: 45
 			}]
 			tasks: [
 				{
-					id: "4D4937516B21EBC9"
+					id: "C9EA4CB0BDFC88D7"
 					item: { count: 1, id: "betterend:music_disc_ender_hollow" }
 					type: "item"
 				}
@@ -906,7 +969,7 @@
 					type: "item"
 				}
 				{
-					id: "01E3E2D2CE680EAC"
+					id: "E1B0A38E24284F82"
 					item: { count: 1, id: "betterend:music_disc_moonlit_undercurrents" }
 					type: "item"
 				}
@@ -916,11 +979,14 @@
 					type: "item"
 				}
 			]
-			x: -8.0d
+			x: -8d
 			y: 4.800000000000001d
+			title: "Better End Discs"
+			subtitle: "Collect all 6 discs"
+			description: ["Collect all &#00D9AA6&r music discs added by &#FFA500Better End&r and play them in a jukebox." "Discs: &#00D9FFEnder Hollow&r, &#00D9FFEndseeker&r, &#00D9FFEo Dracona&r, &#00D9FFGrasping At Stars&r, &#00D9FFMoonlit Undercurrents&r, &#00D9FFStrange And Alien&r."]
 		}
 		{
-			id: "6C08ECCA0EE2C08D"
+			id: "C81031655C63DCB2"
 			rewards: [{
 				id: "54A95ADD1063BEB3"
 				type: "xp"
@@ -928,7 +994,7 @@
 			}]
 			tasks: [
 				{
-					id: "5DD5FDC5086DB509"
+					id: "AD27FD9F45AE8040"
 					item: { count: 1, id: "undergarden:music_disc_mammoth" }
 					type: "item"
 				}
@@ -938,7 +1004,7 @@
 					type: "item"
 				}
 				{
-					id: "1C8798D2996D90C4"
+					id: "FB1ACC1ED308AF72"
 					item: { count: 1, id: "undergarden:music_disc_relict" }
 					type: "item"
 				}
@@ -953,24 +1019,27 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
+			x: -6d
 			y: 4.800000000000001d
+			title: "The Undergarden Discs"
+			subtitle: "Collect all 5 discs"
+			description: ["Collect all &#00D9AA5&r music discs added by &#FFA500The Undergarden&r and play them in a jukebox." "Discs: &#00D9FFMammoth&r, &#00D9FFLimax Maximus&r, &#00D9FFRelict&r, &#00D9FFGloomper Anthem&r, &#00D9FFGloomper Secret&r."]
 		}
 		{
-			id: "19FF31355BEDB9C9"
+			id: "A3F002D10F547158"
 			rewards: [{
-				id: "03F843C489E455AC"
+				id: "CACF2C9511CAC36D"
 				type: "xp"
 				xp: 35
 			}]
 			tasks: [
 				{
-					id: "0CD7A4620CC086ED"
-					item: { count: 1, id: "luminous_nether:music_disc_sunset_at_glengorm" }
+					id: "DDFC34C89D5BC427"
+					item: { count: 1, id: "luminous_nether:music_disc_sunset_at_glengrom" }
 					type: "item"
 				}
 				{
-					id: "79E0A7A0F86D9FAD"
+					id: "846EB572DF1673CE"
 					item: { count: 1, id: "luminous_nether:music_disc_a_day_in_the_nether" }
 					type: "item"
 				}
@@ -979,17 +1048,15 @@
 					item: { count: 1, id: "luminous_nether:music_disc_ritual" }
 					type: "item"
 				}
-				{
-					id: "41DA14BB2FC81493"
-					item: { count: 1, id: "luminous_nether:music_disc_sunset_at_glengrom" }
-					type: "item"
-				}
 			]
-			x: -4.0d
+			x: -4d
 			y: 4.800000000000001d
+			title: "Luminous Nether Discs"
+			subtitle: "Collect all 3 discs"
+			description: ["Collect all &#00D9AA3&r music discs added by &#FFA500Luminous Nether&r and play them in a jukebox." "Discs: &#00D9FFSunset At Glengorm&r, &#00D9FFA Day In the Nether&r, &#00D9FFRitual&r."]
 		}
 		{
-			id: "5A4A65C49D6E4571"
+			id: "ED08599017F15AA1"
 			rewards: [{
 				id: "4F26573B7D8497C0"
 				type: "xp"
@@ -1002,23 +1069,26 @@
 					type: "item"
 				}
 				{
-					id: "5CD1C159D4E29D86"
+					id: "906A8C2FA8FB51A7"
 					item: { count: 1, id: "ars_nouveau:music_disc_firel_the_wild_hunt" }
 					type: "item"
 				}
 				{
-					id: "13132FB421F60598"
+					id: "ED3E5B82E8831FD5"
 					item: { count: 1, id: "ars_nouveau:music_disc_thistle_the_sound_of_glass" }
 					type: "item"
 				}
 			]
-			x: -2.0d
+			x: -2d
 			y: 4.800000000000001d
+			title: "Ars Nouveau Discs"
+			subtitle: "Collect all 3 discs"
+			description: ["Collect all &#00D9AA3&r music discs added by &#FFA500Ars Nouveau&r and play them in a jukebox." "Discs: &#00D9FFAria Biblio&r, &#00D9FFFirel the Wild Hunt&r, &#00D9FFThistle the Sound of Glass&r."]
 		}
 		{
 			id: "482C88AA313B65C4"
 			rewards: [{
-				id: "7E9537F6DF540368"
+				id: "EA43E4FF53C60A26"
 				type: "xp"
 				xp: 30
 			}]
@@ -1029,21 +1099,24 @@
 					type: "item"
 				}
 				{
-					id: "6F641EC847500007"
+					id: "B2CD0810E3D057C4"
 					item: { count: 1, id: "unusualend:music_disc_flying_ships" }
 					type: "item"
 				}
 				{
-					id: "2AE1B97CB36CAFFE"
+					id: "CAB5337D8C14CA3D"
 					item: { count: 1, id: "unusualend:music_disc_endstone_golem_theme" }
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: 0d
 			y: 4.800000000000001d
+			title: "Unusual End Discs"
+			subtitle: "Collect all 3 discs"
+			description: ["Collect all &#00D9AA3&r music discs added by &#FFA500Unusual End&r and play them in a jukebox." "Discs: &#00D9FFQueen&r, &#00D9FFFlying Ships&r, &#00D9FFEndstone Golem Theme&r."]
 		}
 		{
-			id: "543E6551AA96F672"
+			id: "D93FBA5E342DC900"
 			rewards: [{
 				id: "74AAB5DCDC519E17"
 				type: "xp"
@@ -1051,40 +1124,46 @@
 			}]
 			tasks: [
 				{
-					id: "287C625EBE9C6350"
+					id: "C4369FE3DB2CE852"
 					item: { count: 1, id: "biomeswevegone:music_disc_better_days" }
 					type: "item"
 				}
 				{
-					id: "147406B696CBE220"
+					id: "DDB960EDE844A6C1"
 					item: { count: 1, id: "biomeswevegone:music_disc_pixie_club" }
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 2d
 			y: 4.800000000000001d
+			title: "Oh The Biomes We've Gone Discs"
+			subtitle: "Collect all 2 discs"
+			description: ["Collect all &#00D9AA2&r music discs added by &#FFA500Oh The Biomes We've Gone&r and play them in a jukebox." "Discs: &#00D9FFBetter Days&r, &#00D9FFPixie Club&r."]
 		}
 		{
-			id: "0706410DA3B121EE"
+			id: "C4E64C583FC49C0F"
 			rewards: [{
-				id: "5A83933409E9AA5F"
+				id: "A2810BEAAAB18A92"
 				type: "xp"
 				xp: 25
 			}]
 			tasks: [
 				{
-					id: "2EFF59F9238DD3CB"
+					id: "94DC1188E61A856E"
 					item: { count: 1, id: "born_in_chaos_v1:serpumpkinhead_m" }
 					type: "item"
 				}
 				{
-					id: "2C964D781FB30ED8"
+					id: "BA7B331A62F57A0E"
 					item: { count: 1, id: "born_in_chaos_v1:anluka_doors" }
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 4d
 			y: 4.800000000000001d
+			title: "Born in Chaos Discs"
+			subtitle: "Collect all 2 discs"
+			description: ["Collect all &#00D9AA2&r music discs added by &#FFA500Born in Chaos&r and play them in a jukebox." "Discs: &#00D9FFSerpumpkinhead M&r, &#00D9FFAnluka Doors&r."]
 		}
 		{
 			id: "09406B3A375248F0"
@@ -1100,13 +1179,16 @@
 					type: "item"
 				}
 				{
-					id: "4C6B5EFDB221A059"
+					id: "A0A6E4B961ACF8A5"
 					item: { count: 1, id: "divinerpg:md_destiny" }
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 6d
 			y: 4.800000000000001d
+			title: "DivineRPG Discs"
+			subtitle: "Collect all 2 discs"
+			description: ["Collect all &#00D9AA2&r music discs added by &#FFA500DivineRPG&r and play them in a jukebox." "Discs: &#00D9FFRed Stains On the Bluest Snow&r, &#00D9FFDestiny&r."]
 		}
 		{
 			id: "6323E1AB799FCCF9"
@@ -1127,19 +1209,22 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 8d
 			y: 4.800000000000001d
+			title: "Integrated Dungeons and Structures Discs"
+			subtitle: "Collect all 2 discs"
+			description: ["Collect all &#00D9AA2&r music discs added by &#FFA500Integrated Dungeons and Structures&r and play them in a jukebox." "Discs: &#00D9FFSlither&r, &#00D9FFCalidum&r."]
 		}
 		{
-			id: "0BED7CAED49C08E3"
+			id: "A3DF283E3E6FD29F"
 			rewards: [{
-				id: "46CE4C8A26EA7291"
+				id: "806D56CC67805730"
 				type: "xp"
 				xp: 25
 			}]
 			tasks: [
 				{
-					id: "634CB4B2C75749B2"
+					id: "F9F5AA2287E83CDC"
 					item: { count: 1, id: "integrated_stronghold:music_disc_sight" }
 					type: "item"
 				}
@@ -1149,8 +1234,11 @@
 					type: "item"
 				}
 			]
-			x: -8.0d
+			x: -8d
 			y: 6.4d
+			title: "Integrated Stronghold Discs"
+			subtitle: "Collect all 2 discs"
+			description: ["Collect all &#00D9AA2&r music discs added by &#FFA500Integrated Stronghold&r and play them in a jukebox." "Discs: &#00D9FFSight&r, &#00D9FFForlorn&r."]
 		}
 		{
 			id: "116EB1EC6511AC99"
@@ -1171,11 +1259,14 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
+			x: -6d
 			y: 6.4d
+			title: "Naturalist Discs"
+			subtitle: "Collect all 2 discs"
+			description: ["Collect all &#00D9AA2&r music discs added by &#FFA500Naturalist&r and play them in a jukebox." "Discs: &#00D9FFDeath By Hogs&r, &#00D9FFWild Ones&r."]
 		}
 		{
-			id: "759F414190EBB13E"
+			id: "8F6AA4B93364AAD3"
 			rewards: [{
 				id: "72BDE070D539818D"
 				type: "xp"
@@ -1186,13 +1277,15 @@
 				item: { count: 1, id: "ars_technica:pocket_factory" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -4d
 			y: 6.4d
+			subtitle: "Obtain Pocket Factory"
+			description: ["Find the &#00D9FFPocket Factory&r music disc from &#FFA500Ars Technica&r and play it in a jukebox."]
 		}
 		{
-			id: "2F23E4C2EC5E45EC"
+			id: "8856924DC636088A"
 			rewards: [{
-				id: "427A4F1D93FD1EC4"
+				id: "C2ED1BFC74BE0106"
 				type: "xp"
 				xp: 20
 			}]
@@ -1201,13 +1294,15 @@
 				item: { count: 1, id: "betterarcheology:music_disc_swings" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: -2d
 			y: 6.4d
+			subtitle: "Obtain Swings"
+			description: ["Find the &#00D9FFSwings&r music disc from &#FFA500Better Archeology&r and play it in a jukebox."]
 		}
 		{
-			id: "7E673A42257A70C2"
+			id: "838789D60BC4A844"
 			rewards: [{
-				id: "471745C987D5C0FD"
+				id: "ECB37EE6A36DC05A"
 				type: "xp"
 				xp: 20
 			}]
@@ -1216,8 +1311,10 @@
 				item: { count: 1, id: "ecologics:music_disc_coconut" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 0d
 			y: 6.4d
+			subtitle: "Obtain Coconut"
+			description: ["Find the &#00D9FFCoconut&r music disc from &#FFA500Ecologics&r and play it in a jukebox."]
 		}
 		{
 			id: "49F4CF1045F33BB2"
@@ -1227,12 +1324,14 @@
 				xp: 20
 			}]
 			tasks: [{
-				id: "5521367FCAA47267"
+				id: "B52186F2BDF7FEFC"
 				item: { count: 1, id: "eternalnether:wither_waltz_music_disc" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2d
 			y: 6.4d
+			subtitle: "Obtain Wither Waltz"
+			description: ["Find the &#00D9FFWither Waltz&r music disc from &#FFA500Eternal Nether&r and play it in a jukebox."]
 		}
 		{
 			id: "59CD96B9569EABDA"
@@ -1242,27 +1341,31 @@
 				xp: 20
 			}]
 			tasks: [{
-				id: "32C055776ACBF57A"
+				id: "D5755D1CC6F98B5C"
 				item: { count: 1, id: "friendsandfoes:music_disc_around_the_corner" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 4d
 			y: 6.4d
+			subtitle: "Obtain Around the Corner"
+			description: ["Find the &#00D9FFAround the Corner&r music disc from &#FFA500Friends and Foes&r and play it in a jukebox."]
 		}
 		{
-			id: "4FA1B77B380F07FA"
+			id: "CB850D0E2C76AEB8"
 			rewards: [{
-				id: "6D7FE7C417041DD7"
+				id: "92D271C553373361"
 				type: "xp"
 				xp: 20
 			}]
 			tasks: [{
-				id: "796052A1DB748646"
+				id: "CF288DA61073B280"
 				item: { count: 1, id: "moresnifferflowers:music_disc_bobling" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6d
 			y: 6.4d
+			subtitle: "Obtain Bobling"
+			description: ["Find the &#00D9FFBobling&r music disc from &#FFA500More Sniffer Flowers&r and play it in a jukebox."]
 		}
 		{
 			id: "59AB6908D839D0AE"
@@ -1276,23 +1379,27 @@
 				item: { count: 1, id: "supplementaries:music_disc_heave_ho" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 8d
 			y: 6.4d
+			subtitle: "Obtain Heave Ho"
+			description: ["Find the &#00D9FFHeave Ho&r music disc from &#FFA500Supplementaries&r and play it in a jukebox."]
 		}
 		{
 			id: "5EC609B7725F0FDA"
 			rewards: [{
-				id: "1FDC80FF644B2080"
+				id: "C9CDF8E6C42DFD4E"
 				type: "xp"
 				xp: 20
 			}]
 			tasks: [{
-				id: "13BDA6A15E53D010"
+				id: "E01E14A2DAFC3CD8"
 				item: { count: 1, id: "takesapillage:music_disc_bastille_blues" }
 				type: "item"
 			}]
-			x: -8.0d
+			x: -8d
 			y: 8.0d
+			subtitle: "Obtain Bastille Blues"
+			description: ["Find the &#00D9FFBastille Blues&r music disc from &#FFA500Takes a Pillage&r and play it in a jukebox."]
 		}
 	]
 }

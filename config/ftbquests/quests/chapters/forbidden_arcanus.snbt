@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "forbidden_arcanus"
 	group: "5BC1E3118B4BBBD9"
-	icon: {
-		id: "forbidden_arcanus:deorum_ingot"
-	}
+	icon: { id: "forbidden_arcanus:deorum_ingot" }
 	id: "526A7C57C6480BC8"
 	images: [{
 		height: 5.6d
@@ -21,11 +19,6 @@
 	quests: [
 		{
 			id: "56B0AC8B8BE78118"
-			rewards: [{
-				id: "2F6646E12CFD50EF"
-				type: "xp"
-				xp: 21
-			}]
 			tasks: [{
 				id: "7DA5822393DF0B14"
 				item: { count: 1, id: "forbidden_arcanus:runic_stone" }
@@ -33,14 +26,14 @@
 			}]
 			x: 3.0d
 			y: -4.8d
+			rewards: [{
+				id: "2F6646E12CFD50EF"
+				type: "xp"
+				xp: 21
+			}]
 		}
 		{
 			id: "743FDCBBED4BB738"
-			rewards: [{
-				id: "3EFF00F661A6DE86"
-				type: "xp"
-				xp: 22
-			}]
 			tasks: [{
 				id: "4C1D0B6E5800822A"
 				item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }
@@ -48,14 +41,14 @@
 			}]
 			x: -13.0d
 			y: 0.0d
+			rewards: [{
+				id: "3EFF00F661A6DE86"
+				type: "xp"
+				xp: 22
+			}]
 		}
 		{
 			id: "1D95F176E6D16FB3"
-			rewards: [{
-				id: "0E21024FD084DDF2"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "77A65CED7D740684"
 				item: { count: 1, id: "forbidden_arcanus:xpetrified_orb" }
@@ -63,18 +56,16 @@
 			}]
 			x: 11.0d
 			y: -4.8d
+			rewards: [{
+				id: "0E21024FD084DDF2"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "19DC55031AEDAC7A"
-			rewards: [{
-				id: "3E804A3DEBAAC640"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
-				icon: {
-					id: "forbidden_arcanus:stella_arcanum"
-				}
+				icon: { id: "forbidden_arcanus:stella_arcanum" }
 				id: "2244A987DB5FC016"
 				observation_type: "block"
 				observe_type: 0
@@ -84,6 +75,11 @@
 			}]
 			x: 13.0d
 			y: -4.8d
+			rewards: [{
+				id: "3E804A3DEBAAC640"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["743FDCBBED4BB738"]
@@ -138,11 +134,6 @@
 		{
 			dependencies: ["0F39CC8FCD3B9422"]
 			id: "30C6B8953666CE6F"
-			rewards: [{
-				id: "654A584EF1EAC7A8"
-				type: "xp"
-				xp: 33
-			}]
 			tasks: [{
 				id: "7C0B58E34A9AEE4F"
 				item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }
@@ -150,6 +141,11 @@
 			}]
 			x: -9.0d
 			y: 0.0d
+			rewards: [{
+				id: "654A584EF1EAC7A8"
+				type: "xp"
+				xp: 33
+			}]
 		}
 		{
 			dependencies: ["30C6B8953666CE6F"]
@@ -161,11 +157,9 @@
 					type: "random"
 				}
 				{
+					count: 1
 					id: "0F6CA7EEBEEA917E"
-					item: {
-						count: 1
-						id: "randomore:random_ore"
-					}
+					item: { count: 1, id: "randomore:random_ore" }
 					random_bonus: 1
 					type: "item"
 				}
@@ -211,16 +205,8 @@
 			y: -1.6d
 		}
 		{
-			dependencies: [
-				"0F39CC8FCD3B9422"
-				"2568E027EF0D39BA"
-			]
+			dependencies: ["0F39CC8FCD3B9422" "2568E027EF0D39BA"]
 			id: "0C16024D05E02258"
-			rewards: [{
-				id: "703A647530665EAF"
-				type: "xp"
-				xp: 27
-			}]
 			tasks: [
 				{
 					id: "6894CC0FE4E3377C"
@@ -236,6 +222,11 @@
 			]
 			x: -9.0d
 			y: -1.6d
+			rewards: [{
+				id: "703A647530665EAF"
+				type: "xp"
+				xp: 27
+			}]
 		}
 		{
 			dependencies: ["2568E027EF0D39BA"]
@@ -277,27 +268,30 @@
 			dependencies: ["37CD416BB4E27E85"]
 			id: "01504BA36F8BC116"
 			optional: true
+			tasks: [{
+				id: "6139315F2DF74C13"
+				item: {
+					components: {
+						"minecraft:stored_enchantments": {
+							levels: { "forbidden_arcanus:soul_looting": 1 }
+						}
+					}
+					count: 1
+					id: "minecraft:enchanted_book"
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.2d
 			rewards: [{
 				id: "4279781253295910"
 				type: "xp"
 				xp: 32
 			}]
-			tasks: [{
-				id: "6139315F2DF74C13"
-				item: { components: { "minecraft:stored_enchantments": { levels: { "forbidden_arcanus:soul_looting": 1 } } }, count: 1, id: "minecraft:enchanted_book" }
-				type: "item"
-			}]
-			x: -5.0d
-			y: -3.2d
 		}
 		{
 			dependencies: ["37CD416BB4E27E85"]
 			id: "5E57B2CDDE764834"
-			rewards: [{
-				id: "002DD60B8502E043"
-				type: "xp"
-				xp: 29
-			}]
 			tasks: [{
 				id: "2D6A731F370F3C97"
 				item: { count: 1, id: "forbidden_arcanus:growing_edelwood" }
@@ -305,15 +299,15 @@
 			}]
 			x: -7.0d
 			y: -4.8d
+			rewards: [{
+				id: "002DD60B8502E043"
+				type: "xp"
+				xp: 29
+			}]
 		}
 		{
 			dependencies: ["56B0AC8B8BE78118"]
 			id: "7CAC20D9382FAE35"
-			rewards: [{
-				id: "1AA70FF8F6F7C545"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "188A9499AD002D46"
 				item: { count: 1, id: "forbidden_arcanus:test_tube" }
@@ -321,15 +315,15 @@
 			}]
 			x: 5.0d
 			y: -4.8d
+			rewards: [{
+				id: "1AA70FF8F6F7C545"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			dependencies: ["2568E027EF0D39BA"]
 			id: "3DD30DD578BF83D7"
-			rewards: [{
-				id: "19589E21CFDAC2F9"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [{
 				id: "14F541013455798A"
 				item: { count: 1, id: "minecraft:experience_bottle" }
@@ -337,15 +331,15 @@
 			}]
 			x: -7.0d
 			y: 0.0d
+			rewards: [{
+				id: "19589E21CFDAC2F9"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			dependencies: ["0F39CC8FCD3B9422"]
 			id: "4A9AA2C724048546"
-			rewards: [{
-				id: "7AF34216728A946C"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [
 				{
 					count: 18L
@@ -367,14 +361,14 @@
 			]
 			x: -11.0d
 			y: 3.2d
+			rewards: [{
+				id: "7AF34216728A946C"
+				type: "xp"
+				xp: 25
+			}]
 		}
 		{
 			id: "2F5045895BD177A8"
-			rewards: [{
-				id: "46071AAF6836AEB4"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "17DBC0CB5C3CF2D1"
 				item: { count: 1, id: "forbidden_arcanus:artisan_relic" }
@@ -382,14 +376,14 @@
 			}]
 			x: 9.0d
 			y: -4.8d
+			rewards: [{
+				id: "46071AAF6836AEB4"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "680AB3E16B8DD011"
-			rewards: [{
-				id: "0A96040D256ED3A7"
-				type: "xp"
-				xp: 29
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -399,18 +393,15 @@
 			}]
 			x: -15.0d
 			y: 3.2d
+			rewards: [{
+				id: "0A96040D256ED3A7"
+				type: "xp"
+				xp: 29
+			}]
 		}
 		{
-			dependencies: [
-				"1B0D6A7618EDB0AD"
-				"743FDCBBED4BB738"
-			]
+			dependencies: ["1B0D6A7618EDB0AD" "743FDCBBED4BB738"]
 			id: "63922BE882324BBF"
-			rewards: [{
-				id: "7BA6D46500E2E54F"
-				type: "xp"
-				xp: 34
-			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -420,6 +411,11 @@
 			}]
 			x: -13.0d
 			y: 1.6d
+			rewards: [{
+				id: "7BA6D46500E2E54F"
+				type: "xp"
+				xp: 34
+			}]
 		}
 		{
 			id: "1B0D6A7618EDB0AD"
@@ -445,11 +441,6 @@
 		}
 		{
 			id: "79872385EAD0A0E4"
-			rewards: [{
-				id: "01E1739AFFA3D0D7"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "72559C7116B7F25B"
 				item: { count: 1, id: "forbidden_arcanus:dragon_scale" }
@@ -457,18 +448,15 @@
 			}]
 			x: 15.0d
 			y: -4.8d
+			rewards: [{
+				id: "01E1739AFFA3D0D7"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
-			dependencies: [
-				"680AB3E16B8DD011"
-				"63922BE882324BBF"
-			]
+			dependencies: ["680AB3E16B8DD011" "63922BE882324BBF"]
 			id: "06F089DF20FEA5F3"
-			rewards: [{
-				id: "75B11E225EA072EE"
-				type: "xp"
-				xp: 19
-			}]
 			tasks: [{
 				id: "1FA65109E1FAD206"
 				item: { count: 1, id: "forbidden_arcanus:terrastomp_prism" }
@@ -476,18 +464,15 @@
 			}]
 			x: -13.0d
 			y: 3.2d
+			rewards: [{
+				id: "75B11E225EA072EE"
+				type: "xp"
+				xp: 19
+			}]
 		}
 		{
-			dependencies: [
-				"680AB3E16B8DD011"
-				"63922BE882324BBF"
-			]
+			dependencies: ["680AB3E16B8DD011" "63922BE882324BBF"]
 			id: "42DFBA08446B5E90"
-			rewards: [{
-				id: "4EC8F57D8B11A4CF"
-				type: "xp"
-				xp: 21
-			}]
 			tasks: [{
 				id: "7C77EAFC751521CD"
 				item: { count: 1, id: "forbidden_arcanus:sea_prism" }
@@ -495,18 +480,15 @@
 			}]
 			x: -15.0d
 			y: 1.6d
+			rewards: [{
+				id: "4EC8F57D8B11A4CF"
+				type: "xp"
+				xp: 21
+			}]
 		}
 		{
-			dependencies: [
-				"680AB3E16B8DD011"
-				"63922BE882324BBF"
-			]
+			dependencies: ["680AB3E16B8DD011" "63922BE882324BBF"]
 			id: "0DB3C46E484B8A32"
-			rewards: [{
-				id: "5413356AD0BE28EA"
-				type: "xp"
-				xp: 16
-			}]
 			tasks: [{
 				id: "09E4174AB0F7E60C"
 				item: { count: 1, id: "forbidden_arcanus:smelter_prism" }
@@ -514,14 +496,14 @@
 			}]
 			x: -15.0d
 			y: 4.8d
+			rewards: [{
+				id: "5413356AD0BE28EA"
+				type: "xp"
+				xp: 16
+			}]
 		}
 		{
 			id: "62F5BC2AAC74402D"
-			rewards: [{
-				id: "52654CDBE84431CF"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "6F10C0CDED1716DC"
 				item: { count: 1, id: "forbidden_arcanus:eternal_stella" }
@@ -529,18 +511,15 @@
 			}]
 			x: 7.0d
 			y: -4.8d
+			rewards: [{
+				id: "52654CDBE84431CF"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
-			dependencies: [
-				"080FF962E1212007"
-				"30C6B8953666CE6F"
-			]
+			dependencies: ["080FF962E1212007" "30C6B8953666CE6F"]
 			id: "6919066C822EF18A"
-			rewards: [{
-				id: "067363A4EC563125"
-				type: "xp"
-				xp: 24
-			}]
 			tasks: [{
 				id: "447B46A7D4715FE8"
 				item: { count: 1, id: "forbidden_arcanus:spectral_eye_amulet" }
@@ -548,18 +527,15 @@
 			}]
 			x: -9.0d
 			y: 1.6d
+			rewards: [{
+				id: "067363A4EC563125"
+				type: "xp"
+				xp: 24
+			}]
 		}
 		{
-			dependencies: [
-				"1B0D6A7618EDB0AD"
-				"080FF962E1212007"
-			]
+			dependencies: ["1B0D6A7618EDB0AD" "080FF962E1212007"]
 			id: "4EE03D0A15471B71"
-			rewards: [{
-				id: "4201B52F129479E2"
-				type: "xp"
-				xp: 21
-			}]
 			tasks: [{
 				id: "1634CDE2A42CEE08"
 				item: { count: 1, id: "forbidden_arcanus:quantum_catcher" }
@@ -567,6 +543,11 @@
 			}]
 			x: -11.0d
 			y: -1.6d
+			rewards: [{
+				id: "4201B52F129479E2"
+				type: "xp"
+				xp: 21
+			}]
 		}
 	]
 }

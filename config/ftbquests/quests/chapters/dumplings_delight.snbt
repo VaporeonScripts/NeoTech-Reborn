@@ -3,9 +3,7 @@
 	default_quest_shape: ""
 	filename: "dumplings_delight"
 	group: "5C913BC4F177E1BC"
-	icon: {
-		id: "dumplings_delight:dumpling_medley"
-	}
+	icon: { id: "dumplings_delight:dumpling_medley" }
 	id: "4326472CA9669FD8"
 	images: [{
 		height: 3.11d
@@ -16,16 +14,11 @@
 		x: 0.0d
 		y: -5.97d
 	}]
-	order_index: 12
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{
 			id: "21E972BFD4BA6158"
-			rewards: [{
-				id: "54C675064F42DAC6"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "64870461F6F455FB"
 				item: { count: 1, id: "dumplings_delight:celery" }
@@ -33,14 +26,14 @@
 			}]
 			x: -8.0d
 			y: -3.2d
+			rewards: [{
+				id: "54C675064F42DAC6"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "04B857A989BFA11D"
-			rewards: [{
-				id: "042A64C2F512D5F3"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "50FDEC5F86FE1162"
 				item: { count: 1, id: "dumplings_delight:celery_seeds" }
@@ -48,14 +41,14 @@
 			}]
 			x: -6.0d
 			y: -3.2d
+			rewards: [{
+				id: "042A64C2F512D5F3"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "05827E33D7AFB43B"
-			rewards: [{
-				id: "468840485FAB78D1"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "1EE1E5120B81A922"
 				item: { count: 1, id: "dumplings_delight:chinese_cabbage_leaf" }
@@ -63,14 +56,14 @@
 			}]
 			x: -4.0d
 			y: -3.2d
+			rewards: [{
+				id: "468840485FAB78D1"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "2A7BED8069AF3D60"
-			rewards: [{
-				id: "3E8A21D3D1F783DB"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "695ACD0495E1909B"
 				item: { count: 1, id: "dumplings_delight:chinese_cabbage_seeds" }
@@ -78,14 +71,14 @@
 			}]
 			x: -2.0d
 			y: -3.2d
-		}
-		{
-			id: "4877C15B30F16884"
 			rewards: [{
-				id: "73A5A5166DABD3FA"
+				id: "3E8A21D3D1F783DB"
 				type: "xp"
 				xp: 11
 			}]
+		}
+		{
+			id: "4877C15B30F16884"
 			tasks: [{
 				id: "1EF479E09BA1ADF0"
 				item: { count: 1, id: "dumplings_delight:eggplant" }
@@ -93,14 +86,14 @@
 			}]
 			x: 0.0d
 			y: -3.2d
-		}
-		{
-			id: "0B0725BE9F0AF8E8"
 			rewards: [{
-				id: "2D44390DE4CA822D"
+				id: "73A5A5166DABD3FA"
 				type: "xp"
 				xp: 11
 			}]
+		}
+		{
+			id: "0B0725BE9F0AF8E8"
 			tasks: [{
 				id: "4060C241DC2DF4A6"
 				item: { count: 1, id: "dumplings_delight:fennel" }
@@ -108,14 +101,14 @@
 			}]
 			x: 2.0d
 			y: -3.2d
+			rewards: [{
+				id: "2D44390DE4CA822D"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "0AA93A54C233C956"
-			rewards: [{
-				id: "77D17D382A7551F8"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "290AA9B742F56F8E"
 				item: { count: 1, id: "dumplings_delight:fennel_seeds" }
@@ -123,14 +116,14 @@
 			}]
 			x: 4.0d
 			y: -3.2d
+			rewards: [{
+				id: "77D17D382A7551F8"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "4E833AB6D6F81FEE"
-			rewards: [{
-				id: "1F56216D0A652917"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "6815013855FB7FA4"
 				item: { count: 1, id: "dumplings_delight:garlic_chive" }
@@ -138,14 +131,14 @@
 			}]
 			x: 6.0d
 			y: -3.2d
+			rewards: [{
+				id: "1F56216D0A652917"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "7303434B3D27B787"
-			rewards: [{
-				id: "560E9A98C8A3B4BE"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "69FF29ABADEB8960"
 				item: { count: 1, id: "dumplings_delight:garlic_chive_seeds" }
@@ -153,14 +146,14 @@
 			}]
 			x: 8.0d
 			y: -3.2d
+			rewards: [{
+				id: "560E9A98C8A3B4BE"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "1EA7062DB5830443"
-			rewards: [{
-				id: "17062E4D3F710FF0"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "2D9B387F1A3B5FE3"
 				item: { count: 1, id: "dumplings_delight:garlic_clove" }
@@ -168,14 +161,14 @@
 			}]
 			x: -8.0d
 			y: -1.6d
+			rewards: [{
+				id: "17062E4D3F710FF0"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "35D5FA5877BD5D75"
-			rewards: [{
-				id: "42D5C4536F053789"
-				type: "xp"
-				xp: 10
-			}]
 			tasks: [{
 				id: "645FBA4A88CE9512"
 				item: { count: 1, id: "dumplings_delight:greenonion" }
@@ -183,14 +176,14 @@
 			}]
 			x: -6.0d
 			y: -1.6d
+			rewards: [{
+				id: "42D5C4536F053789"
+				type: "xp"
+				xp: 10
+			}]
 		}
 		{
 			id: "1FA37DE848998038"
-			rewards: [{
-				id: "34F1EDFFC93F52E0"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "00D52F4B6B605369"
 				item: { count: 1, id: "dumplings_delight:beef_tomato_boiled_dumpling" }
@@ -198,14 +191,14 @@
 			}]
 			x: -4.0d
 			y: -1.6d
+			rewards: [{
+				id: "34F1EDFFC93F52E0"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "13170B58C7BDA00F"
-			rewards: [{
-				id: "6F439F19378820FF"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "2325880FC87164D7"
 				item: { count: 1, id: "dumplings_delight:calamari_boiled_dumpling" }
@@ -213,14 +206,14 @@
 			}]
 			x: -2.0d
 			y: -1.6d
+			rewards: [{
+				id: "6F439F19378820FF"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "275778F9A9D4ABE6"
-			rewards: [{
-				id: "187A74A516CC1C83"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "3A35FB9753675E3C"
 				item: { count: 1, id: "dumplings_delight:chicken_mushroom_boiled_dumpling" }
@@ -228,14 +221,14 @@
 			}]
 			x: 0.0d
 			y: -1.6d
+			rewards: [{
+				id: "187A74A516CC1C83"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "182C0ECCD2A7AE0E"
-			rewards: [{
-				id: "1F92EB618E0578E9"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "442C57574C6EDE1F"
 				item: { count: 1, id: "dumplings_delight:chinese_cabbage" }
@@ -243,14 +236,14 @@
 			}]
 			x: 2.0d
 			y: -1.6d
+			rewards: [{
+				id: "1F92EB618E0578E9"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "09C76E8D4C41DF22"
-			rewards: [{
-				id: "449296472554B68B"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "399B3C877030EEE4"
 				item: { count: 1, id: "dumplings_delight:cod_boiled_dumpling" }
@@ -258,14 +251,14 @@
 			}]
 			x: 4.0d
 			y: -1.6d
+			rewards: [{
+				id: "449296472554B68B"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "156F99C299D05822"
-			rewards: [{
-				id: "0F4985E7E2702500"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "5DE2D627120D837E"
 				item: { count: 1, id: "dumplings_delight:dandelion_leaf_boiled_dumpling" }
@@ -273,14 +266,14 @@
 			}]
 			x: 6.0d
 			y: -1.6d
+			rewards: [{
+				id: "0F4985E7E2702500"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "08F5608E0F33AF32"
-			rewards: [{
-				id: "6EE7CE836D9BED95"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "0E20F6C9A26624FD"
 				item: { count: 1, id: "dumplings_delight:dumpling_medley" }
@@ -288,14 +281,14 @@
 			}]
 			x: 8.0d
 			y: -1.6d
+			rewards: [{
+				id: "6EE7CE836D9BED95"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "3C1BC1BBBC827084"
-			rewards: [{
-				id: "7EDD81CB895738E9"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "48DFFAE38B7EFC66"
 				item: { count: 1, id: "dumplings_delight:eggplant_egg_boiled_dumpling" }
@@ -303,14 +296,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
+			rewards: [{
+				id: "7EDD81CB895738E9"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "311ED83450907CB3"
-			rewards: [{
-				id: "46F5619F9F15583B"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "3097FC64CC1A9910"
 				item: { count: 1, id: "dumplings_delight:eggplant_seeds" }
@@ -318,14 +311,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
+			rewards: [{
+				id: "46F5619F9F15583B"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "3A2E1401EA4C3585"
-			rewards: [{
-				id: "528E867EA781F196"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "0C579301E06A6231"
 				item: { count: 1, id: "dumplings_delight:fungus_boiled_dumpling" }
@@ -333,14 +326,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
+			rewards: [{
+				id: "528E867EA781F196"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "6E94A326A7F4FBCD"
-			rewards: [{
-				id: "25474CE2BFDC03EA"
-				type: "xp"
-				xp: 14
-			}]
 			tasks: [{
 				id: "3F9A86C87BB3B90F"
 				item: { count: 1, id: "dumplings_delight:garlic" }
@@ -348,14 +341,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
+			rewards: [{
+				id: "25474CE2BFDC03EA"
+				type: "xp"
+				xp: 14
+			}]
 		}
 		{
 			id: "3251028BE774B51B"
-			rewards: [{
-				id: "51FCD083C0FBC402"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "541A2B87DADBB4D5"
 				item: { count: 1, id: "dumplings_delight:garlic_chive_egg_boiled_dumpling" }
@@ -363,14 +356,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-		}
-		{
-			id: "12BCA63B62C812B0"
 			rewards: [{
-				id: "35902AD5BBFB279A"
+				id: "51FCD083C0FBC402"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "12BCA63B62C812B0"
 			tasks: [{
 				id: "603E2513395C1AC6"
 				item: { count: 1, id: "dumplings_delight:mushroom_boiled_dumpling" }
@@ -378,14 +371,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
-		}
-		{
-			id: "584E341E553ED787"
 			rewards: [{
-				id: "4E3BD63FFFFCB0CF"
+				id: "35902AD5BBFB279A"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "584E341E553ED787"
 			tasks: [{
 				id: "01584B0802B33C49"
 				item: { count: 1, id: "dumplings_delight:mutton_boiled_dumpling" }
@@ -393,14 +386,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
+			rewards: [{
+				id: "4E3BD63FFFFCB0CF"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "1F4AA80E06A02855"
-			rewards: [{
-				id: "1A7ED14344E1883D"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "02547ADF706554FD"
 				item: { count: 1, id: "dumplings_delight:pork_cabbage_boiled_dumpling" }
@@ -408,14 +401,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
+			rewards: [{
+				id: "1A7ED14344E1883D"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "773D377B40AD7AA2"
-			rewards: [{
-				id: "60BBED7D6782CD47"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "27E88ECF90989147"
 				item: { count: 1, id: "dumplings_delight:pork_cabbage_wonton" }
@@ -423,14 +416,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
+			rewards: [{
+				id: "60BBED7D6782CD47"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "6BE736E77816E379"
-			rewards: [{
-				id: "422200A6AFBBF618"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "2012AB22A15373A6"
 				item: { count: 1, id: "dumplings_delight:pork_carrot_wonton" }
@@ -438,14 +431,14 @@
 			}]
 			x: -8.0d
 			y: 1.6d
-		}
-		{
-			id: "6154288DD237F006"
 			rewards: [{
-				id: "291B08E16B375901"
+				id: "422200A6AFBBF618"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "6154288DD237F006"
 			tasks: [{
 				id: "366ABEF8292CE2D0"
 				item: { count: 1, id: "dumplings_delight:pork_celery_boiled_dumpling" }
@@ -453,14 +446,14 @@
 			}]
 			x: -6.0d
 			y: 1.6d
-		}
-		{
-			id: "603F7CCB68674B1E"
 			rewards: [{
-				id: "663738C20EDF2B3E"
+				id: "291B08E16B375901"
 				type: "xp"
 				xp: 12
 			}]
+		}
+		{
+			id: "603F7CCB68674B1E"
 			tasks: [{
 				id: "322DE17A885EFA78"
 				item: { count: 1, id: "dumplings_delight:pork_fennel_boiled_dumpling" }
@@ -468,14 +461,14 @@
 			}]
 			x: -4.0d
 			y: 1.6d
+			rewards: [{
+				id: "663738C20EDF2B3E"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "15EEAAC8CD91DD2C"
-			rewards: [{
-				id: "46F4CEF8C2C18C2A"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "403F9B3BC8638BF5"
 				item: { count: 1, id: "dumplings_delight:pork_kelp_boiled_dumpling" }
@@ -483,14 +476,14 @@
 			}]
 			x: -2.0d
 			y: 1.6d
+			rewards: [{
+				id: "46F4CEF8C2C18C2A"
+				type: "xp"
+				xp: 11
+			}]
 		}
 		{
 			id: "119F215D256401F2"
-			rewards: [{
-				id: "5C75435BC2853427"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "622AA0F5E3F78AD5"
 				item: { count: 1, id: "dumplings_delight:pork_mushroom_wonton" }
@@ -498,14 +491,14 @@
 			}]
 			x: 0.0d
 			y: 1.6d
-		}
-		{
-			id: "64E1CCD45F074B05"
 			rewards: [{
-				id: "34FB24F401EA47A3"
+				id: "5C75435BC2853427"
 				type: "xp"
 				xp: 15
 			}]
+		}
+		{
+			id: "64E1CCD45F074B05"
 			tasks: [{
 				id: "54756328AFAFF443"
 				item: { count: 1, id: "dumplings_delight:pork_potato_boiled_dumpling" }
@@ -513,14 +506,14 @@
 			}]
 			x: 2.0d
 			y: 1.6d
+			rewards: [{
+				id: "34FB24F401EA47A3"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "0B003EF2D4AAB557"
-			rewards: [{
-				id: "64C10CCA8D19AA02"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "785F949749742F47"
 				item: { count: 1, id: "dumplings_delight:pufferfish_boiled_dumpling" }
@@ -528,14 +521,14 @@
 			}]
 			x: 4.0d
 			y: 1.6d
+			rewards: [{
+				id: "64C10CCA8D19AA02"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "47616A86FDF4B1AE"
-			rewards: [{
-				id: "104F89AFF5B30A47"
-				type: "xp"
-				xp: 15
-			}]
 			tasks: [{
 				id: "73711638C705B6EA"
 				item: { count: 1, id: "dumplings_delight:rabbit_meat_boiled_dumpling" }
@@ -543,14 +536,14 @@
 			}]
 			x: 6.0d
 			y: 1.6d
+			rewards: [{
+				id: "104F89AFF5B30A47"
+				type: "xp"
+				xp: 15
+			}]
 		}
 		{
 			id: "4E31660631E0B58F"
-			rewards: [{
-				id: "096EC51D10D383A1"
-				type: "xp"
-				xp: 13
-			}]
 			tasks: [{
 				id: "3B905CB42E763DEC"
 				item: { count: 1, id: "dumplings_delight:salmon_boiled_dumpling" }
@@ -558,14 +551,14 @@
 			}]
 			x: 8.0d
 			y: 1.6d
+			rewards: [{
+				id: "096EC51D10D383A1"
+				type: "xp"
+				xp: 13
+			}]
 		}
 		{
 			id: "5EEAE894035F9397"
-			rewards: [{
-				id: "0E60820E9F98DA0E"
-				type: "xp"
-				xp: 12
-			}]
 			tasks: [{
 				id: "457EC21CE9198CCE"
 				item: { count: 1, id: "dumplings_delight:tomato_egg_boiled_dumpling" }
@@ -573,14 +566,14 @@
 			}]
 			x: -1.0d
 			y: 3.2d
+			rewards: [{
+				id: "0E60820E9F98DA0E"
+				type: "xp"
+				xp: 12
+			}]
 		}
 		{
 			id: "2E995AA72CC1A188"
-			rewards: [{
-				id: "41DDE1CAD70CC079"
-				type: "xp"
-				xp: 11
-			}]
 			tasks: [{
 				id: "0F98DC6D2B7C70FD"
 				item: { count: 1, id: "dumplings_delight:vinegar" }
@@ -588,6 +581,11 @@
 			}]
 			x: 1.0d
 			y: 3.2d
+			rewards: [{
+				id: "41DDE1CAD70CC079"
+				type: "xp"
+				xp: 11
+			}]
 		}
 	]
 }
