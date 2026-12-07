@@ -13,68 +13,86 @@ const obliterateItems = [
 'tide:honeycomb_fishing_rod',
 'tide:midas_fishing_rod'
 ]
-// Check if itemID exists within obliterateItems
-function ObliterateCheck(itemID) {
-    let check = false
-    for (let i = 0; i < obliterateItems.length; i++) {
-        let id = obliterateItems[i]
-        let reg = new RegExp(id)
-        if (typeof id == "string") { reg = new RegExp(`^${id}$`) }
-        if (reg.test(itemID)) {
-            check = true
-            break
-        }
-    }
-    return check
+
+const obliterateEnchantments = [
+    'enhanced_enchanting:curse_of_lagging'
+]
+
+function ObliterateCheck(item) {
+    if (!item) return false
+
+        const itemID = typeof item === 'string' ? item : item.id
+
+        if (obliterateItems.includes(itemID)) return true
+
+            if (typeof item === 'string' || itemID !== 'minecraft:enchanted_book') {
+                return false
+            }
+
+            if (item.hasEnchantment('enhanced_enchanting:curse_of_lagging', 1)) {
+                return true
+            }
+
+            return item.getName().string === 'All Enchantments'
 }
+
 // Remove recipes
 ServerEvents.recipes(event => {
     event.remove({ input: obliterateItems })
     event.remove({ output: obliterateItems })
 })
-// Remove tags
+
+// Remove item tags
 ServerEvents.tags('item', event => {
     event.removeAllTagsFrom(obliterateItems)
 })
-// Append disabled tooltip
+
+// Add disabled tooltip
 ItemEvents.modifyTooltips(event => {
     event.add(obliterateItems, Text.red('Disabled'))
 })
-// Remove from recipe viewer
+
+// Remove disabled items from recipe viewers
 RecipeViewerEvents.removeEntriesCompletely('item', event => {
     event.remove(obliterateItems)
 })
-// Remove from loot pools
+
+// Remove disabled items from loot tables
 LootJS.lootTables(event => {
     event.modifyLootTables(/.*/).removeItem(obliterateItems)
 })
-// Destroy on interaction
+
+// Destroy disabled blocks on interaction
 BlockEvents.rightClicked(event => {
-    let { block } = event
-    if (ObliterateCheck(block.id)) { block.set('minecraft:air') }
-})
-// Destroy on block placement
-BlockEvents.placed(event => {
-    let { block } = event
-    if (ObliterateCheck(block.id)) {
-        block.set('minecraft:air')
+    if (ObliterateCheck(event.block.id)) {
+        event.block.set('minecraft:air')
     }
 })
-// Destroy on pickup
+
+// Destroy disabled blocks on placement
+BlockEvents.placed(event => {
+    if (ObliterateCheck(event.block.id)) {
+        event.block.set('minecraft:air')
+    }
+})
+
+// Prevent disabled items from being picked up
 ItemEvents.canPickUp(event => {
-    let { item, itemEntity } = event
-    if(itemEntity.hasPickUpDelay()) return
-        if (ObliterateCheck(item.id)) { item.setCount(0) }
+    if (ObliterateCheck(event.item)) {
+        event.cancel()
+    }
 })
-// Destroy on drop
+
+// Prevent disabled items from being dropped
 ItemEvents.dropped(event => {
-    let { item } = event
-    if (ObliterateCheck(item.id)) { item.setCount(0) }
+    if (ObliterateCheck(event.item)) {
+        event.cancel()
+    }
 })
-// Destroy on inventory changed
+
+// Remove disabled items from player inventories
 PlayerEvents.inventoryChanged(event => {
-    let { item, player } = event
-    if (ObliterateCheck(item.id)) {
-        player.inventory.clear(item);
+    if (ObliterateCheck(event.item)) {
+        event.player.inventory.clear(event.item)
     }
 })
