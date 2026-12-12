@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "the_bumblezone"
 	group: "49288E17E9D90688"
-	icon: { id: "minecraft:bee_nest" }
+	icon: {
+		id: "minecraft:bee_nest"
+	}
 	id: "10A1299492BC9AF3"
 	images: [{
 		height: 3.73d
@@ -14,11 +16,13 @@
 		x: -10.0d
 		y: -15.69d
 	}]
-	order_index: 15
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
-			icon: { id: "minecraft:bee_nest" }
+			icon: {
+				id: "minecraft:bee_nest"
+			}
 			id: "29FAAACF7ADAC8D9"
 			rewards: [
 				{
@@ -44,8 +48,15 @@
 		}
 		{
 			dependencies: ["66E9AD5E290BB417"]
-			icon: { id: "the_bumblezone:flower_headwear" }
+			icon: {
+				id: "the_bumblezone:flower_headwear"
+			}
 			id: "422CB24C1F46BCC4"
+			rewards: [{
+				id: "0225E55383AFF585"
+				type: "xp"
+				xp: 41
+			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [{
@@ -55,15 +66,12 @@
 			}]
 			x: -10.0d
 			y: 11.2d
-			rewards: [{
-				id: "0225E55383AFF585"
-				type: "xp"
-				xp: 41
-			}]
 		}
 		{
 			dependencies: ["29FAAACF7ADAC8D9"]
-			icon: { id: "minecraft:honey_bottle" }
+			icon: {
+				id: "minecraft:honey_bottle"
+			}
 			id: "66E9AD5E290BB417"
 			rewards: [
 				{
@@ -90,7 +98,9 @@
 		}
 		{
 			dependencies: ["29FAAACF7ADAC8D9"]
-			icon: { id: "minecraft:ender_pearl" }
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
 			id: "002E511134464EDF"
 			rewards: [
 				{
@@ -115,8 +125,15 @@
 		}
 		{
 			dependencies: ["29FAAACF7ADAC8D9"]
-			icon: { id: "minecraft:yellow_bed" }
+			icon: {
+				id: "minecraft:yellow_bed"
+			}
 			id: "2394ABA2EEAAFE3D"
+			rewards: [{
+				id: "328E1DAE53A921D2"
+				type: "xp"
+				xp: 26
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:beds/sleep_in_bed"
 				criterion: ""
@@ -125,16 +142,18 @@
 			}]
 			x: -18.0d
 			y: 11.2d
-			rewards: [{
-				id: "328E1DAE53A921D2"
-				type: "xp"
-				xp: 26
-			}]
 		}
 		{
 			dependencies: ["422CB24C1F46BCC4"]
-			icon: { id: "the_bumblezone:beehive_beeswax" }
+			icon: {
+				id: "the_bumblezone:beehive_beeswax"
+			}
 			id: "4FC49B8B27FC09B4"
+			rewards: [{
+				id: "37CEB8D62ECD1114"
+				type: "xp"
+				xp: 19
+			}]
 			tasks: [{
 				biome: "the_bumblezone:hive_wall"
 				id: "628A46F8FC7C84C8"
@@ -142,16 +161,18 @@
 			}]
 			x: -8.0d
 			y: 9.6d
-			rewards: [{
-				id: "37CEB8D62ECD1114"
-				type: "xp"
-				xp: 19
-			}]
 		}
 		{
 			dependencies: ["422CB24C1F46BCC4"]
-			icon: { id: "the_bumblezone:porous_honeycomb_block" }
+			icon: {
+				id: "the_bumblezone:porous_honeycomb_block"
+			}
 			id: "1E4478E631123CDD"
+			rewards: [{
+				id: "30FB1D355EF7B006"
+				type: "xp"
+				xp: 22
+			}]
 			tasks: [{
 				biome: "the_bumblezone:hive_pillar"
 				id: "4CCFE9310A78C119"
@@ -159,16 +180,18 @@
 			}]
 			x: -12.0d
 			y: 12.8d
-			rewards: [{
-				id: "30FB1D355EF7B006"
-				type: "xp"
-				xp: 22
-			}]
 		}
 		{
 			dependencies: ["422CB24C1F46BCC4"]
-			icon: { id: "the_bumblezone:pile_of_pollen" }
+			icon: {
+				id: "the_bumblezone:pile_of_pollen"
+			}
 			id: "36A4C01D7EA7F087"
+			rewards: [{
+				id: "0932CBBF7A09BE33"
+				type: "xp"
+				xp: 19
+			}]
 			tasks: [{
 				biome: "the_bumblezone:pollinated_fields"
 				id: "543F2381F48B8AB9"
@@ -176,16 +199,18 @@
 			}]
 			x: -10.0d
 			y: 14.4d
-			rewards: [{
-				id: "0932CBBF7A09BE33"
-				type: "xp"
-				xp: 19
-			}]
 		}
 		{
 			dependencies: ["422CB24C1F46BCC4"]
-			icon: { id: "the_bumblezone:pollen_puff" }
+			icon: {
+				id: "the_bumblezone:pollen_puff"
+			}
 			id: "3F3FBEC1590462A1"
+			rewards: [{
+				id: "501BDD985D58A3B9"
+				type: "xp"
+				xp: 22
+			}]
 			tasks: [{
 				biome: "the_bumblezone:pollinated_pillar"
 				id: "7CBE988B11C61D95"
@@ -193,16 +218,18 @@
 			}]
 			x: -8.0d
 			y: 14.4d
-			rewards: [{
-				id: "501BDD985D58A3B9"
-				type: "xp"
-				xp: 22
-			}]
 		}
 		{
 			dependencies: ["422CB24C1F46BCC4"]
-			icon: { id: "the_bumblezone:sugar_water_bucket" }
+			icon: {
+				id: "the_bumblezone:sugar_water_bucket"
+			}
 			id: "34A2C1F3932D1E0F"
+			rewards: [{
+				id: "6CCAC201CD4ADFBE"
+				type: "xp"
+				xp: 24
+			}]
 			tasks: [{
 				biome: "the_bumblezone:sugar_water_floor"
 				id: "0F900E537D5C2FF0"
@@ -210,16 +237,18 @@
 			}]
 			x: -12.0d
 			y: 11.2d
-			rewards: [{
-				id: "6CCAC201CD4ADFBE"
-				type: "xp"
-				xp: 24
-			}]
 		}
 		{
 			dependencies: ["422CB24C1F46BCC4"]
-			icon: { id: "the_bumblezone:honey_crystal" }
+			icon: {
+				id: "the_bumblezone:honey_crystal"
+			}
 			id: "25333B00D3FA4B2C"
+			rewards: [{
+				id: "050D1D9F4C7498BB"
+				type: "xp"
+				xp: 24
+			}]
 			tasks: [{
 				biome: "the_bumblezone:crystal_canyon"
 				id: "79C53630C5DE2E16"
@@ -227,16 +256,18 @@
 			}]
 			x: -8.0d
 			y: 11.2d
-			rewards: [{
-				id: "050D1D9F4C7498BB"
-				type: "xp"
-				xp: 24
-			}]
 		}
 		{
 			dependencies: ["422CB24C1F46BCC4"]
-			icon: { id: "minecraft:cherry_sapling" }
+			icon: {
+				id: "minecraft:cherry_sapling"
+			}
 			id: "31A6966A003D4D18"
+			rewards: [{
+				id: "7087E191655F26B6"
+				type: "xp"
+				xp: 20
+			}]
 			tasks: [{
 				biome: "the_bumblezone:floral_meadow"
 				id: "12E461E16FFCB5C2"
@@ -244,16 +275,18 @@
 			}]
 			x: -10.0d
 			y: 9.6d
-			rewards: [{
-				id: "7087E191655F26B6"
-				type: "xp"
-				xp: 20
-			}]
 		}
 		{
 			dependencies: ["422CB24C1F46BCC4"]
-			icon: { id: "the_bumblezone:ancient_wax_bricks" }
+			icon: {
+				id: "the_bumblezone:ancient_wax_bricks"
+			}
 			id: "64C603C86A718172"
+			rewards: [{
+				id: "63ADD98005A7C39E"
+				type: "xp"
+				xp: 21
+			}]
 			tasks: [{
 				biome: "the_bumblezone:howling_constructs"
 				id: "7ECE2EDAF82DAF0F"
@@ -261,16 +294,18 @@
 			}]
 			x: -10.0d
 			y: 12.8d
-			rewards: [{
-				id: "63ADD98005A7C39E"
-				type: "xp"
-				xp: 21
-			}]
 		}
 		{
 			dependencies: ["422CB24C1F46BCC4"]
-			icon: { id: "the_bumblezone:luminescent_wax_node" }
+			icon: {
+				id: "the_bumblezone:luminescent_wax_node"
+			}
 			id: "7496A0742630D57E"
+			rewards: [{
+				id: "7AE5D604403C88E8"
+				type: "xp"
+				xp: 19
+			}]
 			tasks: [{
 				biome: "the_bumblezone:bumbling_beepartments"
 				id: "4C120FAAD389C87E"
@@ -278,16 +313,18 @@
 			}]
 			x: -8.0d
 			y: 12.8d
-			rewards: [{
-				id: "7AE5D604403C88E8"
-				type: "xp"
-				xp: 19
-			}]
 		}
 		{
 			dependencies: ["18C25FFB1535ADE8"]
-			icon: { id: "the_bumblezone:bee_stinger" }
+			icon: {
+				id: "the_bumblezone:bee_stinger"
+			}
 			id: "74BF5531DB2C382E"
+			rewards: [{
+				id: "57781F2DC009E709"
+				type: "xp"
+				xp: 31
+			}]
 			tasks: [{
 				count: 8L
 				id: "6324B3432A15EF29"
@@ -296,16 +333,18 @@
 			}]
 			x: -16.0d
 			y: -9.6d
-			rewards: [{
-				id: "57781F2DC009E709"
-				type: "xp"
-				xp: 31
-			}]
 		}
 		{
 			dependencies: ["74BF5531DB2C382E"]
-			icon: { id: "the_bumblezone:stinger_spear" }
+			icon: {
+				id: "the_bumblezone:stinger_spear"
+			}
 			id: "200DEC7486944F27"
+			rewards: [{
+				id: "7BC4F737383F28D5"
+				type: "xp"
+				xp: 25
+			}]
 			tasks: [{
 				id: "6AB0B3D48C19B0A0"
 				item: { count: 1, id: "the_bumblezone:stinger_spear" }
@@ -313,16 +352,18 @@
 			}]
 			x: -14.0d
 			y: -11.2d
-			rewards: [{
-				id: "7BC4F737383F28D5"
-				type: "xp"
-				xp: 25
-			}]
 		}
 		{
 			dependencies: ["74BF5531DB2C382E"]
-			icon: { id: "minecraft:brewing_stand" }
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
 			id: "67CD94265B5439A3"
+			rewards: [{
+				id: "06D0B3059F4CA7C3"
+				type: "xp"
+				xp: 31
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:effects/brew_bee_stinger"
 				criterion: ""
@@ -331,16 +372,18 @@
 			}]
 			x: -16.0d
 			y: -11.2d
-			rewards: [{
-				id: "06D0B3059F4CA7C3"
-				type: "xp"
-				xp: 31
-			}]
 		}
 		{
 			dependencies: ["200DEC7486944F27"]
-			icon: { id: "minecraft:cobweb" }
+			icon: {
+				id: "minecraft:cobweb"
+			}
 			id: "2F6D912081CCED47"
+			rewards: [{
+				id: "3E27CA8BB38655AF"
+				type: "xp"
+				xp: 32
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:stinger_spear/stinger_spear_paralyzing"
 				criterion: ""
@@ -349,16 +392,18 @@
 			}]
 			x: -12.0d
 			y: -11.2d
-			rewards: [{
-				id: "3E27CA8BB38655AF"
-				type: "xp"
-				xp: 32
-			}]
 		}
 		{
 			dependencies: ["0B76DED0D38B0558"]
-			icon: { id: "minecraft:diamond_axe" }
+			icon: {
+				id: "minecraft:diamond_axe"
+			}
 			id: "1906EEE23BA9B97C"
+			rewards: [{
+				id: "16FFE39326E3E557"
+				type: "xp"
+				xp: 30
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:combs_and_wax/comb_cutter_tool"
 				criterion: ""
@@ -367,15 +412,15 @@
 			}]
 			x: -20.0d
 			y: -11.2d
-			rewards: [{
-				id: "16FFE39326E3E557"
-				type: "xp"
-				xp: 30
-			}]
 		}
 		{
 			dependencies: ["66E9AD5E290BB417"]
 			id: "62C1AC46AFEE1F3D"
+			rewards: [{
+				id: "25B9C18777EC1147"
+				type: "xp"
+				xp: 35
+			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
@@ -392,11 +437,6 @@
 			]
 			x: -14.0d
 			y: 8.0d
-			rewards: [{
-				id: "25B9C18777EC1147"
-				type: "xp"
-				xp: 35
-			}]
 		}
 		{
 			dependencies: ["62C1AC46AFEE1F3D"]
@@ -435,8 +475,15 @@
 		}
 		{
 			dependencies: ["62C1AC46AFEE1F3D"]
-			icon: { id: "the_bumblezone:honey_slime_spawn_egg" }
+			icon: {
+				id: "the_bumblezone:honey_slime_spawn_egg"
+			}
 			id: "1D8F90C601BA00FF"
+			rewards: [{
+				id: "6B35E899A1810E15"
+				type: "xp"
+				xp: 32
+			}]
 			tasks: [
 				{
 					advancement: "the_bumblezone:honey_slime/honey_slime_harvest"
@@ -453,16 +500,18 @@
 			]
 			x: -12.0d
 			y: 8.0d
-			rewards: [{
-				id: "6B35E899A1810E15"
-				type: "xp"
-				xp: 32
-			}]
 		}
 		{
 			dependencies: ["62C1AC46AFEE1F3D"]
-			icon: { id: "the_bumblezone:beehemoth_spawn_egg" }
+			icon: {
+				id: "the_bumblezone:beehemoth_spawn_egg"
+			}
 			id: "4A581B369FFB4FC2"
+			rewards: [{
+				id: "0EBCD31ABB1D511A"
+				type: "xp"
+				xp: 36
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:beehemoth/tamed_beehemoth"
 				criterion: ""
@@ -471,16 +520,18 @@
 			}]
 			x: -14.0d
 			y: 9.6d
-			rewards: [{
-				id: "0EBCD31ABB1D511A"
-				type: "xp"
-				xp: 36
-			}]
 		}
 		{
 			dependencies: ["4A581B369FFB4FC2"]
-			icon: { id: "minecraft:saddle" }
+			icon: {
+				id: "minecraft:saddle"
+			}
 			id: "34D6FE6EB6D1115E"
+			rewards: [{
+				id: "3E280A695FE2F29D"
+				type: "xp"
+				xp: 37
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:beehemoth/queen_beehemoth"
 				criterion: ""
@@ -489,15 +540,15 @@
 			}]
 			x: -14.0d
 			y: 11.2d
-			rewards: [{
-				id: "3E280A695FE2F29D"
-				type: "xp"
-				xp: 37
-			}]
 		}
 		{
 			dependencies: ["3F327BCE1B6DD11D"]
 			id: "18C25FFB1535ADE8"
+			rewards: [{
+				id: "47A8AFE05BEED33B"
+				type: "xp"
+				xp: 38
+			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
@@ -515,16 +566,18 @@
 			]
 			x: -14.0d
 			y: -8.0d
-			rewards: [{
-				id: "47A8AFE05BEED33B"
-				type: "xp"
-				xp: 38
-			}]
 		}
 		{
 			dependencies: ["18C25FFB1535ADE8"]
-			icon: { id: "the_bumblezone:bee_bread" }
+			icon: {
+				id: "the_bumblezone:bee_bread"
+			}
 			id: "481C42F32F62AF9A"
+			rewards: [{
+				id: "02FACB34CB135F2C"
+				type: "xp"
+				xp: 21
+			}]
 			tasks: [{
 				id: "2616A075E64F0753"
 				item: { count: 1, id: "the_bumblezone:bee_bread" }
@@ -532,16 +585,18 @@
 			}]
 			x: -14.0d
 			y: -6.4d
-			rewards: [{
-				id: "02FACB34CB135F2C"
-				type: "xp"
-				xp: 21
-			}]
 		}
 		{
 			dependencies: ["18C25FFB1535ADE8"]
-			icon: { id: "the_bumblezone:bee_soup" }
+			icon: {
+				id: "the_bumblezone:bee_soup"
+			}
 			id: "715AA6F22449F8CC"
+			rewards: [{
+				id: "4B3F884971DFA6AE"
+				type: "xp"
+				xp: 18
+			}]
 			tasks: [{
 				id: "3E22A71D4A78E1DA"
 				item: { count: 1, id: "the_bumblezone:bee_soup" }
@@ -549,16 +604,18 @@
 			}]
 			x: -16.0d
 			y: -6.4d
-			rewards: [{
-				id: "4B3F884971DFA6AE"
-				type: "xp"
-				xp: 18
-			}]
 		}
 		{
 			dependencies: ["18C25FFB1535ADE8"]
-			icon: { id: "the_bumblezone:buzzing_briefcase" }
+			icon: {
+				id: "the_bumblezone:buzzing_briefcase"
+			}
 			id: "21FA9D101F47D719"
+			rewards: [{
+				id: "5D0B0374F852CCEA"
+				type: "xp"
+				xp: 21
+			}]
 			tasks: [{
 				id: "0E788729D089E2E3"
 				item: { count: 1, id: "the_bumblezone:buzzing_briefcase" }
@@ -566,16 +623,18 @@
 			}]
 			x: -14.0d
 			y: -9.6d
-			rewards: [{
-				id: "5D0B0374F852CCEA"
-				type: "xp"
-				xp: 21
-			}]
 		}
 		{
 			dependencies: ["18C25FFB1535ADE8"]
-			icon: { id: "minecraft:brush" }
+			icon: {
+				id: "minecraft:brush"
+			}
 			id: "1D827886FEAEBE6C"
+			rewards: [{
+				id: "4605BECE973B94F3"
+				type: "xp"
+				xp: 31
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:pollen_pile/brush_pollen_pollen_suspicious"
 				criterion: ""
@@ -584,14 +643,14 @@
 			}]
 			x: -12.0d
 			y: -8.0d
-			rewards: [{
-				id: "4605BECE973B94F3"
-				type: "xp"
-				xp: 31
-			}]
 		}
 		{
 			id: "3F327BCE1B6DD11D"
+			rewards: [{
+				id: "29BA1E56F194D0E8"
+				type: "xp"
+				xp: 35
+			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
@@ -609,16 +668,18 @@
 			]
 			x: -18.0d
 			y: -8.0d
-			rewards: [{
-				id: "29BA1E56F194D0E8"
-				type: "xp"
-				xp: 35
-			}]
 		}
 		{
 			dependencies: ["3F327BCE1B6DD11D"]
-			icon: { id: "the_bumblezone:glistering_honey_crystal" }
+			icon: {
+				id: "the_bumblezone:glistering_honey_crystal"
+			}
 			id: "2441E839FDF2E454"
+			rewards: [{
+				id: "1AE19498B4E5939B"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0DD065FEC8C65213"
 				item: { count: 1, id: "the_bumblezone:glistering_honey_crystal" }
@@ -626,16 +687,18 @@
 			}]
 			x: -20.0d
 			y: -8.0d
-			rewards: [{
-				id: "1AE19498B4E5939B"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			dependencies: ["3F327BCE1B6DD11D"]
-			icon: { id: "the_bumblezone:honey_crystal_shield" }
+			icon: {
+				id: "the_bumblezone:honey_crystal_shield"
+			}
 			id: "4865BB2FA50A1E50"
+			rewards: [{
+				id: "6A5EE2E9E5CD6D1F"
+				type: "xp"
+				xp: 16
+			}]
 			tasks: [{
 				id: "652E7B8E5628EB3A"
 				item: { count: 1, id: "the_bumblezone:honey_crystal_shield" }
@@ -643,15 +706,15 @@
 			}]
 			x: -18.0d
 			y: -6.4d
-			rewards: [{
-				id: "6A5EE2E9E5CD6D1F"
-				type: "xp"
-				xp: 16
-			}]
 		}
 		{
 			dependencies: ["3F327BCE1B6DD11D"]
 			id: "4B1F39C886762A45"
+			rewards: [{
+				id: "39892AB13545214D"
+				type: "xp"
+				xp: 20
+			}]
 			tasks: [
 				{
 					id: "5880872328D4118D"
@@ -676,15 +739,15 @@
 			]
 			x: -16.0d
 			y: -8.0d
-			rewards: [{
-				id: "39892AB13545214D"
-				type: "xp"
-				xp: 20
-			}]
 		}
 		{
 			dependencies: ["3F327BCE1B6DD11D"]
 			id: "7C44D83501D0561C"
+			rewards: [{
+				id: "5045401F288A384B"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [
 				{
 					id: "58E892C381F5E6CA"
@@ -699,15 +762,15 @@
 			]
 			x: -20.0d
 			y: -9.6d
-			rewards: [{
-				id: "5045401F288A384B"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			dependencies: ["66E9AD5E290BB417"]
 			id: "3B9B6F1FCC766584"
+			rewards: [{
+				id: "0E335C85A7512B06"
+				type: "xp"
+				xp: 43
+			}]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
@@ -724,15 +787,15 @@
 			]
 			x: -8.0d
 			y: 6.4d
-			rewards: [{
-				id: "0E335C85A7512B06"
-				type: "xp"
-				xp: 43
-			}]
 		}
 		{
 			dependencies: ["3B9B6F1FCC766584"]
 			id: "696C94857E0D5791"
+			rewards: [{
+				id: "79922348B576E7F1"
+				type: "xp"
+				xp: 19
+			}]
 			tasks: [
 				{
 					id: "277FD7A2856CD542"
@@ -747,15 +810,15 @@
 			]
 			x: -6.0d
 			y: 6.4d
-			rewards: [{
-				id: "79922348B576E7F1"
-				type: "xp"
-				xp: 19
-			}]
 		}
 		{
 			dependencies: ["3B9B6F1FCC766584"]
 			id: "5B6CB01E61B9F171"
+			rewards: [{
+				id: "76ACEDA579D4D41D"
+				type: "xp"
+				xp: 22
+			}]
 			tasks: [
 				{
 					id: "785F7CED5D137EBB"
@@ -770,16 +833,18 @@
 			]
 			x: -8.0d
 			y: 4.8d
-			rewards: [{
-				id: "76ACEDA579D4D41D"
-				type: "xp"
-				xp: 22
-			}]
 		}
 		{
 			dependencies: ["3B9B6F1FCC766584"]
-			icon: { id: "the_bumblezone:string_curtain_yellow" }
+			icon: {
+				id: "the_bumblezone:string_curtain_yellow"
+			}
 			id: "32399B0B2EF2EA16"
+			rewards: [{
+				id: "1AF0C672F7F14C3B"
+				type: "xp"
+				xp: 33
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:decor/craft_string_curtain_recipe"
 				criterion: ""
@@ -788,15 +853,12 @@
 			}]
 			x: -8.0d
 			y: 8.0d
-			rewards: [{
-				id: "1AF0C672F7F14C3B"
-				type: "xp"
-				xp: 33
-			}]
 		}
 		{
 			dependencies: ["3B9B6F1FCC766584"]
-			icon: { id: "the_bumblezone:crystalline_flower" }
+			icon: {
+				id: "the_bumblezone:crystalline_flower"
+			}
 			id: "0764F0AB181E4D54"
 			rewards: [
 				{
@@ -828,8 +890,15 @@
 		}
 		{
 			dependencies: ["0764F0AB181E4D54"]
-			icon: { id: "minecraft:enchanted_book" }
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
 			id: "1A1388444051D1C2"
+			rewards: [{
+				id: "7029DEE4A4765611"
+				type: "xp"
+				xp: 37
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:crystalline_flower/enchant_crystalline_flower"
 				criterion: ""
@@ -838,11 +907,6 @@
 			}]
 			x: -12.0d
 			y: 6.4d
-			rewards: [{
-				id: "7029DEE4A4765611"
-				type: "xp"
-				xp: 37
-			}]
 		}
 		{
 			dependencies: ["3F327BCE1B6DD11D"]
@@ -878,8 +942,15 @@
 		}
 		{
 			dependencies: ["0B76DED0D38B0558"]
-			icon: { id: "the_bumblezone:carvable_wax_flower" }
+			icon: {
+				id: "the_bumblezone:carvable_wax_flower"
+			}
 			id: "3D4C3DBED53F8362"
+			rewards: [{
+				id: "165A2C24AAE979AC"
+				type: "xp"
+				xp: 31
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:combs_and_wax/carve_carvable_wax"
 				criterion: ""
@@ -888,15 +959,15 @@
 			}]
 			x: -16.0d
 			y: -12.8d
-			rewards: [{
-				id: "165A2C24AAE979AC"
-				type: "xp"
-				xp: 31
-			}]
 		}
 		{
 			dependencies: ["0B76DED0D38B0558"]
 			id: "1A4F20D0660736A2"
+			rewards: [{
+				id: "1B31D1481E249E55"
+				type: "xp"
+				xp: 23
+			}]
 			tasks: [
 				{
 					id: "28DB0E931D93F706"
@@ -916,15 +987,15 @@
 			]
 			x: -20.0d
 			y: -12.8d
-			rewards: [{
-				id: "1B31D1481E249E55"
-				type: "xp"
-				xp: 23
-			}]
 		}
 		{
 			dependencies: ["0B76DED0D38B0558"]
 			id: "294FE8E06C408C95"
+			rewards: [{
+				id: "4ABD5A254D6EBDB9"
+				type: "xp"
+				xp: 22
+			}]
 			tasks: [
 				{
 					id: "2CE48212001507B9"
@@ -944,16 +1015,18 @@
 			]
 			x: -18.0d
 			y: -9.6d
-			rewards: [{
-				id: "4ABD5A254D6EBDB9"
-				type: "xp"
-				xp: 22
-			}]
 		}
 		{
 			dependencies: ["0B76DED0D38B0558"]
-			icon: { id: "the_bumblezone:sentry_watcher_spawn_egg" }
+			icon: {
+				id: "the_bumblezone:sentry_watcher_spawn_egg"
+			}
 			id: "370065B65AE8FC82"
+			rewards: [{
+				id: "0BD4D04F49FCAD3E"
+				type: "xp"
+				xp: 19
+			}]
 			tasks: [{
 				id: "1A90596850634ECB"
 				item: { count: 1, id: "the_bumblezone:sentry_watcher_spawn_egg" }
@@ -961,15 +1034,12 @@
 			}]
 			x: -18.0d
 			y: -12.8d
-			rewards: [{
-				id: "0BD4D04F49FCAD3E"
-				type: "xp"
-				xp: 19
-			}]
 		}
 		{
 			dependencies: ["18C25FFB1535ADE8"]
-			icon: { id: "the_bumblezone:honey_cocoon" }
+			icon: {
+				id: "the_bumblezone:honey_cocoon"
+			}
 			id: "647661357908E054"
 			rewards: [
 				{
@@ -1007,8 +1077,15 @@
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "the_bumblezone:honey_bucket" }
+			icon: {
+				id: "the_bumblezone:honey_bucket"
+			}
 			id: "1E1BA28233DF4266"
+			rewards: [{
+				id: "39D882CA8F684AE5"
+				type: "xp"
+				xp: 32
+			}]
 			tasks: [
 				{
 					id: "3CE9931352FBD8E4"
@@ -1023,15 +1100,12 @@
 			]
 			x: -10.0d
 			y: -6.4d
-			rewards: [{
-				id: "39D882CA8F684AE5"
-				type: "xp"
-				xp: 32
-			}]
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "minecraft:oak_boat" }
+			icon: {
+				id: "minecraft:oak_boat"
+			}
 			id: "1391A4FAA52ED62F"
 			rewards: [
 				{
@@ -1055,8 +1129,15 @@
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "minecraft:rail" }
+			icon: {
+				id: "minecraft:rail"
+			}
 			id: "28AD06E0F2A06162"
+			rewards: [{
+				id: "41455AEA643D7A9D"
+				type: "xp"
+				xp: 39
+			}]
 			tasks: [{
 				id: "543271CB2E59171E"
 				structure: "the_bumblezone:subway"
@@ -1064,16 +1145,18 @@
 			}]
 			x: -10.0d
 			y: -9.6d
-			rewards: [{
-				id: "41455AEA643D7A9D"
-				type: "xp"
-				xp: 39
-			}]
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "minecraft:bell" }
+			icon: {
+				id: "minecraft:bell"
+			}
 			id: "3A04910940F4BB62"
+			rewards: [{
+				id: "32313CABE9F345A2"
+				type: "xp"
+				xp: 33
+			}]
 			tasks: [{
 				id: "1512505B60C5E31D"
 				structure: "the_bumblezone:honitel"
@@ -1081,16 +1164,18 @@
 			}]
 			x: -8.0d
 			y: -9.6d
-			rewards: [{
-				id: "32313CABE9F345A2"
-				type: "xp"
-				xp: 33
-			}]
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "minecraft:iron_sword" }
+			icon: {
+				id: "minecraft:iron_sword"
+			}
 			id: "70988669C45AA9EB"
+			rewards: [{
+				id: "541D48D02ACB4396"
+				type: "xp"
+				xp: 29
+			}]
 			tasks: [{
 				id: "7E8A486F792D7CD0"
 				structure: "the_bumblezone:battle_cubes"
@@ -1098,16 +1183,18 @@
 			}]
 			x: -8.0d
 			y: -11.2d
-			rewards: [{
-				id: "541D48D02ACB4396"
-				type: "xp"
-				xp: 29
-			}]
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "minecraft:end_stone" }
+			icon: {
+				id: "minecraft:end_stone"
+			}
 			id: "549B83B350489621"
+			rewards: [{
+				id: "3B99E96137ED4DFF"
+				type: "xp"
+				xp: 33
+			}]
 			tasks: [{
 				id: "36980BB90FCA594E"
 				structure: "the_bumblezone:mite_fortress"
@@ -1115,16 +1202,18 @@
 			}]
 			x: -8.0d
 			y: -4.8d
-			rewards: [{
-				id: "3B99E96137ED4DFF"
-				type: "xp"
-				xp: 33
-			}]
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "the_bumblezone:ancient_wax_compound_eyes" }
+			icon: {
+				id: "the_bumblezone:ancient_wax_compound_eyes"
+			}
 			id: "33113BFAEED2ADF4"
+			rewards: [{
+				id: "407149B0129E8681"
+				type: "xp"
+				xp: 31
+			}]
 			tasks: [
 				{
 					id: "55F8522FAAA4D6FD"
@@ -1139,15 +1228,12 @@
 			]
 			x: -12.0d
 			y: -9.6d
-			rewards: [{
-				id: "407149B0129E8681"
-				type: "xp"
-				xp: 31
-			}]
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "minecraft:vine" }
+			icon: {
+				id: "minecraft:vine"
+			}
 			id: "7ED374FE225D441A"
 			rewards: [
 				{
@@ -1183,7 +1269,9 @@
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "minecraft:cherry_log" }
+			icon: {
+				id: "minecraft:cherry_log"
+			}
 			id: "0287380E7AC5F910"
 			rewards: [
 				{
@@ -1234,8 +1322,15 @@
 		}
 		{
 			dependencies: ["7288692B39C3A8BD"]
-			icon: { id: "the_bumblezone:filled_porous_honeycomb_block" }
+			icon: {
+				id: "the_bumblezone:filled_porous_honeycomb_block"
+			}
 			id: "1ADCFB24D548EC14"
+			rewards: [{
+				id: "2A3972B71A8C75C7"
+				type: "xp"
+				xp: 43
+			}]
 			tasks: [{
 				id: "619EB72F2EDAED8C"
 				structure: "the_bumblezone:cell_maze"
@@ -1243,15 +1338,12 @@
 			}]
 			x: -4.0d
 			y: -6.4d
-			rewards: [{
-				id: "2A3972B71A8C75C7"
-				type: "xp"
-				xp: 43
-			}]
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "the_bumblezone:bee_cannon" }
+			icon: {
+				id: "the_bumblezone:bee_cannon"
+			}
 			id: "1155B62A8FDD9D45"
 			rewards: [
 				{
@@ -1292,8 +1384,15 @@
 		}
 		{
 			dependencies: ["0287380E7AC5F910"]
-			icon: { id: "minecraft:spyglass" }
+			icon: {
+				id: "minecraft:spyglass"
+			}
 			id: "564A91DF8DBAAEA1"
+			rewards: [{
+				id: "2093CB9E590C24D5"
+				type: "xp"
+				xp: 33
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:structures/enter_all_structures"
 				criterion: ""
@@ -1302,16 +1401,18 @@
 			}]
 			x: -10.0d
 			y: -4.8d
-			rewards: [{
-				id: "2093CB9E590C24D5"
-				type: "xp"
-				xp: 33
-			}]
 		}
 		{
 			dependencies: ["28AD06E0F2A06162"]
-			icon: { id: "the_bumblezone:music_disc_beenna_box" }
+			icon: {
+				id: "the_bumblezone:music_disc_beenna_box"
+			}
 			id: "6D54018B8EC4002D"
+			rewards: [{
+				id: "4BD11D054F2D9598"
+				type: "xp"
+				xp: 37
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:music_discs/obtain_all_music_discs"
 				criterion: ""
@@ -1320,16 +1421,18 @@
 			}]
 			x: -10.0d
 			y: -11.2d
-			rewards: [{
-				id: "4BD11D054F2D9598"
-				type: "xp"
-				xp: 37
-			}]
 		}
 		{
 			dependencies: ["647661357908E054"]
-			icon: { id: "the_bumblezone:honey_compass" }
+			icon: {
+				id: "the_bumblezone:honey_compass"
+			}
 			id: "7288692B39C3A8BD"
+			rewards: [{
+				id: "6070CC270C01CDDE"
+				type: "xp"
+				xp: 25
+			}]
 			tasks: [{
 				id: "1F44617F8A30293E"
 				item: { count: 1, id: "the_bumblezone:honey_compass" }
@@ -1337,16 +1440,18 @@
 			}]
 			x: -6.0d
 			y: -6.4d
-			rewards: [{
-				id: "6070CC270C01CDDE"
-				type: "xp"
-				xp: 25
-			}]
 		}
 		{
 			dependencies: ["1ADCFB24D548EC14"]
-			icon: { id: "minecraft:gold_block" }
+			icon: {
+				id: "minecraft:gold_block"
+			}
 			id: "5509620EA6DC1435"
+			rewards: [{
+				id: "79A53198D1B54099"
+				type: "xp"
+				xp: 46
+			}]
 			tasks: [{
 				id: "347424409F266D33"
 				structure: "the_bumblezone:throne_pillar"
@@ -1354,15 +1459,12 @@
 			}]
 			x: 0.0d
 			y: -4.8d
-			rewards: [{
-				id: "79A53198D1B54099"
-				type: "xp"
-				xp: 46
-			}]
 		}
 		{
 			dependencies: ["5509620EA6DC1435"]
-			icon: { id: "the_bumblezone:bee_queen_spawn_egg" }
+			icon: {
+				id: "the_bumblezone:bee_queen_spawn_egg"
+			}
 			id: "40DAFB53E61BAB8D"
 			rewards: [
 				{
@@ -1371,9 +1473,11 @@
 					type: "random"
 				}
 				{
-					count: 1
 					id: "3A60BD7E1342E86F"
-					item: { count: 1, id: "randomore:random_ore" }
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
 					random_bonus: 1
 					type: "item"
 				}
@@ -1396,8 +1500,15 @@
 		}
 		{
 			dependencies: ["40DAFB53E61BAB8D"]
-			icon: { id: "the_bumblezone:royal_jelly_bottle" }
+			icon: {
+				id: "the_bumblezone:royal_jelly_bottle"
+			}
 			id: "262A638B02A3768C"
+			rewards: [{
+				id: "3D2988FB3CABE2BF"
+				type: "xp"
+				xp: 37
+			}]
 			tasks: [{
 				id: "1913DAC47B782224"
 				item: { count: 1, id: "the_bumblezone:royal_jelly_bottle" }
@@ -1405,16 +1516,18 @@
 			}]
 			x: 4.0d
 			y: -4.8d
-			rewards: [{
-				id: "3D2988FB3CABE2BF"
-				type: "xp"
-				xp: 37
-			}]
 		}
 		{
 			dependencies: ["40DAFB53E61BAB8D"]
-			icon: { id: "the_bumblezone:windy_air" }
+			icon: {
+				id: "the_bumblezone:windy_air"
+			}
 			id: "480146E8C7EAF686"
+			rewards: [{
+				id: "5C912EE20B8DB478"
+				type: "xp"
+				xp: 34
+			}]
 			tasks: [{
 				id: "7EFCFDD52E233628"
 				item: { count: 1, id: "the_bumblezone:windy_air" }
@@ -1422,15 +1535,15 @@
 			}]
 			x: 4.0d
 			y: -1.6d
-			rewards: [{
-				id: "5C912EE20B8DB478"
-				type: "xp"
-				xp: 34
-			}]
 		}
 		{
 			dependencies: ["262A638B02A3768C"]
 			id: "51648D2F86BD9674"
+			rewards: [{
+				id: "5EEFAA815B3E0DD9"
+				type: "xp"
+				xp: 37
+			}]
 			tasks: [
 				{
 					id: "36DECA1FDB8F586A"
@@ -1445,16 +1558,18 @@
 			]
 			x: 4.0d
 			y: -6.4d
-			rewards: [{
-				id: "5EEFAA815B3E0DD9"
-				type: "xp"
-				xp: 37
-			}]
 		}
 		{
 			dependencies: ["40DAFB53E61BAB8D"]
-			icon: { id: "minecraft:wither_skeleton_skull" }
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
 			id: "36B8E20AA5ABD5BF"
+			rewards: [{
+				id: "3A18BA468301F4FE"
+				type: "xp"
+				xp: 44
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:the_queens_desire/peak_inefficiency"
 				criterion: ""
@@ -1463,15 +1578,12 @@
 			}]
 			x: 2.0d
 			y: -3.2d
-			rewards: [{
-				id: "3A18BA468301F4FE"
-				type: "xp"
-				xp: 44
-			}]
 		}
 		{
 			dependencies: ["40DAFB53E61BAB8D"]
-			icon: { id: "minecraft:dragon_head" }
+			icon: {
+				id: "minecraft:dragon_head"
+			}
 			id: "08AB2B22E53E3E26"
 			rewards: [
 				{
@@ -1496,8 +1608,15 @@
 		}
 		{
 			dependencies: ["40DAFB53E61BAB8D"]
-			icon: { id: "minecraft:emerald" }
+			icon: {
+				id: "minecraft:emerald"
+			}
 			id: "3FEB813C39EC7CB6"
+			rewards: [{
+				id: "6F4272B6F24B1525"
+				type: "xp"
+				xp: 44
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:the_queens_desire/crazy_trader"
 				criterion: ""
@@ -1506,16 +1625,18 @@
 			}]
 			x: 6.0d
 			y: -3.2d
-			rewards: [{
-				id: "6F4272B6F24B1525"
-				type: "xp"
-				xp: 44
-			}]
 		}
 		{
 			dependencies: ["40DAFB53E61BAB8D"]
-			icon: { id: "the_bumblezone:royal_jelly_block" }
+			icon: {
+				id: "the_bumblezone:royal_jelly_block"
+			}
 			id: "6F373687B5459AFF"
+			rewards: [{
+				id: "550DC6D66BAB13FD"
+				type: "xp"
+				xp: 50
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:the_queens_desire/journeys_end"
 				criterion: ""
@@ -1524,16 +1645,18 @@
 			}]
 			x: 8.0d
 			y: -1.6d
-			rewards: [{
-				id: "550DC6D66BAB13FD"
-				type: "xp"
-				xp: 50
-			}]
 		}
 		{
 			dependencies: ["6F373687B5459AFF"]
-			icon: { id: "the_bumblezone:essence_of_the_bees" }
+			icon: {
+				id: "the_bumblezone:essence_of_the_bees"
+			}
 			id: "2C11FAE2B72B8747"
+			rewards: [{
+				id: "2F92A68C0F6BE686"
+				type: "xp"
+				xp: 43
+			}]
 			tasks: [{
 				id: "1F15DAAE0EE63CAB"
 				item: { count: 1, id: "the_bumblezone:essence_of_the_bees" }
@@ -1541,15 +1664,12 @@
 			}]
 			x: 10.0d
 			y: -1.6d
-			rewards: [{
-				id: "2F92A68C0F6BE686"
-				type: "xp"
-				xp: 43
-			}]
 		}
 		{
 			dependencies: ["2C11FAE2B72B8747"]
-			icon: { id: "the_bumblezone:luminescent_wax_node_white" }
+			icon: {
+				id: "the_bumblezone:luminescent_wax_node_white"
+			}
 			id: "2D1EE17404027FF5"
 			rewards: [
 				{
@@ -1558,9 +1678,11 @@
 					type: "random"
 				}
 				{
-					count: 1
 					id: "5BC0A09C710D2DD7"
-					item: { count: 1, id: "randomore:random_ore" }
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
 					random_bonus: 1
 					type: "item"
 				}
@@ -1588,12 +1710,21 @@
 					"the_bumblezone:raging_essence_current_target_data": {
 						currentTargets: [ ]
 					}
-					"the_bumblezone:raging_essence_state_data": { rageStateLevel: 0s }
-					"the_bumblezone:raging_essence_timer_data": { empoweredTimestamp: 0L }
+					"the_bumblezone:raging_essence_state_data": {
+						rageStateLevel: 0s
+					}
+					"the_bumblezone:raging_essence_timer_data": {
+						empoweredTimestamp: 0L
+					}
 				}
 				id: "the_bumblezone:essence_raging"
 			}
 			id: "3C866254AE3E4273"
+			rewards: [{
+				id: "58BD534AE150C8A9"
+				type: "xp"
+				xp: 55
+			}]
 			tasks: [
 				{
 					id: "6CD3C95E763FCCD1"
@@ -1602,37 +1733,29 @@
 				}
 				{
 					id: "4004FAE17E5D4257"
-					item: {
-						components: {
-							"the_bumblezone:raging_essence_current_target_data": {
-								currentTargets: [ ]
-							}
-							"the_bumblezone:raging_essence_state_data": { rageStateLevel: 0s }
-							"the_bumblezone:raging_essence_timer_data": { empoweredTimestamp: 0L }
-						}
-						count: 1
-						id: "the_bumblezone:essence_raging"
-					}
+					item: { components: { "the_bumblezone:raging_essence_current_target_data": { currentTargets: [ ] }, "the_bumblezone:raging_essence_state_data": { rageStateLevel: 0s }, "the_bumblezone:raging_essence_timer_data": { empoweredTimestamp: 0L } }, count: 1, id: "the_bumblezone:essence_raging" }
 					type: "item"
 				}
 			]
 			x: 14.0d
 			y: 0.0d
-			rewards: [{
-				id: "58BD534AE150C8A9"
-				type: "xp"
-				xp: 55
-			}]
 		}
 		{
 			dependencies: ["2D1EE17404027FF5"]
 			icon: {
 				components: {
-					"the_bumblezone:knowing_essence_structure_data": { inStructures: "" }
+					"the_bumblezone:knowing_essence_structure_data": {
+						inStructures: ""
+					}
 				}
 				id: "the_bumblezone:essence_knowing"
 			}
 			id: "509A08561A75E3A2"
+			rewards: [{
+				id: "64F8A1D4C1EDA312"
+				type: "xp"
+				xp: 50
+			}]
 			tasks: [
 				{
 					id: "77FFBD7B8A2C6327"
@@ -1641,28 +1764,24 @@
 				}
 				{
 					id: "3FACAD6D867D4BA4"
-					item: {
-						components: {
-							"the_bumblezone:knowing_essence_structure_data": { inStructures: "" }
-						}
-						count: 1
-						id: "the_bumblezone:essence_knowing"
-					}
+					item: { components: { "the_bumblezone:knowing_essence_structure_data": { inStructures: "" } }, count: 1, id: "the_bumblezone:essence_knowing" }
 					type: "item"
 				}
 			]
 			x: 12.0d
 			y: 1.6d
-			rewards: [{
-				id: "64F8A1D4C1EDA312"
-				type: "xp"
-				xp: 50
-			}]
 		}
 		{
 			dependencies: ["2D1EE17404027FF5"]
-			icon: { id: "the_bumblezone:essence_calming" }
+			icon: {
+				id: "the_bumblezone:essence_calming"
+			}
 			id: "58AC99AE1DDA1C76"
+			rewards: [{
+				id: "62E64607C156741D"
+				type: "xp"
+				xp: 53
+			}]
 			tasks: [
 				{
 					id: "2ABDC44866397FAB"
@@ -1677,16 +1796,29 @@
 			]
 			x: 10.0d
 			y: 0.0d
-			rewards: [{
-				id: "62E64607C156741D"
-				type: "xp"
-				xp: 53
-			}]
 		}
 		{
 			dependencies: ["2D1EE17404027FF5"]
-			icon: { id: "the_bumblezone:essence_life" }
+			icon: {
+				id: "the_bumblezone:essence_life"
+			}
 			id: "1E34382B1F8606D9"
+			rewards: [
+				{
+					id: "4632D4C84FFA5DBA"
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "1A89B5EFF1D50415"
+					type: "xp"
+					xp: 51
+				}
+			]
 			tasks: [
 				{
 					id: "3FA6A04A2029018E"
@@ -1701,25 +1833,18 @@
 			]
 			x: 12.0d
 			y: -1.6d
-			rewards: [
-				{
-					count: 1
-					id: "4632D4C84FFA5DBA"
-					item: { count: 1, id: "randomore:random_ore" }
-					random_bonus: 1
-					type: "item"
-				}
-				{
-					id: "1A89B5EFF1D50415"
-					type: "xp"
-					xp: 51
-				}
-			]
 		}
 		{
 			dependencies: ["2D1EE17404027FF5"]
-			icon: { id: "the_bumblezone:essence_radiance" }
+			icon: {
+				id: "the_bumblezone:essence_radiance"
+			}
 			id: "5951F6AF0931D596"
+			rewards: [{
+				id: "63D1A669650BD0AB"
+				type: "xp"
+				xp: 54
+			}]
 			tasks: [
 				{
 					id: "57876A03E832C92E"
@@ -1734,27 +1859,30 @@
 			]
 			x: 14.0d
 			y: 1.6d
-			rewards: [{
-				id: "63D1A669650BD0AB"
-				type: "xp"
-				xp: 54
-			}]
 		}
 		{
 			dependencies: ["2D1EE17404027FF5"]
-			icon: { id: "the_bumblezone:essence_continuity" }
+			icon: {
+				id: "the_bumblezone:essence_continuity"
+			}
 			id: "0BEBDFB798B5D687"
 			rewards: [
 				{
 					count: 2
 					id: "1E95C82A0BB2AF4C"
-					item: { count: 1, id: "minecraft:golden_apple" }
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
 					type: "item"
 				}
 				{
 					count: 4
 					id: "1ADA266A2DB3F793"
-					item: { count: 1, id: "minecraft:diamond" }
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
 					type: "item"
 				}
 				{
@@ -1763,9 +1891,11 @@
 					type: "random"
 				}
 				{
-					count: 1
 					id: "6DE03BDEBAD9E979"
-					item: { count: 1, id: "randomore:random_ore" }
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
 					random_bonus: 1
 					type: "item"
 				}
@@ -1798,6 +1928,11 @@
 		}
 		{
 			id: "334F51D4A7EB900F"
+			rewards: [{
+				id: "382A8CED8325234A"
+				type: "xp"
+				xp: 26
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:teleportation/is_near_beehive"
 				criterion: ""
@@ -1806,11 +1941,6 @@
 			}]
 			x: 14.0d
 			y: -14.4d
-			rewards: [{
-				id: "382A8CED8325234A"
-				type: "xp"
-				xp: 26
-			}]
 		}
 		{
 			dependencies: ["334F51D4A7EB900F"]
@@ -1819,7 +1949,10 @@
 				{
 					count: 8
 					id: "2326646D76CC0573"
-					item: { count: 1, id: "minecraft:honeycomb" }
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
 					type: "item"
 				}
 				{
@@ -1849,7 +1982,10 @@
 			rewards: [
 				{
 					id: "1E72B8A70A76DD90"
-					item: { count: 1, id: "the_bumblezone:honey_crystal_shield" }
+					item: {
+						count: 1
+						id: "the_bumblezone:honey_crystal_shield"
+					}
 					type: "item"
 				}
 				{
@@ -1870,6 +2006,11 @@
 		{
 			dependencies: ["03076DE5EAF8B305"]
 			id: "6447D78B73936971"
+			rewards: [{
+				id: "5AEBD451592E7AB9"
+				type: "xp"
+				xp: 36
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:tools/craft_honey_compass"
 				criterion: ""
@@ -1878,15 +2019,15 @@
 			}]
 			x: 18.0d
 			y: -14.4d
-			rewards: [{
-				id: "5AEBD451592E7AB9"
-				type: "xp"
-				xp: 36
-			}]
 		}
 		{
 			dependencies: ["6447D78B73936971"]
 			id: "080647B9AF109B1C"
+			rewards: [{
+				id: "316B89B63F8F4BDA"
+				type: "xp"
+				xp: 34
+			}]
 			tasks: [{
 				advancement: "the_bumblezone:tools/honey_compass_use"
 				criterion: ""
@@ -1895,11 +2036,6 @@
 			}]
 			x: 20.0d
 			y: -14.4d
-			rewards: [{
-				id: "316B89B63F8F4BDA"
-				type: "xp"
-				xp: 34
-			}]
 		}
 	]
 }

@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "butchercraft"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "butchercraft:butcher_knife" }
+	icon: {
+		id: "butchercraft:butcher_knife"
+	}
 	id: "77BF9D8A26EC6EAC"
 	images: [{
 		height: 3.8d
@@ -14,13 +16,16 @@
 		x: -0.36d
 		y: -6.9d
 	}]
-	order_index: 29
+	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{
 			id: "622B6D8CF178A000"
-			tasks: [{ id: "72EF590E32A8A178", type: "checkmark" }]
-			x: 0d
+			tasks: [{
+				id: "72EF590E32A8A178"
+				type: "checkmark"
+			}]
+			x: 0.0d
 			y: -4.0d
 		}
 		{
@@ -36,7 +41,7 @@
 				item: { count: 1, id: "butchercraft:butcher_knife" }
 				type: "item"
 			}]
-			x: 0d
+			x: 0.0d
 			y: -2.0d
 		}
 		{
@@ -52,8 +57,8 @@
 				item: { count: 1, id: "butchercraft:meat_hook_item" }
 				type: "item"
 			}]
-			x: -3d
-			y: 0d
+			x: -3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1EA26F515C481858"]
@@ -68,8 +73,8 @@
 				item: { count: 1, id: "butchercraft:butcher_block_block_item" }
 				type: "item"
 			}]
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1EA26F515C481858"]
@@ -84,8 +89,8 @@
 				item: { count: 1, id: "butchercraft:grinder_block_item" }
 				type: "item"
 			}]
-			x: 3d
-			y: 0d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["57C2AA30AE1BFB64"]
@@ -100,7 +105,7 @@
 				item: { count: 1, id: "butchercraft:grinder_tip" }
 				type: "item"
 			}]
-			x: 2d
+			x: 2.0d
 			y: 1.8d
 		}
 		{
@@ -116,7 +121,7 @@
 				item: { count: 1, id: "butchercraft:extruder_tip" }
 				type: "item"
 			}]
-			x: 4d
+			x: 4.0d
 			y: 1.8d
 		}
 		{
@@ -131,7 +136,7 @@
 				item: { count: 1, id: "butchercraft:apron" }
 				type: "item"
 			}]
-			x: -3d
+			x: -3.0d
 			y: 4.0d
 		}
 		{
@@ -146,7 +151,7 @@
 				item: { count: 1, id: "butchercraft:gloves" }
 				type: "item"
 			}]
-			x: -1d
+			x: -1.0d
 			y: 4.0d
 		}
 		{
@@ -161,7 +166,7 @@
 				item: { count: 1, id: "butchercraft:boots" }
 				type: "item"
 			}]
-			x: 1d
+			x: 1.0d
 			y: 4.0d
 		}
 		{
@@ -183,7 +188,7 @@
 					type: "item"
 				}
 			]
-			x: 3d
+			x: 3.0d
 			y: 4.0d
 		}
 		{
@@ -206,7 +211,7 @@
 					type: "item"
 				}
 			]
-			x: -4d
+			x: -4.0d
 			y: 6.4d
 		}
 		{
@@ -229,7 +234,7 @@
 					type: "item"
 				}
 			]
-			x: -2d
+			x: -2.0d
 			y: 6.4d
 		}
 		{
@@ -247,12 +252,12 @@
 					type: "item"
 				}
 				{
-					id: "F2ED66FFDCC99396"
+					id: "4C5A9D542EEC61A8"
 					item: { count: 1, id: "butchercraft:pig_skull_head_item" }
 					type: "item"
 				}
 			]
-			x: 0d
+			x: 0.0d
 			y: 6.4d
 		}
 		{
@@ -275,7 +280,7 @@
 					type: "item"
 				}
 			]
-			x: 2d
+			x: 2.0d
 			y: 6.4d
 		}
 		{
@@ -298,7 +303,7 @@
 					type: "item"
 				}
 			]
-			x: 4d
+			x: 4.0d
 			y: 6.4d
 		}
 		{
@@ -341,7 +346,7 @@
 					type: "item"
 				}
 			]
-			x: -1d
+			x: -1.0d
 			y: 8.0d
 		}
 		{
@@ -357,19 +362,30 @@
 				item: { count: 1, id: "butchercraft:rabbit_skull_head_item" }
 				type: "item"
 			}]
-			x: 1d
+			x: 1.0d
 			y: 8.0d
 		}
 		{
-			dependencies: ["0DFBF305E1669910" "006027033E5AE202" "3C326B4E651C8F3F" "37E68B957F19D8D0" "45E34C4F1ACD61D0" "292DFDD913E5FA7E" "5B12E7D90A7FB2DB"]
+			dependencies: [
+				"0DFBF305E1669910"
+				"006027033E5AE202"
+				"3C326B4E651C8F3F"
+				"37E68B957F19D8D0"
+				"45E34C4F1ACD61D0"
+				"292DFDD913E5FA7E"
+				"5B12E7D90A7FB2DB"
+			]
 			id: "2526017A700AF1CE"
 			rewards: [{
 				id: "5C93F81AAD37F73A"
 				type: "xp"
 				xp: 60
 			}]
-			tasks: [{ id: "7CC2324E065EEEC3", type: "checkmark" }]
-			x: 0d
+			tasks: [{
+				id: "7CC2324E065EEEC3"
+				type: "checkmark"
+			}]
+			x: 0.0d
 			y: 9.8d
 		}
 	]

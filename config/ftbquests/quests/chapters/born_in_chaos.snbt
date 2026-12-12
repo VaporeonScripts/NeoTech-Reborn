@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "born_in_chaos"
 	group: "6B63167E1B82FEE2"
-	icon: { id: "born_in_chaos_v1:dark_metal_ingot" }
+	icon: {
+		id: "born_in_chaos_v1:dark_metal_ingot"
+	}
 	id: "03512B96CBC0721F"
 	images: [{
 		height: 5.6d
@@ -19,9 +21,12 @@
 	quests: [
 		{
 			id: "04698F91CC64DC2E"
-			tasks: [{ id: "6794EE3B8D496821", type: "checkmark" }]
-			x: 0d
-			y: 0d
+			tasks: [{
+				id: "6794EE3B8D496821"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["04698F91CC64DC2E"]
@@ -37,7 +42,7 @@
 				type: "item"
 			}]
 			x: 2.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1DD7E7A41A6E05B4"]
@@ -52,7 +57,7 @@
 				item: { count: 1, id: "born_in_chaos_v1:seedof_chaos" }
 				type: "item"
 			}]
-			x: 5d
+			x: 5.0d
 			y: 1.8d
 		}
 		{
@@ -68,8 +73,8 @@
 				item: { count: 1, id: "born_in_chaos_v1:dark_metal_ingot" }
 				type: "item"
 			}]
-			x: 5d
-			y: 0d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["490446FF5B9AF6CE"]
@@ -85,7 +90,7 @@
 				type: "item"
 			}]
 			x: 7.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["549A3A3427AC63AB"]
@@ -100,8 +105,8 @@
 				item: { count: 1, id: "born_in_chaos_v1:armor_plate_from_dark_metal" }
 				type: "item"
 			}]
-			x: 10d
-			y: 0d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["27DD58646ABAB4E9"]
@@ -117,7 +122,7 @@
 				item: { count: 1, id: "born_in_chaos_v1:dark_metal_armor_boots" }
 				type: "item"
 			}]
-			x: 13d
+			x: 13.0d
 			y: 0.5d
 		}
 		{
@@ -135,7 +140,7 @@
 				type: "item"
 			}]
 			x: 12.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2172CDD2070F019D"]
@@ -152,10 +157,13 @@
 				type: "item"
 			}]
 			x: 13.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["53231F5652456CBA" "317EB30B75DF3268"]
+			dependencies: [
+				"53231F5652456CBA"
+				"317EB30B75DF3268"
+			]
 			id: "6D9398DF438A7604"
 			rewards: [{
 				id: "6C1E48F4DC637794"
@@ -168,7 +176,7 @@
 				item: { count: 1, id: "born_in_chaos_v1:dark_metal_armor_helmet" }
 				type: "item"
 			}]
-			x: 13d
+			x: 13.0d
 			y: -0.5d
 		}
 	]

@@ -3,7 +3,9 @@
 	default_quest_shape: "circle"
 	filename: "nether_expansion"
 	group: "49288E17E9D90688"
-	icon: { id: "eternalnether:chiseled_warped_nether_bricks" }
+	icon: {
+		id: "eternalnether:chiseled_warped_nether_bricks"
+	}
 	id: "1C75FBF6B72AC3EA"
 	images: [{
 		height: 5.09d
@@ -14,7 +16,7 @@
 		x: -1.0d
 		y: -3.65d
 	}]
-	order_index: 18
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
@@ -23,12 +25,19 @@
 				{
 					count: 4
 					id: "223F2220A9D15575"
-					item: { count: 4, id: "minecraft:obsidian" }
+					item: {
+						count: 4
+						id: "minecraft:obsidian"
+					}
 					type: "item"
 				}
 				{
+					count: 4
 					id: "3F4636121BF90360"
-					item: { count: 4, id: "minecraft:fire_charge" }
+					item: {
+						count: 1
+						id: "minecraft:fire_charge"
+					}
 					type: "item"
 				}
 				{
@@ -54,7 +63,10 @@
 				{
 					count: 8
 					id: "40C2EC3D53D2C9F9"
-					item: { count: 8, id: "minecraft:nether_bricks" }
+					item: {
+						count: 8
+						id: "minecraft:nether_bricks"
+					}
 					type: "item"
 				}
 				{
@@ -78,7 +90,10 @@
 				{
 					count: 4
 					id: "4B36A95CE4C2617B"
-					item: { count: 8, id: "minecraft:coal" }
+					item: {
+						count: 8
+						id: "minecraft:coal"
+					}
 					type: "item"
 				}
 				{
@@ -103,13 +118,19 @@
 				{
 					count: 8
 					id: "3BBE437DD6E2960B"
-					item: { count: 8, id: "minecraft:feather" }
+					item: {
+						count: 8
+						id: "minecraft:feather"
+					}
 					type: "item"
 				}
 				{
 					count: 8
 					id: "1EA48558CCC831F6"
-					item: { count: 8, id: "minecraft:flint" }
+					item: {
+						count: 8
+						id: "minecraft:flint"
+					}
 					type: "item"
 				}
 				{
@@ -134,7 +155,10 @@
 				{
 					count: 4
 					id: "6E54B693029A038A"
-					item: { count: 4, id: "netherex:twisted_shroomfruit" }
+					item: {
+						count: 4
+						id: "netherex:twisted_shroomfruit"
+					}
 					type: "item"
 				}
 				{
@@ -159,7 +183,10 @@
 				{
 					count: 2
 					id: "0735D7D96268F69E"
-					item: { count: 4, id: "netherex:red_elder_mushroom" }
+					item: {
+						count: 4
+						id: "netherex:red_elder_mushroom"
+					}
 					type: "item"
 				}
 				{
@@ -183,13 +210,19 @@
 			rewards: [
 				{
 					id: "724EC2E0E789E2CF"
-					item: { count: 1, id: "minecraft:brewing_stand" }
+					item: {
+						count: 1
+						id: "minecraft:brewing_stand"
+					}
 					type: "item"
 				}
 				{
 					count: 2
 					id: "1347777C4B2F63F0"
-					item: { count: 4, id: "minecraft:blaze_powder" }
+					item: {
+						count: 4
+						id: "minecraft:blaze_powder"
+					}
 					type: "item"
 				}
 				{
@@ -212,12 +245,18 @@
 			rewards: [
 				{
 					id: "52559F7E7476FDD1"
-					item: { count: 1, id: "minecraft:warped_fungus_on_a_stick" }
+					item: {
+						count: 1
+						id: "minecraft:warped_fungus_on_a_stick"
+					}
 					type: "item"
 				}
 				{
 					id: "73725BF042FB478C"
-					item: { count: 1, id: "minecraft:saddle" }
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
 					type: "item"
 				}
 				{
@@ -241,7 +280,10 @@
 				{
 					count: 4
 					id: "76179590C7C73044"
-					item: { count: 8, id: "minecraft:gunpowder" }
+					item: {
+						count: 8
+						id: "minecraft:gunpowder"
+					}
 					type: "item"
 				}
 				{
@@ -266,7 +308,10 @@
 				{
 					count: 4
 					id: "395BE5A7E7E46E90"
-					item: { count: 4, id: "minecraft:ender_pearl" }
+					item: {
+						count: 4
+						id: "minecraft:ender_pearl"
+					}
 					type: "item"
 				}
 				{
@@ -291,7 +336,10 @@
 				{
 					count: 2
 					id: "39B5AAE389AED6F9"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: {
+						count: 2
+						id: "minecraft:diamond"
+					}
 					type: "item"
 				}
 				{
@@ -316,12 +364,18 @@
 				{
 					count: 4
 					id: "28B0442A9A0AF6C0"
-					item: { count: 8, id: "minecraft:coal" }
+					item: {
+						count: 8
+						id: "minecraft:coal"
+					}
 					type: "item"
 				}
 				{
 					id: "37E667BA4E0DFEEF"
-					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					item: {
+						count: 1
+						id: "minecraft:wither_skeleton_skull"
+					}
 					type: "item"
 				}
 				{
@@ -346,7 +400,10 @@
 				{
 					count: 2
 					id: "1D7B76D51DF32165"
-					item: { count: 1, id: "minecraft:ancient_debris" }
+					item: {
+						count: 1
+						id: "minecraft:ancient_debris"
+					}
 					type: "item"
 				}
 				{
@@ -371,7 +428,10 @@
 				{
 					count: 4
 					id: "1EAB021B3FAADE92"
-					item: { count: 1, id: "minecraft:gold_block" }
+					item: {
+						count: 1
+						id: "minecraft:gold_block"
+					}
 					type: "item"
 				}
 				{
@@ -393,8 +453,12 @@
 			id: "0A3E824E2D6A769E"
 			rewards: [
 				{
+					count: 2
 					id: "561DC53301ECDA99"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
 					type: "item"
 				}
 				{

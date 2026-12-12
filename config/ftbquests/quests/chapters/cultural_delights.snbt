@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "cultural_delights"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "culturaldelights:avocado" }
+	icon: {
+		id: "culturaldelights:avocado"
+	}
 	id: "6815F2D81F43680F"
 	images: [{
 		height: 3.17d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -12.38d
 	}]
-	order_index: 9
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
 			id: "065F0A590086BE0D"
+			rewards: [{
+				id: "77BED9303BA2E1D3"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "611023412B22E79A"
 				item: { count: 1, id: "culturaldelights:agave" }
@@ -26,14 +33,14 @@
 			}]
 			x: -8.0d
 			y: -9.6d
-			rewards: [{
-				id: "77BED9303BA2E1D3"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "150A45CFEE4423D0"
+			rewards: [{
+				id: "63E61B048D5C9ECA"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "3DED239124DAA55E"
 				item: { count: 1, id: "culturaldelights:avocado" }
@@ -41,14 +48,14 @@
 			}]
 			x: -6.0d
 			y: -9.6d
-			rewards: [{
-				id: "63E61B048D5C9ECA"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "037E87A253DBD975"
+			rewards: [{
+				id: "4A8ECF6670BF0E47"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2CC386775DB8D39A"
 				item: { count: 1, id: "culturaldelights:avocado_sapling" }
@@ -56,14 +63,14 @@
 			}]
 			x: -4.0d
 			y: -9.6d
-			rewards: [{
-				id: "4A8ECF6670BF0E47"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "640995C4C312F1F6"
+			rewards: [{
+				id: "7EA06DCC917DA1A7"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "42902013E2DE0FB6"
 				item: { count: 1, id: "culturaldelights:bean_pod" }
@@ -71,14 +78,14 @@
 			}]
 			x: -2.0d
 			y: -9.6d
-			rewards: [{
-				id: "7EA06DCC917DA1A7"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3E962BFD09F3CF69"
+			rewards: [{
+				id: "1DCCD9AFF3F0B3C1"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "096BD84FD0571A97"
 				item: { count: 1, id: "culturaldelights:butterscotch_cinnamon_pie_slice" }
@@ -86,14 +93,14 @@
 			}]
 			x: 0.0d
 			y: -9.6d
-			rewards: [{
-				id: "1DCCD9AFF3F0B3C1"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "7304300D8F74FB87"
+			rewards: [{
+				id: "3A435E2C4CF8B1BE"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "523478FE44A98EC7"
 				item: { count: 1, id: "culturaldelights:caramelized_marshmallow_on_a_stick" }
@@ -101,14 +108,14 @@
 			}]
 			x: 2.0d
 			y: -9.6d
-			rewards: [{
-				id: "3A435E2C4CF8B1BE"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "7B653558C4E411C1"
+			rewards: [{
+				id: "0E4A32C6DA561A38"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "09B46DFA0D21085A"
 				item: { count: 1, id: "culturaldelights:charred_marshmallow_on_a_stick" }
@@ -116,14 +123,14 @@
 			}]
 			x: 4.0d
 			y: -9.6d
-			rewards: [{
-				id: "0E4A32C6DA561A38"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "291847C2A877E7D4"
+			rewards: [{
+				id: "2290204273B3F820"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "461ACB9BD73F9BAD"
 				item: { count: 1, id: "culturaldelights:cheese_wedge" }
@@ -131,14 +138,14 @@
 			}]
 			x: 6.0d
 			y: -9.6d
-			rewards: [{
-				id: "2290204273B3F820"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "5E48C75E8E8BF8EB"
+			rewards: [{
+				id: "068E36E7DB911861"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "74CFB82BDCDBFC21"
 				item: { count: 1, id: "culturaldelights:chicken_roll_slice" }
@@ -146,14 +153,14 @@
 			}]
 			x: 8.0d
 			y: -9.6d
-			rewards: [{
-				id: "068E36E7DB911861"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2021C82659BFBFA5"
+			rewards: [{
+				id: "40EA98F1EB37D111"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "672FC9A124E17F56"
 				item: { count: 1, id: "culturaldelights:cinnamon" }
@@ -161,14 +168,14 @@
 			}]
 			x: -8.0d
 			y: -8.0d
-			rewards: [{
-				id: "40EA98F1EB37D111"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "7552AC6D0AB0AA75"
+			rewards: [{
+				id: "30B825C55F129C91"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "44A14272C1E945F5"
 				item: { count: 1, id: "culturaldelights:cooked_calamari" }
@@ -176,14 +183,14 @@
 			}]
 			x: -6.0d
 			y: -8.0d
-			rewards: [{
-				id: "30B825C55F129C91"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "084FE4183F55F968"
+			rewards: [{
+				id: "6923171A4C77AF6F"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "46E695CDEC6EC046"
 				item: { count: 1, id: "culturaldelights:cooked_sausage" }
@@ -191,14 +198,14 @@
 			}]
 			x: -4.0d
 			y: -8.0d
-			rewards: [{
-				id: "6923171A4C77AF6F"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "2504DD062CC78D07"
+			rewards: [{
+				id: "72BA16AEE6A63AB3"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "6B109FFB97F6B2EF"
 				item: { count: 1, id: "culturaldelights:cooked_squid" }
@@ -206,14 +213,14 @@
 			}]
 			x: -2.0d
 			y: -8.0d
-			rewards: [{
-				id: "72BA16AEE6A63AB3"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "7B796A497AE66CE1"
+			rewards: [{
+				id: "3749F0331BEE11B6"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "5035E1365CA47B85"
 				item: { count: 1, id: "culturaldelights:corn_cob" }
@@ -221,14 +228,14 @@
 			}]
 			x: 0.0d
 			y: -8.0d
-			rewards: [{
-				id: "3749F0331BEE11B6"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "1EBFD6178D7F4D6B"
+			rewards: [{
+				id: "3372F7C902D79995"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "73121E077E624A95"
 				item: { count: 1, id: "culturaldelights:cucumber" }
@@ -236,14 +243,14 @@
 			}]
 			x: 2.0d
 			y: -8.0d
-			rewards: [{
-				id: "3372F7C902D79995"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "23E9312F67863379"
+			rewards: [{
+				id: "294501B986F04081"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "1CE01C7F9F597DCB"
 				item: { count: 1, id: "culturaldelights:cucumber_seeds" }
@@ -251,14 +258,14 @@
 			}]
 			x: 4.0d
 			y: -8.0d
-			rewards: [{
-				id: "294501B986F04081"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "07158DA3D11A866C"
+			rewards: [{
+				id: "59317A1B38E31B99"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1FC0CA3DDFBF7146"
 				item: { count: 1, id: "culturaldelights:cut_avocado" }
@@ -266,14 +273,14 @@
 			}]
 			x: 6.0d
 			y: -8.0d
-			rewards: [{
-				id: "59317A1B38E31B99"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "04156A3A40CA3E00"
+			rewards: [{
+				id: "5678A1A027273209"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "46DE70BF48343A49"
 				item: { count: 1, id: "culturaldelights:cut_cucumber" }
@@ -281,14 +288,14 @@
 			}]
 			x: 8.0d
 			y: -8.0d
-			rewards: [{
-				id: "5678A1A027273209"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "0D035A73256239A0"
+			rewards: [{
+				id: "7C3F6776C7C44317"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1CADA1CEE629FC5C"
 				item: { count: 1, id: "culturaldelights:cut_eggplant" }
@@ -296,14 +303,14 @@
 			}]
 			x: -8.0d
 			y: -6.4d
-			rewards: [{
-				id: "7C3F6776C7C44317"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "2977F52B30E778CC"
+			rewards: [{
+				id: "1D97736575232BCB"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4DE1D2151E220378"
 				item: { count: 1, id: "culturaldelights:cut_pickle" }
@@ -311,14 +318,14 @@
 			}]
 			x: -6.0d
 			y: -6.4d
-			rewards: [{
-				id: "1D97736575232BCB"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "1321B3ED7F10CADF"
+			rewards: [{
+				id: "25E0E46B97446C8C"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "2882721E098CBABF"
 				item: { count: 1, id: "culturaldelights:eggplant" }
@@ -326,14 +333,14 @@
 			}]
 			x: -4.0d
 			y: -6.4d
-			rewards: [{
-				id: "25E0E46B97446C8C"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "00B00019D733CA21"
+			rewards: [{
+				id: "4ED30EA7147017D9"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "26B34CB78885D837"
 				item: { count: 1, id: "culturaldelights:eggplant_seeds" }
@@ -341,14 +348,14 @@
 			}]
 			x: -2.0d
 			y: -6.4d
-			rewards: [{
-				id: "4ED30EA7147017D9"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "436ECF6DDFAB5D45"
+			rewards: [{
+				id: "073711C7D20365DC"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "268C4AA2450C5538"
 				item: { count: 1, id: "culturaldelights:glow_squid" }
@@ -356,14 +363,14 @@
 			}]
 			x: 0.0d
 			y: -6.4d
-			rewards: [{
-				id: "073711C7D20365DC"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "5D349F9C67C2BF67"
+			rewards: [{
+				id: "208366B7D2403430"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "302A0F830C745AD5"
 				item: { count: 1, id: "culturaldelights:lemon" }
@@ -371,14 +378,14 @@
 			}]
 			x: 2.0d
 			y: -6.4d
-			rewards: [{
-				id: "208366B7D2403430"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "28519F7CF6D6AF9C"
+			rewards: [{
+				id: "05FFE42AF5C04FFD"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "5A8BC5A0BB47AC8A"
 				item: { count: 1, id: "culturaldelights:lemon_sapling" }
@@ -386,14 +393,14 @@
 			}]
 			x: 4.0d
 			y: -6.4d
-			rewards: [{
-				id: "05FFE42AF5C04FFD"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "6EBABCC1363DE702"
+			rewards: [{
+				id: "7D47905AE7C1FF78"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "05EDBF93EDD6FF48"
 				item: { count: 1, id: "culturaldelights:midori_roll_slice" }
@@ -401,14 +408,14 @@
 			}]
 			x: 6.0d
 			y: -6.4d
-			rewards: [{
-				id: "7D47905AE7C1FF78"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "0C8C65865599E0E2"
+			rewards: [{
+				id: "3B79B402FD60C6C3"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "287FDAFB95040664"
 				item: { count: 1, id: "culturaldelights:mint" }
@@ -416,14 +423,14 @@
 			}]
 			x: 8.0d
 			y: -6.4d
-			rewards: [{
-				id: "3B79B402FD60C6C3"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "592ADBBEF77C219A"
+			rewards: [{
+				id: "30AEE115BDB1B8B5"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "33E981AC5DDBB3AC"
 				item: { count: 1, id: "culturaldelights:popcorn" }
@@ -431,14 +438,14 @@
 			}]
 			x: -8.0d
 			y: -4.8d
-			rewards: [{
-				id: "30AEE115BDB1B8B5"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "4C7D82E66C376492"
+			rewards: [{
+				id: "67E8B41D3D660989"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "1DF7E19FB59DB69E"
 				item: { count: 1, id: "culturaldelights:rustic_loaf_slice" }
@@ -446,14 +453,14 @@
 			}]
 			x: -6.0d
 			y: -4.8d
-			rewards: [{
-				id: "67E8B41D3D660989"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "0A8B124B56E10D8C"
+			rewards: [{
+				id: "204F0612F0BDAE08"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "689C8377DE9149BA"
 				item: { count: 1, id: "culturaldelights:smoked_cut_eggplant" }
@@ -461,14 +468,14 @@
 			}]
 			x: -4.0d
 			y: -4.8d
-			rewards: [{
-				id: "204F0612F0BDAE08"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "360F4E48A303BA16"
+			rewards: [{
+				id: "1822DA3F9FE460A5"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "57DE2AD3FEFDB0EE"
 				item: { count: 1, id: "culturaldelights:smoked_eggplant" }
@@ -476,14 +483,14 @@
 			}]
 			x: -2.0d
 			y: -4.8d
-			rewards: [{
-				id: "1822DA3F9FE460A5"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "667906609B2E414D"
+			rewards: [{
+				id: "28D41F6A9CFCC974"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "31C026BFA4A740B4"
 				item: { count: 1, id: "culturaldelights:smoked_tomato" }
@@ -491,14 +498,14 @@
 			}]
 			x: 0.0d
 			y: -4.8d
-			rewards: [{
-				id: "28D41F6A9CFCC974"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "273F012CE991C08F"
+			rewards: [{
+				id: "61F1282CAF14E734"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "20E4DF79457B8983"
 				item: { count: 1, id: "culturaldelights:smoked_white_eggplant" }
@@ -506,14 +513,14 @@
 			}]
 			x: 2.0d
 			y: -4.8d
-			rewards: [{
-				id: "61F1282CAF14E734"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "16D8BA9550226A1F"
+			rewards: [{
+				id: "77E2796EBFD5FF4C"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2A58CD741AB4A748"
 				item: { count: 1, id: "culturaldelights:squid" }
@@ -521,14 +528,14 @@
 			}]
 			x: 4.0d
 			y: -4.8d
-			rewards: [{
-				id: "77E2796EBFD5FF4C"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "27120BFF52CB19C7"
+			rewards: [{
+				id: "219FCD553DA75501"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1C091F3FAB365D1C"
 				item: { count: 1, id: "culturaldelights:tortilla" }
@@ -536,14 +543,14 @@
 			}]
 			x: 6.0d
 			y: -4.8d
-			rewards: [{
-				id: "219FCD553DA75501"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "376BE2AAAE782CF5"
+			rewards: [{
+				id: "103D605D9A73745F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0C76E941DCF2ACDC"
 				item: { count: 1, id: "culturaldelights:white_eggplant" }
@@ -551,14 +558,14 @@
 			}]
 			x: 8.0d
 			y: -4.8d
-			rewards: [{
-				id: "103D605D9A73745F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "358A3F9EA045A758"
+			rewards: [{
+				id: "57C9900815FF9472"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "7371B7CD566847FE"
 				item: { count: 1, id: "culturaldelights:avocado_toast" }
@@ -566,14 +573,14 @@
 			}]
 			x: -8.0d
 			y: -3.2d
-			rewards: [{
-				id: "57C9900815FF9472"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "19F756F231D982D1"
+			rewards: [{
+				id: "3F241648E9C76C5B"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "4E44C86BDFE36236"
 				item: { count: 1, id: "culturaldelights:beans" }
@@ -581,14 +588,14 @@
 			}]
 			x: -6.0d
 			y: -3.2d
-			rewards: [{
-				id: "3F241648E9C76C5B"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "5C6E245255026D2C"
+			rewards: [{
+				id: "65362F0C372B25E4"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "5F70FC05C90DF812"
 				item: { count: 1, id: "culturaldelights:beef_burrito" }
@@ -596,14 +603,14 @@
 			}]
 			x: -4.0d
 			y: -3.2d
-			rewards: [{
-				id: "65362F0C372B25E4"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "0B2EDE23C40D49F9"
+			rewards: [{
+				id: "457D650BF2980174"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2E7AAE3D2855E3D2"
 				item: { count: 1, id: "culturaldelights:butter" }
@@ -611,14 +618,14 @@
 			}]
 			x: -2.0d
 			y: -3.2d
-			rewards: [{
-				id: "457D650BF2980174"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "39DC798890BD9AEF"
+			rewards: [{
+				id: "09E1C779E3725CB5"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "70E6F3F7B0E09F88"
 				item: { count: 1, id: "culturaldelights:buttered_toast" }
@@ -626,14 +633,14 @@
 			}]
 			x: 0.0d
 			y: -3.2d
-			rewards: [{
-				id: "09E1C779E3725CB5"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "6BBE1EF37D9F0CF2"
+			rewards: [{
+				id: "21BEA2CD2966F8C3"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "2A6A7E704F033057"
 				item: { count: 1, id: "culturaldelights:butterscotch_cinnamon_pie" }
@@ -641,14 +648,14 @@
 			}]
 			x: 2.0d
 			y: -3.2d
-			rewards: [{
-				id: "21BEA2CD2966F8C3"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "748F48DB455F4332"
+			rewards: [{
+				id: "28DD767A7C947182"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7AE899F00B3CB3CA"
 				item: { count: 1, id: "culturaldelights:calamari_roll" }
@@ -656,14 +663,14 @@
 			}]
 			x: 4.0d
 			y: -3.2d
-			rewards: [{
-				id: "28DD767A7C947182"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "78786FDC92390A88"
+			rewards: [{
+				id: "27C11FAA74DA1127"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "2A094CCD192C1CFE"
 				item: { count: 1, id: "culturaldelights:cheese_cracker" }
@@ -671,14 +678,14 @@
 			}]
 			x: 6.0d
 			y: -3.2d
-			rewards: [{
-				id: "27C11FAA74DA1127"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "6E5638A0290DDEF3"
+			rewards: [{
+				id: "33FB910EB88B9BA0"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "7F6F14B6CB66C11F"
 				item: { count: 1, id: "culturaldelights:cheese_wheel" }
@@ -686,14 +693,14 @@
 			}]
 			x: 8.0d
 			y: -3.2d
-			rewards: [{
-				id: "33FB910EB88B9BA0"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "187A3815EC25850F"
+			rewards: [{
+				id: "20207F7B88252C14"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1007CCE39786F99C"
 				item: { count: 1, id: "culturaldelights:cheesy_chip_wrap" }
@@ -701,14 +708,14 @@
 			}]
 			x: -8.0d
 			y: -1.6d
-			rewards: [{
-				id: "20207F7B88252C14"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "0F105C227571EB1F"
+			rewards: [{
+				id: "659EB2D6E6CB5E23"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "592F6C61E51D4FF4"
 				item: { count: 1, id: "culturaldelights:chicken_roll" }
@@ -716,14 +723,14 @@
 			}]
 			x: -6.0d
 			y: -1.6d
-			rewards: [{
-				id: "659EB2D6E6CB5E23"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "014B545861051BA5"
+			rewards: [{
+				id: "213962D98F3F37C3"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "65905FDE6AB405FF"
 				item: { count: 1, id: "culturaldelights:chicken_taco" }
@@ -731,14 +738,14 @@
 			}]
 			x: -4.0d
 			y: -1.6d
-			rewards: [{
-				id: "213962D98F3F37C3"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3CEEF2121031B11E"
+			rewards: [{
+				id: "0C6E69D8236CEA18"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "470156512DAF5BE7"
 				item: { count: 1, id: "culturaldelights:chips_with_cheese" }
@@ -746,14 +753,14 @@
 			}]
 			x: -2.0d
 			y: -1.6d
-			rewards: [{
-				id: "0C6E69D8236CEA18"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "0BF46A64AADE3376"
+			rewards: [{
+				id: "20D72DC01247AE32"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "06AD681E8F01F14B"
 				item: { count: 1, id: "culturaldelights:chocolate_muffin" }
@@ -761,14 +768,14 @@
 			}]
 			x: 0.0d
 			y: -1.6d
-			rewards: [{
-				id: "20D72DC01247AE32"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "56FD6DE1A464A747"
+			rewards: [{
+				id: "12B57FF13D4F312A"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "5C508319999AA579"
 				item: { count: 1, id: "culturaldelights:cinnamon_cracker" }
@@ -776,14 +783,14 @@
 			}]
 			x: 2.0d
 			y: -1.6d
-			rewards: [{
-				id: "12B57FF13D4F312A"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "58C87547984E945B"
+			rewards: [{
+				id: "6298860B79A9075D"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "187B754E2D96EDE4"
 				item: { count: 1, id: "culturaldelights:cinnamon_mint_curry" }
@@ -791,14 +798,14 @@
 			}]
 			x: 4.0d
 			y: -1.6d
-			rewards: [{
-				id: "6298860B79A9075D"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "1EBF850C56A1C586"
+			rewards: [{
+				id: "26EEC0E9CDA7F89C"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "1A508D917709FDB7"
 				item: { count: 1, id: "culturaldelights:corn_dog" }
@@ -806,14 +813,14 @@
 			}]
 			x: 6.0d
 			y: -1.6d
-			rewards: [{
-				id: "26EEC0E9CDA7F89C"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "1CBABBEF1F2D382A"
+			rewards: [{
+				id: "2ACB27D795123A62"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "3534FB0D3CB733A2"
 				item: { count: 1, id: "culturaldelights:corn_dough" }
@@ -821,14 +828,14 @@
 			}]
 			x: 8.0d
 			y: -1.6d
-			rewards: [{
-				id: "2ACB27D795123A62"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "6805D68F369EE2D6"
+			rewards: [{
+				id: "5D2DFAF4E47639D5"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "69EACBCEFE9763B8"
 				item: { count: 1, id: "culturaldelights:corn_kernels" }
@@ -836,14 +843,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
-			rewards: [{
-				id: "5D2DFAF4E47639D5"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "619C7F2A6D8B0308"
+			rewards: [{
+				id: "0A517A08BD02418D"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "01FBD22E34F29CA6"
 				item: { count: 1, id: "culturaldelights:creamed_corn" }
@@ -851,14 +858,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
-			rewards: [{
-				id: "0A517A08BD02418D"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "118FC63C2FB0EBC8"
+			rewards: [{
+				id: "4741744438AB7501"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0B62DF744A821BC6"
 				item: { count: 1, id: "culturaldelights:egg_roll" }
@@ -866,14 +873,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
-			rewards: [{
-				id: "4741744438AB7501"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "66B19EE15B4F404E"
+			rewards: [{
+				id: "06536E61361AB168"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "12ACCECA16824850"
 				item: { count: 1, id: "culturaldelights:eggplant_burger" }
@@ -881,14 +888,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
-			rewards: [{
-				id: "06536E61361AB168"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "392A17358B776100"
+			rewards: [{
+				id: "22CADEA8009450E0"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "64EB2D2E40E5F818"
 				item: { count: 1, id: "culturaldelights:eggplant_parmesan" }
@@ -896,14 +903,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-			rewards: [{
-				id: "22CADEA8009450E0"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "35396FDE335D6E29"
+			rewards: [{
+				id: "5C68B46529959181"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "1B7073EC08B5DD8C"
 				item: { count: 1, id: "culturaldelights:elote" }
@@ -911,14 +918,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
-			rewards: [{
-				id: "5C68B46529959181"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "4B8D7C4BE436A894"
+			rewards: [{
+				id: "1D2FB16541000D04"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "20250291CCA2F087"
 				item: { count: 1, id: "culturaldelights:empanada" }
@@ -926,14 +933,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
-			rewards: [{
-				id: "1D2FB16541000D04"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "50E07B79648BE80D"
+			rewards: [{
+				id: "3ECDDF4FAE9C351C"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7D27A8649E662CA8"
 				item: { count: 1, id: "culturaldelights:exotic_roll_medley" }
@@ -941,14 +948,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
-			rewards: [{
-				id: "3ECDDF4FAE9C351C"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "4AA004A126A0B575"
+			rewards: [{
+				id: "135158D5433E661C"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "1226B69AEBC4E499"
 				item: { count: 1, id: "culturaldelights:fish_and_chips" }
@@ -956,14 +963,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
-			rewards: [{
-				id: "135158D5433E661C"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "678368655A868250"
+			rewards: [{
+				id: "7060A32C873483F1"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3617828C9881D14D"
 				item: { count: 1, id: "culturaldelights:fish_taco" }
@@ -971,14 +978,14 @@
 			}]
 			x: -8.0d
 			y: 1.6d
-			rewards: [{
-				id: "7060A32C873483F1"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "699D829E06D89F9C"
+			rewards: [{
+				id: "4C25420E0638D860"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "6530F90FEEE20410"
 				item: { count: 1, id: "culturaldelights:fried_potato" }
@@ -986,14 +993,14 @@
 			}]
 			x: -6.0d
 			y: 1.6d
-			rewards: [{
-				id: "4C25420E0638D860"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "7621826B4E7CD466"
+			rewards: [{
+				id: "657C29A222653B30"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "1A1738A912FBFD65"
 				item: { count: 1, id: "culturaldelights:hearty_salad" }
@@ -1001,14 +1008,14 @@
 			}]
 			x: -4.0d
 			y: 1.6d
-			rewards: [{
-				id: "657C29A222653B30"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "227C3B1C6C2CA35A"
+			rewards: [{
+				id: "2B1454ECA5134338"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "04C42C82DE940A84"
 				item: { count: 1, id: "culturaldelights:hot_dog" }
@@ -1016,14 +1023,14 @@
 			}]
 			x: -2.0d
 			y: 1.6d
-			rewards: [{
-				id: "2B1454ECA5134338"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "29B9EF88BE93DED8"
+			rewards: [{
+				id: "4561569D0510992C"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "38C54C1B33BEDA93"
 				item: { count: 1, id: "culturaldelights:ice_cream" }
@@ -1031,14 +1038,14 @@
 			}]
 			x: 0.0d
 			y: 1.6d
-			rewards: [{
-				id: "4561569D0510992C"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "40540B5D07EDD9CD"
+			rewards: [{
+				id: "759073677CAA668F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "235409AE524A718A"
 				item: { count: 1, id: "culturaldelights:lemon_muffin" }
@@ -1046,14 +1053,14 @@
 			}]
 			x: 2.0d
 			y: 1.6d
-			rewards: [{
-				id: "759073677CAA668F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "61CA39A2E4CD6117"
+			rewards: [{
+				id: "56531574A8A0E642"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "678CBA1CBAEBB634"
 				item: { count: 1, id: "culturaldelights:magic_beans" }
@@ -1061,14 +1068,14 @@
 			}]
 			x: 4.0d
 			y: 1.6d
-			rewards: [{
-				id: "56531574A8A0E642"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "41BB4A31760FF77B"
+			rewards: [{
+				id: "0CD5D82168BBBE86"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "5B0BEEE71AADF489"
 				item: { count: 1, id: "culturaldelights:marshmallow" }
@@ -1076,14 +1083,14 @@
 			}]
 			x: 6.0d
 			y: 1.6d
-			rewards: [{
-				id: "0CD5D82168BBBE86"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "2570D0B3457FDE6B"
+			rewards: [{
+				id: "4695AA5F722F3522"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5105797C5BDAFED7"
 				item: { count: 1, id: "culturaldelights:marshmallow_on_a_stick" }
@@ -1091,14 +1098,14 @@
 			}]
 			x: 8.0d
 			y: 1.6d
-			rewards: [{
-				id: "4695AA5F722F3522"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1121E5CE97033270"
+			rewards: [{
+				id: "020B9EEC8ED8178F"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "0A90E6FBDBD61DBA"
 				item: { count: 1, id: "culturaldelights:midori_roll" }
@@ -1106,14 +1113,14 @@
 			}]
 			x: -8.0d
 			y: 3.2d
-			rewards: [{
-				id: "020B9EEC8ED8178F"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "7F1FBDC1383FFA46"
+			rewards: [{
+				id: "49658B86788C5B8C"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "1095C58A86E9D67B"
 				item: { count: 1, id: "culturaldelights:mutton_sandwich" }
@@ -1121,14 +1128,14 @@
 			}]
 			x: -6.0d
 			y: 3.2d
-			rewards: [{
-				id: "49658B86788C5B8C"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "386ED9E9EDE06FC0"
+			rewards: [{
+				id: "72971D009B2192C3"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "6C0ADC8D48165BFD"
 				item: { count: 1, id: "culturaldelights:pickle" }
@@ -1136,14 +1143,14 @@
 			}]
 			x: -4.0d
 			y: 3.2d
-			rewards: [{
-				id: "72971D009B2192C3"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "276A41B663B23CED"
+			rewards: [{
+				id: "46879505F94A1D57"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7867F39F2EAF24D6"
 				item: { count: 1, id: "culturaldelights:pickled_egg" }
@@ -1151,14 +1158,14 @@
 			}]
 			x: -2.0d
 			y: 3.2d
-			rewards: [{
-				id: "46879505F94A1D57"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "51291CA1608D24F0"
+			rewards: [{
+				id: "3EF7662A6F0A328D"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "6B00AEC12836C8C8"
 				item: { count: 1, id: "culturaldelights:poached_eggplants" }
@@ -1166,14 +1173,14 @@
 			}]
 			x: 0.0d
 			y: 3.2d
-			rewards: [{
-				id: "3EF7662A6F0A328D"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "14BCAA8424FBC16D"
+			rewards: [{
+				id: "7B3F00354D016D89"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "6D22572507B0A855"
 				item: { count: 1, id: "culturaldelights:popcorn_bucket" }
@@ -1181,14 +1188,14 @@
 			}]
 			x: 2.0d
 			y: 3.2d
-			rewards: [{
-				id: "7B3F00354D016D89"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "456AD4FFC02E141E"
+			rewards: [{
+				id: "52316A1A5D831FFB"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "096C554FFC0F2F2D"
 				item: { count: 1, id: "culturaldelights:pork_wrap" }
@@ -1196,14 +1203,14 @@
 			}]
 			x: 4.0d
 			y: 3.2d
-			rewards: [{
-				id: "52316A1A5D831FFB"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "75D9CA0D366D17B7"
+			rewards: [{
+				id: "671DDA317801E469"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "3AA52760EB619B34"
 				item: { count: 1, id: "culturaldelights:pufferfish_roll" }
@@ -1211,14 +1218,14 @@
 			}]
 			x: 6.0d
 			y: 3.2d
-			rewards: [{
-				id: "671DDA317801E469"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "255081D4D88E0AEB"
+			rewards: [{
+				id: "4D73DBF37F7AF129"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "31ABF8EF68CAC396"
 				item: { count: 1, id: "culturaldelights:raw_sausage" }
@@ -1226,14 +1233,14 @@
 			}]
 			x: 8.0d
 			y: 3.2d
-			rewards: [{
-				id: "4D73DBF37F7AF129"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "00EE299B69D8D50A"
+			rewards: [{
+				id: "09CA86E25E14CC98"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "3E856D3FD1ED4B23"
 				item: { count: 1, id: "culturaldelights:refried_beans" }
@@ -1241,14 +1248,14 @@
 			}]
 			x: -8.0d
 			y: 4.8d
-			rewards: [{
-				id: "09CA86E25E14CC98"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "0FC84BA8B00716C8"
+			rewards: [{
+				id: "1253B2DB9C6CEE71"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2BA5A7D35977A323"
 				item: { count: 1, id: "culturaldelights:rice_ball" }
@@ -1256,14 +1263,14 @@
 			}]
 			x: -6.0d
 			y: 4.8d
-			rewards: [{
-				id: "1253B2DB9C6CEE71"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2302C63F39607382"
+			rewards: [{
+				id: "7342C159B080E78F"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "2909906325DCA2B0"
 				item: { count: 1, id: "culturaldelights:rustic_loaf" }
@@ -1271,14 +1278,14 @@
 			}]
 			x: -4.0d
 			y: 4.8d
-			rewards: [{
-				id: "7342C159B080E78F"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "77BC4A4024F8C357"
+			rewards: [{
+				id: "5F379D7DF43CCFE9"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4C7775B0C8FD0D42"
 				item: { count: 1, id: "culturaldelights:sausages_and_mash" }
@@ -1286,14 +1293,14 @@
 			}]
 			x: -2.0d
 			y: 4.8d
-			rewards: [{
-				id: "5F379D7DF43CCFE9"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "69BB02F217889A63"
+			rewards: [{
+				id: "6B0DCA853F8355BB"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "49C8E0E973182B2C"
 				item: { count: 1, id: "culturaldelights:snag" }
@@ -1301,14 +1308,14 @@
 			}]
 			x: 0.0d
 			y: 4.8d
-			rewards: [{
-				id: "6B0DCA853F8355BB"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "09A014A8081B3FF2"
+			rewards: [{
+				id: "56CBE3C706A727E7"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "52DB7A71FDB9971E"
 				item: { count: 1, id: "culturaldelights:spicy_curry" }
@@ -1316,14 +1323,14 @@
 			}]
 			x: 2.0d
 			y: 4.8d
-			rewards: [{
-				id: "56CBE3C706A727E7"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "172B703CB68436E1"
+			rewards: [{
+				id: "78D362763E9163BF"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "4AA4452EE80A7990"
 				item: { count: 1, id: "culturaldelights:tofu" }
@@ -1331,14 +1338,14 @@
 			}]
 			x: 4.0d
 			y: 4.8d
-			rewards: [{
-				id: "78D362763E9163BF"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3FD0AE88979A876E"
+			rewards: [{
+				id: "7A400A2BA5AFB853"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "39374B15A1C8E742"
 				item: { count: 1, id: "culturaldelights:tortilla_chips" }
@@ -1346,14 +1353,14 @@
 			}]
 			x: 6.0d
 			y: 4.8d
-			rewards: [{
-				id: "7A400A2BA5AFB853"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "453BD8F6ED020ACE"
+			rewards: [{
+				id: "5A40C2895AC0EF30"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "2296BCCD87A70DCF"
 				item: { count: 1, id: "culturaldelights:tropical_roll" }
@@ -1361,14 +1368,14 @@
 			}]
 			x: 8.0d
 			y: 4.8d
-			rewards: [{
-				id: "5A40C2895AC0EF30"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "5ACD91BD61D9780E"
+			rewards: [{
+				id: "26436B913996C0AA"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "0B7C477E8D5F7F47"
 				item: { count: 1, id: "culturaldelights:wafer" }
@@ -1376,14 +1383,14 @@
 			}]
 			x: -8.0d
 			y: 6.4d
-			rewards: [{
-				id: "26436B913996C0AA"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "45336F6CDE423B0C"
+			rewards: [{
+				id: "0DE0632D0B14FDD5"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "44A2C23F24FB9468"
 				item: { count: 1, id: "culturaldelights:apple_cider" }
@@ -1391,14 +1398,14 @@
 			}]
 			x: -6.0d
 			y: 6.4d
-			rewards: [{
-				id: "0DE0632D0B14FDD5"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "3C9FDF5A1E9F2C6F"
+			rewards: [{
+				id: "0E7B053040DB15F3"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "521651222F3B316A"
 				item: { count: 1, id: "culturaldelights:beer" }
@@ -1406,14 +1413,14 @@
 			}]
 			x: -4.0d
 			y: 6.4d
-			rewards: [{
-				id: "0E7B053040DB15F3"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "11B4947450D041CC"
+			rewards: [{
+				id: "235677F8A197EF86"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "54CF6D289A5FCF84"
 				item: { count: 1, id: "culturaldelights:bloody_mary" }
@@ -1421,14 +1428,14 @@
 			}]
 			x: -2.0d
 			y: 6.4d
-			rewards: [{
-				id: "235677F8A197EF86"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3BA9B8D3DE02618A"
+			rewards: [{
+				id: "7CC8698D291C1149"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "03D470C8A8F3EF1D"
 				item: { count: 1, id: "culturaldelights:brandy" }
@@ -1436,14 +1443,14 @@
 			}]
 			x: 0.0d
 			y: 6.4d
-			rewards: [{
-				id: "7CC8698D291C1149"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "01CB2F8621A5391E"
+			rewards: [{
+				id: "7D9025250A6091E9"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "63B07560311B3412"
 				item: { count: 1, id: "culturaldelights:butterbeer" }
@@ -1451,14 +1458,14 @@
 			}]
 			x: 2.0d
 			y: 6.4d
-			rewards: [{
-				id: "7D9025250A6091E9"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "31B8E78D99205B88"
+			rewards: [{
+				id: "3FBE73B567862B6A"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "46C60FB955A945E8"
 				item: { count: 1, id: "culturaldelights:cola" }
@@ -1466,14 +1473,14 @@
 			}]
 			x: 4.0d
 			y: 6.4d
-			rewards: [{
-				id: "3FBE73B567862B6A"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "4E5ED7F5D5B31436"
+			rewards: [{
+				id: "3F893C5F44E45632"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3CD7F5363892E64A"
 				item: { count: 1, id: "culturaldelights:gin" }
@@ -1481,14 +1488,14 @@
 			}]
 			x: 6.0d
 			y: 6.4d
-			rewards: [{
-				id: "3F893C5F44E45632"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7CD4DB7155AC40F7"
+			rewards: [{
+				id: "6928D0ED27154C8F"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "71C8A575D2F3FC2E"
 				item: { count: 1, id: "culturaldelights:ginger_beer" }
@@ -1496,14 +1503,14 @@
 			}]
 			x: 8.0d
 			y: 6.4d
-			rewards: [{
-				id: "6928D0ED27154C8F"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "495DDA562DF98FA8"
+			rewards: [{
+				id: "01F9FCA67C692C3A"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "10CE28C737D808AA"
 				item: { count: 1, id: "culturaldelights:glow_wine" }
@@ -1511,14 +1518,14 @@
 			}]
 			x: -8.0d
 			y: 8.0d
-			rewards: [{
-				id: "01F9FCA67C692C3A"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "589C7B2932B19386"
+			rewards: [{
+				id: "28CDEC1C2D91E8E2"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1BC619AB8653F1F2"
 				item: { count: 1, id: "culturaldelights:lemon_liqueur" }
@@ -1526,14 +1533,14 @@
 			}]
 			x: -6.0d
 			y: 8.0d
-			rewards: [{
-				id: "28CDEC1C2D91E8E2"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "3C78F9241170E8CD"
+			rewards: [{
+				id: "70C7F1BFECD4202B"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "3DE0F7531ED6BE55"
 				item: { count: 1, id: "culturaldelights:lemonade" }
@@ -1541,14 +1548,14 @@
 			}]
 			x: -4.0d
 			y: 8.0d
-			rewards: [{
-				id: "70C7F1BFECD4202B"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3A58220D252ED0F4"
+			rewards: [{
+				id: "6564D15665C00E5B"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "1872D0C6CA1E8DF4"
 				item: { count: 1, id: "culturaldelights:margarita" }
@@ -1556,14 +1563,14 @@
 			}]
 			x: -2.0d
 			y: 8.0d
-			rewards: [{
-				id: "6564D15665C00E5B"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "6233856880B03615"
+			rewards: [{
+				id: "00AA8DBD65FC8493"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "1BF01BBF825DCC7C"
 				item: { count: 1, id: "culturaldelights:mead" }
@@ -1571,14 +1578,14 @@
 			}]
 			x: 0.0d
 			y: 8.0d
-			rewards: [{
-				id: "00AA8DBD65FC8493"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "6F81B9C7F490FBC4"
+			rewards: [{
+				id: "56475219F72E35C4"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "413B1375065056F8"
 				item: { count: 1, id: "culturaldelights:mojito" }
@@ -1586,14 +1593,14 @@
 			}]
 			x: 2.0d
 			y: 8.0d
-			rewards: [{
-				id: "56475219F72E35C4"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "164AE34C71371CB0"
+			rewards: [{
+				id: "2D3CCD1371ABA836"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "6F536506FFC24E3B"
 				item: { count: 1, id: "culturaldelights:rum" }
@@ -1601,14 +1608,14 @@
 			}]
 			x: 4.0d
 			y: 8.0d
-			rewards: [{
-				id: "2D3CCD1371ABA836"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "41D3B2714A85FF32"
+			rewards: [{
+				id: "4CE6C6FB5AFB0DC3"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "151139D6A7B7A6B3"
 				item: { count: 1, id: "culturaldelights:tequila" }
@@ -1616,14 +1623,14 @@
 			}]
 			x: 6.0d
 			y: 8.0d
-			rewards: [{
-				id: "4CE6C6FB5AFB0DC3"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "600E0D78084EB626"
+			rewards: [{
+				id: "2D61D86FC127A924"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "78529DD91358CB53"
 				item: { count: 1, id: "culturaldelights:vinegar" }
@@ -1631,14 +1638,14 @@
 			}]
 			x: 8.0d
 			y: 8.0d
-			rewards: [{
-				id: "2D61D86FC127A924"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "3681B41E97888A1B"
+			rewards: [{
+				id: "266B4C95FF578E9E"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "274633F11CD6461D"
 				item: { count: 1, id: "culturaldelights:vodka" }
@@ -1646,14 +1653,14 @@
 			}]
 			x: -4.0d
 			y: 9.6d
-			rewards: [{
-				id: "266B4C95FF578E9E"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2DB17BAD57983F40"
+			rewards: [{
+				id: "5E980AF4A639E4D0"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "550B4518490B4AFF"
 				item: { count: 1, id: "culturaldelights:whiskey" }
@@ -1661,14 +1668,14 @@
 			}]
 			x: -2.0d
 			y: 9.6d
-			rewards: [{
-				id: "5E980AF4A639E4D0"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "100CB407A7CDEA75"
+			rewards: [{
+				id: "48FE6C3613152DD2"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2F00725236849C52"
 				item: { count: 1, id: "culturaldelights:wine" }
@@ -1676,14 +1683,14 @@
 			}]
 			x: 0.0d
 			y: 9.6d
-			rewards: [{
-				id: "48FE6C3613152DD2"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "15BB9CD13B75903B"
+			rewards: [{
+				id: "009E759C8AB804E2"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "600BC66DE72905CD"
 				item: { count: 1, id: "culturaldelights:oven" }
@@ -1691,14 +1698,14 @@
 			}]
 			x: 2.0d
 			y: 9.6d
-			rewards: [{
-				id: "009E759C8AB804E2"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3A73101E4AE94B35"
+			rewards: [{
+				id: "00F00D3BDE0B7FB1"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "577575F4211F375C"
 				item: { count: 1, id: "culturaldelights:vat" }
@@ -1706,11 +1713,6 @@
 			}]
 			x: 4.0d
 			y: 9.6d
-			rewards: [{
-				id: "00F00D3BDE0B7FB1"
-				type: "xp"
-				xp: 13
-			}]
 		}
 	]
 }

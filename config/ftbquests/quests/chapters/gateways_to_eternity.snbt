@@ -4,8 +4,10 @@
 	filename: "gateways_to_eternity"
 	group: "6B63167E1B82FEE2"
 	icon: {
+		components: {
+			"gateways:gateway": "gateways:hellish_fortress"
+		}
 		id: "gateways:gate_pearl"
-		components: { "gateways:gateway": "gateways:hellish_fortress" }
 	}
 	id: "65C181B5827D9330"
 	images: [{
@@ -22,14 +24,20 @@
 	quests: [
 		{
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:basic/slime"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:basic/slime" }
 			}
 			id: "7F861BC8B0D13280"
 			rewards: [
 				{
+					count: 2
 					id: "5065096A0829786B"
-					item: { count: 2, id: "minecraft:ender_eye" }
+					item: {
+						count: 1
+						id: "minecraft:ender_eye"
+					}
 					type: "item"
 				}
 				{
@@ -51,14 +59,20 @@
 		{
 			dependencies: ["7F861BC8B0D13280"]
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:basic/slime"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:basic/slime" }
 			}
 			id: "065AA25B3B1E2A12"
 			rewards: [
 				{
+					count: 4
 					id: "166E3ADA55EF26A2"
-					item: { count: 4, id: "minecraft:slime_block" }
+					item: {
+						count: 1
+						id: "minecraft:slime_block"
+					}
 					type: "item"
 				}
 				{
@@ -71,11 +85,7 @@
 			tasks: [
 				{
 					id: "118BC3B6F58B2C8B"
-					item: {
-						count: 1
-						id: "gateways:gate_pearl"
-						components: { "gateways:gateway": "gateways:basic/slime" }
-					}
+					item: { components: { "gateways:gateway": "gateways:basic/slime" }, count: 1, id: "gateways:gate_pearl" }
 					type: "item"
 				}
 				{
@@ -83,7 +93,10 @@
 					item: { count: 1, id: "minecraft:slime_ball" }
 					type: "item"
 				}
-				{ id: "4D32753E8B9AC14C", type: "checkmark" }
+				{
+					id: "4D32753E8B9AC14C"
+					type: "checkmark"
+				}
 			]
 			x: -0.5d
 			y: -1.25d
@@ -91,14 +104,20 @@
 		{
 			dependencies: ["065AA25B3B1E2A12"]
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:basic/blaze"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:basic/blaze" }
 			}
 			id: "4DCE080FD806C73B"
 			rewards: [
 				{
+					count: 8
 					id: "31B3DA337C5467E1"
-					item: { count: 8, id: "minecraft:blaze_powder" }
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
 					type: "item"
 				}
 				{
@@ -111,11 +130,7 @@
 			tasks: [
 				{
 					id: "2D828E31C3158F27"
-					item: {
-						count: 1
-						id: "gateways:gate_pearl"
-						components: { "gateways:gateway": "gateways:basic/blaze" }
-					}
+					item: { components: { "gateways:gateway": "gateways:basic/blaze" }, count: 1, id: "gateways:gate_pearl" }
 					type: "item"
 				}
 				{
@@ -123,7 +138,10 @@
 					item: { count: 1, id: "minecraft:blaze_rod" }
 					type: "item"
 				}
-				{ id: "6A4FE0C134683238", type: "checkmark" }
+				{
+					id: "6A4FE0C134683238"
+					type: "checkmark"
+				}
 			]
 			x: 1.0d
 			y: -1.25d
@@ -131,14 +149,20 @@
 		{
 			dependencies: ["4DCE080FD806C73B"]
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:basic/enderman"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:basic/enderman" }
 			}
 			id: "2EE5912548E287F9"
 			rewards: [
 				{
+					count: 4
 					id: "6F251B7E83905C4B"
-					item: { count: 4, id: "minecraft:ender_eye" }
+					item: {
+						count: 1
+						id: "minecraft:ender_eye"
+					}
 					type: "item"
 				}
 				{
@@ -151,11 +175,7 @@
 			tasks: [
 				{
 					id: "0470FA691BD6CC1E"
-					item: {
-						count: 1
-						id: "gateways:gate_pearl"
-						components: { "gateways:gateway": "gateways:basic/enderman" }
-					}
+					item: { components: { "gateways:gateway": "gateways:basic/enderman" }, count: 1, id: "gateways:gate_pearl" }
 					type: "item"
 				}
 				{
@@ -163,7 +183,10 @@
 					item: { count: 1, id: "minecraft:ender_pearl" }
 					type: "item"
 				}
-				{ id: "65CE038B0C3BD83E", type: "checkmark" }
+				{
+					id: "65CE038B0C3BD83E"
+					type: "checkmark"
+				}
 			]
 			x: 2.5d
 			y: -1.25d
@@ -171,14 +194,20 @@
 		{
 			dependencies: ["2EE5912548E287F9"]
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:endless/blaze"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:endless/blaze" }
 			}
 			id: "2D444356BBCD4F69"
 			rewards: [
 				{
+					count: 2
 					id: "4EC54BCD4902C951"
-					item: { count: 2, id: "minecraft:netherite_scrap" }
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
 					type: "item"
 				}
 				{
@@ -191,11 +220,7 @@
 			tasks: [
 				{
 					id: "2754605BD4D02D40"
-					item: {
-						count: 1
-						id: "gateways:gate_pearl"
-						components: { "gateways:gateway": "gateways:endless/blaze" }
-					}
+					item: { components: { "gateways:gateway": "gateways:endless/blaze" }, count: 1, id: "gateways:gate_pearl" }
 					type: "item"
 				}
 				{
@@ -210,14 +235,20 @@
 		{
 			dependencies: ["7F861BC8B0D13280"]
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:overworldian_nights"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:overworldian_nights" }
 			}
 			id: "17E64FA2127F3656"
 			rewards: [
 				{
+					count: 2
 					id: "2B401D90D71AB90A"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
 					type: "item"
 				}
 				{
@@ -230,11 +261,7 @@
 			tasks: [
 				{
 					id: "5DAF71CFD2201476"
-					item: {
-						count: 1
-						id: "gateways:gate_pearl"
-						components: { "gateways:gateway": "gateways:overworldian_nights" }
-					}
+					item: { components: { "gateways:gateway": "gateways:overworldian_nights" }, count: 1, id: "gateways:gate_pearl" }
 					type: "item"
 				}
 				{
@@ -247,7 +274,10 @@
 					item: { count: 1, id: "minecraft:bone" }
 					type: "item"
 				}
-				{ id: "74131E41D331FCC9", type: "checkmark" }
+				{
+					id: "74131E41D331FCC9"
+					type: "checkmark"
+				}
 			]
 			x: -0.5d
 			y: 0.0d
@@ -255,14 +285,20 @@
 		{
 			dependencies: ["7F861BC8B0D13280"]
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:emerald_grove"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:emerald_grove" }
 			}
 			id: "226966EFFCBD028F"
 			rewards: [
 				{
+					count: 2
 					id: "7AB0EC77E0340B01"
-					item: { count: 2, id: "minecraft:emerald_block" }
+					item: {
+						count: 1
+						id: "minecraft:emerald_block"
+					}
 					type: "item"
 				}
 				{
@@ -275,11 +311,7 @@
 			tasks: [
 				{
 					id: "38AD6FF38AB6FFB8"
-					item: {
-						count: 1
-						id: "gateways:gate_pearl"
-						components: { "gateways:gateway": "gateways:emerald_grove" }
-					}
+					item: { components: { "gateways:gateway": "gateways:emerald_grove" }, count: 1, id: "gateways:gate_pearl" }
 					type: "item"
 				}
 				{
@@ -287,7 +319,10 @@
 					item: { count: 1, id: "minecraft:emerald" }
 					type: "item"
 				}
-				{ id: "2D3CEB891954441C", type: "checkmark" }
+				{
+					id: "2D3CEB891954441C"
+					type: "checkmark"
+				}
 			]
 			x: -0.5d
 			y: 1.25d
@@ -295,14 +330,20 @@
 		{
 			dependencies: ["226966EFFCBD028F"]
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:iron_automaton"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:iron_automaton" }
 			}
 			id: "3E6D97D2F24D23BA"
 			rewards: [
 				{
+					count: 4
 					id: "7D5577193083B1CE"
-					item: { count: 4, id: "minecraft:iron_block" }
+					item: {
+						count: 1
+						id: "minecraft:iron_block"
+					}
 					type: "item"
 				}
 				{
@@ -315,11 +356,7 @@
 			tasks: [
 				{
 					id: "3F7A69A737B658F5"
-					item: {
-						count: 1
-						id: "gateways:gate_pearl"
-						components: { "gateways:gateway": "gateways:iron_automaton" }
-					}
+					item: { components: { "gateways:gateway": "gateways:iron_automaton" }, count: 1, id: "gateways:gate_pearl" }
 					type: "item"
 				}
 				{
@@ -327,7 +364,10 @@
 					item: { count: 1, id: "minecraft:iron_block" }
 					type: "item"
 				}
-				{ id: "6EC743FA3F2C73E6", type: "checkmark" }
+				{
+					id: "6EC743FA3F2C73E6"
+					type: "checkmark"
+				}
 			]
 			x: 1.0d
 			y: 1.25d
@@ -335,14 +375,19 @@
 		{
 			dependencies: ["3E6D97D2F24D23BA"]
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:hellish_fortress"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:hellish_fortress" }
 			}
 			id: "53D9C969BFA74E3A"
 			rewards: [
 				{
 					id: "384BABBD04BD6951"
-					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					item: {
+						count: 1
+						id: "minecraft:wither_skeleton_skull"
+					}
 					type: "item"
 				}
 				{
@@ -355,11 +400,7 @@
 			tasks: [
 				{
 					id: "72C56C0DF13CDB4D"
-					item: {
-						count: 1
-						id: "gateways:gate_pearl"
-						components: { "gateways:gateway": "gateways:hellish_fortress" }
-					}
+					item: { components: { "gateways:gateway": "gateways:hellish_fortress" }, count: 1, id: "gateways:gate_pearl" }
 					type: "item"
 				}
 				{
@@ -367,7 +408,10 @@
 					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
 					type: "item"
 				}
-				{ id: "27D1CD2057F47E9D", type: "checkmark" }
+				{
+					id: "27D1CD2057F47E9D"
+					type: "checkmark"
+				}
 			]
 			x: 2.5d
 			y: 1.25d
@@ -375,14 +419,19 @@
 		{
 			dependencies: ["53D9C969BFA74E3A"]
 			icon: {
+				components: {
+					"gateways:gateway": "gateways:endless/automaton_fabricator"
+				}
 				id: "gateways:gate_pearl"
-				components: { "gateways:gateway": "gateways:endless/automaton_fabricator" }
 			}
 			id: "60656A98A9255303"
 			rewards: [
 				{
 					id: "59447D5E250DE961"
-					item: { count: 1, id: "minecraft:netherite_block" }
+					item: {
+						count: 1
+						id: "minecraft:netherite_block"
+					}
 					type: "item"
 				}
 				{
@@ -395,11 +444,7 @@
 			tasks: [
 				{
 					id: "4139EA981CAB8995"
-					item: {
-						count: 1
-						id: "gateways:gate_pearl"
-						components: { "gateways:gateway": "gateways:endless/automaton_fabricator" }
-					}
+					item: { components: { "gateways:gateway": "gateways:endless/automaton_fabricator" }, count: 1, id: "gateways:gate_pearl" }
 					type: "item"
 				}
 				{
@@ -412,13 +457,27 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["065AA25B3B1E2A12" "4DCE080FD806C73B" "2EE5912548E287F9" "17E64FA2127F3656" "226966EFFCBD028F" "3E6D97D2F24D23BA" "53D9C969BFA74E3A"]
-			icon: { id: "gateways:gate_pearl" }
+			dependencies: [
+				"065AA25B3B1E2A12"
+				"4DCE080FD806C73B"
+				"2EE5912548E287F9"
+				"17E64FA2127F3656"
+				"226966EFFCBD028F"
+				"3E6D97D2F24D23BA"
+				"53D9C969BFA74E3A"
+			]
+			icon: {
+				id: "gateways:gate_pearl"
+			}
 			id: "10A1441529A7DA43"
 			rewards: [
 				{
+					count: 8
 					id: "55CD8F94AFC0CE75"
-					item: { count: 8, id: "minecraft:emerald" }
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
 					type: "item"
 				}
 				{
@@ -429,7 +488,10 @@
 			]
 			shape: "diamond"
 			size: 1.5d
-			tasks: [{ id: "41C65AD20889747F", type: "checkmark" }]
+			tasks: [{
+				id: "41C65AD20889747F"
+				type: "checkmark"
+			}]
 			x: 5.25d
 			y: 0.0d
 		}

@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "oceans_delight"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "oceansdelight:guardian_soup" }
+	icon: {
+		id: "oceansdelight:guardian_soup"
+	}
 	id: "5EB8EE57EA5B7D21"
 	images: [{
 		height: 3.65d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -4.47d
 	}]
-	order_index: 24
+	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{
 			id: "26B4BE389C4B3D31"
+			rewards: [{
+				id: "33C53AF2FADA8350"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1593053CFC0AB36F"
 				item: { count: 1, id: "oceansdelight:baked_tentacle_on_a_stick" }
@@ -26,14 +33,14 @@
 			}]
 			x: -8.0d
 			y: -1.6d
-			rewards: [{
-				id: "33C53AF2FADA8350"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "6735FDEFB910B8B2"
+			rewards: [{
+				id: "569AA54BE0942FFB"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "314D5E43DC16AFDD"
 				item: { count: 1, id: "oceansdelight:bowl_of_guardian_soup" }
@@ -41,14 +48,14 @@
 			}]
 			x: -6.0d
 			y: -1.6d
-			rewards: [{
-				id: "569AA54BE0942FFB"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "033F08DD50C3C060"
+			rewards: [{
+				id: "6E49CFB6B10F70C7"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0524BFDBF2A983EA"
 				item: { count: 1, id: "oceansdelight:cooked_elder_guardian_slice" }
@@ -56,14 +63,14 @@
 			}]
 			x: -4.0d
 			y: -1.6d
-			rewards: [{
-				id: "6E49CFB6B10F70C7"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "765C3C1046FE4A47"
+			rewards: [{
+				id: "7EFCD247FF827E9A"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "22EB4A4630646903"
 				item: { count: 1, id: "oceansdelight:cooked_guardian_tail" }
@@ -71,14 +78,14 @@
 			}]
 			x: -2.0d
 			y: -1.6d
-			rewards: [{
-				id: "7EFCD247FF827E9A"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "00DC4F476CBEDEB3"
+			rewards: [{
+				id: "431CA8884CCE5F6F"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "2DC1F78115012259"
 				item: { count: 1, id: "oceansdelight:cooked_stuffed_cod" }
@@ -86,14 +93,14 @@
 			}]
 			x: 0.0d
 			y: -1.6d
-			rewards: [{
-				id: "431CA8884CCE5F6F"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "358BC7EFA42462AF"
+			rewards: [{
+				id: "38F620DAF155B07A"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "14505DF4DADC2928"
 				item: { count: 1, id: "oceansdelight:cooked_stuffed_squid" }
@@ -101,14 +108,14 @@
 			}]
 			x: 2.0d
 			y: -1.6d
-			rewards: [{
-				id: "38F620DAF155B07A"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3F6558BF2875372C"
+			rewards: [{
+				id: "4AE99D6495470BEC"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4A297F1E8750AEBA"
 				item: { count: 1, id: "oceansdelight:cut_tentacles" }
@@ -116,14 +123,14 @@
 			}]
 			x: 4.0d
 			y: -1.6d
-			rewards: [{
-				id: "4AE99D6495470BEC"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "2377340FF0209EAE"
+			rewards: [{
+				id: "17C5DD54996EB760"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "320FF6287C75B44B"
 				item: { count: 1, id: "oceansdelight:elder_guardian_slice" }
@@ -131,14 +138,14 @@
 			}]
 			x: 6.0d
 			y: -1.6d
-			rewards: [{
-				id: "17C5DD54996EB760"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "578582D1CCCA44F3"
+			rewards: [{
+				id: "5C035837F78DBBC5"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "446C5EDAF7E83F21"
 				item: { count: 1, id: "oceansdelight:fugu_slice" }
@@ -146,14 +153,14 @@
 			}]
 			x: 8.0d
 			y: -1.6d
-			rewards: [{
-				id: "5C035837F78DBBC5"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "0039A660D4F6F522"
+			rewards: [{
+				id: "19B7F33A623BD279"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "58F99490E91E62E5"
 				item: { count: 1, id: "oceansdelight:guardian" }
@@ -161,14 +168,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
-			rewards: [{
-				id: "19B7F33A623BD279"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "117CBDE05F25FDC2"
+			rewards: [{
+				id: "217C9B18FC1699D5"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "69E3808A59A3167D"
 				item: { count: 1, id: "oceansdelight:guardian_tail" }
@@ -176,14 +183,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
-			rewards: [{
-				id: "217C9B18FC1699D5"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "10306C74DD0BCE7D"
+			rewards: [{
+				id: "4B2DA11880C29CD4"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "766D17811FA822F3"
 				item: { count: 1, id: "oceansdelight:tentacles" }
@@ -191,14 +198,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
-			rewards: [{
-				id: "4B2DA11880C29CD4"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "1B473A7D8AA59CBB"
+			rewards: [{
+				id: "28B44FE6C5B52EE9"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "5E2AEED60CB8A3A7"
 				item: { count: 1, id: "oceansdelight:braised_sea_pickle" }
@@ -206,14 +213,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
-			rewards: [{
-				id: "28B44FE6C5B52EE9"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "569E66CD04EB4278"
+			rewards: [{
+				id: "129B227EF9AE5D9E"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "2960C89B4531FE4F"
 				item: { count: 1, id: "oceansdelight:cabbage_wrapped_elder_guardian" }
@@ -221,14 +228,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-			rewards: [{
-				id: "129B227EF9AE5D9E"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "74ECF14CEA05ED3E"
+			rewards: [{
+				id: "5CE1B54302ACF8B3"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4FB0914C332BF693"
 				item: { count: 1, id: "oceansdelight:elder_guardian_roll" }
@@ -236,14 +243,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
-			rewards: [{
-				id: "5CE1B54302ACF8B3"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "53B0D662C4EF3B0B"
+			rewards: [{
+				id: "4E50B517706A904C"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7D6AB2C3A24E7880"
 				item: { count: 1, id: "oceansdelight:fugu_roll" }
@@ -251,14 +258,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
-			rewards: [{
-				id: "4E50B517706A904C"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "4C889B2E8213EDA4"
+			rewards: [{
+				id: "63347A361FD093E2"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "3EC518331B0C8E67"
 				item: { count: 1, id: "oceansdelight:guardian_soup" }
@@ -266,14 +273,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
-			rewards: [{
-				id: "63347A361FD093E2"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "7AA0C076F4226A1D"
+			rewards: [{
+				id: "301662ECB235956E"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "6F6D8C8E458C7414"
 				item: { count: 1, id: "oceansdelight:honey_fried_kelp" }
@@ -281,14 +288,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
-			rewards: [{
-				id: "301662ECB235956E"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "73E7E03E5E25E9B1"
+			rewards: [{
+				id: "5B6EC41C19C7E4B4"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "03AF4E4E315747D0"
 				item: { count: 1, id: "oceansdelight:kelp_encrusted_cod" }
@@ -296,14 +303,14 @@
 			}]
 			x: -5.0d
 			y: 1.6d
-			rewards: [{
-				id: "5B6EC41C19C7E4B4"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "228CBEB3232F4613"
+			rewards: [{
+				id: "46DD2CC7FA8483C8"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "177AF94FEF639CFF"
 				item: { count: 1, id: "oceansdelight:seagrass_salad" }
@@ -311,14 +318,14 @@
 			}]
 			x: -3.0d
 			y: 1.6d
-			rewards: [{
-				id: "46DD2CC7FA8483C8"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5329AFD8D570973B"
+			rewards: [{
+				id: "761197680C0E94E1"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "157E52BD27DBC00E"
 				item: { count: 1, id: "oceansdelight:squid_rings" }
@@ -326,14 +333,14 @@
 			}]
 			x: -1.0d
 			y: 1.6d
-			rewards: [{
-				id: "761197680C0E94E1"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "0944F60D4A282587"
+			rewards: [{
+				id: "45C157CD122D991E"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5BFFA4F45A471F52"
 				item: { count: 1, id: "oceansdelight:stuffed_cod" }
@@ -341,14 +348,14 @@
 			}]
 			x: 1.0d
 			y: 1.6d
-			rewards: [{
-				id: "45C157CD122D991E"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "07BE6B9F8E38A6B7"
+			rewards: [{
+				id: "071D9131D70BD40F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0F4E995D4B861404"
 				item: { count: 1, id: "oceansdelight:stuffed_squid" }
@@ -356,14 +363,14 @@
 			}]
 			x: 3.0d
 			y: 1.6d
-			rewards: [{
-				id: "071D9131D70BD40F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "6A76486E3A95937D"
+			rewards: [{
+				id: "6B3C9F97FE244E12"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "13E4B08A0FB34E1D"
 				item: { count: 1, id: "oceansdelight:tentacle_on_a_stick" }
@@ -371,11 +378,6 @@
 			}]
 			x: 5.0d
 			y: 1.6d
-			rewards: [{
-				id: "6B3C9F97FE244E12"
-				type: "xp"
-				xp: 10
-			}]
 		}
 	]
 }

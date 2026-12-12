@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "theurgy"
 	group: "5BC1E3118B4BBBD9"
-	icon: { id: "theurgy:liquefaction_cauldron" }
+	icon: {
+		id: "theurgy:liquefaction_cauldron"
+	}
 	id: "2143D2435BC071AF"
 	images: [{
 		height: 3.8d
@@ -19,7 +21,9 @@
 	quests: [
 		{
 			dependencies: ["3DD32E24F8A24FAD"]
-			icon: { id: "theurgy:calcination_oven" }
+			icon: {
+				id: "theurgy:calcination_oven"
+			}
 			id: "533D9936392A7D45"
 			rewards: [
 				{
@@ -50,7 +54,9 @@
 		}
 		{
 			dependencies: ["01E03C6ADEAAE17C"]
-			icon: { id: "theurgy:liquefaction_cauldron" }
+			icon: {
+				id: "theurgy:liquefaction_cauldron"
+			}
 			id: "79E0A15A0FBCD2CC"
 			rewards: [
 				{
@@ -73,8 +79,13 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["249BA0F38C7AD688" "6381EB59F371696B"]
-			icon: { id: "theurgy:incubator" }
+			dependencies: [
+				"249BA0F38C7AD688"
+				"6381EB59F371696B"
+			]
+			icon: {
+				id: "theurgy:incubator"
+			}
 			id: "5EB89B994640BB45"
 			rewards: [
 				{
@@ -120,7 +131,9 @@
 		}
 		{
 			dependencies: ["3DD32E24F8A24FAD"]
-			icon: { id: "theurgy:distiller" }
+			icon: {
+				id: "theurgy:distiller"
+			}
 			id: "31A2BA9F565C32E3"
 			rewards: [
 				{
@@ -151,7 +164,9 @@
 		}
 		{
 			dependencies: ["3DD32E24F8A24FAD"]
-			icon: { id: "theurgy:sal_ammoniac_accumulator" }
+			icon: {
+				id: "theurgy:sal_ammoniac_accumulator"
+			}
 			id: "0E6A77563BFCDAB3"
 			rewards: [
 				{
@@ -508,7 +523,10 @@
 			y: 5.6d
 		}
 		{
-			dependencies: ["1AC26146E6B66060" "3ACF0EAC5C5CEAB0"]
+			dependencies: [
+				"1AC26146E6B66060"
+				"3ACF0EAC5C5CEAB0"
+			]
 			id: "7D9C263C62F23F27"
 			rewards: [
 				{
@@ -524,11 +542,7 @@
 			]
 			tasks: [{
 				id: "34A96556213FA7B8"
-				item: {
-					components: { "theurgy:divination_linked_block": "minecraft:budding_amethyst" }
-					count: 1
-					id: "theurgy:amethyst_divination_rod"
-				}
+				item: { components: { "theurgy:divination_linked_block": "minecraft:budding_amethyst" }, count: 1, id: "theurgy:amethyst_divination_rod" }
 				type: "item"
 			}]
 			x: -7.0d
@@ -696,7 +710,10 @@
 			y: 2.4d
 		}
 		{
-			dependencies: ["3A2B6439D1C6FF2F" "3278039B863183CA"]
+			dependencies: [
+				"3A2B6439D1C6FF2F"
+				"3278039B863183CA"
+			]
 			id: "7D73F7A74981606A"
 			rewards: [
 				{
@@ -705,9 +722,11 @@
 					type: "random"
 				}
 				{
-					count: 1
 					id: "709CA3C330C0D0C9"
-					item: { count: 1, id: "randomore:random_ore" }
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
 					random_bonus: 1
 					type: "item"
 				}
@@ -719,11 +738,7 @@
 			]
 			tasks: [{
 				id: "3F20F316490D1F05"
-				item: {
-					components: { "ftbfiltersystem:filter": "and(item_tag(theurgy:alchemical_niters))", "minecraft:custom_name": "\"All the Niters\"" }
-					count: 1
-					id: "ftbfiltersystem:smart_filter"
-				}
+				item: { components: { "ftbfiltersystem:filter": "and(item_tag(theurgy:alchemical_niters))", "minecraft:custom_name": "\"All the Niters\"" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -958,11 +973,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "4633AC2950624D1D"
-				item: {
-					components: { "ftbfiltersystem:filter": "or(item_tag(theurgy:alchemical_sulfurs))" }
-					count: 1
-					id: "ftbfiltersystem:smart_filter"
-				}
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(theurgy:alchemical_sulfurs))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -1001,9 +1012,11 @@
 					type: "random"
 				}
 				{
-					count: 1
 					id: "7BDDE31B743D0681"
-					item: { count: 1, id: "randomore:random_ore" }
+					item: {
+						count: 1
+						id: "randomore:random_ore"
+					}
 					random_bonus: 1
 					type: "item"
 				}

@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "frights_delight"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "frightsdelight:monster_mash" }
+	icon: {
+		id: "frightsdelight:monster_mash"
+	}
 	id: "258702323BBAEE01"
 	images: [{
 		height: 3.45d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -10.04d
 	}]
-	order_index: 18
+	order_index: 16
 	quest_links: [ ]
 	quests: [
 		{
 			id: "7E6B2E60F8728646"
+			rewards: [{
+				id: "6CFC49138AE60516"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4C5386BBD3E7EE83"
 				item: { count: 1, id: "frightsdelight:bone_shard" }
@@ -26,14 +33,14 @@
 			}]
 			x: -8.0d
 			y: -7.2d
-			rewards: [{
-				id: "6CFC49138AE60516"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "4CF0B5BD7572E1BA"
+			rewards: [{
+				id: "4A0CE0F3047174D2"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2CFA1947AB26FD9B"
 				item: { count: 1, id: "frightsdelight:cobweb_lollipop" }
@@ -41,14 +48,14 @@
 			}]
 			x: -6.0d
 			y: -7.2d
-			rewards: [{
-				id: "4A0CE0F3047174D2"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3F9F82B746FDA122"
+			rewards: [{
+				id: "17D92078C1C1F6D6"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5EBFDAB9522B33DC"
 				item: { count: 1, id: "frightsdelight:cobweb_pie_slice" }
@@ -56,14 +63,14 @@
 			}]
 			x: -4.0d
 			y: -7.2d
-			rewards: [{
-				id: "17D92078C1C1F6D6"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3C859AA409DB5AE6"
+			rewards: [{
+				id: "0B30B3384DA4BA20"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0FA409EB0E4A6987"
 				item: { count: 1, id: "frightsdelight:cobweb_ring_candy" }
@@ -71,14 +78,14 @@
 			}]
 			x: -2.0d
 			y: -7.2d
-			rewards: [{
-				id: "0B30B3384DA4BA20"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "40987D62DD7C73BF"
+			rewards: [{
+				id: "3C981D6EFAA0C72B"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "64E1D8661E0AF0E5"
 				item: { count: 1, id: "frightsdelight:ghasttear_lollipop" }
@@ -86,14 +93,14 @@
 			}]
 			x: 0.0d
 			y: -7.2d
-			rewards: [{
-				id: "3C981D6EFAA0C72B"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3F03BC825AF1FB40"
+			rewards: [{
+				id: "61AEE71610915424"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "1306E9791CF7AFE7"
 				item: { count: 1, id: "frightsdelight:ghasttear_pie_slice" }
@@ -101,14 +108,14 @@
 			}]
 			x: 2.0d
 			y: -7.2d
-			rewards: [{
-				id: "61AEE71610915424"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "2BE763A7D4507467"
+			rewards: [{
+				id: "2C9CAD9352C17774"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "629A515681ED9BE0"
 				item: { count: 1, id: "frightsdelight:ghasttear_ring_candy" }
@@ -116,14 +123,14 @@
 			}]
 			x: 4.0d
 			y: -7.2d
-			rewards: [{
-				id: "2C9CAD9352C17774"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "12B5510136FA51F6"
+			rewards: [{
+				id: "09F1976625B6FD7C"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "5F344AB9320075F0"
 				item: { count: 1, id: "frightsdelight:lollipop_mold" }
@@ -131,14 +138,14 @@
 			}]
 			x: 6.0d
 			y: -7.2d
-			rewards: [{
-				id: "09F1976625B6FD7C"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "7AC9192707A94326"
+			rewards: [{
+				id: "17CC55AE3D465A05"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "77CC1B2C0CE40783"
 				item: { count: 1, id: "frightsdelight:ring_candy_mold" }
@@ -146,14 +153,14 @@
 			}]
 			x: 8.0d
 			y: -7.2d
-			rewards: [{
-				id: "17CC55AE3D465A05"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "6A76D55F3863784B"
+			rewards: [{
+				id: "6780E17400D594A2"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "79552F065F5DD71A"
 				item: { count: 1, id: "frightsdelight:rotten_flesh_lollipop" }
@@ -161,14 +168,14 @@
 			}]
 			x: -8.0d
 			y: -5.6d
-			rewards: [{
-				id: "6780E17400D594A2"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3FC91F79294AD97E"
+			rewards: [{
+				id: "5A1061BDFA776A59"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "1CCA80D82F3EDF9A"
 				item: { count: 1, id: "frightsdelight:rotten_flesh_pie_slice" }
@@ -176,14 +183,14 @@
 			}]
 			x: -6.0d
 			y: -5.6d
-			rewards: [{
-				id: "5A1061BDFA776A59"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "43BCC9D4269D1212"
+			rewards: [{
+				id: "564E2002D27C694E"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "29332259A1CE2A3D"
 				item: { count: 1, id: "frightsdelight:rotten_flesh_ring_candy" }
@@ -191,14 +198,14 @@
 			}]
 			x: -4.0d
 			y: -5.6d
-			rewards: [{
-				id: "564E2002D27C694E"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "16350BC7698205F8"
+			rewards: [{
+				id: "061CA960F8E14957"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "6213F3C9A1CD78D9"
 				item: { count: 1, id: "frightsdelight:slimeapple_lollipop" }
@@ -206,14 +213,14 @@
 			}]
 			x: -2.0d
 			y: -5.6d
-			rewards: [{
-				id: "061CA960F8E14957"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "431C35B59A86E7B7"
+			rewards: [{
+				id: "66DCF8D09AC9BE53"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "46EB4B5D71CE8FA8"
 				item: { count: 1, id: "frightsdelight:slimeapple_pie_slice" }
@@ -221,14 +228,14 @@
 			}]
 			x: 0.0d
 			y: -5.6d
-			rewards: [{
-				id: "66DCF8D09AC9BE53"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "64A1FA03EC0514BD"
+			rewards: [{
+				id: "346DAF5AC14F571E"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "3A4D6C65FB51D2FA"
 				item: { count: 1, id: "frightsdelight:slimeapple_ring_candy" }
@@ -236,14 +243,14 @@
 			}]
 			x: 2.0d
 			y: -5.6d
-			rewards: [{
-				id: "346DAF5AC14F571E"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "560810B43E85C94F"
+			rewards: [{
+				id: "1190862F8228D08E"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "215C862F88C0A88C"
 				item: { count: 1, id: "frightsdelight:soul_berry" }
@@ -251,14 +258,14 @@
 			}]
 			x: 4.0d
 			y: -5.6d
-			rewards: [{
-				id: "1190862F8228D08E"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "0E3E0255998C2CD7"
+			rewards: [{
+				id: "7F490B97758F481A"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4A383C00D3C07101"
 				item: { count: 1, id: "frightsdelight:soul_berry_cheesecake_slice" }
@@ -266,14 +273,14 @@
 			}]
 			x: 6.0d
 			y: -5.6d
-			rewards: [{
-				id: "7F490B97758F481A"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "707BBA4D94190B23"
+			rewards: [{
+				id: "022C5D184E8C6BB3"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "06AB69DC6A3CA2EE"
 				item: { count: 1, id: "frightsdelight:soul_berry_lollipop" }
@@ -281,14 +288,14 @@
 			}]
 			x: 8.0d
 			y: -5.6d
-			rewards: [{
-				id: "022C5D184E8C6BB3"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "31C9E9B29850FA3F"
+			rewards: [{
+				id: "7583C0D16A8BDABC"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "12DA506DC2A7CC19"
 				item: { count: 1, id: "frightsdelight:soul_berry_ring_candy" }
@@ -296,14 +303,14 @@
 			}]
 			x: -8.0d
 			y: -4.0d
-			rewards: [{
-				id: "7583C0D16A8BDABC"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "10251F01C6B9A03F"
+			rewards: [{
+				id: "6A7C6DCD07938436"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "76F4F38C253542A7"
 				item: { count: 1, id: "frightsdelight:spidereye_lollipop" }
@@ -311,14 +318,14 @@
 			}]
 			x: -6.0d
 			y: -4.0d
-			rewards: [{
-				id: "6A7C6DCD07938436"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "4ED06ADB1FE7ACD1"
+			rewards: [{
+				id: "030E72B5CEC5E110"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "58A69623E9298CF8"
 				item: { count: 1, id: "frightsdelight:spidereye_pie_slice" }
@@ -326,14 +333,14 @@
 			}]
 			x: -4.0d
 			y: -4.0d
-			rewards: [{
-				id: "030E72B5CEC5E110"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "7993CC180FCA66B7"
+			rewards: [{
+				id: "4CF196C82DB92FE9"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7F1C0552EFA1A88E"
 				item: { count: 1, id: "frightsdelight:spidereye_ring_candy" }
@@ -341,14 +348,14 @@
 			}]
 			x: -2.0d
 			y: -4.0d
-			rewards: [{
-				id: "4CF196C82DB92FE9"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "38AD8D969654DF0C"
+			rewards: [{
+				id: "4BD502038B2B57E9"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "0B4D43BD376E8B7E"
 				item: { count: 1, id: "frightsdelight:unfired_lollipop_mold" }
@@ -356,14 +363,14 @@
 			}]
 			x: 0.0d
 			y: -4.0d
-			rewards: [{
-				id: "4BD502038B2B57E9"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "6D6838D1A363813F"
+			rewards: [{
+				id: "3B4761B29BDAAA3D"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "33DCE376B4A66131"
 				item: { count: 1, id: "frightsdelight:unfired_ring_candy_mold" }
@@ -371,14 +378,14 @@
 			}]
 			x: 2.0d
 			y: -4.0d
-			rewards: [{
-				id: "3B4761B29BDAAA3D"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "27A02C1F200775FF"
+			rewards: [{
+				id: "4074E3452E0F672F"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4A02F9D50A89761D"
 				item: { count: 1, id: "frightsdelight:wither_berry" }
@@ -386,14 +393,14 @@
 			}]
 			x: 4.0d
 			y: -4.0d
-			rewards: [{
-				id: "4074E3452E0F672F"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "0A48FA6784CEF6EA"
+			rewards: [{
+				id: "47AA51A821365807"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "2FC1BF37E60A7115"
 				item: { count: 1, id: "frightsdelight:wither_berry_cheesecake_slice" }
@@ -401,14 +408,14 @@
 			}]
 			x: 6.0d
 			y: -4.0d
-			rewards: [{
-				id: "47AA51A821365807"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "4FD608B83F95E0EB"
+			rewards: [{
+				id: "223A4AD9334B1285"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "28BD4D6D64C2EFFF"
 				item: { count: 1, id: "frightsdelight:wither_berry_lollipop" }
@@ -416,14 +423,14 @@
 			}]
 			x: 8.0d
 			y: -4.0d
-			rewards: [{
-				id: "223A4AD9334B1285"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "341C26F46C358AF4"
+			rewards: [{
+				id: "26897A1533274637"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "6AE4C7EAB112C5A9"
 				item: { count: 1, id: "frightsdelight:wither_berry_ring_candy" }
@@ -431,14 +438,14 @@
 			}]
 			x: -8.0d
 			y: -2.4d
-			rewards: [{
-				id: "26897A1533274637"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "42D70318B0EC5740"
+			rewards: [{
+				id: "4C893C546E93E8C2"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7E031C31E0973830"
 				item: { count: 1, id: "frightsdelight:apple_slime" }
@@ -446,14 +453,14 @@
 			}]
 			x: -6.0d
 			y: -2.4d
-			rewards: [{
-				id: "4C893C546E93E8C2"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "7F87499C0A06073D"
+			rewards: [{
+				id: "236E808B16914D21"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "47DE8A9B58573636"
 				item: { count: 1, id: "frightsdelight:bone_kebab_ghast_tear" }
@@ -461,14 +468,14 @@
 			}]
 			x: -4.0d
 			y: -2.4d
-			rewards: [{
-				id: "236E808B16914D21"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "14C9D56BC1CBB926"
+			rewards: [{
+				id: "122FFE29EDD2E15F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "115A3C14C668E186"
 				item: { count: 1, id: "frightsdelight:bone_kebab_rotten_flesh" }
@@ -476,14 +483,14 @@
 			}]
 			x: -2.0d
 			y: -2.4d
-			rewards: [{
-				id: "122FFE29EDD2E15F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "323B48E0160808F2"
+			rewards: [{
+				id: "6DECA73F5141BDB3"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7879C81D2AC8AFD9"
 				item: { count: 1, id: "frightsdelight:bone_kebab_slime" }
@@ -491,14 +498,14 @@
 			}]
 			x: 0.0d
 			y: -2.4d
-			rewards: [{
-				id: "6DECA73F5141BDB3"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "335AE7F7D6FF327F"
+			rewards: [{
+				id: "04623DCE56BD176B"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "1A1369FB376A4180"
 				item: { count: 1, id: "frightsdelight:bone_kebab_slimeapple" }
@@ -506,14 +513,14 @@
 			}]
 			x: 2.0d
 			y: -2.4d
-			rewards: [{
-				id: "04623DCE56BD176B"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "388C0F3B192B1DBF"
+			rewards: [{
+				id: "55007123623789EB"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "58D89987C797B5CF"
 				item: { count: 1, id: "frightsdelight:bone_kebab_soul_berry" }
@@ -521,14 +528,14 @@
 			}]
 			x: 4.0d
 			y: -2.4d
-			rewards: [{
-				id: "55007123623789EB"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3B14052B6E1E1095"
+			rewards: [{
+				id: "0C7030CE7E6CD779"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "694C84A27852CA4B"
 				item: { count: 1, id: "frightsdelight:bone_kebab_spider_eye" }
@@ -536,14 +543,14 @@
 			}]
 			x: 6.0d
 			y: -2.4d
-			rewards: [{
-				id: "0C7030CE7E6CD779"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "483D2B25417BE092"
+			rewards: [{
+				id: "6E77D30588F65925"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "4D094304239EC7A6"
 				item: { count: 1, id: "frightsdelight:bone_kebab_wither_berry" }
@@ -551,14 +558,14 @@
 			}]
 			x: 8.0d
 			y: -2.4d
-			rewards: [{
-				id: "6E77D30588F65925"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2008FD8C18F32144"
+			rewards: [{
+				id: "1024D9729C9B7899"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "6486DEF4EAE02B50"
 				item: { count: 1, id: "frightsdelight:cobweb_pie" }
@@ -566,14 +573,14 @@
 			}]
 			x: -8.0d
 			y: -0.8d
-			rewards: [{
-				id: "1024D9729C9B7899"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3DD74B136F374CCD"
+			rewards: [{
+				id: "23145DC06C7E166E"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "6165E6B16457143C"
 				item: { count: 1, id: "frightsdelight:cobweb_syrup_bottle" }
@@ -581,14 +588,14 @@
 			}]
 			x: -6.0d
 			y: -0.8d
-			rewards: [{
-				id: "23145DC06C7E166E"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2EADF7D2FDDF2254"
+			rewards: [{
+				id: "2FE7215B00EBED2F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "38BB1D4989A789C8"
 				item: { count: 1, id: "frightsdelight:cookie_cobweb" }
@@ -596,14 +603,14 @@
 			}]
 			x: -4.0d
 			y: -0.8d
-			rewards: [{
-				id: "2FE7215B00EBED2F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "23BA897FE47F44CD"
+			rewards: [{
+				id: "3B6257C5CEE5A68E"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7452D7112B543D1D"
 				item: { count: 1, id: "frightsdelight:cookie_flesh" }
@@ -611,14 +618,14 @@
 			}]
 			x: -2.0d
 			y: -0.8d
-			rewards: [{
-				id: "3B6257C5CEE5A68E"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "653C0B4973CF8CE2"
+			rewards: [{
+				id: "48B53480F495F3FF"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "71B4C107065F44B8"
 				item: { count: 1, id: "frightsdelight:cookie_ghast_tear" }
@@ -626,14 +633,14 @@
 			}]
 			x: 0.0d
 			y: -0.8d
-			rewards: [{
-				id: "48B53480F495F3FF"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2E1D8C80F8F1EE18"
+			rewards: [{
+				id: "4DA7FE2FCE7D7DB9"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "293E70570BA9EEBC"
 				item: { count: 1, id: "frightsdelight:cookie_slime" }
@@ -641,14 +648,14 @@
 			}]
 			x: 2.0d
 			y: -0.8d
-			rewards: [{
-				id: "4DA7FE2FCE7D7DB9"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "09654F83A1DFCF63"
+			rewards: [{
+				id: "5A65B0A92682370F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "70B2A98AB9F0E88E"
 				item: { count: 1, id: "frightsdelight:cookie_slimeapple" }
@@ -656,14 +663,14 @@
 			}]
 			x: 4.0d
 			y: -0.8d
-			rewards: [{
-				id: "5A65B0A92682370F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "5B373863CDC141BC"
+			rewards: [{
+				id: "19D4EE1ABBBCB728"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3E8331C38A2F86E8"
 				item: { count: 1, id: "frightsdelight:cookie_soul_berry" }
@@ -671,14 +678,14 @@
 			}]
 			x: 6.0d
 			y: -0.8d
-			rewards: [{
-				id: "19D4EE1ABBBCB728"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "0586C0E00CA898D1"
+			rewards: [{
+				id: "433890A1568C16D0"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "0FBE62FB02AFE65F"
 				item: { count: 1, id: "frightsdelight:cookie_spidereye" }
@@ -686,14 +693,14 @@
 			}]
 			x: 8.0d
 			y: -0.8d
-			rewards: [{
-				id: "433890A1568C16D0"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2ACBCF395DC4E2C0"
+			rewards: [{
+				id: "3AA547E55C4B8329"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4DA0D80D2E43C298"
 				item: { count: 1, id: "frightsdelight:cookie_wither_berry" }
@@ -701,14 +708,14 @@
 			}]
 			x: -8.0d
 			y: 0.8d
-			rewards: [{
-				id: "3AA547E55C4B8329"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "74211FCC9E55FC63"
+			rewards: [{
+				id: "624E51B0DD4D8A03"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0F0263FA8FE89A85"
 				item: { count: 1, id: "frightsdelight:ghasttear_pie" }
@@ -716,14 +723,14 @@
 			}]
 			x: -6.0d
 			y: 0.8d
-			rewards: [{
-				id: "624E51B0DD4D8A03"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "609B0E99A5CDB48E"
+			rewards: [{
+				id: "64C57752572F3D70"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "51C9ADE1D768976A"
 				item: { count: 1, id: "frightsdelight:ghasttear_syrup_bottle" }
@@ -731,14 +738,14 @@
 			}]
 			x: -4.0d
 			y: 0.8d
-			rewards: [{
-				id: "64C57752572F3D70"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "029E67253A3DB98E"
+			rewards: [{
+				id: "25137AF582C64AB1"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "75E65261CC31A3BA"
 				item: { count: 1, id: "frightsdelight:jack_o_lantern_candy_basket" }
@@ -746,14 +753,14 @@
 			}]
 			x: -2.0d
 			y: 0.8d
-			rewards: [{
-				id: "25137AF582C64AB1"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7F0D49A137EE95F8"
+			rewards: [{
+				id: "27CBC70B1E894559"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2BE04A2EF0298253"
 				item: { count: 1, id: "frightsdelight:melon_candy_basket" }
@@ -761,14 +768,14 @@
 			}]
 			x: 0.0d
 			y: 0.8d
-			rewards: [{
-				id: "27CBC70B1E894559"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "30C02195904D92DB"
+			rewards: [{
+				id: "656C75646910653A"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2D8053E2BFC97BD0"
 				item: { count: 1, id: "frightsdelight:monster_mash" }
@@ -776,14 +783,14 @@
 			}]
 			x: 2.0d
 			y: 0.8d
-			rewards: [{
-				id: "656C75646910653A"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "62B62820A3786C67"
+			rewards: [{
+				id: "7013D6D0041C3225"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "2E1E4413996C2673"
 				item: { count: 1, id: "frightsdelight:pasta_with_slimeballs" }
@@ -791,14 +798,14 @@
 			}]
 			x: 4.0d
 			y: 0.8d
-			rewards: [{
-				id: "7013D6D0041C3225"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "07E7AAF6E76E8B85"
+			rewards: [{
+				id: "6AD86EF394BDC1E2"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "08F947750F91AAF2"
 				item: { count: 1, id: "frightsdelight:pumpkin_candy_basket" }
@@ -806,14 +813,14 @@
 			}]
 			x: 6.0d
 			y: 0.8d
-			rewards: [{
-				id: "6AD86EF394BDC1E2"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "0BB15DFDDF06F4DF"
+			rewards: [{
+				id: "22C72254B231EC10"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5C9FCB71CC0C52DF"
 				item: { count: 1, id: "frightsdelight:punch_cobweb" }
@@ -821,14 +828,14 @@
 			}]
 			x: 8.0d
 			y: 0.8d
-			rewards: [{
-				id: "22C72254B231EC10"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3ECE4A0D1480B7C8"
+			rewards: [{
+				id: "1230A25351E1225F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "55FEA7AA24E0EA3A"
 				item: { count: 1, id: "frightsdelight:punch_ghasttear" }
@@ -836,14 +843,14 @@
 			}]
 			x: -8.0d
 			y: 2.4d
-			rewards: [{
-				id: "1230A25351E1225F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "365E5F32F29A9E2F"
+			rewards: [{
+				id: "4F6377CE695D4D1F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3647A0A2DF129D8D"
 				item: { count: 1, id: "frightsdelight:punch_rotten_flesh" }
@@ -851,14 +858,14 @@
 			}]
 			x: -6.0d
 			y: 2.4d
-			rewards: [{
-				id: "4F6377CE695D4D1F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "54F5E441CC02D595"
+			rewards: [{
+				id: "1250621A94C92C30"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "282EB41C56A4A173"
 				item: { count: 1, id: "frightsdelight:punch_slimeapple" }
@@ -866,14 +873,14 @@
 			}]
 			x: -4.0d
 			y: 2.4d
-			rewards: [{
-				id: "1250621A94C92C30"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "536B6A60E8527E86"
+			rewards: [{
+				id: "7573F025C4EE939D"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "1E0EA252060134CC"
 				item: { count: 1, id: "frightsdelight:punch_soul_berry" }
@@ -881,14 +888,14 @@
 			}]
 			x: -2.0d
 			y: 2.4d
-			rewards: [{
-				id: "7573F025C4EE939D"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4623BAA2C03EA5B1"
+			rewards: [{
+				id: "36ED3F5481183790"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "6FFE79DB1BAF4900"
 				item: { count: 1, id: "frightsdelight:punch_spidereye" }
@@ -896,14 +903,14 @@
 			}]
 			x: 0.0d
 			y: 2.4d
-			rewards: [{
-				id: "36ED3F5481183790"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "6B4FC8EEDD510BA0"
+			rewards: [{
+				id: "4C6DEBE81529A855"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "540CE662AA820D78"
 				item: { count: 1, id: "frightsdelight:punch_wither_berry" }
@@ -911,14 +918,14 @@
 			}]
 			x: 2.0d
 			y: 2.4d
-			rewards: [{
-				id: "4C6DEBE81529A855"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "7B060B22B6D4A11B"
+			rewards: [{
+				id: "1604D4802E7A036F"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "0690873BD6666189"
 				item: { count: 1, id: "frightsdelight:punchbowl_cobweb" }
@@ -926,14 +933,14 @@
 			}]
 			x: 4.0d
 			y: 2.4d
-			rewards: [{
-				id: "1604D4802E7A036F"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "7389EF15C842A4BD"
+			rewards: [{
+				id: "388B0D83F280FA63"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "70CA1CE5C5068C49"
 				item: { count: 1, id: "frightsdelight:punchbowl_ghasttear" }
@@ -941,14 +948,14 @@
 			}]
 			x: 6.0d
 			y: 2.4d
-			rewards: [{
-				id: "388B0D83F280FA63"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "65FD95B6A7B36FB7"
+			rewards: [{
+				id: "40C0A63912C0D0FA"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "4777E17A08231287"
 				item: { count: 1, id: "frightsdelight:punchbowl_rotten_flesh" }
@@ -956,14 +963,14 @@
 			}]
 			x: 8.0d
 			y: 2.4d
-			rewards: [{
-				id: "40C0A63912C0D0FA"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "4D1576B78353BCD5"
+			rewards: [{
+				id: "309936B7DCAC2171"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "569FDD7F2E0C5423"
 				item: { count: 1, id: "frightsdelight:punchbowl_slimeapple" }
@@ -971,14 +978,14 @@
 			}]
 			x: -8.0d
 			y: 4.0d
-			rewards: [{
-				id: "309936B7DCAC2171"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "5536B4B8A98E0C2F"
+			rewards: [{
+				id: "7D9C5353BEB475AA"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "29045C65C8E24A39"
 				item: { count: 1, id: "frightsdelight:punchbowl_soul_berry" }
@@ -986,14 +993,14 @@
 			}]
 			x: -6.0d
 			y: 4.0d
-			rewards: [{
-				id: "7D9C5353BEB475AA"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "472AD2F4848DBAD5"
+			rewards: [{
+				id: "2C2020E8D576488F"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "0EBD3B398C82E4DC"
 				item: { count: 1, id: "frightsdelight:punchbowl_spidereye" }
@@ -1001,14 +1008,14 @@
 			}]
 			x: -4.0d
 			y: 4.0d
-			rewards: [{
-				id: "2C2020E8D576488F"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "44496E7DA7BBBCB5"
+			rewards: [{
+				id: "071DF64E0634024F"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "10ED00296C808545"
 				item: { count: 1, id: "frightsdelight:punchbowl_wither_berry" }
@@ -1016,14 +1023,14 @@
 			}]
 			x: -2.0d
 			y: 4.0d
-			rewards: [{
-				id: "071DF64E0634024F"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "1DE2B346FC16D39B"
+			rewards: [{
+				id: "655709896536DC7E"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "02FF9077E99F338E"
 				item: { count: 1, id: "frightsdelight:rotten_flesh_pie" }
@@ -1031,14 +1038,14 @@
 			}]
 			x: 0.0d
 			y: 4.0d
-			rewards: [{
-				id: "655709896536DC7E"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3A3A19E834C593CA"
+			rewards: [{
+				id: "372B5A6E03734F52"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "270ECEF0DB9CB2E5"
 				item: { count: 1, id: "frightsdelight:rotten_flesh_syrup_bottle" }
@@ -1046,14 +1053,14 @@
 			}]
 			x: 2.0d
 			y: 4.0d
-			rewards: [{
-				id: "372B5A6E03734F52"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "1CA488486EC007FF"
+			rewards: [{
+				id: "75C637B74D905B59"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "3759851C327A20E0"
 				item: { count: 1, id: "frightsdelight:slimeapple_pie" }
@@ -1061,14 +1068,14 @@
 			}]
 			x: 4.0d
 			y: 4.0d
-			rewards: [{
-				id: "75C637B74D905B59"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "102FF130E661B6F4"
+			rewards: [{
+				id: "6570D2B503FBA292"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0B13C0FD220076A5"
 				item: { count: 1, id: "frightsdelight:slimeapple_syrup_bottle" }
@@ -1076,14 +1083,14 @@
 			}]
 			x: 6.0d
 			y: 4.0d
-			rewards: [{
-				id: "6570D2B503FBA292"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "23270E4B75DA04C3"
+			rewards: [{
+				id: "3A142DABB5852274"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5450BE7887873A15"
 				item: { count: 1, id: "frightsdelight:soul_berry_cheesecake" }
@@ -1091,14 +1098,14 @@
 			}]
 			x: 8.0d
 			y: 4.0d
-			rewards: [{
-				id: "3A142DABB5852274"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "19F02DC056ED6986"
+			rewards: [{
+				id: "63AE4DF91961FAC5"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "5131C7C4B8471584"
 				item: { count: 1, id: "frightsdelight:soul_berry_syrup_bottle" }
@@ -1106,14 +1113,14 @@
 			}]
 			x: -8.0d
 			y: 5.6d
-			rewards: [{
-				id: "63AE4DF91961FAC5"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "22F56736E9E92E32"
+			rewards: [{
+				id: "18D4AB0BD96A72AA"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "68A3A22808F59993"
 				item: { count: 1, id: "frightsdelight:soup_cobweb" }
@@ -1121,14 +1128,14 @@
 			}]
 			x: -6.0d
 			y: 5.6d
-			rewards: [{
-				id: "18D4AB0BD96A72AA"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "616AE66E4B7A6DD2"
+			rewards: [{
+				id: "30A8FD84D02619CC"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3B675753A93326E3"
 				item: { count: 1, id: "frightsdelight:soup_ghast_tear" }
@@ -1136,14 +1143,14 @@
 			}]
 			x: -4.0d
 			y: 5.6d
-			rewards: [{
-				id: "30A8FD84D02619CC"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "68790F3DBD23F064"
+			rewards: [{
+				id: "3AF5B4FB58E3ED7A"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "0C4CD2522442F394"
 				item: { count: 1, id: "frightsdelight:soup_rotten_flesh" }
@@ -1151,14 +1158,14 @@
 			}]
 			x: -2.0d
 			y: 5.6d
-			rewards: [{
-				id: "3AF5B4FB58E3ED7A"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3CE23E8826A42970"
+			rewards: [{
+				id: "02270848E0CF284A"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "1B2BF41ED2BC0E8A"
 				item: { count: 1, id: "frightsdelight:soup_slime" }
@@ -1166,14 +1173,14 @@
 			}]
 			x: 0.0d
 			y: 5.6d
-			rewards: [{
-				id: "02270848E0CF284A"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "03FB67E77DA4C645"
+			rewards: [{
+				id: "716809C2B07B3181"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4D29DC5373D59239"
 				item: { count: 1, id: "frightsdelight:soup_slimeapple" }
@@ -1181,14 +1188,14 @@
 			}]
 			x: 2.0d
 			y: 5.6d
-			rewards: [{
-				id: "716809C2B07B3181"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1EF3ACE1B606FA04"
+			rewards: [{
+				id: "33F3852648034F8E"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "08DD2EDB89CFE6F5"
 				item: { count: 1, id: "frightsdelight:soup_soul_berry" }
@@ -1196,14 +1203,14 @@
 			}]
 			x: 4.0d
 			y: 5.6d
-			rewards: [{
-				id: "33F3852648034F8E"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "0C19B2D34989E63C"
+			rewards: [{
+				id: "73BE49CF4B9AA977"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4EA3E1DB6E75558C"
 				item: { count: 1, id: "frightsdelight:soup_spider_eye" }
@@ -1211,14 +1218,14 @@
 			}]
 			x: 6.0d
 			y: 5.6d
-			rewards: [{
-				id: "73BE49CF4B9AA977"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "782691313BFA4F55"
+			rewards: [{
+				id: "2D588229599E7AD2"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "51D1EC92380331D8"
 				item: { count: 1, id: "frightsdelight:soup_wither_berry" }
@@ -1226,14 +1233,14 @@
 			}]
 			x: 8.0d
 			y: 5.6d
-			rewards: [{
-				id: "2D588229599E7AD2"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2CC8AFCAA9866E54"
+			rewards: [{
+				id: "58FB4AD10AFEFEEB"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "16BB860EAAFF3140"
 				item: { count: 1, id: "frightsdelight:spidereye_pie" }
@@ -1241,14 +1248,14 @@
 			}]
 			x: -5.0d
 			y: 7.2d
-			rewards: [{
-				id: "58FB4AD10AFEFEEB"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2ECC49AA3BE2F152"
+			rewards: [{
+				id: "077C5A2D45AA6E7B"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7F78F92785991208"
 				item: { count: 1, id: "frightsdelight:spidereye_syrup_bottle" }
@@ -1256,14 +1263,14 @@
 			}]
 			x: -3.0d
 			y: 7.2d
-			rewards: [{
-				id: "077C5A2D45AA6E7B"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2D0873F0B6169E24"
+			rewards: [{
+				id: "2D03C6040E59FDFA"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "2E35F20408C474A9"
 				item: { count: 1, id: "frightsdelight:undead_kebab" }
@@ -1271,14 +1278,14 @@
 			}]
 			x: -1.0d
 			y: 7.2d
-			rewards: [{
-				id: "2D03C6040E59FDFA"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "24CCD75C9B8A2426"
+			rewards: [{
+				id: "441B314C2FF4607D"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2EA5CE2B180915FF"
 				item: { count: 1, id: "frightsdelight:web_on_stick" }
@@ -1286,14 +1293,14 @@
 			}]
 			x: 1.0d
 			y: 7.2d
-			rewards: [{
-				id: "441B314C2FF4607D"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "6E7FBEDD389E56D7"
+			rewards: [{
+				id: "36D2B4BD7E04FBEB"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "612EF7C712373023"
 				item: { count: 1, id: "frightsdelight:wither_berry_cheesecake" }
@@ -1301,14 +1308,14 @@
 			}]
 			x: 3.0d
 			y: 7.2d
-			rewards: [{
-				id: "36D2B4BD7E04FBEB"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7AD24EACED980BC9"
+			rewards: [{
+				id: "4CB736C3F73BA178"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "16E42AB73C58E0CB"
 				item: { count: 1, id: "frightsdelight:wither_berry_syrup_bottle" }
@@ -1316,11 +1323,6 @@
 			}]
 			x: 5.0d
 			y: 7.2d
-			rewards: [{
-				id: "4CB736C3F73BA178"
-				type: "xp"
-				xp: 13
-			}]
 		}
 	]
 }

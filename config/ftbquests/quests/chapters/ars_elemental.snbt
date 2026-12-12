@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "ars_elemental"
 	group: "5BC1E3118B4BBBD9"
-	icon: { id: "ars_elemental:fire_robes" }
+	icon: {
+		id: "ars_elemental:fire_robes"
+	}
 	id: "2D94FF7F79FDC6ED"
 	images: [{
 		height: 5.6d
@@ -19,8 +21,11 @@
 	quests: [
 		{
 			id: "580C6D3193AFC77C"
-			tasks: [{ id: "0FB691971B3634C2", type: "checkmark" }]
-			x: 0d
+			tasks: [{
+				id: "0FB691971B3634C2"
+				type: "checkmark"
+			}]
+			x: 0.0d
 			y: -3.0d
 		}
 		{
@@ -37,7 +42,7 @@
 				item: { count: 1, id: "ars_elemental:fire_boots" }
 				type: "item"
 			}]
-			x: -6d
+			x: -6.0d
 			y: 0.5d
 		}
 		{
@@ -55,7 +60,7 @@
 				type: "item"
 			}]
 			x: -6.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["20C13FF4D718A63B"]
@@ -72,10 +77,13 @@
 				type: "item"
 			}]
 			x: -5.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6D12E50E63E121A7" "0A74D991576010A4"]
+			dependencies: [
+				"6D12E50E63E121A7"
+				"0A74D991576010A4"
+			]
 			id: "2233A68811A2C27C"
 			rewards: [{
 				id: "574619FBF641FB7F"
@@ -88,7 +96,7 @@
 				item: { count: 1, id: "ars_elemental:fire_hat" }
 				type: "item"
 			}]
-			x: -6d
+			x: -6.0d
 			y: -0.5d
 		}
 		{
@@ -105,7 +113,7 @@
 				item: { count: 1, id: "ars_elemental:air_boots" }
 				type: "item"
 			}]
-			x: -2d
+			x: -2.0d
 			y: 0.5d
 		}
 		{
@@ -123,7 +131,7 @@
 				type: "item"
 			}]
 			x: -2.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4120E8238561D1E7"]
@@ -140,10 +148,13 @@
 				type: "item"
 			}]
 			x: -1.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["277C676112E54C73" "2D7E56418BFD72DC"]
+			dependencies: [
+				"277C676112E54C73"
+				"2D7E56418BFD72DC"
+			]
 			id: "494F22B47B22E70F"
 			rewards: [{
 				id: "4B49FA917675AD06"
@@ -156,7 +167,7 @@
 				item: { count: 1, id: "ars_elemental:air_hat" }
 				type: "item"
 			}]
-			x: -2d
+			x: -2.0d
 			y: -0.5d
 		}
 		{
@@ -173,7 +184,7 @@
 				item: { count: 1, id: "ars_elemental:earth_boots" }
 				type: "item"
 			}]
-			x: 2d
+			x: 2.0d
 			y: 0.5d
 		}
 		{
@@ -191,7 +202,7 @@
 				type: "item"
 			}]
 			x: 1.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["56413A5218F13882"]
@@ -208,10 +219,13 @@
 				type: "item"
 			}]
 			x: 2.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6FC49D15C85B1BC8" "12D01D9F69A27614"]
+			dependencies: [
+				"6FC49D15C85B1BC8"
+				"12D01D9F69A27614"
+			]
 			id: "01D59F7647C90EC3"
 			rewards: [{
 				id: "103F40B2932089A1"
@@ -224,7 +238,7 @@
 				item: { count: 1, id: "ars_elemental:earth_hat" }
 				type: "item"
 			}]
-			x: 2d
+			x: 2.0d
 			y: -0.5d
 		}
 		{
@@ -241,7 +255,7 @@
 				item: { count: 1, id: "ars_elemental:aqua_boots" }
 				type: "item"
 			}]
-			x: 6d
+			x: 6.0d
 			y: 0.5d
 		}
 		{
@@ -259,7 +273,7 @@
 				type: "item"
 			}]
 			x: 5.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3A2817C13204F66E"]
@@ -276,10 +290,13 @@
 				type: "item"
 			}]
 			x: 6.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["05E6A3A002DCF493" "10FCA9011EF83A9E"]
+			dependencies: [
+				"05E6A3A002DCF493"
+				"10FCA9011EF83A9E"
+			]
 			id: "660FE990D20E5CED"
 			rewards: [{
 				id: "238BCE1B6F651F27"
@@ -292,7 +309,7 @@
 				item: { count: 1, id: "ars_elemental:aqua_hat" }
 				type: "item"
 			}]
-			x: 6d
+			x: 6.0d
 			y: -0.5d
 		}
 	]

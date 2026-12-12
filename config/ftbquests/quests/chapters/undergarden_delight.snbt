@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "undergarden_delight"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "undergardendelight:glitterdish" }
+	icon: {
+		id: "undergardendelight:glitterdish"
+	}
 	id: "36949E86079F8B3A"
 	images: [{
 		height: 5.6d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -10.2d
 	}]
-	order_index: 28
+	order_index: 26
 	quest_links: [ ]
 	quests: [
 		{
 			id: "4E1874553F993C88"
+			rewards: [{
+				id: "09F7978C8072D419"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4737BCF7D79C16DC"
 				item: { count: 1, id: "undergardendelight:blisterberry_pie_slice" }
@@ -26,14 +33,14 @@
 			}]
 			x: -8.0d
 			y: -6.4d
-			rewards: [{
-				id: "09F7978C8072D419"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "239242794CCB5BDE"
+			rewards: [{
+				id: "2B313B42E1F479E6"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0475A7CB19199844"
 				item: { count: 1, id: "undergardendelight:blisterberry_popsicle" }
@@ -41,14 +48,14 @@
 			}]
 			x: -6.0d
 			y: -6.4d
-			rewards: [{
-				id: "2B313B42E1F479E6"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "441DCE6526A2362D"
+			rewards: [{
+				id: "49C20E20F8FCA303"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0DD746972384C207"
 				item: { count: 1, id: "undergardendelight:blood_mushroom_colony" }
@@ -56,14 +63,14 @@
 			}]
 			x: -4.0d
 			y: -6.4d
-			rewards: [{
-				id: "49C20E20F8FCA303"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "2E292065D6C7CF11"
+			rewards: [{
+				id: "1FF0AF6A388B65FE"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "161C0004D6C09D37"
 				item: { count: 1, id: "undergardendelight:cooked_dweller_meat_slice" }
@@ -71,14 +78,14 @@
 			}]
 			x: -2.0d
 			y: -6.4d
-			rewards: [{
-				id: "1FF0AF6A388B65FE"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "306DABB5D817F94C"
+			rewards: [{
+				id: "053BACCBD674D37A"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "21B769108D7C9890"
 				item: { count: 1, id: "undergardendelight:cooked_gloomper_cuts" }
@@ -86,14 +93,14 @@
 			}]
 			x: 0.0d
 			y: -6.4d
-			rewards: [{
-				id: "053BACCBD674D37A"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "45474A358AA5F34D"
+			rewards: [{
+				id: "3C84F6A808D2CBE6"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "41B6259D3AD074AA"
 				item: { count: 1, id: "undergardendelight:cooked_gwibfillet" }
@@ -101,14 +108,14 @@
 			}]
 			x: 2.0d
 			y: -6.4d
-			rewards: [{
-				id: "3C84F6A808D2CBE6"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "62745DFD0A431504"
+			rewards: [{
+				id: "138EF2C216DBE3AB"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2CF376C38AE83254"
 				item: { count: 1, id: "undergardendelight:cooked_gwibsteak" }
@@ -116,14 +123,14 @@
 			}]
 			x: 4.0d
 			y: -6.4d
-			rewards: [{
-				id: "138EF2C216DBE3AB"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "1E643F5D5292F4C5"
+			rewards: [{
+				id: "7B99DF3467E04DAD"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "38168AA6EAB31498"
 				item: { count: 1, id: "undergardendelight:droopfruit_custard" }
@@ -131,14 +138,14 @@
 			}]
 			x: 6.0d
 			y: -6.4d
-			rewards: [{
-				id: "7B99DF3467E04DAD"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "643AD8F389230428"
+			rewards: [{
+				id: "41E3C72B54FD1A8D"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "55E37E05665A15FA"
 				item: { count: 1, id: "undergardendelight:droopfruit_pie_slice" }
@@ -146,14 +153,14 @@
 			}]
 			x: 8.0d
 			y: -6.4d
-			rewards: [{
-				id: "41E3C72B54FD1A8D"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "02BBE13245E278D0"
+			rewards: [{
+				id: "3A3661A032FF1121"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "15C190F14608FC68"
 				item: { count: 1, id: "undergardendelight:droopfruit_popsicle" }
@@ -161,14 +168,14 @@
 			}]
 			x: -8.0d
 			y: -4.8d
-			rewards: [{
-				id: "3A3661A032FF1121"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "4F6EFB09A40D0D5D"
+			rewards: [{
+				id: "401358CE70638754"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4A84867E70A5A2BC"
 				item: { count: 1, id: "undergardendelight:dweller_meat_slice" }
@@ -176,14 +183,14 @@
 			}]
 			x: -6.0d
 			y: -4.8d
-			rewards: [{
-				id: "401358CE70638754"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "18D41DD05A4277A5"
+			rewards: [{
+				id: "4411BA21EBE86628"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "24037DEBB1D5D806"
 				item: { count: 1, id: "undergardendelight:forgotten_knife" }
@@ -191,14 +198,14 @@
 			}]
 			x: -4.0d
 			y: -4.8d
-			rewards: [{
-				id: "4411BA21EBE86628"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "228EE77ACB2B9F4B"
+			rewards: [{
+				id: "0182FFA39725FF59"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "675C86A88A865178"
 				item: { count: 1, id: "undergardendelight:glitterkelp_roll_slice" }
@@ -206,14 +213,14 @@
 			}]
 			x: -2.0d
 			y: -4.8d
-			rewards: [{
-				id: "0182FFA39725FF59"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "71FDD3662FC61049"
+			rewards: [{
+				id: "63A883C8D3E3275B"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "237B38F8AA0967A9"
 				item: { count: 1, id: "undergardendelight:gloomgourd_pie_slice" }
@@ -221,14 +228,14 @@
 			}]
 			x: 0.0d
 			y: -4.8d
-			rewards: [{
-				id: "63A883C8D3E3275B"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "223B0928204F30B5"
+			rewards: [{
+				id: "0360AB59EACC3B60"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7122CC9892345FEC"
 				item: { count: 1, id: "undergardendelight:gloomgourd_slice" }
@@ -236,14 +243,14 @@
 			}]
 			x: 2.0d
 			y: -4.8d
-			rewards: [{
-				id: "0360AB59EACC3B60"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4C15573618A389B3"
+			rewards: [{
+				id: "46163A5C10B03B61"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "124487F42E3250D9"
 				item: { count: 1, id: "undergardendelight:gooey_brew" }
@@ -251,14 +258,14 @@
 			}]
 			x: 4.0d
 			y: -4.8d
-			rewards: [{
-				id: "46163A5C10B03B61"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "7F49E482C1B4791A"
+			rewards: [{
+				id: "7ECF7A9B50634996"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "16F088450046310E"
 				item: { count: 1, id: "undergardendelight:greater_dweller_hamleg" }
@@ -266,14 +273,14 @@
 			}]
 			x: 6.0d
 			y: -4.8d
-			rewards: [{
-				id: "7ECF7A9B50634996"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "2E326DF471AE8389"
+			rewards: [{
+				id: "3C6229D700D986C5"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7AC22832F47DAEC9"
 				item: { count: 1, id: "undergardendelight:indigo_mushroom_colony" }
@@ -281,14 +288,14 @@
 			}]
 			x: 8.0d
 			y: -4.8d
-			rewards: [{
-				id: "3C6229D700D986C5"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "2C51EDCAC1333FA8"
+			rewards: [{
+				id: "5F5E5F944008F21A"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "13E48FC3C4A9D365"
 				item: { count: 1, id: "undergardendelight:ink_mushroom_colony" }
@@ -296,14 +303,14 @@
 			}]
 			x: -8.0d
 			y: -3.2d
-			rewards: [{
-				id: "5F5E5F944008F21A"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "77666ABE90A1F1E2"
+			rewards: [{
+				id: "08C44F3EE886CF56"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0AD1C5BA0740418B"
 				item: { count: 1, id: "undergardendelight:mogmoss_brew" }
@@ -311,14 +318,14 @@
 			}]
 			x: -6.0d
 			y: -3.2d
-			rewards: [{
-				id: "08C44F3EE886CF56"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "119B14B4C48CEFDD"
+			rewards: [{
+				id: "7335F2DB0D0EB0D0"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1806E9928A3F6782"
 				item: { count: 1, id: "undergardendelight:mogmoss_slice" }
@@ -326,14 +333,14 @@
 			}]
 			x: -4.0d
 			y: -3.2d
-			rewards: [{
-				id: "7335F2DB0D0EB0D0"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5166DED8C5E91DDD"
+			rewards: [{
+				id: "2AAC5DD5C149257E"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "457F9A3C78059187"
 				item: { count: 1, id: "undergardendelight:puff_mushroom_colony" }
@@ -341,14 +348,14 @@
 			}]
 			x: -2.0d
 			y: -3.2d
-			rewards: [{
-				id: "2AAC5DD5C149257E"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "1BA749845F007C71"
+			rewards: [{
+				id: "30921A2F122B12BD"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "40E1125BC0EEDC11"
 				item: { count: 1, id: "undergardendelight:raw_gloomper_cuts" }
@@ -356,14 +363,14 @@
 			}]
 			x: 0.0d
 			y: -3.2d
-			rewards: [{
-				id: "30921A2F122B12BD"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "16BCA1ABB6CBC839"
+			rewards: [{
+				id: "4E52ED644D6E2A73"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1FD87F5BC9A840F1"
 				item: { count: 1, id: "undergardendelight:raw_gwibfillet" }
@@ -371,14 +378,14 @@
 			}]
 			x: 2.0d
 			y: -3.2d
-			rewards: [{
-				id: "4E52ED644D6E2A73"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "0DEA11E60EB7BE9F"
+			rewards: [{
+				id: "1BE95FA26AE3823F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "283DF7DDD5C1DF28"
 				item: { count: 1, id: "undergardendelight:raw_gwibsteak" }
@@ -386,14 +393,14 @@
 			}]
 			x: 4.0d
 			y: -3.2d
-			rewards: [{
-				id: "1BE95FA26AE3823F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "6BC745AFA9A76262"
+			rewards: [{
+				id: "5D46AC51F442A304"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "23AC9B9C9495D7A2"
 				item: { count: 1, id: "undergardendelight:regalium_knife" }
@@ -401,14 +408,14 @@
 			}]
 			x: 6.0d
 			y: -3.2d
-			rewards: [{
-				id: "5D46AC51F442A304"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "1ED531EB77837231"
+			rewards: [{
+				id: "00E68DDB168D0FF6"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "5839250162A81FF1"
 				item: { count: 1, id: "undergardendelight:roasted_underbean_on_a_stick" }
@@ -416,14 +423,14 @@
 			}]
 			x: 8.0d
 			y: -3.2d
-			rewards: [{
-				id: "00E68DDB168D0FF6"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "65FD1A4B082DBA65"
+			rewards: [{
+				id: "29C1FBB1AD9ED52D"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "5391ABC980C387F4"
 				item: { count: 1, id: "undergardendelight:shimmerpearl" }
@@ -431,14 +438,14 @@
 			}]
 			x: -8.0d
 			y: -1.6d
-			rewards: [{
-				id: "29C1FBB1AD9ED52D"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "4B3F1DC538C6AB93"
+			rewards: [{
+				id: "4ED312A92F1CB692"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0DD3FBF4FE413A99"
 				item: { count: 1, id: "undergardendelight:smoked_greater_dweller_hamleg" }
@@ -446,14 +453,14 @@
 			}]
 			x: -6.0d
 			y: -1.6d
-			rewards: [{
-				id: "4ED312A92F1CB692"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "107E1809337A17CD"
+			rewards: [{
+				id: "4693990FCD0F4BCE"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "5BF49FB117693967"
 				item: { count: 1, id: "undergardendelight:stuffed_gloomgourd_bowl" }
@@ -461,14 +468,14 @@
 			}]
 			x: -4.0d
 			y: -1.6d
-			rewards: [{
-				id: "4693990FCD0F4BCE"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "62226FD421CAFE14"
+			rewards: [{
+				id: "4F79EE21FAC79090"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "64DB1BCCF228F226"
 				item: { count: 1, id: "undergardendelight:veil_mushroom_colony" }
@@ -476,14 +483,14 @@
 			}]
 			x: -2.0d
 			y: -1.6d
-			rewards: [{
-				id: "4F79EE21FAC79090"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5AAD5032F6D76CBC"
+			rewards: [{
+				id: "10C3C62A1E9FF4CC"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2F830D1D9987028E"
 				item: { count: 1, id: "undergardendelight:baked_gwibling_and_vegetables" }
@@ -491,14 +498,14 @@
 			}]
 			x: 0.0d
 			y: -1.6d
-			rewards: [{
-				id: "10C3C62A1E9FF4CC"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "21AF6BF5C27FBAE5"
+			rewards: [{
+				id: "4616606B35BB9854"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "215D7CE5C3C52921"
 				item: { count: 1, id: "undergardendelight:blisterberry_juice" }
@@ -506,14 +513,14 @@
 			}]
 			x: 2.0d
 			y: -1.6d
-			rewards: [{
-				id: "4616606B35BB9854"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "30AF638B480C4B55"
+			rewards: [{
+				id: "5FCE4FAFB81B1E5F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "7AE5473B9A4CC0F8"
 				item: { count: 1, id: "undergardendelight:blisterberry_pie" }
@@ -521,14 +528,14 @@
 			}]
 			x: 4.0d
 			y: -1.6d
-			rewards: [{
-				id: "5FCE4FAFB81B1E5F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "767175A32835BE85"
+			rewards: [{
+				id: "30AC89733A991D4F"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "411AA725846F90D1"
 				item: { count: 1, id: "undergardendelight:blood_brew" }
@@ -536,14 +543,14 @@
 			}]
 			x: 6.0d
 			y: -1.6d
-			rewards: [{
-				id: "30AC89733A991D4F"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "1FB3D70807E01160"
+			rewards: [{
+				id: "703023E2CAD6845E"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "51B3F51FA8E5EDDC"
 				item: { count: 1, id: "undergardendelight:blood_tomato_soup" }
@@ -551,14 +558,14 @@
 			}]
 			x: 8.0d
 			y: -1.6d
-			rewards: [{
-				id: "703023E2CAD6845E"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "622DEF37BDB14EE9"
+			rewards: [{
+				id: "5663F124D13648F1"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "32DE53B9E922E3EB"
 				item: { count: 1, id: "undergardendelight:boiled_mogmoss" }
@@ -566,14 +573,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
-			rewards: [{
-				id: "5663F124D13648F1"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "31F1EEBF90CE086C"
+			rewards: [{
+				id: "38A9851DFA12A3E8"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "22B68BB1077BB9A5"
 				item: { count: 1, id: "undergardendelight:brute_tusk_knife" }
@@ -581,14 +588,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
-			rewards: [{
-				id: "38A9851DFA12A3E8"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "6C03244848D1F084"
+			rewards: [{
+				id: "2D93E86E5BE45FB2"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "02840A9BEA0477D5"
 				item: { count: 1, id: "undergardendelight:cloggrum_knife" }
@@ -596,14 +603,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
-			rewards: [{
-				id: "2D93E86E5BE45FB2"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3713B1ED406C8762"
+			rewards: [{
+				id: "0AFA8666699F962E"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "606BCB5180E9D0CB"
 				item: { count: 1, id: "undergardendelight:depth_barbecue" }
@@ -611,14 +618,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
-			rewards: [{
-				id: "0AFA8666699F962E"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "30DBA3E583B2424C"
+			rewards: [{
+				id: "66578BABC9843E5A"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "1C5B894429A4A2B4"
 				item: { count: 1, id: "undergardendelight:depth_berry_salad" }
@@ -626,14 +633,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-			rewards: [{
-				id: "66578BABC9843E5A"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "7FF34400F8850E8C"
+			rewards: [{
+				id: "23F62618DEBC7825"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7BA489152736A589"
 				item: { count: 1, id: "undergardendelight:depth_shroom_cream_soup" }
@@ -641,14 +648,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
-			rewards: [{
-				id: "23F62618DEBC7825"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2E28F125B49D3B3A"
+			rewards: [{
+				id: "5668F0745D2A0C04"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "4748D9E865537E85"
 				item: { count: 1, id: "undergardendelight:depthflower_tea" }
@@ -656,14 +663,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
-			rewards: [{
-				id: "5668F0745D2A0C04"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "10712B56AA9AE06F"
+			rewards: [{
+				id: "10459973992CF8CC"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7183530EE528965E"
 				item: { count: 1, id: "undergardendelight:depthrock_knife" }
@@ -671,14 +678,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
-			rewards: [{
-				id: "10459973992CF8CC"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "1C4D61ACDB484755"
+			rewards: [{
+				id: "4822EFC2B49F47A0"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4BAF9E3CB04747E9"
 				item: { count: 1, id: "undergardendelight:ditchbulb_pasta" }
@@ -686,14 +693,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
-			rewards: [{
-				id: "4822EFC2B49F47A0"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1EEB4C6C5A048CA1"
+			rewards: [{
+				id: "3A05F01C60016834"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "045A7D6288B93D94"
 				item: { count: 1, id: "undergardendelight:ditchbulb_sauce" }
@@ -701,14 +708,14 @@
 			}]
 			x: -8.0d
 			y: 1.6d
-			rewards: [{
-				id: "3A05F01C60016834"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "3CA35865CD920A07"
+			rewards: [{
+				id: "210495839A34C96C"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "142A8A3D591EE58D"
 				item: { count: 1, id: "undergardendelight:droopfruit_juice" }
@@ -716,14 +723,14 @@
 			}]
 			x: -6.0d
 			y: 1.6d
-			rewards: [{
-				id: "210495839A34C96C"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4B5B978D56077343"
+			rewards: [{
+				id: "4433B98EC0CEAAF8"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "73C4C74AA592514F"
 				item: { count: 1, id: "undergardendelight:droopfruit_pie" }
@@ -731,14 +738,14 @@
 			}]
 			x: -4.0d
 			y: 1.6d
-			rewards: [{
-				id: "4433B98EC0CEAAF8"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "44F6C275E809960C"
+			rewards: [{
+				id: "3C2CB8A1CE1564DC"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "6B3CB0AA23FC0061"
 				item: { count: 1, id: "undergardendelight:droopfruit_salad" }
@@ -746,14 +753,14 @@
 			}]
 			x: -2.0d
 			y: 1.6d
-			rewards: [{
-				id: "3C2CB8A1CE1564DC"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "201AC7F4865FC70C"
+			rewards: [{
+				id: "73E08699FE5B71FA"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2145A8583408C537"
 				item: { count: 1, id: "undergardendelight:droopstew" }
@@ -761,14 +768,14 @@
 			}]
 			x: 0.0d
 			y: 1.6d
-			rewards: [{
-				id: "73E08699FE5B71FA"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3FFE17C5B8AADD9D"
+			rewards: [{
+				id: "16BA0EE565A80F80"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "41AB79C86F3E73BC"
 				item: { count: 1, id: "undergardendelight:dweller_feed" }
@@ -776,14 +783,14 @@
 			}]
 			x: 2.0d
 			y: 1.6d
-			rewards: [{
-				id: "16BA0EE565A80F80"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "13CE656005D5C204"
+			rewards: [{
+				id: "18AC9580AD75BF46"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "60C5AB366B337EC9"
 				item: { count: 1, id: "undergardendelight:frosteel_knife" }
@@ -791,14 +798,14 @@
 			}]
 			x: 4.0d
 			y: 1.6d
-			rewards: [{
-				id: "18AC9580AD75BF46"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "435D8D7A82AFFAC7"
+			rewards: [{
+				id: "4D378369AE48AC18"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3A2273D96A57F931"
 				item: { count: 1, id: "undergardendelight:glitterdish" }
@@ -806,14 +813,14 @@
 			}]
 			x: 6.0d
 			y: 1.6d
-			rewards: [{
-				id: "4D378369AE48AC18"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3D76B549ABAD8292"
+			rewards: [{
+				id: "79323C96DA0FADF9"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7B5B4F3DF8A832B6"
 				item: { count: 1, id: "undergardendelight:glitterkelp_roll" }
@@ -821,14 +828,14 @@
 			}]
 			x: 8.0d
 			y: 1.6d
-			rewards: [{
-				id: "79323C96DA0FADF9"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "0082C7899C41B9C9"
+			rewards: [{
+				id: "43494CDF0357223E"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "4235BBA93135542D"
 				item: { count: 1, id: "undergardendelight:glitterwrap" }
@@ -836,14 +843,14 @@
 			}]
 			x: -8.0d
 			y: 3.2d
-			rewards: [{
-				id: "43494CDF0357223E"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4B32045596E12BEE"
+			rewards: [{
+				id: "0599DE55B10214CE"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "3E41533E82A49D52"
 				item: { count: 1, id: "undergardendelight:gloomgourd_juice" }
@@ -851,14 +858,14 @@
 			}]
 			x: -6.0d
 			y: 3.2d
-			rewards: [{
-				id: "0599DE55B10214CE"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "55A41CF78F5D8FAE"
+			rewards: [{
+				id: "01E90B172B82C201"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0426EE3D050ADC10"
 				item: { count: 1, id: "undergardendelight:gloomper_and_gloomgourd_stew" }
@@ -866,14 +873,14 @@
 			}]
 			x: -4.0d
 			y: 3.2d
-			rewards: [{
-				id: "01E90B172B82C201"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "117C59B369B83EF1"
+			rewards: [{
+				id: "092F7FE2AD130F3E"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "26026E8B38985F25"
 				item: { count: 1, id: "undergardendelight:gloomper_fresh_salad" }
@@ -881,14 +888,14 @@
 			}]
 			x: -2.0d
 			y: 3.2d
-			rewards: [{
-				id: "092F7FE2AD130F3E"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "4780AC0CBA3A522A"
+			rewards: [{
+				id: "5E151266DB1774FC"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "16CE044731A58100"
 				item: { count: 1, id: "undergardendelight:gronglet_roll" }
@@ -896,14 +903,14 @@
 			}]
 			x: 0.0d
 			y: 3.2d
-			rewards: [{
-				id: "5E151266DB1774FC"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "0323C773EDCB9AAA"
+			rewards: [{
+				id: "4684CCF79540E04F"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2E54D3F77487C5CE"
 				item: { count: 1, id: "undergardendelight:gronglet_with_roasted_veggies" }
@@ -911,14 +918,14 @@
 			}]
 			x: 2.0d
 			y: 3.2d
-			rewards: [{
-				id: "4684CCF79540E04F"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "72A2DF65A479420C"
+			rewards: [{
+				id: "24CDE9B9B1E3E966"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "27103D4ED313D987"
 				item: { count: 1, id: "undergardendelight:gronglunch" }
@@ -926,14 +933,14 @@
 			}]
 			x: 4.0d
 			y: 3.2d
-			rewards: [{
-				id: "24CDE9B9B1E3E966"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "01CE755C03C3CAE3"
+			rewards: [{
+				id: "6546CF13ACF8187C"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "65067A4162F562CF"
 				item: { count: 1, id: "undergardendelight:gwibfillet_roll" }
@@ -941,14 +948,14 @@
 			}]
 			x: 6.0d
 			y: 3.2d
-			rewards: [{
-				id: "6546CF13ACF8187C"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "11CEDD600DA8F5F5"
+			rewards: [{
+				id: "53D8D3F8D116AAB1"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4DC20C7E1A7CBC71"
 				item: { count: 1, id: "undergardendelight:gwibfillet_sashimi" }
@@ -956,14 +963,14 @@
 			}]
 			x: 8.0d
 			y: 3.2d
-			rewards: [{
-				id: "53D8D3F8D116AAB1"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "2B93859CA69F328D"
+			rewards: [{
+				id: "7C9BB57FCB7726EC"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "2B4435F8770DB341"
 				item: { count: 1, id: "undergardendelight:mogsteak" }
@@ -971,14 +978,14 @@
 			}]
 			x: -8.0d
 			y: 4.8d
-			rewards: [{
-				id: "7C9BB57FCB7726EC"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3F41E7AE9A2668CA"
+			rewards: [{
+				id: "42DA71A9299060CA"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "3853040A3D62218D"
 				item: { count: 1, id: "undergardendelight:mushroom_ink_pasta" }
@@ -986,14 +993,14 @@
 			}]
 			x: -6.0d
 			y: 4.8d
-			rewards: [{
-				id: "42DA71A9299060CA"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "12823C693B1ED158"
+			rewards: [{
+				id: "750F987B3A183354"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "5D6EA916C36FEEE6"
 				item: { count: 1, id: "undergardendelight:rogdorium_knife" }
@@ -1001,14 +1008,14 @@
 			}]
 			x: -4.0d
 			y: 4.8d
-			rewards: [{
-				id: "750F987B3A183354"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "55F1EC221FE86D63"
+			rewards: [{
+				id: "6307143F624743F6"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "31A4BE5F3F8C163A"
 				item: { count: 1, id: "undergardendelight:scintling_stew" }
@@ -1016,14 +1023,14 @@
 			}]
 			x: -2.0d
 			y: 4.8d
-			rewards: [{
-				id: "6307143F624743F6"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3EE3371F9770AF26"
+			rewards: [{
+				id: "205D31FA34B76238"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "36AE72EDDC8F45C5"
 				item: { count: 1, id: "undergardendelight:stuffed_gloomgourd" }
@@ -1031,14 +1038,14 @@
 			}]
 			x: 0.0d
 			y: 4.8d
-			rewards: [{
-				id: "205D31FA34B76238"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "650F44D25F97C156"
+			rewards: [{
+				id: "57CD3BC3EEC9C4E6"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "43EBB2CB6FC8A04E"
 				item: { count: 1, id: "undergardendelight:twistytwig_bundle" }
@@ -1046,14 +1053,14 @@
 			}]
 			x: 2.0d
 			y: 4.8d
-			rewards: [{
-				id: "57CD3BC3EEC9C4E6"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "185963AC3BF2D532"
+			rewards: [{
+				id: "212638B5ABF9B421"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "5A2353350808CD7B"
 				item: { count: 1, id: "undergardendelight:underbean_hotpot" }
@@ -1061,14 +1068,14 @@
 			}]
 			x: 4.0d
 			y: 4.8d
-			rewards: [{
-				id: "212638B5ABF9B421"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "27CFB14681FBCA27"
+			rewards: [{
+				id: "1027085DC200B564"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "3FEEF8C704A4CA55"
 				item: { count: 1, id: "undergardendelight:underbean_salad" }
@@ -1076,14 +1083,14 @@
 			}]
 			x: 6.0d
 			y: 4.8d
-			rewards: [{
-				id: "1027085DC200B564"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "0C59A038ACE11F17"
+			rewards: [{
+				id: "39D36C1F59ED12B4"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "1C11ADA631D78FA1"
 				item: { count: 1, id: "undergardendelight:underdumplings" }
@@ -1091,14 +1098,14 @@
 			}]
 			x: 8.0d
 			y: 4.8d
-			rewards: [{
-				id: "39D36C1F59ED12B4"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "29808F52FE9E6D26"
+			rewards: [{
+				id: "780F3028BFDFEF03"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "719999ED7012B505"
 				item: { count: 1, id: "undergardendelight:utherium_knife" }
@@ -1106,11 +1113,6 @@
 			}]
 			x: -8.0d
 			y: 6.4d
-			rewards: [{
-				id: "780F3028BFDFEF03"
-				type: "xp"
-				xp: 12
-			}]
 		}
 	]
 }

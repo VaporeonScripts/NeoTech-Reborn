@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "bank_storage"
 	group: "2401AD943A650627"
-	icon: { id: "bankstorage:bank_dock" }
+	icon: {
+		id: "bankstorage:bank_dock"
+	}
 	id: "5A47C9C05A4648CE"
 	images: [{
 		height: 3.8d
@@ -14,7 +16,7 @@
 		x: -1.0d
 		y: -4.5d
 	}]
-	order_index: 8
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -23,7 +25,10 @@
 				{
 					count: 2
 					id: "4AC911A025FADA1C"
-					item: { count: 1, id: "minecraft:coal_block" }
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
 					random_bonus: 3
 					type: "item"
 				}
@@ -50,7 +55,10 @@
 				{
 					count: 4
 					id: "55D9401BE22E19AD"
-					item: { count: 1, id: "minecraft:copper_ingot" }
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
 					random_bonus: 4
 					type: "item"
 				}
@@ -80,7 +88,10 @@
 				{
 					count: 8
 					id: "409F3E205FF22CA5"
-					item: { count: 1, id: "minecraft:raw_iron" }
+					item: {
+						count: 1
+						id: "minecraft:raw_iron"
+					}
 					random_bonus: 2
 					type: "item"
 				}
@@ -110,7 +121,10 @@
 				{
 					count: 6
 					id: "7B55273F83BCF2A6"
-					item: { count: 1, id: "minecraft:gold_ingot" }
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
 					random_bonus: 3
 					type: "item"
 				}
@@ -140,7 +154,10 @@
 				{
 					count: 3
 					id: "6DFBD4C3AAA520E0"
-					item: { count: 1, id: "minecraft:emerald" }
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
 					random_bonus: 4
 					type: "item"
 				}
@@ -170,7 +187,10 @@
 				{
 					count: 5
 					id: "69B5164BFF42729B"
-					item: { count: 1, id: "minecraft:diamond" }
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
 					random_bonus: 3
 					type: "item"
 				}
@@ -199,7 +219,10 @@
 			rewards: [
 				{
 					id: "49D3EE3A9D8D9FB3"
-					item: { count: 1, id: "minecraft:netherite_ingot" }
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
 					random_bonus: 1
 					type: "item"
 				}
@@ -226,6 +249,11 @@
 			dependencies: ["2F813EC1C3F612D3"]
 			id: "6F3E82436B6DCD42"
 			optional: true
+			rewards: [{
+				id: "050D4CADA23BE8AB"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "707905532C3E3A41"
 				item: { count: 1, id: "bankstorage:bank_dock" }
@@ -233,16 +261,16 @@
 			}]
 			x: -3.0d
 			y: 1.6d
-			rewards: [{
-				id: "050D4CADA23BE8AB"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			dependencies: ["2F813EC1C3F612D3"]
 			id: "49D28B33799B36AB"
 			optional: true
+			rewards: [{
+				id: "2016B5CA3BEFF760"
+				type: "xp"
+				xp: 18
+			}]
 			tasks: [{
 				id: "6457EAD1EAE18DD6"
 				item: { count: 1, id: "bankstorage:bank_link" }
@@ -250,11 +278,6 @@
 			}]
 			x: -3.0d
 			y: -1.6d
-			rewards: [{
-				id: "2016B5CA3BEFF760"
-				type: "xp"
-				xp: 18
-			}]
 		}
 	]
 }

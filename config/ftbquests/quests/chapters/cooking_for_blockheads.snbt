@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "cooking_for_blockheads"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "cookingforblockheads:white_oven" }
+	icon: {
+		id: "cookingforblockheads:white_oven"
+	}
 	id: "02F58A9746B00BE8"
 	images: [{
 		height: 5.6d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -9.4d
 	}]
-	order_index: 6
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
 			id: "25B43F14C8AFB5BE"
+			rewards: [{
+				id: "784B3613F5B1D201"
+				type: "xp"
+				xp: 20
+			}]
 			tasks: [{
 				id: "61988A20E62FC4F3"
 				item: { count: 1, id: "cookingforblockheads:recipe_book" }
@@ -26,11 +33,6 @@
 			}]
 			x: -2.0d
 			y: -5.6d
-			rewards: [{
-				id: "784B3613F5B1D201"
-				type: "xp"
-				xp: 20
-			}]
 		}
 		{
 			dependencies: ["25B43F14C8AFB5BE"]
@@ -38,7 +40,10 @@
 			rewards: [
 				{
 					id: "50D5DD73AF8B8EA7"
-					item: { count: 1, id: "minecraft:cooked_porkchop" }
+					item: {
+						count: 1
+						id: "minecraft:cooked_porkchop"
+					}
 					type: "item"
 				}
 				{
@@ -87,7 +92,10 @@
 				{
 					count: 2
 					id: "14742A1A685BC390"
-					item: { count: 1, id: "minecraft:ice" }
+					item: {
+						count: 1
+						id: "minecraft:ice"
+					}
 					type: "item"
 				}
 				{
@@ -111,7 +119,10 @@
 			rewards: [
 				{
 					id: "11BA8DBE9B74B8A5"
-					item: { count: 1, id: "minecraft:water_bucket" }
+					item: {
+						count: 1
+						id: "minecraft:water_bucket"
+					}
 					type: "item"
 				}
 				{
@@ -134,7 +145,10 @@
 			rewards: [
 				{
 					id: "31680217E04AD992"
-					item: { count: 1, id: "cookingforblockheads:connector" }
+					item: {
+						count: 1
+						id: "cookingforblockheads:connector"
+					}
 					random_bonus: 1
 					type: "item"
 				}
@@ -160,7 +174,10 @@
 				{
 					count: 2
 					id: "6594B720E501A3FC"
-					item: { count: 1, id: "minecraft:cooked_porkchop" }
+					item: {
+						count: 1
+						id: "minecraft:cooked_porkchop"
+					}
 					type: "item"
 				}
 				{
@@ -183,7 +200,10 @@
 			rewards: [
 				{
 					id: "0515121543F0FB74"
-					item: { count: 1, id: "minecraft:milk_bucket" }
+					item: {
+						count: 1
+						id: "minecraft:milk_bucket"
+					}
 					type: "item"
 				}
 				{
@@ -211,7 +231,10 @@
 			rewards: [
 				{
 					id: "501515B31006688E"
-					item: { count: 1, id: "minecraft:bread" }
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
 					type: "item"
 				}
 				{
@@ -235,7 +258,10 @@
 				{
 					count: 2
 					id: "26330E8031A0814C"
-					item: { count: 1, id: "minecraft:apple" }
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
 					type: "item"
 				}
 				{
@@ -265,7 +291,10 @@
 				{
 					count: 2
 					id: "775DED293E18DA49"
-					item: { count: 1, id: "minecraft:emerald" }
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
 					type: "item"
 				}
 				{
@@ -289,7 +318,10 @@
 				{
 					count: 2
 					id: "54664F35593B13F3"
-					item: { count: 1, id: "farmingforblockheads:green_fertilizer" }
+					item: {
+						count: 1
+						id: "farmingforblockheads:green_fertilizer"
+					}
 					type: "item"
 				}
 				{
@@ -314,7 +346,10 @@
 				{
 					count: 2
 					id: "5A05FD3E2BCF9472"
-					item: { count: 1, id: "farmingforblockheads:red_fertilizer" }
+					item: {
+						count: 1
+						id: "farmingforblockheads:red_fertilizer"
+					}
 					type: "item"
 				}
 				{

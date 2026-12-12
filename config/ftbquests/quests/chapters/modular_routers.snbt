@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "modular_routers"
 	group: "2401AD943A650627"
-	icon: { id: "modularrouters:modular_router" }
+	icon: {
+		id: "modularrouters:modular_router"
+	}
 	id: "067E6B8BA75B93A6"
 	images: [{
 		height: 5.6d
@@ -14,7 +16,7 @@
 		x: -0.5d
 		y: -15.8d
 	}]
-	order_index: 9
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
@@ -26,8 +28,11 @@
 			}]
 			shape: "gear"
 			size: 1.5d
-			tasks: [{ id: "0B7DAF4C73CA2F8E", type: "checkmark" }]
-			x: -0.0d
+			tasks: [{
+				id: "0B7DAF4C73CA2F8E"
+				type: "checkmark"
+			}]
+			x: 0.0d
 			y: -12.0d
 		}
 		{
@@ -45,7 +50,7 @@
 				item: { count: 1, id: "modularrouters:modular_router" }
 				type: "item"
 			}]
-			x: -0.0d
+			x: 0.0d
 			y: -9.5d
 		}
 		{
@@ -59,7 +64,10 @@
 				}
 				{
 					id: "3DF2E7A8C5F61419"
-					item: { count: 1, id: "modularrouters:blank_module" }
+					item: {
+						count: 1
+						id: "modularrouters:blank_module"
+					}
 					type: "item"
 				}
 			]
@@ -69,7 +77,7 @@
 				item: { count: 1, id: "modularrouters:blank_module" }
 				type: "item"
 			}]
-			x: -0.0d
+			x: 0.0d
 			y: -7.5d
 		}
 		{
@@ -83,7 +91,10 @@
 				}
 				{
 					id: "79D79C8EBB3B6DBE"
-					item: { count: 1, id: "modularrouters:blank_upgrade" }
+					item: {
+						count: 1
+						id: "modularrouters:blank_upgrade"
+					}
 					type: "item"
 				}
 			]
@@ -107,7 +118,10 @@
 				}
 				{
 					id: "0FF0A2F868C5797A"
-					item: { count: 1, id: "modularrouters:augment_core" }
+					item: {
+						count: 1
+						id: "modularrouters:augment_core"
+					}
 					type: "item"
 				}
 			]
@@ -485,7 +499,7 @@
 				item: { count: 1, id: "modularrouters:distributor_module" }
 				type: "item"
 			}]
-			x: -0.0d
+			x: 0.0d
 			y: -5.5d
 		}
 		{
@@ -597,7 +611,7 @@
 				item: { count: 1, id: "modularrouters:fluid_module" }
 				type: "item"
 			}]
-			x: -0.0d
+			x: 0.0d
 			y: -4.5d
 		}
 		{
@@ -693,7 +707,7 @@
 				item: { count: 1, id: "modularrouters:sender_module_2" }
 				type: "item"
 			}]
-			x: -0.0d
+			x: 0.0d
 			y: -3.5d
 		}
 		{

@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "enders_delight"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "endersdelight:ender_paella" }
+	icon: {
+		id: "endersdelight:ender_paella"
+	}
 	id: "64022F8EA2B13ED3"
 	images: [{
 		height: 3.65d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -5.27d
 	}]
-	order_index: 16
+	order_index: 14
 	quest_links: [ ]
 	quests: [
 		{
 			id: "5566AB7D54A16F1A"
+			rewards: [{
+				id: "4EBACBBDE678CCA5"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "23D68F210624CABD"
 				item: { count: 1, id: "endersdelight:amberveil" }
@@ -26,14 +33,14 @@
 			}]
 			x: -8.0d
 			y: -2.4d
-			rewards: [{
-				id: "4EBACBBDE678CCA5"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "63574E32959B5C8C"
+			rewards: [{
+				id: "000635A67445DAEF"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "0676A7068098E538"
 				item: { count: 1, id: "endersdelight:chorus_pie_slice" }
@@ -41,14 +48,14 @@
 			}]
 			x: -6.0d
 			y: -2.4d
-			rewards: [{
-				id: "000635A67445DAEF"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "717198A0AD1C66DC"
+			rewards: [{
+				id: "0883DDFB94235179"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "34FE9B6F66367A13"
 				item: { count: 1, id: "endersdelight:chorusflame" }
@@ -56,14 +63,14 @@
 			}]
 			x: -4.0d
 			y: -2.4d
-			rewards: [{
-				id: "0883DDFB94235179"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "40145E9069362364"
+			rewards: [{
+				id: "64A176AA407A74AA"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "4F542729C542FD98"
 				item: { count: 1, id: "endersdelight:ender_shard" }
@@ -71,14 +78,14 @@
 			}]
 			x: -2.0d
 			y: -2.4d
-			rewards: [{
-				id: "64A176AA407A74AA"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "192DB12E3423A2AE"
+			rewards: [{
+				id: "715F6F06B9EEEABC"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4F0E5BD71FCE5657"
 				item: { count: 1, id: "endersdelight:enderman_sight" }
@@ -86,14 +93,14 @@
 			}]
 			x: 0.0d
 			y: -2.4d
-			rewards: [{
-				id: "715F6F06B9EEEABC"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3E63A2B4A083838D"
+			rewards: [{
+				id: "6192ED18A3DFFCC8"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "106492E5E14973D2"
 				item: { count: 1, id: "endersdelight:ethereal_saffron" }
@@ -101,14 +108,14 @@
 			}]
 			x: 2.0d
 			y: -2.4d
-			rewards: [{
-				id: "6192ED18A3DFFCC8"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "0F10BF12F41AD430"
+			rewards: [{
+				id: "5C655FA3692C85A8"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4BD21583D2B59F3F"
 				item: { count: 1, id: "endersdelight:mite_crust" }
@@ -116,14 +123,14 @@
 			}]
 			x: 4.0d
 			y: -2.4d
-			rewards: [{
-				id: "5C655FA3692C85A8"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "75190FFA3AE415D2"
+			rewards: [{
+				id: "353EA2DB6588D104"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "3D12E3448BA0B814"
 				item: { count: 1, id: "endersdelight:shulker_filet" }
@@ -131,14 +138,14 @@
 			}]
 			x: 6.0d
 			y: -2.4d
-			rewards: [{
-				id: "353EA2DB6588D104"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "5DEE926FB4E4AC59"
+			rewards: [{
+				id: "1883C40C623A5393"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "37C4FB98A2D32591"
 				item: { count: 1, id: "endersdelight:shulker_mollusk" }
@@ -146,14 +153,14 @@
 			}]
 			x: 8.0d
 			y: -2.4d
-			rewards: [{
-				id: "1883C40C623A5393"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "2BFBB2A30CE7DFB2"
+			rewards: [{
+				id: "6B251464D681A4CF"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "15A01F226F71DC50"
 				item: { count: 1, id: "endersdelight:sight_fragments" }
@@ -161,14 +168,14 @@
 			}]
 			x: -8.0d
 			y: -0.8d
-			rewards: [{
-				id: "6B251464D681A4CF"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "57D1722A08F8F741"
+			rewards: [{
+				id: "3C0B23C93A1F5D15"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "15D1D877FFDFB3C2"
 				item: { count: 1, id: "endersdelight:stuffed_shulker_bowl" }
@@ -176,14 +183,14 @@
 			}]
 			x: -6.0d
 			y: -0.8d
-			rewards: [{
-				id: "3C0B23C93A1F5D15"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "23808168CF4A6F52"
+			rewards: [{
+				id: "46E42D160DB1F8EF"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "100E1E3FBE9F7F76"
 				item: { count: 1, id: "endersdelight:voidpepper" }
@@ -191,14 +198,14 @@
 			}]
 			x: -4.0d
 			y: -0.8d
-			rewards: [{
-				id: "46E42D160DB1F8EF"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "739B85223224D9C3"
+			rewards: [{
+				id: "7063A91F0C22941A"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "35C53C11A665108C"
 				item: { count: 1, id: "endersdelight:amberveil_stew" }
@@ -206,14 +213,14 @@
 			}]
 			x: -2.0d
 			y: -0.8d
-			rewards: [{
-				id: "7063A91F0C22941A"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "061E9D551331DD30"
+			rewards: [{
+				id: "6167D11B1FE589DD"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "5FED9D1FD1D041A6"
 				item: { count: 1, id: "endersdelight:amberveiled_curry" }
@@ -221,14 +228,14 @@
 			}]
 			x: 0.0d
 			y: -0.8d
-			rewards: [{
-				id: "6167D11B1FE589DD"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "31CE7CB39C39048B"
+			rewards: [{
+				id: "641E905561B6A0D4"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "6A11E4EF3E79B6D7"
 				item: { count: 1, id: "endersdelight:chicken_curry" }
@@ -236,14 +243,14 @@
 			}]
 			x: 2.0d
 			y: -0.8d
-			rewards: [{
-				id: "641E905561B6A0D4"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "7381430AD9BB2AF0"
+			rewards: [{
+				id: "6190A89B975F69DD"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2B99D8BE7451F540"
 				item: { count: 1, id: "endersdelight:chorus_juice" }
@@ -251,14 +258,14 @@
 			}]
 			x: 4.0d
 			y: -0.8d
-			rewards: [{
-				id: "6190A89B975F69DD"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "415CBF0F130B162F"
+			rewards: [{
+				id: "4DF9C21372F8EF28"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "68C40D554A228B90"
 				item: { count: 1, id: "endersdelight:chorus_pie" }
@@ -266,14 +273,14 @@
 			}]
 			x: 6.0d
 			y: -0.8d
-			rewards: [{
-				id: "4DF9C21372F8EF28"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "1F6ADDEF16EBFE73"
+			rewards: [{
+				id: "139951EB1078C7D3"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "3FF5218639D7583A"
 				item: { count: 1, id: "endersdelight:chorus_stew" }
@@ -281,14 +288,14 @@
 			}]
 			x: 8.0d
 			y: -0.8d
-			rewards: [{
-				id: "139951EB1078C7D3"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "01BA66C452680951"
+			rewards: [{
+				id: "38F9E76D42218D7C"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0C0EBEC0588A9632"
 				item: { count: 1, id: "endersdelight:crawling_sandwich" }
@@ -296,14 +303,14 @@
 			}]
 			x: -8.0d
 			y: 0.8d
-			rewards: [{
-				id: "38F9E76D42218D7C"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "37944D49B486485F"
+			rewards: [{
+				id: "78D0D52A90664F1C"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "0F04F87A388AB3DF"
 				item: { count: 1, id: "endersdelight:crispy_skewer" }
@@ -311,14 +318,14 @@
 			}]
 			x: -6.0d
 			y: 0.8d
-			rewards: [{
-				id: "78D0D52A90664F1C"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "39EA7CB2CDA2C64E"
+			rewards: [{
+				id: "0647779AC5DCC00B"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "684EDD55B7FB14FB"
 				item: { count: 1, id: "endersdelight:ender_paella" }
@@ -326,14 +333,14 @@
 			}]
 			x: -4.0d
 			y: 0.8d
-			rewards: [{
-				id: "0647779AC5DCC00B"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "24FD1B4C5FF48B7E"
+			rewards: [{
+				id: "3BB22CEF6B73AD35"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "50F4B6642C291919"
 				item: { count: 1, id: "endersdelight:endermite_stew" }
@@ -341,14 +348,14 @@
 			}]
 			x: -2.0d
 			y: 0.8d
-			rewards: [{
-				id: "3BB22CEF6B73AD35"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "4C9F5C1B9FE6C087"
+			rewards: [{
+				id: "1FDF46F9EE70CFBB"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1969A3F6A2F29994"
 				item: { count: 1, id: "endersdelight:pearl_pasta" }
@@ -356,14 +363,14 @@
 			}]
 			x: 0.0d
 			y: 0.8d
-			rewards: [{
-				id: "1FDF46F9EE70CFBB"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "45D9035A29FD0C7E"
+			rewards: [{
+				id: "0F2D0AFD5F25E2A6"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "5D300E49DA369503"
 				item: { count: 1, id: "endersdelight:shulker_bowl" }
@@ -371,14 +378,14 @@
 			}]
 			x: 2.0d
 			y: 0.8d
-			rewards: [{
-				id: "0F2D0AFD5F25E2A6"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "301DA7F3745C8796"
+			rewards: [{
+				id: "0C5D884A98D8293A"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5E45DA8A383DA14D"
 				item: { count: 1, id: "endersdelight:steak_fries" }
@@ -386,14 +393,14 @@
 			}]
 			x: 4.0d
 			y: 0.8d
-			rewards: [{
-				id: "0C5D884A98D8293A"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "0638D29DAE5F01F3"
+			rewards: [{
+				id: "6F279A0DF1DD3043"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "28D8EF22314A3CCE"
 				item: { count: 1, id: "endersdelight:strange_eclair" }
@@ -401,14 +408,14 @@
 			}]
 			x: 6.0d
 			y: 0.8d
-			rewards: [{
-				id: "6F279A0DF1DD3043"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "589978A7C848E9B2"
+			rewards: [{
+				id: "0FBAF6EDE9D4DA96"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "24619271B3711515"
 				item: { count: 1, id: "endersdelight:stuffed_shulker" }
@@ -416,14 +423,14 @@
 			}]
 			x: 8.0d
 			y: 0.8d
-			rewards: [{
-				id: "0FBAF6EDE9D4DA96"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "485FCAACAC3417F7"
+			rewards: [{
+				id: "413634D154819272"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "40FB55EB1EBEA27A"
 				item: { count: 1, id: "endersdelight:twisted_cereal" }
@@ -431,14 +438,14 @@
 			}]
 			x: -2.0d
 			y: 2.4d
-			rewards: [{
-				id: "413634D154819272"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3F6AFA31CF129D12"
+			rewards: [{
+				id: "73D6FCA979B94B71"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "7B17DA1EA97750A9"
 				item: { count: 1, id: "endersdelight:uncanny_cookies" }
@@ -446,14 +453,14 @@
 			}]
 			x: 0.0d
 			y: 2.4d
-			rewards: [{
-				id: "73D6FCA979B94B71"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "12DE9FD4AD1653A8"
+			rewards: [{
+				id: "53379AB379EE1BA1"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "73C70BBC76B7FA9C"
 				item: { count: 1, id: "endersdelight:veil_of_flames_risotto" }
@@ -461,11 +468,6 @@
 			}]
 			x: 2.0d
 			y: 2.4d
-			rewards: [{
-				id: "53379AB379EE1BA1"
-				type: "xp"
-				xp: 10
-			}]
 		}
 	]
 }

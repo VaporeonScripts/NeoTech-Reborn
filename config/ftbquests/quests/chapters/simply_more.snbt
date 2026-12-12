@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "simply_more"
 	group: "56A66C57DE55E953"
-	icon: { id: "simplymore:grandfrost" }
+	icon: {
+		id: "simplymore:grandfrost"
+	}
 	id: "6823F817086A898A"
 	images: [{
 		height: 3.8d
@@ -18,8 +20,15 @@
 	quest_links: [ ]
 	quests: [
 		{
-			icon: { id: "simplyswords:empowered_remnant" }
+			icon: {
+				id: "simplyswords:empowered_remnant"
+			}
 			id: "665C6A06A5E15534"
+			rewards: [{
+				id: "335429971148C817"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "77A0642F923D3046"
 				item: { count: 1, id: "simplymore:runefused_carver" }
@@ -27,15 +36,17 @@
 			}]
 			x: -8.0d
 			y: -3.2d
-			rewards: [{
-				id: "335429971148C817"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
-			icon: { id: "simplyswords:empowered_remnant" }
+			icon: {
+				id: "simplyswords:empowered_remnant"
+			}
 			id: "1567CDF7502F573F"
+			rewards: [{
+				id: "5EE6A6D6C4D86FCF"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "51A7E2AD2BE75269"
 				item: { count: 1, id: "simplymore:netherfused_carver" }
@@ -43,14 +54,14 @@
 			}]
 			x: -6.0d
 			y: -3.2d
-			rewards: [{
-				id: "5EE6A6D6C4D86FCF"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "70C4924643C9E32E"
+			rewards: [{
+				id: "19DF85440AE08D7C"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "31CA2766015CFB2E"
 				item: { count: 1, id: "simplymore:reforming_remnant" }
@@ -58,14 +69,14 @@
 			}]
 			x: -4.0d
 			y: -3.2d
-			rewards: [{
-				id: "19DF85440AE08D7C"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3DE10070FC563E4D"
+			rewards: [{
+				id: "22941D20C68C5072"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "1C7A0BCE105024BD"
 				item: { count: 1, id: "simplymore:great_slither" }
@@ -73,14 +84,14 @@
 			}]
 			x: -2.0d
 			y: -3.2d
-			rewards: [{
-				id: "22941D20C68C5072"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "7AA37EF608C59C26"
+			rewards: [{
+				id: "45EDF960260A965B"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "21FF375D396D37D4"
 				item: { count: 1, id: "simplymore:magmaseep" }
@@ -88,14 +99,14 @@
 			}]
 			x: 0.0d
 			y: -3.2d
-			rewards: [{
-				id: "45EDF960260A965B"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "2E5CA436CF76BBE8"
+			rewards: [{
+				id: "3C5FFD682AAB1B7C"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "734B80A2DA6756C4"
 				item: { count: 1, id: "simplymore:grandfrost" }
@@ -103,14 +114,14 @@
 			}]
 			x: 2.0d
 			y: -3.2d
-			rewards: [{
-				id: "3C5FFD682AAB1B7C"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "01CAA31D43688F6B"
+			rewards: [{
+				id: "3E929A535E9C5E8F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "1B33C12308149BC4"
 				item: { count: 1, id: "simplymore:mimicry_longsword" }
@@ -118,14 +129,14 @@
 			}]
 			x: 4.0d
 			y: -3.2d
-			rewards: [{
-				id: "3E929A535E9C5E8F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "5B0D40928EC55D72"
+			rewards: [{
+				id: "03459BB63B8A7313"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "239D5E618AE63E93"
 				item: { count: 1, id: "simplymore:glimmerstep" }
@@ -133,14 +144,14 @@
 			}]
 			x: 6.0d
 			y: -3.2d
-			rewards: [{
-				id: "03459BB63B8A7313"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "7CB7F157792A029E"
+			rewards: [{
+				id: "6819D52EC68253E0"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "0B9A271A334B16A9"
 				item: { count: 1, id: "simplymore:the_blood_harvester" }
@@ -148,14 +159,14 @@
 			}]
 			x: 8.0d
 			y: -3.2d
-			rewards: [{
-				id: "6819D52EC68253E0"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "347BB161670114D2"
+			rewards: [{
+				id: "408947F29076A78B"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "0EE96421AC9E9D59"
 				item: { count: 1, id: "simplymore:jester_penetrate" }
@@ -163,14 +174,14 @@
 			}]
 			x: -8.0d
 			y: -1.6d
-			rewards: [{
-				id: "408947F29076A78B"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2E71FC74EA20B152"
+			rewards: [{
+				id: "3D348B487CCC183D"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "685AE95862D50E6D"
 				item: { count: 1, id: "simplymore:myrmedge" }
@@ -178,14 +189,14 @@
 			}]
 			x: -6.0d
 			y: -1.6d
-			rewards: [{
-				id: "3D348B487CCC183D"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5357788C4ABC1389"
+			rewards: [{
+				id: "445C6F06CF83CA76"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "07114BDBF4370393"
 				item: { count: 1, id: "simplymore:black_pearl" }
@@ -193,14 +204,14 @@
 			}]
 			x: -4.0d
 			y: -1.6d
-			rewards: [{
-				id: "445C6F06CF83CA76"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1DF6ED0CDC6F3001"
+			rewards: [{
+				id: "0336C4E71D6758ED"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "60BCCDE61DF6B53F"
 				item: { count: 1, id: "simplymore:the_pan" }
@@ -208,14 +219,14 @@
 			}]
 			x: -2.0d
 			y: -1.6d
-			rewards: [{
-				id: "0336C4E71D6758ED"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "29A4EEAD3F05AF8E"
+			rewards: [{
+				id: "038CFF3B36EA3905"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "519ACA9802F5FEC3"
 				item: { count: 1, id: "simplymore:the_vessel_breach" }
@@ -223,14 +234,14 @@
 			}]
 			x: 0.0d
 			y: -1.6d
-			rewards: [{
-				id: "038CFF3B36EA3905"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "4F8B39837B30B5D2"
+			rewards: [{
+				id: "76AC01876B00CE98"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "76AA24F6A5B97CFE"
 				item: { count: 1, id: "simplymore:blade_of_the_grotesque" }
@@ -238,14 +249,14 @@
 			}]
 			x: 2.0d
 			y: -1.6d
-			rewards: [{
-				id: "76AC01876B00CE98"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "6EC7D31D42FE5B97"
+			rewards: [{
+				id: "6784C76689DB2538"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "74B0A55F38658284"
 				item: { count: 1, id: "simplymore:vipers_call" }
@@ -253,14 +264,14 @@
 			}]
 			x: 4.0d
 			y: -1.6d
-			rewards: [{
-				id: "6784C76689DB2538"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "7C62A652D3CF10B9"
+			rewards: [{
+				id: "216A16C18C36A0A1"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "041111A5F147BFDB"
 				item: { count: 1, id: "simplymore:timekeeper" }
@@ -268,14 +279,14 @@
 			}]
 			x: 6.0d
 			y: -1.6d
-			rewards: [{
-				id: "216A16C18C36A0A1"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "40A1A35E998D8BEC"
+			rewards: [{
+				id: "568A9F915EC53524"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2C2F6D7557F1072E"
 				item: { count: 1, id: "simplymore:matterbane" }
@@ -283,14 +294,14 @@
 			}]
 			x: 8.0d
 			y: -1.6d
-			rewards: [{
-				id: "568A9F915EC53524"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "135945D6E7B5A114"
+			rewards: [{
+				id: "5671F30D576099BD"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "4A06A5730F086FC0"
 				item: { count: 1, id: "simplymore:smouldering_ruin" }
@@ -298,14 +309,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
-			rewards: [{
-				id: "5671F30D576099BD"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "752AFE0DF4DAC521"
+			rewards: [{
+				id: "69C1CC0E24F84A1D"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "55AFDC9F366C4027"
 				item: { count: 1, id: "simplymore:stasis" }
@@ -313,14 +324,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
-			rewards: [{
-				id: "69C1CC0E24F84A1D"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "66B275E87831FFD9"
+			rewards: [{
+				id: "5486B9D3972AE7BD"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "10CC6594CDE302C1"
 				item: { count: 1, id: "simplymore:tidebreaker" }
@@ -328,14 +339,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
-			rewards: [{
-				id: "5486B9D3972AE7BD"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7D8D9F37C4C63514"
+			rewards: [{
+				id: "7D8DEE1515344AC5"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4DA920A243E994DB"
 				item: { count: 1, id: "simplymore:ruyi_jingu_bang" }
@@ -343,14 +354,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
-			rewards: [{
-				id: "7D8DEE1515344AC5"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "61B0ECB266146B5D"
+			rewards: [{
+				id: "26E59836C176635C"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "339F4FF576B89E3C"
 				item: { count: 1, id: "simplymore:ruptured_idol" }
@@ -358,14 +369,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-			rewards: [{
-				id: "26E59836C176635C"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "71DA99B399C3CBF3"
+			rewards: [{
+				id: "48A1955974DFE98A"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "6952E853FB1AC0A8"
 				item: { count: 1, id: "simplymore:ascended_idol" }
@@ -373,14 +384,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
-			rewards: [{
-				id: "48A1955974DFE98A"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "1EEDBD49E16F89F6"
+			rewards: [{
+				id: "716BF9242B159273"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "1CA3BFA345543B74"
 				item: { count: 1, id: "simplymore:holylight" }
@@ -388,14 +399,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
-			rewards: [{
-				id: "716BF9242B159273"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "4463053AF9BF435A"
+			rewards: [{
+				id: "287835CD7E245E2E"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "66C52A2B927A692E"
 				item: { count: 1, id: "simplymore:tarnished_idol" }
@@ -403,14 +414,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
-			rewards: [{
-				id: "287835CD7E245E2E"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "750CFAEA16BD1A22"
+			rewards: [{
+				id: "49C248EF9C47A5E1"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "64C82ED031153564"
 				item: { count: 1, id: "simplymore:darksent" }
@@ -418,14 +429,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
-			rewards: [{
-				id: "49C248EF9C47A5E1"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "15E2C83CE3F580DB"
+			rewards: [{
+				id: "3FA6C74B84D225C4"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "4B5206689B098E03"
 				item: { count: 1, id: "simplymore:boas_fang" }
@@ -433,14 +444,14 @@
 			}]
 			x: -8.0d
 			y: 1.6d
-			rewards: [{
-				id: "3FA6C74B84D225C4"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3FAA68ACBF789032"
+			rewards: [{
+				id: "16BC474DFC776DED"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "4191B525D024E89C"
 				item: { count: 1, id: "simplymore:lustrous_moxie" }
@@ -448,14 +459,14 @@
 			}]
 			x: -6.0d
 			y: 1.6d
-			rewards: [{
-				id: "16BC474DFC776DED"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "0E7007BC48357C4F"
+			rewards: [{
+				id: "09F44FA946E02F2E"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "0E5556E45155C64E"
 				item: { count: 1, id: "simplymore:soulfracture" }
@@ -463,14 +474,14 @@
 			}]
 			x: -4.0d
 			y: 1.6d
-			rewards: [{
-				id: "09F44FA946E02F2E"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5520012B3B8BC7E3"
+			rewards: [{
+				id: "5043CA91AFC07D58"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "31AAA61B59746E2A"
 				item: { count: 1, id: "simplymore:earthshatter" }
@@ -478,14 +489,14 @@
 			}]
 			x: -2.0d
 			y: 1.6d
-			rewards: [{
-				id: "5043CA91AFC07D58"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "07BC2BF8F5EF1626"
+			rewards: [{
+				id: "1C322574B1AEFAC6"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "57FDD4E3EA807A95"
 				item: { count: 1, id: "simplymore:serpentine_valour" }
@@ -493,14 +504,14 @@
 			}]
 			x: 0.0d
 			y: 1.6d
-			rewards: [{
-				id: "1C322574B1AEFAC6"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "2E49F65FE36C1DB5"
+			rewards: [{
+				id: "36E933CBC305F3E9"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "692DE62C4916EFF0"
 				item: { count: 1, id: "simplymore:brassturn" }
@@ -508,14 +519,14 @@
 			}]
 			x: 2.0d
 			y: 1.6d
-			rewards: [{
-				id: "36E933CBC305F3E9"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "248420BAB6EBAFFD"
+			rewards: [{
+				id: "3DEE21B3DAE833B1"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "0B1C7F076E925A97"
 				item: { count: 1, id: "simplymore:cindergorge" }
@@ -523,14 +534,14 @@
 			}]
 			x: 4.0d
 			y: 1.6d
-			rewards: [{
-				id: "3DEE21B3DAE833B1"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "06751CD05FB11156"
+			rewards: [{
+				id: "035FA224892099F7"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "0FBD02744B275590"
 				item: { count: 1, id: "simplymore:deaths_eyrie" }
@@ -538,14 +549,14 @@
 			}]
 			x: 6.0d
 			y: 1.6d
-			rewards: [{
-				id: "035FA224892099F7"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "043853016E4C4AD9"
+			rewards: [{
+				id: "0B6B838FBFFE3D7D"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "46C4AED8D8571857"
 				item: { count: 1, id: "simplymore:perforiscus" }
@@ -553,14 +564,14 @@
 			}]
 			x: 8.0d
 			y: 1.6d
-			rewards: [{
-				id: "0B6B838FBFFE3D7D"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "470C47ED2A8997EF"
+			rewards: [{
+				id: "031067CC52DB2E89"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3516873ACD17F04A"
 				item: { count: 1, id: "simplymore:revvengine" }
@@ -568,14 +579,14 @@
 			}]
 			x: -8.0d
 			y: 3.2d
-			rewards: [{
-				id: "031067CC52DB2E89"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "37BE6318C47996EE"
+			rewards: [{
+				id: "40FCA6F37AF70227"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "30FA4160AB66A316"
 				item: { count: 1, id: "simplymore:moundshifter" }
@@ -583,14 +594,14 @@
 			}]
 			x: -6.0d
 			y: 3.2d
-			rewards: [{
-				id: "40FCA6F37AF70227"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "03D71B24052C81EB"
+			rewards: [{
+				id: "40BA57A408307AD9"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "4EAFDB67058144F5"
 				item: { count: 1, id: "simplymore:culterex" }
@@ -598,11 +609,6 @@
 			}]
 			x: -4.0d
 			y: 3.2d
-			rewards: [{
-				id: "40BA57A408307AD9"
-				type: "xp"
-				xp: 10
-			}]
 		}
 	]
 }

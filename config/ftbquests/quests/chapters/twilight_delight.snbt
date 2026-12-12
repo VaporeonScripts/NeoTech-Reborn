@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "twilight_delight"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "twilightdelight:yeti_borscht" }
+	icon: {
+		id: "twilightdelight:yeti_borscht"
+	}
 	id: "65CCC71B0170A90E"
 	images: [{
 		height: 5.6d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -15.8d
 	}]
-	order_index: 27
+	order_index: 25
 	quest_links: [ ]
 	quests: [
 		{
 			id: "5D8A0089CBAC3986"
+			rewards: [{
+				id: "389C82FBBBA910CC"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "0DF62F938860B927"
 				item: { count: 1, id: "twilightdelight:antler" }
@@ -26,14 +33,14 @@
 			}]
 			x: -8.0d
 			y: -12.0d
-			rewards: [{
-				id: "389C82FBBBA910CC"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "7DC0C0E160A22F24"
+			rewards: [{
+				id: "3C43C963407603C5"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "6BA70073E0B874C1"
 				item: { count: 1, id: "twilightdelight:aurora_pie_slice" }
@@ -41,14 +48,14 @@
 			}]
 			x: -6.0d
 			y: -12.0d
-			rewards: [{
-				id: "3C43C963407603C5"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "79A57BBE79CBCFC3"
+			rewards: [{
+				id: "14EEA999CA625A65"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "5F4065DAA91A018E"
 				item: { count: 1, id: "twilightdelight:bowl_of_chaos_stew" }
@@ -56,14 +63,14 @@
 			}]
 			x: -4.0d
 			y: -12.0d
-			rewards: [{
-				id: "14EEA999CA625A65"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "62DD404F1F239B02"
+			rewards: [{
+				id: "775A85867EED2D2C"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "4CEA36B865B1383D"
 				item: { count: 1, id: "twilightdelight:bowl_of_ghastling_mousse_cake" }
@@ -71,14 +78,14 @@
 			}]
 			x: -2.0d
 			y: -12.0d
-			rewards: [{
-				id: "775A85867EED2D2C"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "346C45728C613CB8"
+			rewards: [{
+				id: "6C331A5D415EE3BA"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "15321939DBDA3616"
 				item: { count: 1, id: "twilightdelight:bowl_of_yeti_borscht" }
@@ -86,14 +93,14 @@
 			}]
 			x: 0.0d
 			y: -12.0d
-			rewards: [{
-				id: "6C331A5D415EE3BA"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "7FFC0C727387D7EF"
+			rewards: [{
+				id: "1E58FB86F842D5CD"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "24506D62CD276C11"
 				item: { count: 1, id: "twilightdelight:cooked_helmet_crab_claw" }
@@ -101,14 +108,14 @@
 			}]
 			x: 2.0d
 			y: -12.0d
-			rewards: [{
-				id: "1E58FB86F842D5CD"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "0DE32CF866F4A7BC"
+			rewards: [{
+				id: "5AAAB9C0976DCACA"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1AC3D2D8DC4FACE0"
 				item: { count: 1, id: "twilightdelight:cooked_insect" }
@@ -116,14 +123,14 @@
 			}]
 			x: 4.0d
 			y: -12.0d
-			rewards: [{
-				id: "5AAAB9C0976DCACA"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "054BC8F30FA69672"
+			rewards: [{
+				id: "12C816C3448579DF"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2EE5464A9F714E24"
 				item: { count: 1, id: "twilightdelight:cooked_meef_slice" }
@@ -131,14 +138,14 @@
 			}]
 			x: 6.0d
 			y: -12.0d
-			rewards: [{
-				id: "12C816C3448579DF"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "706B6012C2BA4CE0"
+			rewards: [{
+				id: "089B084A0D59C1A3"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0CD4D4D860128713"
 				item: { count: 1, id: "twilightdelight:cooked_naga_meat" }
@@ -146,14 +153,14 @@
 			}]
 			x: 8.0d
 			y: -12.0d
-			rewards: [{
-				id: "089B084A0D59C1A3"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "49D418F6663E092B"
+			rewards: [{
+				id: "6E4A8489A956C985"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "462615EF3EC55DE7"
 				item: { count: 1, id: "twilightdelight:cooked_naga_piece" }
@@ -161,14 +168,14 @@
 			}]
 			x: -8.0d
 			y: -10.4d
-			rewards: [{
-				id: "6E4A8489A956C985"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "005A76106AE3F14F"
+			rewards: [{
+				id: "46E233CFA2525F05"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "2B8E8D797555FD74"
 				item: { count: 1, id: "twilightdelight:cooked_tomahawk_smeak" }
@@ -176,14 +183,14 @@
 			}]
 			x: -6.0d
 			y: -10.4d
-			rewards: [{
-				id: "46E233CFA2525F05"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "509A1D5BE17A7483"
+			rewards: [{
+				id: "5FB94E606E17C8D5"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "4DE63894101D0542"
 				item: { count: 1, id: "twilightdelight:cooked_tomahawk_smeaxe" }
@@ -191,14 +198,14 @@
 			}]
 			x: -4.0d
 			y: -10.4d
-			rewards: [{
-				id: "5FB94E606E17C8D5"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "4EB591853FB481EB"
+			rewards: [{
+				id: "0B9651B35FF47509"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "493B61C687BB64D5"
 				item: { count: 1, id: "twilightdelight:cooked_venison_rib" }
@@ -206,14 +213,14 @@
 			}]
 			x: -2.0d
 			y: -10.4d
-			rewards: [{
-				id: "0B9651B35FF47509"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "4FED633DA8330AFA"
+			rewards: [{
+				id: "2C1A3ABC3594B134"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "0B46E047A181EC46"
 				item: { count: 1, id: "twilightdelight:cooked_yeti_meat" }
@@ -221,14 +228,14 @@
 			}]
 			x: 0.0d
 			y: -10.4d
-			rewards: [{
-				id: "2C1A3ABC3594B134"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "4F43F4EE603C5D4C"
+			rewards: [{
+				id: "26697DFF485F3CF7"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "63FEAA67B751D3B7"
 				item: { count: 1, id: "twilightdelight:cooked_yeti_meat_slice" }
@@ -236,14 +243,14 @@
 			}]
 			x: 2.0d
 			y: -10.4d
-			rewards: [{
-				id: "26697DFF485F3CF7"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2900C3953CC1647E"
+			rewards: [{
+				id: "5AF963631D224D81"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "6878749A81C2D92C"
 				item: { count: 1, id: "twilightdelight:experiment_110" }
@@ -251,14 +258,14 @@
 			}]
 			x: 4.0d
 			y: -10.4d
-			rewards: [{
-				id: "5AF963631D224D81"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3F27AACBAACDF8D2"
+			rewards: [{
+				id: "456303C28B500051"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "1D6AF78A2F758416"
 				item: { count: 1, id: "twilightdelight:experiment_113" }
@@ -266,14 +273,14 @@
 			}]
 			x: 6.0d
 			y: -10.4d
-			rewards: [{
-				id: "456303C28B500051"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "444045596DB41ACE"
+			rewards: [{
+				id: "4C5A75C9C941118A"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "458315DF03E7808B"
 				item: { count: 1, id: "twilightdelight:fiddlehead_clump" }
@@ -281,14 +288,14 @@
 			}]
 			x: 8.0d
 			y: -10.4d
-			rewards: [{
-				id: "4C5A75C9C941118A"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "0CF71819DA8D0324"
+			rewards: [{
+				id: "677390EF413E4387"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "35F326DCF2F350A0"
 				item: { count: 1, id: "twilightdelight:fragile_snowflake" }
@@ -296,14 +303,14 @@
 			}]
 			x: -8.0d
 			y: -8.8d
-			rewards: [{
-				id: "677390EF413E4387"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "050DC131D6E624B8"
+			rewards: [{
+				id: "43B3492F017B1746"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "709856DE45B8BB7E"
 				item: { count: 1, id: "twilightdelight:helmet_crab_claw" }
@@ -311,14 +318,14 @@
 			}]
 			x: -6.0d
 			y: -8.8d
-			rewards: [{
-				id: "43B3492F017B1746"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "56503463776F84FD"
+			rewards: [{
+				id: "0C113CB22A5CC4E1"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "5BD6844D6E9C8C79"
 				item: { count: 1, id: "twilightdelight:hydra_piece" }
@@ -326,14 +333,14 @@
 			}]
 			x: -4.0d
 			y: -8.8d
-			rewards: [{
-				id: "0C113CB22A5CC4E1"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "7B7C22F96A0E1078"
+			rewards: [{
+				id: "7FD9E79C4B7110DC"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "4A7BB36581E13F6D"
 				item: { count: 1, id: "twilightdelight:ice_knife" }
@@ -341,14 +348,14 @@
 			}]
 			x: -2.0d
 			y: -8.8d
-			rewards: [{
-				id: "7FD9E79C4B7110DC"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "24B949C5CE1F540D"
+			rewards: [{
+				id: "75773CA7E4CBDC63"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2C37C182DBBCEC03"
 				item: { count: 1, id: "twilightdelight:ironwood_sapling" }
@@ -356,14 +363,14 @@
 			}]
 			x: 0.0d
 			y: -8.8d
-			rewards: [{
-				id: "75773CA7E4CBDC63"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "5E75ECBF58A9AAC2"
+			rewards: [{
+				id: "53A744CB79870396"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7D963B3BE89481DD"
 				item: { count: 1, id: "twilightdelight:mushgloom_colony" }
@@ -371,14 +378,14 @@
 			}]
 			x: 2.0d
 			y: -8.8d
-			rewards: [{
-				id: "53A744CB79870396"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "13503E073D238EC4"
+			rewards: [{
+				id: "04D9D5D518D82F11"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2E2B8774EAEDDD8D"
 				item: { count: 1, id: "twilightdelight:naga_chip" }
@@ -386,14 +393,14 @@
 			}]
 			x: 4.0d
 			y: -8.8d
-			rewards: [{
-				id: "04D9D5D518D82F11"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "02DF7BB54FCCF640"
+			rewards: [{
+				id: "43E3F8C65A4DA895"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7C2B864FE98A23E6"
 				item: { count: 1, id: "twilightdelight:omazeo" }
@@ -401,14 +408,14 @@
 			}]
 			x: 6.0d
 			y: -8.8d
-			rewards: [{
-				id: "43E3F8C65A4DA895"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "1C68BDB86694B61E"
+			rewards: [{
+				id: "34C262CF1FFF0A55"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "752DBE36354D30C5"
 				item: { count: 1, id: "twilightdelight:phantom_bone" }
@@ -416,14 +423,14 @@
 			}]
 			x: 8.0d
 			y: -8.8d
-			rewards: [{
-				id: "34C262CF1FFF0A55"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "54BF85573C80C1D4"
+			rewards: [{
+				id: "0C4CBFD26FFCA7D9"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "5200D285A8C2F29B"
 				item: { count: 1, id: "twilightdelight:plate_of_delicious_in_maze" }
@@ -431,14 +438,14 @@
 			}]
 			x: -8.0d
 			y: -7.2d
-			rewards: [{
-				id: "0C4CBFD26FFCA7D9"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "5421E71B1906B3BF"
+			rewards: [{
+				id: "70842186496F9594"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "6CA20C7928A3A474"
 				item: { count: 1, id: "twilightdelight:plate_of_fiery_snakes" }
@@ -446,14 +453,14 @@
 			}]
 			x: -6.0d
 			y: -7.2d
-			rewards: [{
-				id: "70842186496F9594"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "6E11199093DD8E1E"
+			rewards: [{
+				id: "6C64BB0010D8DE08"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "34061F265703F7D4"
 				item: { count: 1, id: "twilightdelight:plate_of_lily_chicken" }
@@ -461,14 +468,14 @@
 			}]
 			x: -4.0d
 			y: -7.2d
-			rewards: [{
-				id: "6C64BB0010D8DE08"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2BC5E0712382F8C9"
+			rewards: [{
+				id: "1827358DC162857B"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "3ED7A8810EDB715A"
 				item: { count: 1, id: "twilightdelight:plate_of_meef_wellington" }
@@ -476,14 +483,14 @@
 			}]
 			x: -2.0d
 			y: -7.2d
-			rewards: [{
-				id: "1827358DC162857B"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "249C9F70B2C5E87E"
+			rewards: [{
+				id: "4A9B8A7A4FFB3E72"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "13C437430A881EDA"
 				item: { count: 1, id: "twilightdelight:plate_of_saucy_grilled_naga" }
@@ -491,14 +498,14 @@
 			}]
 			x: 0.0d
 			y: -7.2d
-			rewards: [{
-				id: "4A9B8A7A4FFB3E72"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3F1FA35151FE7391"
+			rewards: [{
+				id: "2D4E06FA29FD99C3"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "3C4217953E006DB1"
 				item: { count: 1, id: "twilightdelight:raw_insect" }
@@ -506,14 +513,14 @@
 			}]
 			x: 2.0d
 			y: -7.2d
-			rewards: [{
-				id: "2D4E06FA29FD99C3"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "45A538A5A9980C5A"
+			rewards: [{
+				id: "0B0332D723315CBE"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "7AA5ABFA9EE10F9F"
 				item: { count: 1, id: "twilightdelight:raw_meef_slice" }
@@ -521,14 +528,14 @@
 			}]
 			x: 4.0d
 			y: -7.2d
-			rewards: [{
-				id: "0B0332D723315CBE"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "3DB0B756A1245A84"
+			rewards: [{
+				id: "30CBC74CDCEBB7C5"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "69034BCEADB7CC1C"
 				item: { count: 1, id: "twilightdelight:raw_naga_meat" }
@@ -536,14 +543,14 @@
 			}]
 			x: 6.0d
 			y: -7.2d
-			rewards: [{
-				id: "30CBC74CDCEBB7C5"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7961BDB22554D172"
+			rewards: [{
+				id: "0C32B36B93437A2D"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "53D90FD30B390E2A"
 				item: { count: 1, id: "twilightdelight:raw_naga_piece" }
@@ -551,14 +558,14 @@
 			}]
 			x: 8.0d
 			y: -7.2d
-			rewards: [{
-				id: "0C32B36B93437A2D"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "7E3BF66969CF4D8F"
+			rewards: [{
+				id: "2E5C10D076B814CA"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0818BF1E662952D6"
 				item: { count: 1, id: "twilightdelight:raw_tomahawk_smeak" }
@@ -566,14 +573,14 @@
 			}]
 			x: -8.0d
 			y: -5.6d
-			rewards: [{
-				id: "2E5C10D076B814CA"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3CAA281E14DD6F59"
+			rewards: [{
+				id: "23865741FC2626A0"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "671E76916006059A"
 				item: { count: 1, id: "twilightdelight:raw_tomahawk_smeaxe" }
@@ -581,14 +588,14 @@
 			}]
 			x: -6.0d
 			y: -5.6d
-			rewards: [{
-				id: "23865741FC2626A0"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "42D335760FDAF082"
+			rewards: [{
+				id: "2793878259BAB748"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "441EDA1510C6C3B0"
 				item: { count: 1, id: "twilightdelight:raw_venison_rib" }
@@ -596,14 +603,14 @@
 			}]
 			x: -4.0d
 			y: -5.6d
-			rewards: [{
-				id: "2793878259BAB748"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "07552BBF72E2831F"
+			rewards: [{
+				id: "0FB7028D0364AD21"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "133B9AE0B683613C"
 				item: { count: 1, id: "twilightdelight:raw_yeti_meat" }
@@ -611,14 +618,14 @@
 			}]
 			x: -2.0d
 			y: -5.6d
-			rewards: [{
-				id: "0FB7028D0364AD21"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "46542E49A4E6CF67"
+			rewards: [{
+				id: "7C159A20595EF0B8"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "60427D8BF9B73542"
 				item: { count: 1, id: "twilightdelight:raw_yeti_meat_slice" }
@@ -626,14 +633,14 @@
 			}]
 			x: 0.0d
 			y: -5.6d
-			rewards: [{
-				id: "7C159A20595EF0B8"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "537862EB8B5D0688"
+			rewards: [{
+				id: "7245881096AEE351"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "3925CF5E1C4E7FBD"
 				item: { count: 1, id: "twilightdelight:redcanp" }
@@ -641,14 +648,14 @@
 			}]
 			x: 2.0d
 			y: -5.6d
-			rewards: [{
-				id: "7245881096AEE351"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3DF56E91C1878F6F"
+			rewards: [{
+				id: "264D1A29830427DD"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "06AD07DB845F7898"
 				item: { count: 1, id: "twilightdelight:teardrop_sword" }
@@ -656,14 +663,14 @@
 			}]
 			x: 4.0d
 			y: -5.6d
-			rewards: [{
-				id: "264D1A29830427DD"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "03EDC385FB4B6C95"
+			rewards: [{
+				id: "79A7F59E76893399"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "4DA1B7B6ADE23E9D"
 				item: { count: 1, id: "twilightdelight:torchberry_pie_slice" }
@@ -671,14 +678,14 @@
 			}]
 			x: 6.0d
 			y: -5.6d
-			rewards: [{
-				id: "79A7F59E76893399"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3A7D5F130F6CF0FF"
+			rewards: [{
+				id: "44F7C07BEDA24663"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4BCFF0E724F37A76"
 				item: { count: 1, id: "twilightdelight:twilight_cake_slice" }
@@ -686,14 +693,14 @@
 			}]
 			x: 8.0d
 			y: -5.6d
-			rewards: [{
-				id: "44F7C07BEDA24663"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "267DFE7C0265782B"
+			rewards: [{
+				id: "357F5ADEDDE29AD1"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "16BF5D63BCDCDBFF"
 				item: { count: 1, id: "twilightdelight:twilight_rich_soil" }
@@ -701,14 +708,14 @@
 			}]
 			x: -8.0d
 			y: -4.0d
-			rewards: [{
-				id: "357F5ADEDDE29AD1"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3B91C8E02CA2CC93"
+			rewards: [{
+				id: "2955B217517C4BFC"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "32BDACE103E077D2"
 				item: { count: 1, id: "twilightdelight:velvet_antler_slice" }
@@ -716,14 +723,14 @@
 			}]
 			x: -6.0d
 			y: -4.0d
-			rewards: [{
-				id: "2955B217517C4BFC"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3F3E020F07B7D0DC"
+			rewards: [{
+				id: "3F87EE6788060E84"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "65EF30ECF0B19076"
 				item: { count: 1, id: "twilightdelight:witchcraft_bone" }
@@ -731,14 +738,14 @@
 			}]
 			x: -4.0d
 			y: -4.0d
-			rewards: [{
-				id: "3F87EE6788060E84"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "41EC75FC7B473722"
+			rewards: [{
+				id: "5969475AD3DA4BDD"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "5D58F3FC60E2C328"
 				item: { count: 1, id: "twilightdelight:antler_wine" }
@@ -746,14 +753,14 @@
 			}]
 			x: -2.0d
 			y: -4.0d
-			rewards: [{
-				id: "5969475AD3DA4BDD"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "333CD43ADB04B17E"
+			rewards: [{
+				id: "24C4A5DB3F165220"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0E20E8CB9F63293D"
 				item: { count: 1, id: "twilightdelight:aurora_pie" }
@@ -761,14 +768,14 @@
 			}]
 			x: 0.0d
 			y: -4.0d
-			rewards: [{
-				id: "24C4A5DB3F165220"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1A3C28DC5C592207"
+			rewards: [{
+				id: "41576B12739CA71C"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "1CD29A588601FF29"
 				item: { count: 1, id: "twilightdelight:aurora_snowflake_cheese_sandwich" }
@@ -776,14 +783,14 @@
 			}]
 			x: 2.0d
 			y: -4.0d
-			rewards: [{
-				id: "41576B12739CA71C"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "1BA86F2CD56157B7"
+			rewards: [{
+				id: "51E06E8525AA0B31"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0B47BBF04078087A"
 				item: { count: 1, id: "twilightdelight:aurora_snowflake_crystal_dumplings" }
@@ -791,14 +798,14 @@
 			}]
 			x: 4.0d
 			y: -4.0d
-			rewards: [{
-				id: "51E06E8525AA0B31"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "1A03A8124F907F48"
+			rewards: [{
+				id: "1CF9E0325B5BBA8C"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "60CA2EED4B0A21A4"
 				item: { count: 1, id: "twilightdelight:aurora_snowflake_ricecake" }
@@ -806,14 +813,14 @@
 			}]
 			x: 6.0d
 			y: -4.0d
-			rewards: [{
-				id: "1CF9E0325B5BBA8C"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "01D3C6A5B44DE9A5"
+			rewards: [{
+				id: "5F3D46F4D99EF024"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "6D89C65A9692C146"
 				item: { count: 1, id: "twilightdelight:aurora_snowflake_yogurt" }
@@ -821,14 +828,14 @@
 			}]
 			x: 8.0d
 			y: -4.0d
-			rewards: [{
-				id: "5F3D46F4D99EF024"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "195290767082D280"
+			rewards: [{
+				id: "4DE0B7AFCCCE9D94"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "7D3896FB105BB4D0"
 				item: { count: 1, id: "twilightdelight:berry_stick" }
@@ -836,14 +843,14 @@
 			}]
 			x: -8.0d
 			y: -2.4d
-			rewards: [{
-				id: "4DE0B7AFCCCE9D94"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "6EDB1AF9EED563EF"
+			rewards: [{
+				id: "25E17A85490DFB15"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7AB55F87E653DA91"
 				item: { count: 1, id: "twilightdelight:blackberry_jelly" }
@@ -851,14 +858,14 @@
 			}]
 			x: -6.0d
 			y: -2.4d
-			rewards: [{
-				id: "25E17A85490DFB15"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "250AFAB33B3FD45E"
+			rewards: [{
+				id: "5010B474370BFDD7"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "17CC4310CE6F4427"
 				item: { count: 1, id: "twilightdelight:blightberry_jelly" }
@@ -866,14 +873,14 @@
 			}]
 			x: -4.0d
 			y: -2.4d
-			rewards: [{
-				id: "5010B474370BFDD7"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "62B1F390C4B6F2D6"
+			rewards: [{
+				id: "1D506BBEC0FC148B"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "7B7DF5B8568FFB1D"
 				item: { count: 1, id: "twilightdelight:blueberry_jelly" }
@@ -881,14 +888,14 @@
 			}]
 			x: -2.0d
 			y: -2.4d
-			rewards: [{
-				id: "1D506BBEC0FC148B"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "12B53F6F03017030"
+			rewards: [{
+				id: "535B56E73D1532A0"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "68486C1BC0F9B76C"
 				item: { count: 1, id: "twilightdelight:borer_tear_soup" }
@@ -896,14 +903,14 @@
 			}]
 			x: 0.0d
 			y: -2.4d
-			rewards: [{
-				id: "535B56E73D1532A0"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "48E3BDFCE7B920C9"
+			rewards: [{
+				id: "0F623C86DA8A62FC"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "0E40DE25BA5749E3"
 				item: { count: 1, id: "twilightdelight:chaos_ink_drink" }
@@ -911,14 +918,14 @@
 			}]
 			x: 2.0d
 			y: -2.4d
-			rewards: [{
-				id: "0F623C86DA8A62FC"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "75F0E3DCA9AE137D"
+			rewards: [{
+				id: "06D63288EE5AA5B6"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "2987E7FCDB9ECB4A"
 				item: { count: 1, id: "twilightdelight:chocolate_113" }
@@ -926,14 +933,14 @@
 			}]
 			x: 4.0d
 			y: -2.4d
-			rewards: [{
-				id: "06D63288EE5AA5B6"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "054489EDD2D7E173"
+			rewards: [{
+				id: "7EB84B336AE01535"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "5D301363AFAEE4CE"
 				item: { count: 1, id: "twilightdelight:chocolate_wafer" }
@@ -941,14 +948,14 @@
 			}]
 			x: 6.0d
 			y: -2.4d
-			rewards: [{
-				id: "7EB84B336AE01535"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3718EFD09A523383"
+			rewards: [{
+				id: "0C0834EC37F2E69B"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "2FC1F8F38DB90A90"
 				item: { count: 1, id: "twilightdelight:copper_berry_jelly" }
@@ -956,14 +963,14 @@
 			}]
 			x: 8.0d
 			y: -2.4d
-			rewards: [{
-				id: "0C0834EC37F2E69B"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "351C427AA3C2DAA1"
+			rewards: [{
+				id: "49AD991C5D8862E1"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "53593BDAAA372395"
 				item: { count: 1, id: "twilightdelight:deadbug_stick" }
@@ -971,14 +978,14 @@
 			}]
 			x: -8.0d
 			y: -0.8d
-			rewards: [{
-				id: "49AD991C5D8862E1"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4AA945CC1C554B91"
+			rewards: [{
+				id: "0A3D7E9244B84A36"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "69F938D607FAD8D2"
 				item: { count: 1, id: "twilightdelight:delicious_in_maze" }
@@ -986,14 +993,14 @@
 			}]
 			x: -6.0d
 			y: -0.8d
-			rewards: [{
-				id: "0A3D7E9244B84A36"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "37627524FA8CF6F7"
+			rewards: [{
+				id: "56E5714612D775B6"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "1740FBE7B570C01E"
 				item: { count: 1, id: "twilightdelight:duskberry_jelly" }
@@ -1001,14 +1008,14 @@
 			}]
 			x: -4.0d
 			y: -0.8d
-			rewards: [{
-				id: "56E5714612D775B6"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "1910AFE505A0A921"
+			rewards: [{
+				id: "50646974F98FD455"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2960999D7260AFD0"
 				item: { count: 1, id: "twilightdelight:essence_berry_jelly" }
@@ -1016,14 +1023,14 @@
 			}]
 			x: -2.0d
 			y: -0.8d
-			rewards: [{
-				id: "50646974F98FD455"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2C8A750838CF37E7"
+			rewards: [{
+				id: "70F3CE5D6CD28227"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "63BA3B0E8AAEA1BE"
 				item: { count: 1, id: "twilightdelight:fiery_blood_curd" }
@@ -1031,14 +1038,14 @@
 			}]
 			x: 0.0d
 			y: -0.8d
-			rewards: [{
-				id: "70F3CE5D6CD28227"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "09BF3F5465D99A11"
+			rewards: [{
+				id: "6B0F09B4F6FF1E87"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "5634CEE996260BC4"
 				item: { count: 1, id: "twilightdelight:fiery_cooking_pot" }
@@ -1046,14 +1053,14 @@
 			}]
 			x: 2.0d
 			y: -0.8d
-			rewards: [{
-				id: "6B0F09B4F6FF1E87"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "60DAA80B2B0A65A4"
+			rewards: [{
+				id: "7DDEA36664A6E0F5"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "77229371EE2170C6"
 				item: { count: 1, id: "twilightdelight:fiery_knife" }
@@ -1061,14 +1068,14 @@
 			}]
 			x: 4.0d
 			y: -0.8d
-			rewards: [{
-				id: "7DDEA36664A6E0F5"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "4977702F62DAD34F"
+			rewards: [{
+				id: "3C8099ADF2917E6A"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "4EABBDA2207534BE"
 				item: { count: 1, id: "twilightdelight:fried_hydra_chop" }
@@ -1076,14 +1083,14 @@
 			}]
 			x: 6.0d
 			y: -0.8d
-			rewards: [{
-				id: "3C8099ADF2917E6A"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "4448FFE582EAC15B"
+			rewards: [{
+				id: "749990E73ED6B9B5"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3890C0949970100C"
 				item: { count: 1, id: "twilightdelight:fried_insect" }
@@ -1091,14 +1098,14 @@
 			}]
 			x: 8.0d
 			y: -0.8d
-			rewards: [{
-				id: "749990E73ED6B9B5"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "67D6112340A03DD5"
+			rewards: [{
+				id: "5ED6D97471A07522"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2C33B7E0E45FDB8B"
 				item: { count: 1, id: "twilightdelight:ghast_brain_salad" }
@@ -1106,14 +1113,14 @@
 			}]
 			x: -8.0d
 			y: 0.8d
-			rewards: [{
-				id: "5ED6D97471A07522"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "175CA69087FA6531"
+			rewards: [{
+				id: "099ADBDB368D72F1"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "066E9F51F5D29D21"
 				item: { count: 1, id: "twilightdelight:ghast_burger" }
@@ -1121,14 +1128,14 @@
 			}]
 			x: -6.0d
 			y: 0.8d
-			rewards: [{
-				id: "099ADBDB368D72F1"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3FBB2EE131DCBABE"
+			rewards: [{
+				id: "13EE77AB1710C19C"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "078DBABD2F732B65"
 				item: { count: 1, id: "twilightdelight:ghast_tentacle_salad" }
@@ -1136,14 +1143,14 @@
 			}]
 			x: -4.0d
 			y: 0.8d
-			rewards: [{
-				id: "13EE77AB1710C19C"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "34F1E2D5727764AC"
+			rewards: [{
+				id: "3C83EFD2DBD38965"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "7DB93453D3603B32"
 				item: { count: 1, id: "twilightdelight:ghastling_mousse_cake" }
@@ -1151,14 +1158,14 @@
 			}]
 			x: -2.0d
 			y: 0.8d
-			rewards: [{
-				id: "3C83EFD2DBD38965"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1F29FB498388712E"
+			rewards: [{
+				id: "5799E51A7DEB5A17"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7653D48EFF0818A0"
 				item: { count: 1, id: "twilightdelight:glacier_apple" }
@@ -1166,14 +1173,14 @@
 			}]
 			x: 0.0d
 			y: 0.8d
-			rewards: [{
-				id: "5799E51A7DEB5A17"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "1CFD0FEB2AD91EE8"
+			rewards: [{
+				id: "74F46936E5FFF18A"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "59726A831B702106"
 				item: { count: 1, id: "twilightdelight:glacier_ice_tea" }
@@ -1181,14 +1188,14 @@
 			}]
 			x: 2.0d
 			y: 0.8d
-			rewards: [{
-				id: "74F46936E5FFF18A"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "6D169C50A7250531"
+			rewards: [{
+				id: "1D3BABCD74977241"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "2B3ADEF30481D657"
 				item: { count: 1, id: "twilightdelight:glacier_popsicle" }
@@ -1196,14 +1203,14 @@
 			}]
 			x: 4.0d
 			y: 0.8d
-			rewards: [{
-				id: "1D3BABCD74977241"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7605727DC09CA0F0"
+			rewards: [{
+				id: "092A0A0115621147"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "57985F03D8DF6863"
 				item: { count: 1, id: "twilightdelight:glow_113" }
@@ -1211,14 +1218,14 @@
 			}]
 			x: 6.0d
 			y: 0.8d
-			rewards: [{
-				id: "092A0A0115621147"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "7A6880C201C0BA60"
+			rewards: [{
+				id: "094DF65A8B1BE649"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "178A764619C4DC8D"
 				item: { count: 1, id: "twilightdelight:glow_venison_rib_with_pasta" }
@@ -1226,14 +1233,14 @@
 			}]
 			x: 8.0d
 			y: 0.8d
-			rewards: [{
-				id: "094DF65A8B1BE649"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3EBBD28819C576FB"
+			rewards: [{
+				id: "03CFAFE229C58FA7"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "44976AF17701F864"
 				item: { count: 1, id: "twilightdelight:glowing_curry_rice" }
@@ -1241,14 +1248,14 @@
 			}]
 			x: -8.0d
 			y: 2.4d
-			rewards: [{
-				id: "03CFAFE229C58FA7"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "14DF686CF89AAD6D"
+			rewards: [{
+				id: "172863401D9FFCC0"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "463DACEAB0821A5A"
 				item: { count: 1, id: "twilightdelight:glowstew" }
@@ -1256,14 +1263,14 @@
 			}]
 			x: -6.0d
 			y: 2.4d
-			rewards: [{
-				id: "172863401D9FFCC0"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "7038774DC9D5DC50"
+			rewards: [{
+				id: "3572BBFD4D4528A1"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0A6B8126B1754E8F"
 				item: { count: 1, id: "twilightdelight:gold_berry_jelly" }
@@ -1271,14 +1278,14 @@
 			}]
 			x: -4.0d
 			y: 2.4d
-			rewards: [{
-				id: "3572BBFD4D4528A1"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "443F9CFF0AE6EA37"
+			rewards: [{
+				id: "6DF38AE6A5410E97"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "5AD0CD7B52011A59"
 				item: { count: 1, id: "twilightdelight:grilled_ghast" }
@@ -1286,14 +1293,14 @@
 			}]
 			x: -2.0d
 			y: 2.4d
-			rewards: [{
-				id: "6DF38AE6A5410E97"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "379E8F3469A097EA"
+			rewards: [{
+				id: "00EF6E8081831444"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "50EF6D6DB3CF0452"
 				item: { count: 1, id: "twilightdelight:grilled_tomahawk_smeak" }
@@ -1301,14 +1308,14 @@
 			}]
 			x: 0.0d
 			y: 2.4d
-			rewards: [{
-				id: "00EF6E8081831444"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "6EE10C191A563A45"
+			rewards: [{
+				id: "337E9F729463FFEC"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "49345D28CEE71755"
 				item: { count: 1, id: "twilightdelight:honey_113" }
@@ -1316,14 +1323,14 @@
 			}]
 			x: 2.0d
 			y: 2.4d
-			rewards: [{
-				id: "337E9F729463FFEC"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "458BE5A4699CDF60"
+			rewards: [{
+				id: "0AAA22BA179DC769"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "0F80183C588FA250"
 				item: { count: 1, id: "twilightdelight:hydra_burger" }
@@ -1331,14 +1338,14 @@
 			}]
 			x: 4.0d
 			y: 2.4d
-			rewards: [{
-				id: "0AAA22BA179DC769"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "77D446BBE3B7ECEE"
+			rewards: [{
+				id: "30652723582151CC"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "1FC65D39B89D046E"
 				item: { count: 1, id: "twilightdelight:hydra_skewer" }
@@ -1346,14 +1353,14 @@
 			}]
 			x: 6.0d
 			y: 2.4d
-			rewards: [{
-				id: "30652723582151CC"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "2EFF77E90E68188E"
+			rewards: [{
+				id: "088BA2FA607A1A4C"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "0168F6A56984C4FA"
 				item: { count: 1, id: "twilightdelight:hydra_stew" }
@@ -1361,14 +1368,14 @@
 			}]
 			x: 8.0d
 			y: 2.4d
-			rewards: [{
-				id: "088BA2FA607A1A4C"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "029716D32C11286D"
+			rewards: [{
+				id: "75552A6F0088EBF5"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "67F38D2E5FA02F92"
 				item: { count: 1, id: "twilightdelight:hydra_stuffed_potato" }
@@ -1376,14 +1383,14 @@
 			}]
 			x: -8.0d
 			y: 4.0d
-			rewards: [{
-				id: "75552A6F0088EBF5"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "58F6A3D07A82F75F"
+			rewards: [{
+				id: "5E1BCF734146AB03"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0D13867B9ABFEE30"
 				item: { count: 1, id: "twilightdelight:insect_roll" }
@@ -1391,14 +1398,14 @@
 			}]
 			x: -6.0d
 			y: 4.0d
-			rewards: [{
-				id: "5E1BCF734146AB03"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "6995718F3B94A16C"
+			rewards: [{
+				id: "7FF68C0DB2A5A99E"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3EBE6E11E3769164"
 				item: { count: 1, id: "twilightdelight:iron_berry_jelly" }
@@ -1406,14 +1413,14 @@
 			}]
 			x: -4.0d
 			y: 4.0d
-			rewards: [{
-				id: "7FF68C0DB2A5A99E"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "2A9AEC6DFB3F7B85"
+			rewards: [{
+				id: "670CC921ECFD4E06"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "0A0865BEF8853706"
 				item: { count: 1, id: "twilightdelight:ironwood_knife" }
@@ -1421,14 +1428,14 @@
 			}]
 			x: -2.0d
 			y: 4.0d
-			rewards: [{
-				id: "670CC921ECFD4E06"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "5113269564F98D80"
+			rewards: [{
+				id: "678138B32C61CFD5"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "6DF55C5043BF310C"
 				item: { count: 1, id: "twilightdelight:jack_phantom" }
@@ -1436,14 +1443,14 @@
 			}]
 			x: 0.0d
 			y: 4.0d
-			rewards: [{
-				id: "678138B32C61CFD5"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "1CCB6FE029149066"
+			rewards: [{
+				id: "1ACB06FD6DC1E39F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4646FBDF2D88BBB9"
 				item: { count: 1, id: "twilightdelight:knightmetal_knife" }
@@ -1451,14 +1458,14 @@
 			}]
 			x: 2.0d
 			y: 4.0d
-			rewards: [{
-				id: "1ACB06FD6DC1E39F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "33797A00B4AA170B"
+			rewards: [{
+				id: "051BF1C3B3E03DD3"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "1087F4EEBD78FA2B"
 				item: { count: 1, id: "twilightdelight:liveroot_pork_fried_rice" }
@@ -1466,14 +1473,14 @@
 			}]
 			x: 4.0d
 			y: 4.0d
-			rewards: [{
-				id: "051BF1C3B3E03DD3"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "0BF6DB1D864373C4"
+			rewards: [{
+				id: "6FFD322AAAB03C02"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "73C99E9EF967008F"
 				item: { count: 1, id: "twilightdelight:liveroot_venison_noodle_soup" }
@@ -1481,14 +1488,14 @@
 			}]
 			x: 6.0d
 			y: 4.0d
-			rewards: [{
-				id: "6FFD322AAAB03C02"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "13071CDA4E16681B"
+			rewards: [{
+				id: "2915197ABCFB8A84"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "68DF73A81E3F0197"
 				item: { count: 1, id: "twilightdelight:magic_cake_scroll" }
@@ -1496,14 +1503,14 @@
 			}]
 			x: 8.0d
 			y: 4.0d
-			rewards: [{
-				id: "2915197ABCFB8A84"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "61A36E6908BB7D94"
+			rewards: [{
+				id: "1E638585F6CEA217"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "35357657AA9D7E10"
 				item: { count: 1, id: "twilightdelight:maloberry_jelly" }
@@ -1511,14 +1518,14 @@
 			}]
 			x: -8.0d
 			y: 5.6d
-			rewards: [{
-				id: "1E638585F6CEA217"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "6203940607FAD31E"
+			rewards: [{
+				id: "6111C525BFB77DE5"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "1484E0F3E631D5B8"
 				item: { count: 1, id: "twilightdelight:maze_slime_wafer" }
@@ -1526,14 +1533,14 @@
 			}]
 			x: -6.0d
 			y: 5.6d
-			rewards: [{
-				id: "6111C525BFB77DE5"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "19DBF276CC7DB46E"
+			rewards: [{
+				id: "1D3623A2B1FBF3AB"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "7A69EAEECFDE4DE1"
 				item: { count: 1, id: "twilightdelight:meef_wrap" }
@@ -1541,14 +1548,14 @@
 			}]
 			x: -4.0d
 			y: 5.6d
-			rewards: [{
-				id: "1D3623A2B1FBF3AB"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "11164FF28D2F115F"
+			rewards: [{
+				id: "537C9D9B7D1AE666"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "49A6DD5E1FDF5B52"
 				item: { count: 1, id: "twilightdelight:milky_113" }
@@ -1556,14 +1563,14 @@
 			}]
 			x: -2.0d
 			y: 5.6d
-			rewards: [{
-				id: "537C9D9B7D1AE666"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "5F4CD880413EEF6B"
+			rewards: [{
+				id: "72681A8ECF68B72E"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2278E021029C2EA2"
 				item: { count: 1, id: "twilightdelight:mushgloom_meef_pasta" }
@@ -1571,14 +1578,14 @@
 			}]
 			x: 0.0d
 			y: 5.6d
-			rewards: [{
-				id: "72681A8ECF68B72E"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "5FB3F6E3DC63A899"
+			rewards: [{
+				id: "20DFE5BA7E21E0B0"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "176FC41FF4319DF5"
 				item: { count: 1, id: "twilightdelight:mushgloom_sauce" }
@@ -1586,14 +1593,14 @@
 			}]
 			x: 2.0d
 			y: 5.6d
-			rewards: [{
-				id: "20DFE5BA7E21E0B0"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "4DE4FCBBB4E1A695"
+			rewards: [{
+				id: "54FC29DFDD7594C0"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7B9D8204B6E463A6"
 				item: { count: 1, id: "twilightdelight:naga_meatball_congee" }
@@ -1601,14 +1608,14 @@
 			}]
 			x: 4.0d
 			y: 5.6d
-			rewards: [{
-				id: "54FC29DFDD7594C0"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "7610EC5351D28F7B"
+			rewards: [{
+				id: "512D3B1DB447E94B"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "7254D9D0CFFE388D"
 				item: { count: 1, id: "twilightdelight:naga_skewers" }
@@ -1616,14 +1623,14 @@
 			}]
 			x: 6.0d
 			y: 5.6d
-			rewards: [{
-				id: "512D3B1DB447E94B"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "615A28C3FC575B20"
+			rewards: [{
+				id: "0B567A42E692B987"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7A63476F14342B80"
 				item: { count: 1, id: "twilightdelight:naga_stew" }
@@ -1631,14 +1638,14 @@
 			}]
 			x: 8.0d
 			y: 5.6d
-			rewards: [{
-				id: "0B567A42E692B987"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "321A904A3348B0C0"
+			rewards: [{
+				id: "06B4FF9EE89CB69E"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "1C9EA9A9D710AD7D"
 				item: { count: 1, id: "twilightdelight:phantom_bone_broth" }
@@ -1646,14 +1653,14 @@
 			}]
 			x: -8.0d
 			y: 7.2d
-			rewards: [{
-				id: "06B4FF9EE89CB69E"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "645C4798DB7ABBDD"
+			rewards: [{
+				id: "4066A0B8886CAF8F"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "4D5CB8BB61F13B88"
 				item: { count: 1, id: "twilightdelight:phantom_energy_bar" }
@@ -1661,14 +1668,14 @@
 			}]
 			x: -6.0d
 			y: 7.2d
-			rewards: [{
-				id: "4066A0B8886CAF8F"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "307205057F849273"
+			rewards: [{
+				id: "7E312B1127BF0C74"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "220490DF1ED905F2"
 				item: { count: 1, id: "twilightdelight:phytochemical_juice" }
@@ -1676,14 +1683,14 @@
 			}]
 			x: -4.0d
 			y: 7.2d
-			rewards: [{
-				id: "7E312B1127BF0C74"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3840D6891C84F857"
+			rewards: [{
+				id: "44B3EFC4D418EA9C"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "57594205BAFC53B4"
 				item: { count: 1, id: "twilightdelight:raspberry_jelly" }
@@ -1691,14 +1698,14 @@
 			}]
 			x: -2.0d
 			y: 7.2d
-			rewards: [{
-				id: "44B3EFC4D418EA9C"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "651038C1318172BA"
+			rewards: [{
+				id: "701719F672ABC192"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "63D89FECE192ADAC"
 				item: { count: 1, id: "twilightdelight:red_thread_pasta" }
@@ -1706,14 +1713,14 @@
 			}]
 			x: 0.0d
 			y: 7.2d
-			rewards: [{
-				id: "701719F672ABC192"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "5456FAAEE3B7A1D1"
+			rewards: [{
+				id: "6009BE9B734912EA"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "3DC06D95FFFADC46"
 				item: { count: 1, id: "twilightdelight:regret_soup" }
@@ -1721,14 +1728,14 @@
 			}]
 			x: 2.0d
 			y: 7.2d
-			rewards: [{
-				id: "6009BE9B734912EA"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "38D32A649EC7FBBA"
+			rewards: [{
+				id: "76AA8481F57F2EAE"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "57C4798097B71EDA"
 				item: { count: 1, id: "twilightdelight:skyberry_jelly" }
@@ -1736,14 +1743,14 @@
 			}]
 			x: 4.0d
 			y: 7.2d
-			rewards: [{
-				id: "76AA8481F57F2EAE"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "25CA3C255E022848"
+			rewards: [{
+				id: "47841F2A18E9BDCF"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2A5AEE7AB346BE01"
 				item: { count: 1, id: "twilightdelight:slime_wafer" }
@@ -1751,14 +1758,14 @@
 			}]
 			x: 6.0d
 			y: 7.2d
-			rewards: [{
-				id: "47841F2A18E9BDCF"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "1C0F5794F4E0F81B"
+			rewards: [{
+				id: "7F25F381995DD09F"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1711FC46BD862B6A"
 				item: { count: 1, id: "twilightdelight:steeleaf_knife" }
@@ -1766,14 +1773,14 @@
 			}]
 			x: 8.0d
 			y: 7.2d
-			rewards: [{
-				id: "7F25F381995DD09F"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "4FD50AAF937938E0"
+			rewards: [{
+				id: "49DB7DECB0AFF34C"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "693B9B157554473E"
 				item: { count: 1, id: "twilightdelight:stingberry_jelly" }
@@ -1781,14 +1788,14 @@
 			}]
 			x: -8.0d
 			y: 8.8d
-			rewards: [{
-				id: "49DB7DECB0AFF34C"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "23E417553DB5B8ED"
+			rewards: [{
+				id: "1B222F57F937B290"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2C17209964A72E6C"
 				item: { count: 1, id: "twilightdelight:stuffed_crab_claw" }
@@ -1796,14 +1803,14 @@
 			}]
 			x: -6.0d
 			y: 8.8d
-			rewards: [{
-				id: "1B222F57F937B290"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "63E0868221B65D01"
+			rewards: [{
+				id: "2AF6F407BBB02397"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "40DA85A2B5B1A88D"
 				item: { count: 1, id: "twilightdelight:tear_drink" }
@@ -1811,14 +1818,14 @@
 			}]
 			x: -4.0d
 			y: 8.8d
-			rewards: [{
-				id: "2AF6F407BBB02397"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "36828245AF1946FA"
+			rewards: [{
+				id: "34ABA9E26F07F8EA"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "3A542AEE281FF763"
 				item: { count: 1, id: "twilightdelight:thickcut_ghast_fries" }
@@ -1826,14 +1833,14 @@
 			}]
 			x: -2.0d
 			y: 8.8d
-			rewards: [{
-				id: "34ABA9E26F07F8EA"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "71A36A0CB323C5BC"
+			rewards: [{
+				id: "088CD4CB1F70CE0D"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5A41AD9C0369EAB0"
 				item: { count: 1, id: "twilightdelight:thorn_rose_tea" }
@@ -1841,14 +1848,14 @@
 			}]
 			x: 0.0d
 			y: 8.8d
-			rewards: [{
-				id: "088CD4CB1F70CE0D"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "4CD3AA38D9AD1599"
+			rewards: [{
+				id: "3F059DF6C5090273"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "44779E6E02312748"
 				item: { count: 1, id: "twilightdelight:thousand_plant_stew" }
@@ -1856,14 +1863,14 @@
 			}]
 			x: 2.0d
 			y: 8.8d
-			rewards: [{
-				id: "3F059DF6C5090273"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "289295070D990978"
+			rewards: [{
+				id: "2A4477084430A2CD"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "7DB7C68A659C6640"
 				item: { count: 1, id: "twilightdelight:tomato_sauce_113" }
@@ -1871,14 +1878,14 @@
 			}]
 			x: 4.0d
 			y: 8.8d
-			rewards: [{
-				id: "2A4477084430A2CD"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "50802BDDC80AA100"
+			rewards: [{
+				id: "632F1DA105184724"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "45F3064AC5A1FA3D"
 				item: { count: 1, id: "twilightdelight:tomb_of_the_phantom" }
@@ -1886,14 +1893,14 @@
 			}]
 			x: 6.0d
 			y: 8.8d
-			rewards: [{
-				id: "632F1DA105184724"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "76A556B2952CB4B8"
+			rewards: [{
+				id: "799B5165E4B37848"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2B225D60B2F11E1A"
 				item: { count: 1, id: "twilightdelight:torchberry_cookie" }
@@ -1901,14 +1908,14 @@
 			}]
 			x: 8.0d
 			y: 8.8d
-			rewards: [{
-				id: "799B5165E4B37848"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "05597BCCECA1D6AA"
+			rewards: [{
+				id: "700BE0FCAFF8EA0F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4C3411E577FA5692"
 				item: { count: 1, id: "twilightdelight:torchberry_juice" }
@@ -1916,14 +1923,14 @@
 			}]
 			x: -8.0d
 			y: 10.4d
-			rewards: [{
-				id: "700BE0FCAFF8EA0F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7DC9C1731C90004C"
+			rewards: [{
+				id: "6D983B24C7798EDC"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "062D6B27A6F8AEAD"
 				item: { count: 1, id: "twilightdelight:torchberry_pie" }
@@ -1931,14 +1938,14 @@
 			}]
 			x: -6.0d
 			y: 10.4d
-			rewards: [{
-				id: "6D983B24C7798EDC"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "191F2E43A80EB9A3"
+			rewards: [{
+				id: "1ABF9C29D926A79C"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "29C049E416326F5B"
 				item: { count: 1, id: "twilightdelight:torchberry_venison_sandwich" }
@@ -1946,14 +1953,14 @@
 			}]
 			x: -4.0d
 			y: 10.4d
-			rewards: [{
-				id: "1ABF9C29D926A79C"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "48DE880F8E6C6BF8"
+			rewards: [{
+				id: "74BE49E81CBB5143"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "1CA885800393993D"
 				item: { count: 1, id: "twilightdelight:twilight_cake" }
@@ -1961,14 +1968,14 @@
 			}]
 			x: -2.0d
 			y: 10.4d
-			rewards: [{
-				id: "74BE49E81CBB5143"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "582F463D067AB0DC"
+			rewards: [{
+				id: "378702F55631F70F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "3723A420BB691147"
 				item: { count: 1, id: "twilightdelight:twilight_salad" }
@@ -1976,14 +1983,14 @@
 			}]
 			x: 0.0d
 			y: 10.4d
-			rewards: [{
-				id: "378702F55631F70F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "4AC509BFA158CCBB"
+			rewards: [{
+				id: "26C54DE65DE38C43"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "02029FE315CED30C"
 				item: { count: 1, id: "twilightdelight:velvet_antler_stewed_chicken_soup" }
@@ -1991,14 +1998,14 @@
 			}]
 			x: 2.0d
 			y: 10.4d
-			rewards: [{
-				id: "26C54DE65DE38C43"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "368A6DD58D7637F5"
+			rewards: [{
+				id: "481B0220D4483820"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "1AEC74714D3DCCA2"
 				item: { count: 1, id: "twilightdelight:witchcraft_bone_broth" }
@@ -2006,14 +2013,14 @@
 			}]
 			x: 4.0d
 			y: 10.4d
-			rewards: [{
-				id: "481B0220D4483820"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "5167282F1B468867"
+			rewards: [{
+				id: "1531AA7C2E8F9450"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "5FBF14610B990C9D"
 				item: { count: 1, id: "twilightdelight:witchcraft_bone_meal" }
@@ -2021,14 +2028,14 @@
 			}]
 			x: 6.0d
 			y: 10.4d
-			rewards: [{
-				id: "1531AA7C2E8F9450"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "46A1E443286B0565"
+			rewards: [{
+				id: "36BED095A518B205"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "3659F19FDA24C9E9"
 				item: { count: 1, id: "twilightdelight:wrought_iron_sword" }
@@ -2036,14 +2043,14 @@
 			}]
 			x: 8.0d
 			y: 10.4d
-			rewards: [{
-				id: "36BED095A518B205"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "35E27572B3B6CA67"
+			rewards: [{
+				id: "6F5B28EE7673A9ED"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "0B65ABCD76C2EB13"
 				item: { count: 1, id: "twilightdelight:yeti_borscht" }
@@ -2051,14 +2058,14 @@
 			}]
 			x: -4.0d
 			y: 12.0d
-			rewards: [{
-				id: "6F5B28EE7673A9ED"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "31025B5CECA154B8"
+			rewards: [{
+				id: "1AAEB4F2C9D273C2"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4E1AA71F3AF1F7F7"
 				item: { count: 1, id: "twilightdelight:yeti_meat_stew" }
@@ -2066,14 +2073,14 @@
 			}]
 			x: -2.0d
 			y: 12.0d
-			rewards: [{
-				id: "1AAEB4F2C9D273C2"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "2617DA369F74ED75"
+			rewards: [{
+				id: "4A4953F3AF4A1FCF"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "74492827F72831A0"
 				item: { count: 1, id: "twilightdelight:yeti_pemmican" }
@@ -2081,14 +2088,14 @@
 			}]
 			x: 0.0d
 			y: 12.0d
-			rewards: [{
-				id: "4A4953F3AF4A1FCF"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "58A00FF362576AAE"
+			rewards: [{
+				id: "4AEBB2979D4344A8"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "6D7E91A4AF500B4C"
 				item: { count: 1, id: "twilightdelight:yeti_shredded_meat_hand_pulled_rice" }
@@ -2096,14 +2103,14 @@
 			}]
 			x: 2.0d
 			y: 12.0d
-			rewards: [{
-				id: "4AEBB2979D4344A8"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "32E473E32B143670"
+			rewards: [{
+				id: "4147BE35D8EF4C0E"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "7C25E68BDF638DC6"
 				item: { count: 1, id: "twilightdelight:yeti_wrap" }
@@ -2111,11 +2118,6 @@
 			}]
 			x: 4.0d
 			y: 12.0d
-			rewards: [{
-				id: "4147BE35D8EF4C0E"
-				type: "xp"
-				xp: 12
-			}]
 		}
 	]
 }

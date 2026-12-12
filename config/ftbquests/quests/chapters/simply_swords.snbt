@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "simply_swords"
 	group: "56A66C57DE55E953"
-	icon: { id: "simplyswords:gold_sai" }
+	icon: {
+		id: "simplyswords:gold_sai"
+	}
 	id: "628CFF96901FD096"
 	images: [{
 		height: 3.8d
@@ -19,6 +21,48 @@
 	quests: [
 		{
 			id: "76038E770204018C"
+			rewards: [
+				{
+					count: 16
+					id: "5FC1CD179F558E19"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6B6AD14E70A59A54"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "2B534833E7B4A630"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6248124AEA80BC35"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "46A89CCF0ECC7F47"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "6073E7D050F77FE2"
 				item: { count: 1, id: "simplyswords:brimstone_claymore" }
@@ -26,14 +70,51 @@
 			}]
 			x: -2.0d
 			y: -4.0d
-			rewards: [{
-				id: "46A89CCF0ECC7F47"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "29A2417BC7C4CF22"
+			rewards: [
+				{
+					count: 16
+					id: "1CE0329EF5AC09BF"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "44D0C58DADF7812F"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "4B9302F05FA41B3D"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "27310E860B022A99"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "439CD477DE2A36EF"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "39B24F97FD8F90BA"
 				item: { count: 1, id: "simplyswords:watcher_claymore" }
@@ -41,14 +122,34 @@
 			}]
 			x: 0.0d
 			y: -4.0d
-			rewards: [{
-				id: "439CD477DE2A36EF"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4C927526150D82C2"
+			rewards: [
+				{
+					count: 12
+					id: "4B28C1F48AD9F435"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1C3FCB75688AD8FF"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "14717781E301188E"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "0765ED796CB71AD6"
 				item: { count: 1, id: "simplyswords:storms_edge" }
@@ -56,14 +157,60 @@
 			}]
 			x: 2.0d
 			y: -4.0d
-			rewards: [{
-				id: "14717781E301188E"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "410DB468506EA566"
+			rewards: [
+				{
+					count: 2
+					id: "7E43C00DB57F9309"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "704650C7E9BB65ED"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6E85EBE1B8A00925"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5BC629EFE0FDD4E7"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "68CDC7ABE2A32DA3"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "138D0F8F92A30D6D"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "6CB7469DAD9AA1E8"
 				item: { count: 1, id: "simplyswords:stormbringer" }
@@ -71,14 +218,25 @@
 			}]
 			x: 4.0d
 			y: -4.0d
-			rewards: [{
-				id: "138D0F8F92A30D6D"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "313AC630F7B7BCAA"
+			rewards: [
+				{
+					count: 8
+					id: "77224A7682A06D3A"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "5A50BD6AFC4E0CBC"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "639F8DE5A0B80497"
 				item: { count: 1, id: "simplyswords:sword_on_a_stick" }
@@ -86,14 +244,34 @@
 			}]
 			x: 6.0d
 			y: -4.0d
-			rewards: [{
-				id: "5A50BD6AFC4E0CBC"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "60BC50AD613C919D"
+			rewards: [
+				{
+					count: 12
+					id: "73FDFB5D7C95E4EF"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "11199E22173C70EF"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "4C1459F86D06F12B"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "068C41492B07C3B2"
 				item: { count: 1, id: "simplyswords:bramblethorn" }
@@ -101,14 +279,34 @@
 			}]
 			x: 8.0d
 			y: -4.0d
-			rewards: [{
-				id: "4C1459F86D06F12B"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "74686F4B403A0336"
+			rewards: [
+				{
+					count: 12
+					id: "24F65B0D8AD4556F"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "45D20006969E9B2C"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "3CAB7D368B794A71"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "618BFD5BFEF9625E"
 				item: { count: 1, id: "simplyswords:watching_warglaive" }
@@ -116,14 +314,34 @@
 			}]
 			x: -8.0d
 			y: -2.4d
-			rewards: [{
-				id: "3CAB7D368B794A71"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3BF23B530B3EB7B1"
+			rewards: [
+				{
+					count: 12
+					id: "72EAFAE8E8A1B2E0"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "677D9F63AF9D2F7E"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "113F77A4FF24F8CD"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "329715762F8951E2"
 				item: { count: 1, id: "simplyswords:toxic_longsword" }
@@ -131,14 +349,34 @@
 			}]
 			x: -6.0d
 			y: -2.4d
-			rewards: [{
-				id: "113F77A4FF24F8CD"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "721D739DB60501AE"
+			rewards: [
+				{
+					count: 12
+					id: "3B58CB059B358EF0"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F2643207BC8662B"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "3E9EACF0003450E4"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "4EEDBC5FFF255929"
 				item: { count: 1, id: "simplyswords:emberblade" }
@@ -146,14 +384,51 @@
 			}]
 			x: -4.0d
 			y: -2.4d
-			rewards: [{
-				id: "3E9EACF0003450E4"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "06B1240564793C36"
+			rewards: [
+				{
+					count: 16
+					id: "2B47356235175210"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "653F29546085B4BF"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "2D4765BA974065A2"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6457DE8E36125052"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "2DE9E4C38D8DD9F5"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "03067C37303076DC"
 				item: { count: 1, id: "simplyswords:hearthflame" }
@@ -161,14 +436,51 @@
 			}]
 			x: -2.0d
 			y: -2.4d
-			rewards: [{
-				id: "2DE9E4C38D8DD9F5"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "515537F876D9FDF2"
+			rewards: [
+				{
+					count: 16
+					id: "7E6302D9CCDFB47D"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4A83C8E167FBDB0F"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "216481CD359E6E66"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "28EE53950957CCFD"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "4AD9DDA383A6B36C"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "5ABD599CE2BE4DFE"
 				item: { count: 1, id: "simplyswords:soulkeeper" }
@@ -176,14 +488,34 @@
 			}]
 			x: 0.0d
 			y: -2.4d
-			rewards: [{
-				id: "4AD9DDA383A6B36C"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3A9A280E0A3EF818"
+			rewards: [
+				{
+					count: 12
+					id: "5A176B009F228979"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "592FFC9EDE003347"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "49D8E95BB6EEF486"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "222FDB6A981BC364"
 				item: { count: 1, id: "simplyswords:twisted_blade" }
@@ -191,14 +523,34 @@
 			}]
 			x: 2.0d
 			y: -2.4d
-			rewards: [{
-				id: "49D8E95BB6EEF486"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "0BFFD8BB50CDF55F"
+			rewards: [
+				{
+					count: 12
+					id: "4ADD3C1E5DB561D2"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3AA3E90073745E1A"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "2B244556F0141BA2"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "48D010FBF37D375D"
 				item: { count: 1, id: "simplyswords:soulstealer" }
@@ -206,14 +558,34 @@
 			}]
 			x: 4.0d
 			y: -2.4d
-			rewards: [{
-				id: "2B244556F0141BA2"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "610CA03AB78E0470"
+			rewards: [
+				{
+					count: 12
+					id: "6814A09E987EE003"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "27E2801715563700"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "29C4BF004FBB70BA"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "043D772313F52011"
 				item: { count: 1, id: "simplyswords:soulrender" }
@@ -221,14 +593,60 @@
 			}]
 			x: 6.0d
 			y: -2.4d
-			rewards: [{
-				id: "29C4BF004FBB70BA"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "794C2D0B1870C833"
+			rewards: [
+				{
+					count: 2
+					id: "3CB3D797FB55AF71"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "4C0F40359074148A"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6F862C91B6997587"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "719DFC02CE1C89AB"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2B3209A802AFA9BD"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "7E7295FB42AFD20E"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "12F17B3EBC85C7AA"
 				item: { count: 1, id: "simplyswords:soulpyre" }
@@ -236,14 +654,51 @@
 			}]
 			x: 8.0d
 			y: -2.4d
-			rewards: [{
-				id: "7E7295FB42AFD20E"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3AA4B3BA0698AD26"
+			rewards: [
+				{
+					count: 16
+					id: "14A303BE48787FC0"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6F5952BD940A208A"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "12896C53C2CEE79E"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "52EE5F43A2A1C835"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "500BD5A526D0B4E9"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "38ABBE9A40F05A9B"
 				item: { count: 1, id: "simplyswords:frostfall" }
@@ -251,14 +706,51 @@
 			}]
 			x: -8.0d
 			y: -0.8d
-			rewards: [{
-				id: "500BD5A526D0B4E9"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "5A70F71BC20CB82D"
+			rewards: [
+				{
+					count: 16
+					id: "7544DEFD794EF700"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4B24FC3838C94A80"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "23FCBCDBFCB0AFE5"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1EBE29931A5A71FF"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "0AFFECD013FD3171"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "3C3A71FA84198716"
 				item: { count: 1, id: "simplyswords:molten_edge" }
@@ -266,14 +758,60 @@
 			}]
 			x: -6.0d
 			y: -0.8d
-			rewards: [{
-				id: "0AFFECD013FD3171"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "0F90C6ADE1B5887B"
+			rewards: [
+				{
+					count: 2
+					id: "2F5D9FBAECE857FE"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "2594EB6576B0FAB9"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "71FE72D349F9A8B0"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "444599125F4075A1"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A5C3B08BFF65392"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "4804194188DD2285"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "0FE7CFBA74D75FCF"
 				item: { count: 1, id: "simplyswords:livyatan" }
@@ -281,14 +819,51 @@
 			}]
 			x: -4.0d
 			y: -0.8d
-			rewards: [{
-				id: "4804194188DD2285"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1EF3F77676A93FE7"
+			rewards: [
+				{
+					count: 16
+					id: "1A5B19306C438FA9"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7C2D57E36AA70E71"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "29E5D629D86ED444"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3274D449742C52AB"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "4D3395AC09096A9F"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "13C9182AB9548C67"
 				item: { count: 1, id: "simplyswords:icewhisper" }
@@ -296,14 +871,51 @@
 			}]
 			x: -2.0d
 			y: -0.8d
-			rewards: [{
-				id: "4D3395AC09096A9F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "47BD4D89EE0EECEA"
+			rewards: [
+				{
+					count: 16
+					id: "6B78951D507514EE"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "77A7207B535E6D1E"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "6F57F7A4CEA3D6E0"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "140B32CFEA293D6D"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "21CAA6686F61D41D"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "47830A1610815113"
 				item: { count: 1, id: "simplyswords:arcanethyst" }
@@ -311,14 +923,51 @@
 			}]
 			x: 0.0d
 			y: -0.8d
-			rewards: [{
-				id: "21CAA6686F61D41D"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "02262D9884D5488A"
+			rewards: [
+				{
+					count: 16
+					id: "1C87B2E4840FBFE3"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "12DF34A66F1D26F9"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "173FBACFF5A40F92"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "346BA217952537F8"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "4F3513E67291905A"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "73C06F89560A6CD7"
 				item: { count: 1, id: "simplyswords:thunderbrand" }
@@ -326,14 +975,60 @@
 			}]
 			x: 2.0d
 			y: -0.8d
-			rewards: [{
-				id: "4F3513E67291905A"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "47E472ECCFC6B98D"
+			rewards: [
+				{
+					count: 2
+					id: "63E5B970FB542DE1"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "79AE468E39BA4B90"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "498914397268CB61"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1273EE3F0DD6852A"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "471332D2D47DE35D"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "3229723F0F4D982D"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "609ED72967E6072D"
 				item: { count: 1, id: "simplyswords:mjolnir" }
@@ -341,14 +1036,51 @@
 			}]
 			x: 4.0d
 			y: -0.8d
-			rewards: [{
-				id: "3229723F0F4D982D"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "2AF2F3EC474594A0"
+			rewards: [
+				{
+					count: 16
+					id: "3794D22F4F2A6B40"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1F8EC93202897D2F"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "55BEEF1F2D36C4A5"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4272DBEDB57E2842"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "7DA9169B4B1E95BA"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "1574958BE970E049"
 				item: { count: 1, id: "simplyswords:slumbering_lichblade" }
@@ -356,14 +1088,34 @@
 			}]
 			x: 6.0d
 			y: -0.8d
-			rewards: [{
-				id: "7DA9169B4B1E95BA"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "025E6B68BB357C2A"
+			rewards: [
+				{
+					count: 12
+					id: "225ED8B37C25D6C3"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "303FD5A6E34F2923"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "3E7757C6B2B4F721"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "53104031B1D2360C"
 				item: { count: 1, id: "simplyswords:shadowsting" }
@@ -371,14 +1123,25 @@
 			}]
 			x: -6.0d
 			y: 0.8d
-			rewards: [{
-				id: "3E7757C6B2B4F721"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2D367D77B2FCE2EC"
+			rewards: [
+				{
+					count: 8
+					id: "4319D805FEE8EC96"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "4A946EEC723E234B"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "34B964C95D1E1113"
 				item: { count: 1, id: "simplyswords:dormant_relic" }
@@ -386,14 +1149,25 @@
 			}]
 			x: -4.0d
 			y: 0.8d
-			rewards: [{
-				id: "4A946EEC723E234B"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3E6D77B5161E00B4"
+			rewards: [
+				{
+					count: 8
+					id: "61AFF4FAA6134BA5"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "02A413404DCA0C7B"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "0D9ED584C205EAC5"
 				item: { count: 1, id: "simplyswords:righteous_relic" }
@@ -401,14 +1175,25 @@
 			}]
 			x: -2.0d
 			y: 0.8d
-			rewards: [{
-				id: "02A413404DCA0C7B"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "10AF192DD964CB39"
+			rewards: [
+				{
+					count: 8
+					id: "296A16108B5B5990"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "33D5C8144CF4DB32"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "12F59E2814C0D68F"
 				item: { count: 1, id: "simplyswords:tainted_relic" }
@@ -416,14 +1201,60 @@
 			}]
 			x: 0.0d
 			y: 0.8d
-			rewards: [{
-				id: "33D5C8144CF4DB32"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "31E3A018A97F5817"
+			rewards: [
+				{
+					count: 2
+					id: "1878DD333772CD18"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "7AD230AFE43EC67B"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7309397D629C86A2"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "365A98BA4F30AF6B"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A939256285E9955"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "039AE7A66A290687"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "2354240230C0F032"
 				item: { count: 1, id: "simplyswords:sunfire" }
@@ -431,14 +1262,60 @@
 			}]
 			x: 2.0d
 			y: 0.8d
-			rewards: [{
-				id: "039AE7A66A290687"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "6B636C89BD920956"
+			rewards: [
+				{
+					count: 2
+					id: "28A1D80CB65BF48C"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "7D0499B92CEB6A1B"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "166B5A14825E5CD6"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "484AD28EF04D0F80"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7954BC26E43A8029"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "644F020A7FC3BFB0"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "2C6B57739D08E1EE"
 				item: { count: 1, id: "simplyswords:harbinger" }
@@ -446,14 +1323,34 @@
 			}]
 			x: 4.0d
 			y: 0.8d
-			rewards: [{
-				id: "644F020A7FC3BFB0"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3122DA2A0A19B66B"
+			rewards: [
+				{
+					count: 12
+					id: "1DBD873A542C8BE4"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3B0554D7D620B65B"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "11BE6CA46EE3B1C5"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "1976DD5B1A5247AD"
 				item: { count: 1, id: "simplyswords:whisperwind" }
@@ -461,14 +1358,34 @@
 			}]
 			x: 6.0d
 			y: 0.8d
-			rewards: [{
-				id: "11BE6CA46EE3B1C5"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "0E80099434B1617C"
+			rewards: [
+				{
+					count: 12
+					id: "2B5EC4B833669B47"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "58BBBD3B09D5B222"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "1B58534E189B27C4"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "7FC784D7B2BE21FC"
 				item: { count: 1, id: "simplyswords:emberlash" }
@@ -476,14 +1393,34 @@
 			}]
 			x: 8.0d
 			y: 0.8d
-			rewards: [{
-				id: "1B58534E189B27C4"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3D7FFDF4548AE546"
+			rewards: [
+				{
+					count: 12
+					id: "5B28C2B1FFF2344D"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3887D4DA18E659D9"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "09692FD27AB9CE02"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "221CC4698CDED082"
 				item: { count: 1, id: "simplyswords:waxweaver" }
@@ -491,14 +1428,34 @@
 			}]
 			x: -8.0d
 			y: 2.4d
-			rewards: [{
-				id: "09692FD27AB9CE02"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "1837B1BC0388E050"
+			rewards: [
+				{
+					count: 12
+					id: "209E38AED864900E"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C5D4CD747E09904"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "4ECC9DB557272762"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "14890E61BB9B94D0"
 				item: { count: 1, id: "simplyswords:hiveheart" }
@@ -506,14 +1463,51 @@
 			}]
 			x: -6.0d
 			y: 2.4d
-			rewards: [{
-				id: "4ECC9DB557272762"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "551573CBF238C6EC"
+			rewards: [
+				{
+					count: 16
+					id: "488051884A3BBDB4"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7AA4A3F26B27F0ED"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "3C82330EA4BB7325"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "260FB169D79846ED"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "3E77E58E3509A1EC"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "2E51ACA7D006A51F"
 				item: { count: 1, id: "simplyswords:stars_edge" }
@@ -521,14 +1515,34 @@
 			}]
 			x: -4.0d
 			y: 2.4d
-			rewards: [{
-				id: "3E77E58E3509A1EC"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "222DB2CA1F81B96B"
+			rewards: [
+				{
+					count: 12
+					id: "7C799E8B7A7D082F"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "415E90A78333AA46"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "6BA6DB50BFBD72A9"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "61B55A700ED41212"
 				item: { count: 1, id: "simplyswords:wickpiercer" }
@@ -536,14 +1550,51 @@
 			}]
 			x: -2.0d
 			y: 2.4d
-			rewards: [{
-				id: "6BA6DB50BFBD72A9"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "6618C74E0BA18AEA"
+			rewards: [
+				{
+					count: 16
+					id: "4FCB03545364165E"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "46EB5114D22C56B0"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "516AA13F9BD1953B"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "32F870518C5495A0"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "73BCFBBE5A810CB3"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "090E18090955287D"
 				item: { count: 1, id: "simplyswords:tempest" }
@@ -551,14 +1602,51 @@
 			}]
 			x: 0.0d
 			y: 2.4d
-			rewards: [{
-				id: "73BCFBBE5A810CB3"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "39584D8D8FF6C258"
+			rewards: [
+				{
+					count: 16
+					id: "77D3E62B68375249"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "210B5FEC4F217F43"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "1C3B414DD88994CA"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "47BECC9E2410D4C2"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "39F309B9A38FA545"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "16CF558B4748E193"
 				item: { count: 1, id: "simplyswords:flamewind" }
@@ -566,14 +1654,34 @@
 			}]
 			x: 2.0d
 			y: 2.4d
-			rewards: [{
-				id: "39F309B9A38FA545"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "2123669F8025A966"
+			rewards: [
+				{
+					count: 12
+					id: "60E52C66DF712595"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5AD5F54C1D3B72BB"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "68041D12B87C49C3"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "58F8E49C6042D94A"
 				item: { count: 1, id: "simplyswords:ribboncleaver" }
@@ -581,14 +1689,25 @@
 			}]
 			x: 4.0d
 			y: 2.4d
-			rewards: [{
-				id: "68041D12B87C49C3"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "6107790F6E5B8CB0"
+			rewards: [
+				{
+					count: 8
+					id: "4EB94D01E33DC0F1"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "228FC283AF46B65E"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "475CD9527025932B"
 				item: { count: 1, id: "simplyswords:decaying_relic" }
@@ -596,14 +1715,51 @@
 			}]
 			x: 6.0d
 			y: 2.4d
-			rewards: [{
-				id: "228FC283AF46B65E"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "648457225C137DDD"
+			rewards: [
+				{
+					count: 16
+					id: "57BEDDB9A7FAEC81"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "16A1D7ADD4E5CED2"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "1E8615DEC0DBBF7F"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "18A1DDB69A2B5AEE"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "3D4BB21711E06CF3"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "30816A3959EB75E2"
 				item: { count: 1, id: "simplyswords:magiscythe" }
@@ -611,14 +1767,60 @@
 			}]
 			x: 8.0d
 			y: 2.4d
-			rewards: [{
-				id: "3D4BB21711E06CF3"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2915EA2D06CCD0BA"
+			rewards: [
+				{
+					count: 2
+					id: "4343DC162C532D15"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "76763C85FFDC71CB"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "389A685F3607EDDD"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2E05F9AB21BECDA6"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2CA90C29B9BD9216"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "22ECD429D4383969"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "2F9E49C2B020090C"
 				item: { count: 1, id: "simplyswords:enigma" }
@@ -626,14 +1828,51 @@
 			}]
 			x: -8.0d
 			y: 4.0d
-			rewards: [{
-				id: "22ECD429D4383969"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "11C082A2B85F7F4E"
+			rewards: [
+				{
+					count: 16
+					id: "5B9FF47F1A5166D9"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "788132CBD73DB37E"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "100C43DFCC6BBDF1"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3D0ED3FA5ECF8854"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "242BE2F3AB6F9A56"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "37F3B4BAB9EE558F"
 				item: { count: 1, id: "simplyswords:magispear" }
@@ -641,14 +1880,34 @@
 			}]
 			x: -6.0d
 			y: 4.0d
-			rewards: [{
-				id: "242BE2F3AB6F9A56"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "337A07751D9BDBD3"
+			rewards: [
+				{
+					count: 12
+					id: "6D7C6A194F0802BE"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4664CAEB0669C58C"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "367E38F932E7F477"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "211F8BB493A6E9A9"
 				item: { count: 1, id: "simplyswords:magiblade" }
@@ -656,14 +1915,60 @@
 			}]
 			x: -4.0d
 			y: 4.0d
-			rewards: [{
-				id: "367E38F932E7F477"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "48A955140CAE34CE"
+			rewards: [
+				{
+					count: 2
+					id: "6E17AE84F13D4FA7"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "6D32D0417DC18996"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4E94E9A859D58BAD"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6D260861E4EB045E"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4683AF04B016B1B8"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "3D8FEC56C02E364E"
+					type: "xp"
+					xp: 250
+				}
+			]
 			tasks: [{
 				id: "2E872AC1D3D1FF2B"
 				item: { count: 1, id: "simplyswords:caelestis" }
@@ -671,14 +1976,51 @@
 			}]
 			x: -2.0d
 			y: 4.0d
-			rewards: [{
-				id: "3D8FEC56C02E364E"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "305EFC585DACDFAE"
+			rewards: [
+				{
+					count: 16
+					id: "64D3487827DB4151"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5A7771E797B88344"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "1B3CE27884D2186A"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "53CF59498580E10F"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "1B7CB22BA761C46E"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "150A963083D6E4AD"
 				item: { count: 1, id: "simplyswords:wraithfang" }
@@ -686,14 +2028,25 @@
 			}]
 			x: 6.0d
 			y: 4.0d
-			rewards: [{
-				id: "1B7CB22BA761C46E"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "7A0B0655724B1A23"
+			rewards: [
+				{
+					count: 8
+					id: "6C8708B71403F2E7"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "384FE2370DF7E301"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "09B6E381E9FA0C7F"
 				item: { count: 1, id: "simplyswords:chompolotl" }
@@ -701,14 +2054,25 @@
 			}]
 			x: 0.0d
 			y: 4.0d
-			rewards: [{
-				id: "384FE2370DF7E301"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "02674667B7D47E42"
+			rewards: [
+				{
+					count: 8
+					id: "49C208D46F4577B7"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "0400DE987FED210F"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "0C762255AC921909"
 				item: { count: 1, id: "simplyswords:runic_tablet" }
@@ -716,14 +2080,25 @@
 			}]
 			x: -8.0d
 			y: -4.0d
-			rewards: [{
-				id: "0400DE987FED210F"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "4A4287D52B617086"
+			rewards: [
+				{
+					count: 8
+					id: "294358B9E7B3A0AE"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "44E0A453359B5A35"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "511568F9E1C6CD15"
 				item: { count: 1, id: "simplyswords:contained_remnant" }
@@ -731,14 +2106,25 @@
 			}]
 			x: -6.0d
 			y: -4.0d
-			rewards: [{
-				id: "44E0A453359B5A35"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "620AC078F80866B3"
+			rewards: [
+				{
+					count: 8
+					id: "16C45A47DFA8D7FA"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "61AA1B91E39648A6"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [{
 				id: "68D93E055EB2237A"
 				item: { count: 1, id: "simplyswords:tampered_remnant" }
@@ -746,14 +2132,51 @@
 			}]
 			x: -4.0d
 			y: -4.0d
-			rewards: [{
-				id: "61AA1B91E39648A6"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "34CC359F82940541"
+			rewards: [
+				{
+					count: 16
+					id: "1623A6D075436070"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "44FF7B0AD923A6E9"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "3AE8C2E3CD087C14"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6FE96A0AD0DB3184"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "1D126AF047C4152F"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "68E023B292BC3EB8"
 				item: { count: 1, id: "simplyswords:dawnquiver" }
@@ -761,14 +2184,34 @@
 			}]
 			x: 8.0d
 			y: -0.8d
-			rewards: [{
-				id: "1D126AF047C4152F"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "276B220CA49DBE53"
+			rewards: [
+				{
+					count: 12
+					id: "1132B44FD5667369"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "51FFF116A16D2675"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "5497AAFAA82E1940"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "4CB8EC155FA63F3E"
 				item: { count: 1, id: "simplyswords:riftmane" }
@@ -776,14 +2219,51 @@
 			}]
 			x: -8.0d
 			y: 0.8d
-			rewards: [{
-				id: "5497AAFAA82E1940"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "433AADDE5F53343F"
+			rewards: [
+				{
+					count: 16
+					id: "79184F890B7EBE51"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6C27A785F66C9D4D"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "1481D25202D96D94"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "70A09E40073F5D0C"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "74B8A9FDD16652E5"
+					type: "xp"
+					xp: 150
+				}
+			]
 			tasks: [{
 				id: "56F3233E9F00DED5"
 				item: { count: 1, id: "simplyswords:bloodwake" }
@@ -791,14 +2271,34 @@
 			}]
 			x: 2.0d
 			y: 4.0d
-			rewards: [{
-				id: "74B8A9FDD16652E5"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7C728225DD7116CB"
+			rewards: [
+				{
+					count: 12
+					id: "25093ED095CADFB1"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3FD80F3BE4017209"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "46B0456037235335"
+					type: "xp"
+					xp: 80
+				}
+			]
 			tasks: [{
 				id: "2A6762C527C50D60"
 				item: { count: 1, id: "simplyswords:stormscale" }
@@ -806,11 +2306,527 @@
 			}]
 			x: 4.0d
 			y: 4.0d
-			rewards: [{
-				id: "46B0456037235335"
-				type: "xp"
-				xp: 10
+		}
+		{
+			id: "18F30041535372E9"
+			rewards: [
+				{
+					count: 2
+					id: "29C0D86268A9F33F"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "66CD12148FA2A5C8"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "644E9A2ED9D2D47F"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "229DFDDEC5B49BCF"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6DDFCB3631BDA871"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "64CDF1671266D666"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "4F488BC5EECDC28F"
+				item: { count: 1, id: "simplyswords:awakened_lichblade" }
+				type: "item"
 			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "615C319EB30A2BA2"
+			rewards: [
+				{
+					count: 16
+					id: "1E64BD3907D25152"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10169ADDD7796109"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "5414373AE9A9E2E1"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B64CD97ED96351D"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "229C7A7F125E7DC5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "748B760319453170"
+				item: { count: 1, id: "simplyswords:waking_lichblade" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.6d
+		}
+		{
+			id: "5B63A8A08BEE8A1C"
+			rewards: [
+				{
+					count: 16
+					id: "5C3E985E46C8C3ED"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6868D098DD069A06"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "544FC76858DF2B88"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "38A1CEB89B2788F9"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "6E6705078A719E40"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "64490D1A2C1EF6F4"
+				item: { count: 1, id: "simplyswords:dreadwhisper" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.6d
+		}
+		{
+			id: "4930E9634080807B"
+			rewards: [
+				{
+					count: 16
+					id: "4314E9A1D02C09D5"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7841F83810A02E96"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "6D2B4F828FAEE774"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1204A88AACE94070"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "1170040D0870DA88"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "14A1E9701CC2CB85"
+				item: { count: 1, id: "simplyswords:gloampiercer" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.6d
+		}
+		{
+			id: "53B55AA8DCA2BEAD"
+			rewards: [
+				{
+					count: 16
+					id: "7CA2D4C2C9AC104E"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2285EC12D8E137EE"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "4BA710342476C5AB"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "69B46D27AFA0D2EF"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "3A8101CC8DDEADFD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "1CD757F656C39262"
+				item: { count: 1, id: "simplyswords:ionbound_stormscale" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.6d
+		}
+		{
+			id: "181F4549C6D6A45D"
+			rewards: [
+				{
+					count: 16
+					id: "13902DE657BDAD98"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1992900383D303B8"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "11E09B717A313D1B"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "439CB25E26DF15A2"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "19C8DBA330663CA4"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "2F542ACC13AAEA4F"
+				item: { count: 1, id: "simplyswords:soulstalker" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.6d
+		}
+		{
+			id: "2715C340EECC8B67"
+			rewards: [
+				{
+					count: 2
+					id: "6FABDD90C9FB5015"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "537B1EADA9B23BA8"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "361C68E6D3E365E0"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "579977722AB8453A"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4CE5F5C3E8C57027"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "569A932E23110B4E"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "798920EEC5E2C324"
+				item: { count: 1, id: "simplyswords:the_devourer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.6d
+		}
+		{
+			id: "1B4EAAC736FF53B0"
+			rewards: [
+				{
+					count: 2
+					id: "543460411B475DBD"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "30D184BD46837FC7"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "44D42B07E32D54F8"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "51276A8F0C7F02A2"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "134D3E91AD7B2432"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "7AC4B9BD8F4CBB83"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "3CB7A3AAF371138F"
+				item: { count: 1, id: "simplyswords:wraithmaw" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.6d
+		}
+		{
+			id: "52CCB5D964F47502"
+			rewards: [
+				{
+					count: 8
+					id: "2023EA23D3CE81CB"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "212C18CFA78A1B98"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				id: "2FACCF77D52739B5"
+				item: { count: 1, id: "simplyswords:empowered_remnant" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.6d
+		}
+		{
+			id: "43EEF80D207F0557"
+			rewards: [
+				{
+					count: 8
+					id: "43C016F3078D634B"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "24837BEA110FF30F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				id: "4E2BB920416FEE7D"
+				item: { count: 1, id: "simplyswords:runefused_gem" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.6d
+		}
+		{
+			id: "1271585384D65020"
+			rewards: [
+				{
+					count: 8
+					id: "5ACEA06DF517D409"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "6CF46794BF43AC0D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				id: "1A8CE818CA42DA8C"
+				item: { count: 1, id: "simplyswords:netherfused_gem" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 7.2d
 		}
 	]
 }

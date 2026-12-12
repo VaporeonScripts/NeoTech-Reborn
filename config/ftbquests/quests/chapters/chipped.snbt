@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "chipped"
 	group: "7E64D61002F15440"
-	icon: { id: "chipped:carpenters_table" }
+	icon: {
+		id: "chipped:carpenters_table"
+	}
 	id: "1583CDD7BC8A2B08"
 	images: [{
 		height: 3.8d
@@ -14,24 +16,31 @@
 		x: 0.0d
 		y: -2.9d
 	}]
-	order_index: 10
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			icon: { id: "chipped:carpenters_table" }
+			icon: {
+				id: "chipped:carpenters_table"
+			}
 			id: "49CD409E2AD44CCB"
 			rewards: [{
 				id: "383F8A2EDB89CAFA"
 				type: "xp"
 				xp: 20
 			}]
-			tasks: [{ id: "050C6A8886BEAA76", type: "checkmark" }]
-			x: -0.0d
+			tasks: [{
+				id: "050C6A8886BEAA76"
+				type: "checkmark"
+			}]
+			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["49CD409E2AD44CCB"]
-			icon: { id: "chipped:carpenters_table" }
+			icon: {
+				id: "chipped:carpenters_table"
+			}
 			id: "1724812AB8B3FEBC"
 			rewards: [{
 				id: "4C1679A120600623"
@@ -48,7 +57,9 @@
 		}
 		{
 			dependencies: ["49CD409E2AD44CCB"]
-			icon: { id: "chipped:mason_table" }
+			icon: {
+				id: "chipped:mason_table"
+			}
 			id: "61676DE55E841C9A"
 			rewards: [{
 				id: "5E861CEEB674D010"
@@ -65,7 +76,9 @@
 		}
 		{
 			dependencies: ["49CD409E2AD44CCB"]
-			icon: { id: "chipped:glassblower" }
+			icon: {
+				id: "chipped:glassblower"
+			}
 			id: "0604032E3682EB6A"
 			rewards: [{
 				id: "0B530B7AD00119E8"
@@ -77,12 +90,14 @@
 				item: { count: 1, id: "chipped:glassblower" }
 				type: "item"
 			}]
-			x: -0.0d
+			x: 0.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["49CD409E2AD44CCB"]
-			icon: { id: "chipped:loom_table" }
+			icon: {
+				id: "chipped:loom_table"
+			}
 			id: "36A73D144E638485"
 			rewards: [{
 				id: "4D2822DFB8D5B7BC"
@@ -98,8 +113,13 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["1724812AB8B3FEBC" "61676DE55E841C9A"]
-			icon: { id: "chipped:botanist_workbench" }
+			dependencies: [
+				"1724812AB8B3FEBC"
+				"61676DE55E841C9A"
+			]
+			icon: {
+				id: "chipped:botanist_workbench"
+			}
 			id: "4E3D2A4981830503"
 			rewards: [{
 				id: "07876DE46AD28E12"
@@ -115,8 +135,13 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["0604032E3682EB6A" "36A73D144E638485"]
-			icon: { id: "chipped:alchemy_bench" }
+			dependencies: [
+				"0604032E3682EB6A"
+				"36A73D144E638485"
+			]
+			icon: {
+				id: "chipped:alchemy_bench"
+			}
 			id: "52E8558604714260"
 			rewards: [{
 				id: "2EBD937080A7FB88"
@@ -128,12 +153,17 @@
 				item: { count: 1, id: "chipped:alchemy_bench" }
 				type: "item"
 			}]
-			x: -0.0d
+			x: 0.0d
 			y: 4.0d
 		}
 		{
-			dependencies: ["36A73D144E638485" "61676DE55E841C9A"]
-			icon: { id: "chipped:tinkering_table" }
+			dependencies: [
+				"36A73D144E638485"
+				"61676DE55E841C9A"
+			]
+			icon: {
+				id: "chipped:tinkering_table"
+			}
 			id: "473960B3DFA86AB1"
 			rewards: [{
 				id: "34B06DC06CA051C7"
@@ -149,16 +179,25 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["4E3D2A4981830503" "52E8558604714260" "473960B3DFA86AB1"]
-			icon: { id: "chipped:alchemy_bench" }
+			dependencies: [
+				"4E3D2A4981830503"
+				"52E8558604714260"
+				"473960B3DFA86AB1"
+			]
+			icon: {
+				id: "chipped:alchemy_bench"
+			}
 			id: "41830F136CC2BAB3"
 			rewards: [{
 				id: "0C257F6D7489D997"
 				type: "xp"
 				xp: 150
 			}]
-			tasks: [{ id: "7B22F3D797A58F46", type: "checkmark" }]
-			x: -0.0d
+			tasks: [{
+				id: "7B22F3D797A58F46"
+				type: "checkmark"
+			}]
+			x: 0.0d
 			y: 6.5d
 		}
 	]

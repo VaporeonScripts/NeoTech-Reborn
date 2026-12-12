@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "crystalcraft"
 	group: "56A66C57DE55E953"
-	icon: { id: "crystalcraft_unlimited_java:titanium" }
+	icon: {
+		id: "crystalcraft_unlimited_java:titanium"
+	}
 	id: "0860E83E0DB5A704"
 	images: [{
 		height: 5.6d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -11.8d
 	}]
-	order_index: 6
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
 			id: "3CFC79A259C120DD"
+			rewards: [{
+				id: "28FEAD097C21940A"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4B01AE56FA458778"
 				item: { count: 1, id: "crystalcraft_unlimited_java:crystalopedia" }
@@ -26,14 +33,14 @@
 			}]
 			x: -8.0d
 			y: -8.0d
-			rewards: [{
-				id: "28FEAD097C21940A"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "79EAF3F635063A81"
+			rewards: [{
+				id: "2B027A97924D389F"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "1F5A105E53341EA4"
 				item: { count: 1, id: "crystalcraft_unlimited_java:fusion_template" }
@@ -41,14 +48,14 @@
 			}]
 			x: -6.0d
 			y: -8.0d
-			rewards: [{
-				id: "2B027A97924D389F"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "1A179D45B182496A"
+			rewards: [{
+				id: "2269B1B23ACF2BE5"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "6FBD1FDDAE810D8E"
 				item: { count: 1, id: "crystalcraft_unlimited_java:epitode_upgrade_template" }
@@ -56,14 +63,14 @@
 			}]
 			x: -4.0d
 			y: -8.0d
-			rewards: [{
-				id: "2269B1B23ACF2BE5"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "06F19D0DF3E86528"
+			rewards: [{
+				id: "395D43182E80F7C6"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "4E49FD549F954CA2"
 				item: { count: 1, id: "crystalcraft_unlimited_java:matrix_upgrade" }
@@ -71,14 +78,14 @@
 			}]
 			x: -2.0d
 			y: -8.0d
-			rewards: [{
-				id: "395D43182E80F7C6"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "5D27305AFA529B7C"
+			rewards: [{
+				id: "09B58CEC155826BC"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2F802FC40AB43F97"
 				item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_upgrade" }
@@ -86,14 +93,14 @@
 			}]
 			x: 0.0d
 			y: -8.0d
-			rewards: [{
-				id: "09B58CEC155826BC"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "0684E07400AC0011"
+			rewards: [{
+				id: "72A6646A59473657"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "67A51296EE52B46A"
 				item: { count: 1, id: "crystalcraft_unlimited_java:neon_upgrade" }
@@ -101,14 +108,14 @@
 			}]
 			x: 2.0d
 			y: -8.0d
-			rewards: [{
-				id: "72A6646A59473657"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3F183F29667FE4EC"
+			rewards: [{
+				id: "038645A1AD7277EB"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "28C3614DE1431B24"
 				item: { count: 1, id: "crystalcraft_unlimited_java:adamantite" }
@@ -116,14 +123,14 @@
 			}]
 			x: 4.0d
 			y: -8.0d
-			rewards: [{
-				id: "038645A1AD7277EB"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "79E942BE28D6BAFB"
+			rewards: [{
+				id: "61FF548E56794B92"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0F0026BA379B15B3"
 				item: { count: 1, id: "crystalcraft_unlimited_java:alnico" }
@@ -131,14 +138,14 @@
 			}]
 			x: 6.0d
 			y: -8.0d
-			rewards: [{
-				id: "61FF548E56794B92"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3E85AB7ACA3934DA"
+			rewards: [{
+				id: "0677DAFC60A75A78"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "7C34C11D100976D3"
 				item: { count: 1, id: "crystalcraft_unlimited_java:aluminium" }
@@ -146,14 +153,14 @@
 			}]
 			x: 8.0d
 			y: -8.0d
-			rewards: [{
-				id: "0677DAFC60A75A78"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "7EF8D33EC0FCFA9D"
+			rewards: [{
+				id: "0C059030D53ABC68"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "479C5EDB829EF4F6"
 				item: { count: 1, id: "crystalcraft_unlimited_java:aluminium_bronze" }
@@ -161,14 +168,14 @@
 			}]
 			x: -8.0d
 			y: -6.4d
-			rewards: [{
-				id: "0C059030D53ABC68"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "524B0D0B495AC276"
+			rewards: [{
+				id: "3ADDE38EE3DA875F"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "1A9DFADF9C4B930E"
 				item: { count: 1, id: "crystalcraft_unlimited_java:amalgam" }
@@ -176,14 +183,14 @@
 			}]
 			x: -6.0d
 			y: -6.4d
-			rewards: [{
-				id: "3ADDE38EE3DA875F"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "08ACE2928923B136"
+			rewards: [{
+				id: "28173ECB80DCA4CD"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "7CC4CE14B156A289"
 				item: { count: 1, id: "crystalcraft_unlimited_java:americium_ingot" }
@@ -191,14 +198,14 @@
 			}]
 			x: -4.0d
 			y: -6.4d
-			rewards: [{
-				id: "28173ECB80DCA4CD"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "05B41079E61E6A88"
+			rewards: [{
+				id: "493616742D1117E1"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0A5996B75DC11164"
 				item: { count: 1, id: "crystalcraft_unlimited_java:antimony" }
@@ -206,14 +213,14 @@
 			}]
 			x: -2.0d
 			y: -6.4d
-			rewards: [{
-				id: "493616742D1117E1"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "4D458960E7146BBE"
+			rewards: [{
+				id: "281D8CECF4C2978E"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7FFB42BFD91B60FE"
 				item: { count: 1, id: "crystalcraft_unlimited_java:bismuth" }
@@ -221,14 +228,14 @@
 			}]
 			x: 0.0d
 			y: -6.4d
-			rewards: [{
-				id: "281D8CECF4C2978E"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "317AEDC9E27831AA"
+			rewards: [{
+				id: "639091D32BCD200B"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0777AFBDB7E9A9D0"
 				item: { count: 1, id: "crystalcraft_unlimited_java:brass" }
@@ -236,14 +243,14 @@
 			}]
 			x: 2.0d
 			y: -6.4d
-			rewards: [{
-				id: "639091D32BCD200B"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "5AA8EF1F0F9D51AB"
+			rewards: [{
+				id: "28ABD90239D9035F"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "241B3C64972BED77"
 				item: { count: 1, id: "crystalcraft_unlimited_java:bronze" }
@@ -251,14 +258,14 @@
 			}]
 			x: 4.0d
 			y: -6.4d
-			rewards: [{
-				id: "28ABD90239D9035F"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "39FCF1A3BF9FD4E9"
+			rewards: [{
+				id: "15794458CC551E13"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "786CE38D2393E988"
 				item: { count: 1, id: "crystalcraft_unlimited_java:cadmium" }
@@ -266,14 +273,14 @@
 			}]
 			x: 6.0d
 			y: -6.4d
-			rewards: [{
-				id: "15794458CC551E13"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "14923EDEC7FFCAE5"
+			rewards: [{
+				id: "4315CDDA008BD38F"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7520AB84E7CD5C2D"
 				item: { count: 1, id: "crystalcraft_unlimited_java:calcium_ingot" }
@@ -281,14 +288,14 @@
 			}]
 			x: 8.0d
 			y: -6.4d
-			rewards: [{
-				id: "4315CDDA008BD38F"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3F819EBB8B234FFA"
+			rewards: [{
+				id: "4887C7E361339DF7"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0B10C0C07A0F3946"
 				item: { count: 1, id: "crystalcraft_unlimited_java:carnotite" }
@@ -296,14 +303,14 @@
 			}]
 			x: -8.0d
 			y: -4.8d
-			rewards: [{
-				id: "4887C7E361339DF7"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "1B1B4DFC7B37B32D"
+			rewards: [{
+				id: "570D05A341E60179"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0F5AF36F0B33DD6F"
 				item: { count: 1, id: "crystalcraft_unlimited_java:cast_iron" }
@@ -311,14 +318,14 @@
 			}]
 			x: -6.0d
 			y: -4.8d
-			rewards: [{
-				id: "570D05A341E60179"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "10D5B7F64EAC7282"
+			rewards: [{
+				id: "21A7D7EAA66E30C1"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "5E477D59453BB972"
 				item: { count: 1, id: "crystalcraft_unlimited_java:chrome" }
@@ -326,14 +333,14 @@
 			}]
 			x: -4.0d
 			y: -4.8d
-			rewards: [{
-				id: "21A7D7EAA66E30C1"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "15B9699F6C10C357"
+			rewards: [{
+				id: "5ECB0D30C563418B"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "77E59397FEA78166"
 				item: { count: 1, id: "crystalcraft_unlimited_java:cobalt" }
@@ -341,14 +348,14 @@
 			}]
 			x: -2.0d
 			y: -4.8d
-			rewards: [{
-				id: "5ECB0D30C563418B"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "4C1BA1886A4009D5"
+			rewards: [{
+				id: "432D7E7EB0787DE7"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "5CFD46DC0DFF0474"
 				item: { count: 1, id: "crystalcraft_unlimited_java:crimson_gold" }
@@ -356,14 +363,14 @@
 			}]
 			x: 0.0d
 			y: -4.8d
-			rewards: [{
-				id: "432D7E7EB0787DE7"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "7BADC4495ACE40D4"
+			rewards: [{
+				id: "0BE0C577A27F9B20"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "008896478D116B40"
 				item: { count: 1, id: "crystalcraft_unlimited_java:cupronickel" }
@@ -371,14 +378,14 @@
 			}]
 			x: 2.0d
 			y: -4.8d
-			rewards: [{
-				id: "0BE0C577A27F9B20"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1C962F19E3533794"
+			rewards: [{
+				id: "55AB734E3D3E1649"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5068B4D23BC465A0"
 				item: { count: 1, id: "crystalcraft_unlimited_java:duralumin" }
@@ -386,14 +393,14 @@
 			}]
 			x: 4.0d
 			y: -4.8d
-			rewards: [{
-				id: "55AB734E3D3E1649"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "5DEFBC17F2E992D4"
+			rewards: [{
+				id: "4DCEDC209BD95533"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "6B1532DF2A8C0461"
 				item: { count: 1, id: "crystalcraft_unlimited_java:electrum" }
@@ -401,14 +408,14 @@
 			}]
 			x: 6.0d
 			y: -4.8d
-			rewards: [{
-				id: "4DCEDC209BD95533"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "5D417A2846A23D5D"
+			rewards: [{
+				id: "7483FD6930222EC0"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "24BFD7D639EC9CA0"
 				item: { count: 1, id: "crystalcraft_unlimited_java:europium_ingot" }
@@ -416,14 +423,14 @@
 			}]
 			x: 8.0d
 			y: -4.8d
-			rewards: [{
-				id: "7483FD6930222EC0"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "449045EC7F5793BC"
+			rewards: [{
+				id: "08A64DEE1DB92597"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "4A0A929B0D7AC36E"
 				item: { count: 1, id: "crystalcraft_unlimited_java:galaxite" }
@@ -431,14 +438,14 @@
 			}]
 			x: -8.0d
 			y: -3.2d
-			rewards: [{
-				id: "08A64DEE1DB92597"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "4B675CDA5AEA4555"
+			rewards: [{
+				id: "5A5C3766F1FBAA3F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "1492D8841D8CB771"
 				item: { count: 1, id: "crystalcraft_unlimited_java:gamma_ingot" }
@@ -446,14 +453,14 @@
 			}]
 			x: -6.0d
 			y: -3.2d
-			rewards: [{
-				id: "5A5C3766F1FBAA3F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2C8667221D396C36"
+			rewards: [{
+				id: "5AD8FFD7003905A6"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "150AA7096380B969"
 				item: { count: 1, id: "crystalcraft_unlimited_java:german_silver" }
@@ -461,14 +468,14 @@
 			}]
 			x: -4.0d
 			y: -3.2d
-			rewards: [{
-				id: "5AD8FFD7003905A6"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7F80231D8A2A4F82"
+			rewards: [{
+				id: "73CE7ED418078556"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "007EFA6B00B57B2F"
 				item: { count: 1, id: "crystalcraft_unlimited_java:green_gold" }
@@ -476,14 +483,14 @@
 			}]
 			x: -2.0d
 			y: -3.2d
-			rewards: [{
-				id: "73CE7ED418078556"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "5A207FA6BFF19A1B"
+			rewards: [{
+				id: "586B3FAA4BF4673D"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "772F98B77E76CD8E"
 				item: { count: 1, id: "crystalcraft_unlimited_java:hss" }
@@ -491,14 +498,14 @@
 			}]
 			x: 0.0d
 			y: -3.2d
-			rewards: [{
-				id: "586B3FAA4BF4673D"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "724FE90645836FD8"
+			rewards: [{
+				id: "204B46F4B3918E4E"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "763CD0A4AF670753"
 				item: { count: 1, id: "crystalcraft_unlimited_java:holmium" }
@@ -506,14 +513,14 @@
 			}]
 			x: 2.0d
 			y: -3.2d
-			rewards: [{
-				id: "204B46F4B3918E4E"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4FE204E9CF8363EF"
+			rewards: [{
+				id: "7D6C7A2BDBDFF4A0"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2C094AEFF1B2A437"
 				item: { count: 1, id: "crystalcraft_unlimited_java:hydro_pottasium_ingot" }
@@ -521,14 +528,14 @@
 			}]
 			x: 4.0d
 			y: -3.2d
-			rewards: [{
-				id: "7D6C7A2BDBDFF4A0"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "6948137C81E7C96E"
+			rewards: [{
+				id: "25246F7056C6DFB8"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "3D57CC6F8927BFB6"
 				item: { count: 1, id: "crystalcraft_unlimited_java:ilmenite" }
@@ -536,14 +543,14 @@
 			}]
 			x: 6.0d
 			y: -3.2d
-			rewards: [{
-				id: "25246F7056C6DFB8"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "7712EFAEB79103DC"
+			rewards: [{
+				id: "0E8B8E198C30BEFB"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "16B3994A7EBE8489"
 				item: { count: 1, id: "crystalcraft_unlimited_java:inconel" }
@@ -551,14 +558,14 @@
 			}]
 			x: 8.0d
 			y: -3.2d
-			rewards: [{
-				id: "0E8B8E198C30BEFB"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "556851CB43DF7DB6"
+			rewards: [{
+				id: "5833D7706E387A2B"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "000F18823D573509"
 				item: { count: 1, id: "crystalcraft_unlimited_java:indium_ingot" }
@@ -566,14 +573,14 @@
 			}]
 			x: -8.0d
 			y: -1.6d
-			rewards: [{
-				id: "5833D7706E387A2B"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "681922FC2E85F408"
+			rewards: [{
+				id: "459A744D0B89C78F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "042473D37E09A49C"
 				item: { count: 1, id: "crystalcraft_unlimited_java:iridium" }
@@ -581,14 +588,14 @@
 			}]
 			x: -6.0d
 			y: -1.6d
-			rewards: [{
-				id: "459A744D0B89C78F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "22671D23A6408556"
+			rewards: [{
+				id: "077F85CE2EAF62F5"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "16DC82B009E5C053"
 				item: { count: 1, id: "crystalcraft_unlimited_java:lead" }
@@ -596,14 +603,14 @@
 			}]
 			x: -4.0d
 			y: -1.6d
-			rewards: [{
-				id: "077F85CE2EAF62F5"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "7CC1DEB21F935A05"
+			rewards: [{
+				id: "745B9F93699A8170"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "32F28C855B60FB5A"
 				item: { count: 1, id: "crystalcraft_unlimited_java:lithium" }
@@ -611,14 +618,14 @@
 			}]
 			x: -2.0d
 			y: -1.6d
-			rewards: [{
-				id: "745B9F93699A8170"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "57413CAB499C31B6"
+			rewards: [{
+				id: "71FB793ABAAD6009"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "765384DC3A8EF9A8"
 				item: { count: 1, id: "crystalcraft_unlimited_java:magnesium" }
@@ -626,14 +633,14 @@
 			}]
 			x: 0.0d
 			y: -1.6d
-			rewards: [{
-				id: "71FB793ABAAD6009"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "407DDDB62CEDDC92"
+			rewards: [{
+				id: "2EEFC1E355F54D86"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "3ECAADC054338347"
 				item: { count: 1, id: "crystalcraft_unlimited_java:manganese_ingot" }
@@ -641,14 +648,14 @@
 			}]
 			x: 2.0d
 			y: -1.6d
-			rewards: [{
-				id: "2EEFC1E355F54D86"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "7E92F9A4E3DE9A04"
+			rewards: [{
+				id: "384377BA57256239"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "7BD419B9C90F9667"
 				item: { count: 1, id: "crystalcraft_unlimited_java:maradonyx" }
@@ -656,14 +663,14 @@
 			}]
 			x: 4.0d
 			y: -1.6d
-			rewards: [{
-				id: "384377BA57256239"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "444B6F3A863FAE49"
+			rewards: [{
+				id: "71FCFA4A03EBB2FF"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "17A37F11CE814C81"
 				item: { count: 1, id: "crystalcraft_unlimited_java:matizium" }
@@ -671,14 +678,14 @@
 			}]
 			x: 6.0d
 			y: -1.6d
-			rewards: [{
-				id: "71FCFA4A03EBB2FF"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "315E1106175A0719"
+			rewards: [{
+				id: "25DBD152865A40FA"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "51038F7C526A0779"
 				item: { count: 1, id: "crystalcraft_unlimited_java:meteorite_ingot" }
@@ -686,14 +693,14 @@
 			}]
 			x: 8.0d
 			y: -1.6d
-			rewards: [{
-				id: "25DBD152865A40FA"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "401EF6519DFC42E8"
+			rewards: [{
+				id: "5BD75618BE720556"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "6BC43137DD41C4C2"
 				item: { count: 1, id: "crystalcraft_unlimited_java:molybdenum_ingot" }
@@ -701,14 +708,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
-			rewards: [{
-				id: "5BD75618BE720556"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "418F9BDE71462F1C"
+			rewards: [{
+				id: "72AE905AFD75C308"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "4566499EE40AF932"
 				item: { count: 1, id: "crystalcraft_unlimited_java:mythril" }
@@ -716,14 +723,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
-			rewards: [{
-				id: "72AE905AFD75C308"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "49581C3E152B9C6B"
+			rewards: [{
+				id: "0D7126DCE1ED3EAF"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "62D6DAEFC53995A2"
 				item: { count: 1, id: "crystalcraft_unlimited_java:neon_meteorite" }
@@ -731,14 +738,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
-			rewards: [{
-				id: "0D7126DCE1ED3EAF"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "0C7CFCF9B1F9A828"
+			rewards: [{
+				id: "1235D3BDE85C3D85"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "0FAA7682C072096E"
 				item: { count: 1, id: "crystalcraft_unlimited_java:neptunium" }
@@ -746,14 +753,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
-			rewards: [{
-				id: "1235D3BDE85C3D85"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "21DABB76D7E59FD2"
+			rewards: [{
+				id: "0DC5B5868C82C478"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "488DBA74E12143A3"
 				item: { count: 1, id: "crystalcraft_unlimited_java:nickel" }
@@ -761,14 +768,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-			rewards: [{
-				id: "0DC5B5868C82C478"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "5A36DF610A7AD9CA"
+			rewards: [{
+				id: "5E02C057757B02C0"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "54B1334B8FB8F8DA"
 				item: { count: 1, id: "crystalcraft_unlimited_java:niobium_ingot" }
@@ -776,14 +783,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
-			rewards: [{
-				id: "5E02C057757B02C0"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "58A8BE4B2B742FAF"
+			rewards: [{
+				id: "3E3B0C252A59134D"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "6A5738DF5C38E229"
 				item: { count: 1, id: "crystalcraft_unlimited_java:nordic_gold" }
@@ -791,14 +798,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
-			rewards: [{
-				id: "3E3B0C252A59134D"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "381E8CFD9A8939D4"
+			rewards: [{
+				id: "43DF4D3FC956C158"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "3627C25C17D72BCC"
 				item: { count: 1, id: "crystalcraft_unlimited_java:orichalcum" }
@@ -806,14 +813,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
-			rewards: [{
-				id: "43DF4D3FC956C158"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "5648016B53E468FA"
+			rewards: [{
+				id: "19E43231CD6D5E76"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "21E0C454082B7673"
 				item: { count: 1, id: "crystalcraft_unlimited_java:osmium" }
@@ -821,14 +828,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
-			rewards: [{
-				id: "19E43231CD6D5E76"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "0DCD521E3CDDA32A"
+			rewards: [{
+				id: "61489B96A070440B"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "76D4FEC7CB876C74"
 				item: { count: 1, id: "crystalcraft_unlimited_java:palintinium" }
@@ -836,14 +843,14 @@
 			}]
 			x: -8.0d
 			y: 1.6d
-			rewards: [{
-				id: "61489B96A070440B"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "2CC567B1CD9A24A6"
+			rewards: [{
+				id: "4513DB0A22135E50"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "38178B92AB129B6D"
 				item: { count: 1, id: "crystalcraft_unlimited_java:palladium" }
@@ -851,14 +858,14 @@
 			}]
 			x: -6.0d
 			y: 1.6d
-			rewards: [{
-				id: "4513DB0A22135E50"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "4B6D5DDF3DA647E7"
+			rewards: [{
+				id: "471F49E2449E1FAC"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "421D4A1E63D54AEA"
 				item: { count: 1, id: "crystalcraft_unlimited_java:pelenium" }
@@ -866,14 +873,14 @@
 			}]
 			x: -4.0d
 			y: 1.6d
-			rewards: [{
-				id: "471F49E2449E1FAC"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3B99324C100F082B"
+			rewards: [{
+				id: "42999D417594B563"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "3729A16E7EC5CA46"
 				item: { count: 1, id: "crystalcraft_unlimited_java:pewter" }
@@ -881,14 +888,14 @@
 			}]
 			x: -2.0d
 			y: 1.6d
-			rewards: [{
-				id: "42999D417594B563"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "3E34956C58B07391"
+			rewards: [{
+				id: "3C8CBD12B1F89D86"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0CE00866D8B08BA9"
 				item: { count: 1, id: "crystalcraft_unlimited_java:platinum" }
@@ -896,14 +903,14 @@
 			}]
 			x: 0.0d
 			y: 1.6d
-			rewards: [{
-				id: "3C8CBD12B1F89D86"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2728D7856A6F5B29"
+			rewards: [{
+				id: "0414FB61296D7D94"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7276271FF4B2C89D"
 				item: { count: 1, id: "crystalcraft_unlimited_java:plutonium" }
@@ -911,14 +918,14 @@
 			}]
 			x: 2.0d
 			y: 1.6d
-			rewards: [{
-				id: "0414FB61296D7D94"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "61DB14A8C41BF701"
+			rewards: [{
+				id: "1E326F080F2EFEAE"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "5475F990972714B6"
 				item: { count: 1, id: "crystalcraft_unlimited_java:pottasium_ingot" }
@@ -926,14 +933,14 @@
 			}]
 			x: 4.0d
 			y: 1.6d
-			rewards: [{
-				id: "1E326F080F2EFEAE"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "47BD79A8A4F0F436"
+			rewards: [{
+				id: "48045E3C2D777DC2"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "52C888B7A6522BD8"
 				item: { count: 1, id: "crystalcraft_unlimited_java:purple_gold" }
@@ -941,14 +948,14 @@
 			}]
 			x: 6.0d
 			y: 1.6d
-			rewards: [{
-				id: "48045E3C2D777DC2"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "50F2481623C9835D"
+			rewards: [{
+				id: "514694207F6D781C"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "0D35D71745DE913B"
 				item: { count: 1, id: "crystalcraft_unlimited_java:pyrite" }
@@ -956,14 +963,14 @@
 			}]
 			x: 8.0d
 			y: 1.6d
-			rewards: [{
-				id: "514694207F6D781C"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "74E727AA14F9CA02"
+			rewards: [{
+				id: "593ADEAF9BC0546E"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "541DC9E0C8E04CA4"
 				item: { count: 1, id: "crystalcraft_unlimited_java:quicksilver" }
@@ -971,14 +978,14 @@
 			}]
 			x: -8.0d
 			y: 3.2d
-			rewards: [{
-				id: "593ADEAF9BC0546E"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "57365192053CFBBA"
+			rewards: [{
+				id: "5C9C3ADF49353FE0"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "5CF19E0A4C7857DC"
 				item: { count: 1, id: "crystalcraft_unlimited_java:radium" }
@@ -986,14 +993,14 @@
 			}]
 			x: -6.0d
 			y: 3.2d
-			rewards: [{
-				id: "5C9C3ADF49353FE0"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "0080612125D4D310"
+			rewards: [{
+				id: "7B25EF208354EEBB"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2DF7250CE56D86D2"
 				item: { count: 1, id: "crystalcraft_unlimited_java:rene_41" }
@@ -1001,14 +1008,14 @@
 			}]
 			x: -4.0d
 			y: 3.2d
-			rewards: [{
-				id: "7B25EF208354EEBB"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "0AF856CD389255B7"
+			rewards: [{
+				id: "3CA8298ED075C446"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "540950C8D1B729F4"
 				item: { count: 1, id: "crystalcraft_unlimited_java:rhodium" }
@@ -1016,14 +1023,14 @@
 			}]
 			x: -2.0d
 			y: 3.2d
-			rewards: [{
-				id: "3CA8298ED075C446"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5FA1DE42E82A02F1"
+			rewards: [{
+				id: "7FC658238A515277"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "4A11A177E23D2B9A"
 				item: { count: 1, id: "crystalcraft_unlimited_java:rose_gold" }
@@ -1031,14 +1038,14 @@
 			}]
 			x: 0.0d
 			y: 3.2d
-			rewards: [{
-				id: "7FC658238A515277"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "4393AD7BA65135EB"
+			rewards: [{
+				id: "2FB14A7D16854128"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "4BFADFA54DE64FAE"
 				item: { count: 1, id: "crystalcraft_unlimited_java:ruthenium" }
@@ -1046,14 +1053,14 @@
 			}]
 			x: 2.0d
 			y: 3.2d
-			rewards: [{
-				id: "2FB14A7D16854128"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "4D0CB6BB783D4F16"
+			rewards: [{
+				id: "63504C8C64F7F248"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "352B4AC3CC891983"
 				item: { count: 1, id: "crystalcraft_unlimited_java:scandium_ingot" }
@@ -1061,14 +1068,14 @@
 			}]
 			x: 4.0d
 			y: 3.2d
-			rewards: [{
-				id: "63504C8C64F7F248"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "37404BCBD61D6892"
+			rewards: [{
+				id: "67C9655BC2BAD587"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2CAD508E0FF6919E"
 				item: { count: 1, id: "crystalcraft_unlimited_java:seaborgium" }
@@ -1076,14 +1083,14 @@
 			}]
 			x: 6.0d
 			y: 3.2d
-			rewards: [{
-				id: "67C9655BC2BAD587"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3AF1E7D6A3BDF5CE"
+			rewards: [{
+				id: "445C7F4FFF3407BE"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "26CB31BEA4192E2D"
 				item: { count: 1, id: "crystalcraft_unlimited_java:silicium" }
@@ -1091,14 +1098,14 @@
 			}]
 			x: 8.0d
 			y: 3.2d
-			rewards: [{
-				id: "445C7F4FFF3407BE"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1018D1A7B7055215"
+			rewards: [{
+				id: "3A1A5D761DF032AC"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "243E2B416AD767BB"
 				item: { count: 1, id: "crystalcraft_unlimited_java:silver" }
@@ -1106,14 +1113,14 @@
 			}]
 			x: -8.0d
 			y: 4.8d
-			rewards: [{
-				id: "3A1A5D761DF032AC"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "1404A849F12DE6C4"
+			rewards: [{
+				id: "3B1B44909A92B6B1"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "4BC178E6617470B6"
 				item: { count: 1, id: "crystalcraft_unlimited_java:stainless_steel" }
@@ -1121,14 +1128,14 @@
 			}]
 			x: -6.0d
 			y: 4.8d
-			rewards: [{
-				id: "3B1B44909A92B6B1"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "00394B9DA2DD0A60"
+			rewards: [{
+				id: "25B08D4546849214"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7253E94BFB717E85"
 				item: { count: 1, id: "crystalcraft_unlimited_java:steel" }
@@ -1136,14 +1143,14 @@
 			}]
 			x: -4.0d
 			y: 4.8d
-			rewards: [{
-				id: "25B08D4546849214"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "1190C4EABD4BA5A6"
+			rewards: [{
+				id: "03051904712F45FC"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7324A3DD5ECC12EF"
 				item: { count: 1, id: "crystalcraft_unlimited_java:stellite" }
@@ -1151,14 +1158,14 @@
 			}]
 			x: -2.0d
 			y: 4.8d
-			rewards: [{
-				id: "03051904712F45FC"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "255B4A11B48D3503"
+			rewards: [{
+				id: "54D9B74DE275ED5F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "1645F90B28E93310"
 				item: { count: 1, id: "crystalcraft_unlimited_java:tantalum" }
@@ -1166,14 +1173,14 @@
 			}]
 			x: 0.0d
 			y: 4.8d
-			rewards: [{
-				id: "54D9B74DE275ED5F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "463D206FA65DC423"
+			rewards: [{
+				id: "2ABFBF9A7EF3E5C5"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "29FBACB91A05DEE5"
 				item: { count: 1, id: "crystalcraft_unlimited_java:technetium" }
@@ -1181,14 +1188,14 @@
 			}]
 			x: 2.0d
 			y: 4.8d
-			rewards: [{
-				id: "2ABFBF9A7EF3E5C5"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3119C907D9A79BD0"
+			rewards: [{
+				id: "5FC26634FEA69416"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "2DBD61E4D54F2BFC"
 				item: { count: 1, id: "crystalcraft_unlimited_java:thorium_ingot" }
@@ -1196,14 +1203,14 @@
 			}]
 			x: 4.0d
 			y: 4.8d
-			rewards: [{
-				id: "5FC26634FEA69416"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5F54F817B3C43BF6"
+			rewards: [{
+				id: "610450494F6F9663"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "1F08AE4217F9CBF3"
 				item: { count: 1, id: "crystalcraft_unlimited_java:tin" }
@@ -1211,14 +1218,14 @@
 			}]
 			x: 6.0d
 			y: 4.8d
-			rewards: [{
-				id: "610450494F6F9663"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "28C5D8233909CCAC"
+			rewards: [{
+				id: "5FD452B4641093CC"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "537B4B22745720CC"
 				item: { count: 1, id: "crystalcraft_unlimited_java:titanium" }
@@ -1226,14 +1233,14 @@
 			}]
 			x: 8.0d
 			y: 4.8d
-			rewards: [{
-				id: "5FD452B4641093CC"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "21A0DDDBD5CD799D"
+			rewards: [{
+				id: "686122FC32F78201"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "64F61A008D826CA3"
 				item: { count: 1, id: "crystalcraft_unlimited_java:titanium_alloy" }
@@ -1241,14 +1248,14 @@
 			}]
 			x: -8.0d
 			y: 6.4d
-			rewards: [{
-				id: "686122FC32F78201"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "776EBEA5307FEAFC"
+			rewards: [{
+				id: "687CFA91BB0F8399"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "1AED9DA593DC72DF"
 				item: { count: 1, id: "crystalcraft_unlimited_java:tungsten" }
@@ -1256,14 +1263,14 @@
 			}]
 			x: -6.0d
 			y: 6.4d
-			rewards: [{
-				id: "687CFA91BB0F8399"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "57C09978F4C3FD5E"
+			rewards: [{
+				id: "59893D54E31F7E3F"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "106B6C57227EAE06"
 				item: { count: 1, id: "crystalcraft_unlimited_java:unoptanium" }
@@ -1271,14 +1278,14 @@
 			}]
 			x: -4.0d
 			y: 6.4d
-			rewards: [{
-				id: "59893D54E31F7E3F"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "4202709484EB4941"
+			rewards: [{
+				id: "252F2E90D4EA8C79"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1E6484AF07D15FA9"
 				item: { count: 1, id: "crystalcraft_unlimited_java:uranium" }
@@ -1286,14 +1293,14 @@
 			}]
 			x: -2.0d
 			y: 6.4d
-			rewards: [{
-				id: "252F2E90D4EA8C79"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "24129AFF2381F0A4"
+			rewards: [{
+				id: "67B3554E54AF36F3"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5D6624F60F58BF31"
 				item: { count: 1, id: "crystalcraft_unlimited_java:vanadium_ingot" }
@@ -1301,14 +1308,14 @@
 			}]
 			x: 0.0d
 			y: 6.4d
-			rewards: [{
-				id: "67B3554E54AF36F3"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "5AA264319CF057CE"
+			rewards: [{
+				id: "0FA46F5ED777B648"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "6D8AB1A1015DFAEC"
 				item: { count: 1, id: "crystalcraft_unlimited_java:withered_steel" }
@@ -1316,14 +1323,14 @@
 			}]
 			x: 2.0d
 			y: 6.4d
-			rewards: [{
-				id: "0FA46F5ED777B648"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "1094CEC1B003CD43"
+			rewards: [{
+				id: "604DDA7D054B72D6"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "5AFA54B6D70C6102"
 				item: { count: 1, id: "crystalcraft_unlimited_java:xernium" }
@@ -1331,14 +1338,14 @@
 			}]
 			x: 4.0d
 			y: 6.4d
-			rewards: [{
-				id: "604DDA7D054B72D6"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5D8430F451EB1311"
+			rewards: [{
+				id: "4EFE9EE6DDA5103C"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "63E5000C739CBBD2"
 				item: { count: 1, id: "crystalcraft_unlimited_java:yttrium_ingot" }
@@ -1346,14 +1353,14 @@
 			}]
 			x: 6.0d
 			y: 6.4d
-			rewards: [{
-				id: "4EFE9EE6DDA5103C"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "74BB4EF38C55C854"
+			rewards: [{
+				id: "7513C15D874320E7"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "5212B318E4171E2E"
 				item: { count: 1, id: "crystalcraft_unlimited_java:yurium" }
@@ -1361,14 +1368,14 @@
 			}]
 			x: 8.0d
 			y: 6.4d
-			rewards: [{
-				id: "7513C15D874320E7"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "49BF1A8CEA64B64F"
+			rewards: [{
+				id: "0D169ACBFC1D0C20"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "4354E364408AEB2D"
 				item: { count: 1, id: "crystalcraft_unlimited_java:zamak" }
@@ -1376,14 +1383,14 @@
 			}]
 			x: -8.0d
 			y: 8.0d
-			rewards: [{
-				id: "0D169ACBFC1D0C20"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "6FB216C4500C0616"
+			rewards: [{
+				id: "578F8352EFAC9407"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "34AD9D96BC47DDBF"
 				item: { count: 1, id: "crystalcraft_unlimited_java:zinc" }
@@ -1391,14 +1398,14 @@
 			}]
 			x: -6.0d
 			y: 8.0d
-			rewards: [{
-				id: "578F8352EFAC9407"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "7F897C9C5ED60A3E"
+			rewards: [{
+				id: "2C5C51A57AC23950"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "4C28C6D684DB53DF"
 				item: { count: 1, id: "crystalcraft_unlimited_java:zircaloy" }
@@ -1406,14 +1413,14 @@
 			}]
 			x: -4.0d
 			y: 8.0d
-			rewards: [{
-				id: "2C5C51A57AC23950"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "0EEFBF71169378E5"
+			rewards: [{
+				id: "34279F56E2C0176B"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "25BD406DC2DE82ED"
 				item: { count: 1, id: "crystalcraft_unlimited_java:zirconium_ingot" }
@@ -1421,11 +1428,6 @@
 			}]
 			x: -2.0d
 			y: 8.0d
-			rewards: [{
-				id: "34279F56E2C0176B"
-				type: "xp"
-				xp: 13
-			}]
 		}
 	]
 }

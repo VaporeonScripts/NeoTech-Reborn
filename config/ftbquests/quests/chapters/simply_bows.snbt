@@ -1,0 +1,606 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "simply_bows"
+	group: "56A66C57DE55E953"
+	icon: {
+		id: "simplybows:echo_bow/echo_bow"
+	}
+	id: "2A364871C65CA4B0"
+	images: [{
+		height: 3.8d
+		id: "37EA95B8C465D8F6"
+		image: "neotechreborn:textures/quests/simply_bows_title.png"
+		rotation: 0.0d
+		width: 16.8d
+		x: 0.0d
+		y: -4.1d
+	}]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1CCA0563853094F9"
+			rewards: [
+				{
+					count: 16
+					id: "7FA752FF5992109D"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "592DA32D11813C87"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "6BE8A77EC9119856"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7EAF47282DB6BB95"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "28216A3B15B275B8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "3BDAF60B5C768FB8"
+				item: { count: 1, id: "simplybows:vine_bow/vine_bow" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.2d
+		}
+		{
+			id: "403DD20082C75995"
+			rewards: [
+				{
+					count: 16
+					id: "27BF052E1040A5C0"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2FA5049E0D29E635"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "7558A57706075F92"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4B362488A3255D73"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "118919A2BB57DE26"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "23F3341B08666B0A"
+				item: { count: 1, id: "simplybows:ice_bow/ice_bow" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.2d
+		}
+		{
+			id: "2DC51405FB7C06A9"
+			rewards: [
+				{
+					count: 16
+					id: "26212D989920089E"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "635A36574C6CA59C"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "3AEA90DC0B978075"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7215DB188A2C9DA2"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "3F0E6F88A73CC4C2"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "3013BE33F099BAFB"
+				item: { count: 1, id: "simplybows:bubble_bow/bubble_bow" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.2d
+		}
+		{
+			id: "73C0B63ACBBD62B6"
+			rewards: [
+				{
+					count: 16
+					id: "36DB2E540D40C27F"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "141EED2AC9C8C4E4"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "65F7C77BD1D4070F"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6E51FB6EE08C7993"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "69EAF5D4419875C8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "52591FCDC5BDCF43"
+				item: { count: 1, id: "simplybows:bee_bow/bee_bow" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.2d
+		}
+		{
+			id: "391AA2723C57A414"
+			rewards: [
+				{
+					count: 16
+					id: "3542AFA823D5D2EA"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "69AA9EDA4B63BBD9"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "5235BBBED50CE1D4"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3597DF1CD2438AC8"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "5D9BDCC1B203265B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "6A6545B47795F93B"
+				item: { count: 1, id: "simplybows:blossom_bow/blossom_bow" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.2d
+		}
+		{
+			id: "5BB0E01A36B31EF3"
+			rewards: [
+				{
+					count: 16
+					id: "75664AA5E1AFEC5E"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7F5B1820661C8E56"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "41B6F10A0BEEE24E"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7E7A4A378DE282A7"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "2F5231C432E4EE8F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "10FC432B296D0CDB"
+				item: { count: 1, id: "simplybows:earth_bow/earth_bow" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.2d
+		}
+		{
+			id: "3639E3D71362111A"
+			rewards: [
+				{
+					count: 2
+					id: "5CD6FAA8A226A17F"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_supremacy"
+					}
+					type: "item"
+				}
+				{
+					id: "13F16F5644556AF0"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5BDB939FAA3B865B"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1460754F114B731F"
+					item: {
+						count: 1
+						id: "relics:relic_experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "504697AB59B146F7"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "5E9EE28E79EBA0AF"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "68B18B6F18592F64"
+				item: { count: 1, id: "simplybows:echo_bow/echo_bow" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.2d
+		}
+		{
+			id: "35B931AAE3DBC398"
+			rewards: [
+				{
+					count: 12
+					id: "7322666BD366047C"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "128866A2C4F14C1E"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "4529CFEC31413BBA"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				id: "4B59169F69F3B57C"
+				item: { count: 1, id: "simplybows:upgrades/enchanted_bow_string" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.2d
+		}
+		{
+			id: "78B133DF2A0ED4EB"
+			rewards: [
+				{
+					count: 12
+					id: "35FF5092E4DE3055"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2A48AF6815DDCDAE"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "1FB7E05F6759D951"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				id: "2263619319129FF2"
+				item: { count: 1, id: "simplybows:upgrades/reinforced_bow_frame" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.2d
+		}
+		{
+			id: "5109F193DAEF9AAE"
+			rewards: [
+				{
+					count: 12
+					id: "60DD49385CA08BD1"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "55BB59F553E3C39A"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "6238A15F65E2D2F6"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				id: "758F327EA2DB404F"
+				item: { count: 1, id: "simplybows:upgrades/rune_etching_pain" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.2d
+		}
+		{
+			id: "785CBD9B6FD9DB1D"
+			rewards: [
+				{
+					count: 12
+					id: "75878F7A16A3AEFC"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "45A3E69CBCF3AD36"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "55A6FF78C9FF4126"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				id: "6E47A9932D38D721"
+				item: { count: 1, id: "simplybows:upgrades/rune_etching_grace" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.2d
+		}
+		{
+			id: "6DD112359473E7CD"
+			rewards: [
+				{
+					count: 12
+					id: "5DB34AA08BF23F24"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "31F0BFF70F7CF50A"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "30BFB758BA81B4BC"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				id: "5088E5642E55BEB8"
+				item: { count: 1, id: "simplybows:upgrades/rune_etching_bounty" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.2d
+		}
+		{
+			id: "7A1849BAFE4DBF14"
+			rewards: [
+				{
+					count: 12
+					id: "254B5AA7D883E9D3"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "26410FEBCB0C5684"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "6E366A458D97FE23"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				id: "6959F61BCF5B817E"
+				item: { count: 1, id: "simplybows:upgrades/rune_etching_chaos" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.2d
+		}
+	]
+}

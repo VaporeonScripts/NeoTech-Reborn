@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "lenders_delight"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "lendersdelight:maledictus_heart_stew" }
+	icon: {
+		id: "lendersdelight:maledictus_heart_stew"
+	}
 	id: "444354E9972C01F3"
 	images: [{
 		height: 3.45d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -8.44d
 	}]
-	order_index: 21
+	order_index: 19
 	quest_links: [ ]
 	quests: [
 		{
 			id: "3302277F2AEEB25F"
+			rewards: [{
+				id: "3AEFF7C2A77A542D"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "5E4DC2B3BA3952A2"
 				item: { count: 1, id: "lendersdelight:amethyst_crab_meat_slice" }
@@ -26,14 +33,14 @@
 			}]
 			x: -8.0d
 			y: -5.6d
-			rewards: [{
-				id: "3AEFF7C2A77A542D"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "796424E32CF661A4"
+			rewards: [{
+				id: "1B17F0664694C195"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "4C59990CF8448E43"
 				item: { count: 1, id: "lendersdelight:berserker" }
@@ -41,14 +48,14 @@
 			}]
 			x: -6.0d
 			y: -5.6d
-			rewards: [{
-				id: "1B17F0664694C195"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "692203301D99290B"
+			rewards: [{
+				id: "195F757A8B505056"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "43428A721C0A0E26"
 				item: { count: 1, id: "lendersdelight:cindaria_hat" }
@@ -56,14 +63,14 @@
 			}]
 			x: -4.0d
 			y: -5.6d
-			rewards: [{
-				id: "195F757A8B505056"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "791C895DDC4B9150"
+			rewards: [{
+				id: "6D108DADB37856D7"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "28E21EFD84ECD10A"
 				item: { count: 1, id: "lendersdelight:cooked_amethyst_crab_meat" }
@@ -71,14 +78,14 @@
 			}]
 			x: -2.0d
 			y: -5.6d
-			rewards: [{
-				id: "6D108DADB37856D7"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "514D89E0E6C2D78E"
+			rewards: [{
+				id: "09C22011265F42A3"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "1A5AF58B78BFEF72"
 				item: { count: 1, id: "lendersdelight:cooked_amethyst_crab_meat_slice" }
@@ -86,14 +93,14 @@
 			}]
 			x: 0.0d
 			y: -5.6d
-			rewards: [{
-				id: "09C22011265F42A3"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "54A3439B17E443D7"
+			rewards: [{
+				id: "5E0ED0732F0AD283"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "5481C513C9BC3DAD"
 				item: { count: 1, id: "lendersdelight:cooked_berserker" }
@@ -101,14 +108,14 @@
 			}]
 			x: 2.0d
 			y: -5.6d
-			rewards: [{
-				id: "5E0ED0732F0AD283"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "2AB154B68579FC24"
+			rewards: [{
+				id: "0E86D89F79CCEC68"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "6D0A552A9D0B6B74"
 				item: { count: 1, id: "lendersdelight:cooked_coral_golem_meat" }
@@ -116,14 +123,14 @@
 			}]
 			x: 4.0d
 			y: -5.6d
-			rewards: [{
-				id: "0E86D89F79CCEC68"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "71B3029D5C4808EF"
+			rewards: [{
+				id: "7C393AF811C387AF"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "6773EFCA76934AE9"
 				item: { count: 1, id: "lendersdelight:cooked_crab_legs" }
@@ -131,14 +138,14 @@
 			}]
 			x: 6.0d
 			y: -5.6d
-			rewards: [{
-				id: "7C393AF811C387AF"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "2FEE6C15C221BC2F"
+			rewards: [{
+				id: "6C56EDC2365CFFCF"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "673490D136A75E5C"
 				item: { count: 1, id: "lendersdelight:cooked_ender_golem_meat" }
@@ -146,14 +153,14 @@
 			}]
 			x: 8.0d
 			y: -5.6d
-			rewards: [{
-				id: "6C56EDC2365CFFCF"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "338FD1BBD5AB2200"
+			rewards: [{
+				id: "533F50D90D34B272"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "3E0AB25F1FC88F08"
 				item: { count: 1, id: "lendersdelight:cooked_koboleton_meat" }
@@ -161,14 +168,14 @@
 			}]
 			x: -8.0d
 			y: -4.0d
-			rewards: [{
-				id: "533F50D90D34B272"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "41C7E82C364BFC38"
+			rewards: [{
+				id: "391EC1842FC52E00"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "30755F08E513D964"
 				item: { count: 1, id: "lendersdelight:cooked_leviathan" }
@@ -176,14 +183,14 @@
 			}]
 			x: -6.0d
 			y: -4.0d
-			rewards: [{
-				id: "391EC1842FC52E00"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "60E2A204D3CB633F"
+			rewards: [{
+				id: "402B5A5946B230D8"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "59BEE84EB4887A84"
 				item: { count: 1, id: "lendersdelight:cooked_lionfish" }
@@ -191,14 +198,14 @@
 			}]
 			x: -4.0d
 			y: -4.0d
-			rewards: [{
-				id: "402B5A5946B230D8"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "6C4F212E26919211"
+			rewards: [{
+				id: "7927573BFFEDC83F"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2BB65017C0B60D7F"
 				item: { count: 1, id: "lendersdelight:cooked_netherite_monstrosity_meat" }
@@ -206,14 +213,14 @@
 			}]
 			x: -2.0d
 			y: -4.0d
-			rewards: [{
-				id: "7927573BFFEDC83F"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "46A783DFC8F32F73"
+			rewards: [{
+				id: "731506A2CD1734B0"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "53C7CD1EDB5D5095"
 				item: { count: 1, id: "lendersdelight:coral_chunk_red_slice" }
@@ -221,14 +228,14 @@
 			}]
 			x: 0.0d
 			y: -4.0d
-			rewards: [{
-				id: "731506A2CD1734B0"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "35DD5FF0348D636C"
+			rewards: [{
+				id: "1E1684B9A097FBD8"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "13C2BE711E8DF935"
 				item: { count: 1, id: "lendersdelight:coral_golem_meat" }
@@ -236,14 +243,14 @@
 			}]
 			x: 2.0d
 			y: -4.0d
-			rewards: [{
-				id: "1E1684B9A097FBD8"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "624D10D0A614457A"
+			rewards: [{
+				id: "61E7059C0DA6A932"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "1D81DD77191083CC"
 				item: { count: 1, id: "lendersdelight:crab_legs" }
@@ -251,14 +258,14 @@
 			}]
 			x: 4.0d
 			y: -4.0d
-			rewards: [{
-				id: "61E7059C0DA6A932"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5F37E77D88EAB8C3"
+			rewards: [{
+				id: "00D051606E277DF9"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "04146DE535B58EE9"
 				item: { count: 1, id: "lendersdelight:crystallized_coral_pie_slice" }
@@ -266,14 +273,14 @@
 			}]
 			x: 6.0d
 			y: -4.0d
-			rewards: [{
-				id: "00D051606E277DF9"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "2AC2029898FC6266"
+			rewards: [{
+				id: "5FB6997204EF26B8"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "2BCA122EA41F95C9"
 				item: { count: 1, id: "lendersdelight:deepling_meat" }
@@ -281,14 +288,14 @@
 			}]
 			x: 8.0d
 			y: -4.0d
-			rewards: [{
-				id: "5FB6997204EF26B8"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3B01A3A2C63EC926"
+			rewards: [{
+				id: "7124A9CE17C892E8"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "6F9E501E143A5A67"
 				item: { count: 1, id: "lendersdelight:ender_golem_meat" }
@@ -296,14 +303,14 @@
 			}]
 			x: -8.0d
 			y: -2.4d
-			rewards: [{
-				id: "7124A9CE17C892E8"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "7D2CD6CADA3ABC49"
+			rewards: [{
+				id: "15EA08113CB3B0E4"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "5C720681171A9471"
 				item: { count: 1, id: "lendersdelight:ender_guardian_crystal" }
@@ -311,14 +318,14 @@
 			}]
 			x: -6.0d
 			y: -2.4d
-			rewards: [{
-				id: "15EA08113CB3B0E4"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "56EC815791CCEAFD"
+			rewards: [{
+				id: "2F63F7C5CCB97C2F"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "411BA9CE73A34FC6"
 				item: { count: 1, id: "lendersdelight:fried_abyssal_egg" }
@@ -326,14 +333,14 @@
 			}]
 			x: -4.0d
 			y: -2.4d
-			rewards: [{
-				id: "2F63F7C5CCB97C2F"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "373C0B4F234FD948"
+			rewards: [{
+				id: "44A8851941648ABF"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "3BC92C5F66298DE2"
 				item: { count: 1, id: "lendersdelight:hippocamtus" }
@@ -341,14 +348,14 @@
 			}]
 			x: -2.0d
 			y: -2.4d
-			rewards: [{
-				id: "44A8851941648ABF"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "77B99384E1EE0AE7"
+			rewards: [{
+				id: "0EEE07F2811C03B4"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7880D0F283F15C76"
 				item: { count: 1, id: "lendersdelight:ignis" }
@@ -356,14 +363,14 @@
 			}]
 			x: 0.0d
 			y: -2.4d
-			rewards: [{
-				id: "0EEE07F2811C03B4"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "67A1265DFF36E2B1"
+			rewards: [{
+				id: "76637A3E9FBCE02A"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "05FFCAF5328BF9FF"
 				item: { count: 1, id: "lendersdelight:koboleton_meat" }
@@ -371,14 +378,14 @@
 			}]
 			x: 2.0d
 			y: -2.4d
-			rewards: [{
-				id: "76637A3E9FBCE02A"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "0C649B067052A7C6"
+			rewards: [{
+				id: "6C61816147FC370D"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "6B302239C5C1CBBD"
 				item: { count: 1, id: "lendersdelight:leviathan" }
@@ -386,14 +393,14 @@
 			}]
 			x: 4.0d
 			y: -2.4d
-			rewards: [{
-				id: "6C61816147FC370D"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "2FFC20FE45616965"
+			rewards: [{
+				id: "20B1BD1508737E13"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "4255A6DC86168721"
 				item: { count: 1, id: "lendersdelight:lionfish_slice" }
@@ -401,14 +408,14 @@
 			}]
 			x: 6.0d
 			y: -2.4d
-			rewards: [{
-				id: "20B1BD1508737E13"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3DEF4CE8E90554E4"
+			rewards: [{
+				id: "0650ADCBAC082234"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "132094BD800CB08B"
 				item: { count: 1, id: "lendersdelight:maledictus_heart" }
@@ -416,14 +423,14 @@
 			}]
 			x: 8.0d
 			y: -2.4d
-			rewards: [{
-				id: "0650ADCBAC082234"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3DFD63DED36811BF"
+			rewards: [{
+				id: "45165E7FA71630AB"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "125C4EDD17A52C48"
 				item: { count: 1, id: "lendersdelight:maledictus_heart_slice" }
@@ -431,14 +438,14 @@
 			}]
 			x: -8.0d
 			y: -0.8d
-			rewards: [{
-				id: "45165E7FA71630AB"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "2596FBB7396C5B1F"
+			rewards: [{
+				id: "60E4FFEC89935464"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "23117F591567D0BC"
 				item: { count: 1, id: "lendersdelight:netherite_monstrosity_meat" }
@@ -446,14 +453,14 @@
 			}]
 			x: -6.0d
 			y: -0.8d
-			rewards: [{
-				id: "60E4FFEC89935464"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "5DC38030EB97A47E"
+			rewards: [{
+				id: "6C1155F0B6C7DBA0"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "7260C3783923E74F"
 				item: { count: 1, id: "lendersdelight:raw_brute_deepling_meat" }
@@ -461,14 +468,14 @@
 			}]
 			x: -4.0d
 			y: -0.8d
-			rewards: [{
-				id: "6C1155F0B6C7DBA0"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "586796CEDC88B1B8"
+			rewards: [{
+				id: "185A2573CBAE8175"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "56DDD529104BFB11"
 				item: { count: 1, id: "lendersdelight:raw_deepling_meat" }
@@ -476,14 +483,14 @@
 			}]
 			x: -2.0d
 			y: -0.8d
-			rewards: [{
-				id: "185A2573CBAE8175"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5CC0F6A3CFA1014D"
+			rewards: [{
+				id: "21E7A1DC832FFD52"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2020C892D636A126"
 				item: { count: 1, id: "lendersdelight:raw_warlock_deepling_meat" }
@@ -491,14 +498,14 @@
 			}]
 			x: 0.0d
 			y: -0.8d
-			rewards: [{
-				id: "21E7A1DC832FFD52"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "1C8D53EA7E9A3E6B"
+			rewards: [{
+				id: "3EBE1AB8A5746D7D"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "674F90012FD91167"
 				item: { count: 1, id: "lendersdelight:scylla_snake" }
@@ -506,14 +513,14 @@
 			}]
 			x: 2.0d
 			y: -0.8d
-			rewards: [{
-				id: "3EBE1AB8A5746D7D"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "69ADCB90E97118A8"
+			rewards: [{
+				id: "2BFAD42F67FAEF90"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2E35D7B9A7C3D393"
 				item: { count: 1, id: "lendersdelight:symbiocto_tentacle" }
@@ -521,14 +528,14 @@
 			}]
 			x: 4.0d
 			y: -0.8d
-			rewards: [{
-				id: "2BFAD42F67FAEF90"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "65B9AB5874BE4876"
+			rewards: [{
+				id: "3C86446C7C36220E"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "6C572065FB691EA6"
 				item: { count: 1, id: "lendersdelight:urchinkin" }
@@ -536,14 +543,14 @@
 			}]
 			x: 6.0d
 			y: -0.8d
-			rewards: [{
-				id: "3C86446C7C36220E"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "60D261DBFCDBC1C0"
+			rewards: [{
+				id: "3E6E67A08E09CE04"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "23D4CA9610DADB50"
 				item: { count: 1, id: "lendersdelight:watcher_heart" }
@@ -551,14 +558,14 @@
 			}]
 			x: 8.0d
 			y: -0.8d
-			rewards: [{
-				id: "3E6E67A08E09CE04"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "59081CAAE4E35B48"
+			rewards: [{
+				id: "5F0857E0814D46E1"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "709DC78463114FBA"
 				item: { count: 1, id: "lendersdelight:abyssal_knife" }
@@ -566,14 +573,14 @@
 			}]
 			x: -8.0d
 			y: 0.8d
-			rewards: [{
-				id: "5F0857E0814D46E1"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "3A1E615F31B09AF3"
+			rewards: [{
+				id: "4CC9E6D584549C3B"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "75BFC3E62C7FBAEB"
 				item: { count: 1, id: "lendersdelight:amethyst_crab_meat_stick" }
@@ -581,14 +588,14 @@
 			}]
 			x: -6.0d
 			y: 0.8d
-			rewards: [{
-				id: "4CC9E6D584549C3B"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "0D46551F5A941EA7"
+			rewards: [{
+				id: "0DB1DE54033A16FA"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "58CEB4F928E30931"
 				item: { count: 1, id: "lendersdelight:amethyst_crab_sandwich" }
@@ -596,14 +603,14 @@
 			}]
 			x: -4.0d
 			y: 0.8d
-			rewards: [{
-				id: "0DB1DE54033A16FA"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "22D0B6EA2EF42A60"
+			rewards: [{
+				id: "24BEF35B31121EE1"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "15F1EF2994E94057"
 				item: { count: 1, id: "lendersdelight:ancient_knife" }
@@ -611,14 +618,14 @@
 			}]
 			x: -2.0d
 			y: 0.8d
-			rewards: [{
-				id: "24BEF35B31121EE1"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "51D5BC4E92B52B8B"
+			rewards: [{
+				id: "44B1D0534173DE45"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "3E2B60532775BA75"
 				item: { count: 1, id: "lendersdelight:berserker_stick" }
@@ -626,14 +633,14 @@
 			}]
 			x: 0.0d
 			y: 0.8d
-			rewards: [{
-				id: "44B1D0534173DE45"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "2CD46080DAE6C969"
+			rewards: [{
+				id: "2AAF3F4F451323FE"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "452FCC6CEEE7A4FE"
 				item: { count: 1, id: "lendersdelight:black_steel_knife" }
@@ -641,14 +648,14 @@
 			}]
 			x: 2.0d
 			y: 0.8d
-			rewards: [{
-				id: "2AAF3F4F451323FE"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "061C7B1B566D5379"
+			rewards: [{
+				id: "0F9B8B3F9540757B"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "4E3C4157FA69342B"
 				item: { count: 1, id: "lendersdelight:coral_and_void" }
@@ -656,14 +663,14 @@
 			}]
 			x: 4.0d
 			y: 0.8d
-			rewards: [{
-				id: "0F9B8B3F9540757B"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4932C57B71517F8C"
+			rewards: [{
+				id: "0D683A01AD55A502"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "7D12491D2F629E25"
 				item: { count: 1, id: "lendersdelight:coral_chunk_sandwich" }
@@ -671,14 +678,14 @@
 			}]
 			x: 6.0d
 			y: 0.8d
-			rewards: [{
-				id: "0D683A01AD55A502"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "08477F91F471127D"
+			rewards: [{
+				id: "1AD06B2C4931CE75"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "55CBA9B53E6F02E0"
 				item: { count: 1, id: "lendersdelight:crystallized_coral_pie" }
@@ -686,14 +693,14 @@
 			}]
 			x: 8.0d
 			y: 0.8d
-			rewards: [{
-				id: "1AD06B2C4931CE75"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "2A89EE273707A3B8"
+			rewards: [{
+				id: "58799ECD5826F574"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "3BE71037764B015E"
 				item: { count: 1, id: "lendersdelight:crystallized_coral_potato" }
@@ -701,14 +708,14 @@
 			}]
 			x: -8.0d
 			y: 2.4d
-			rewards: [{
-				id: "58799ECD5826F574"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "04C100AB2277C600"
+			rewards: [{
+				id: "55E3A54E69309AB0"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "73A2A0EF87146AF8"
 				item: { count: 1, id: "lendersdelight:crystallized_coral_roll" }
@@ -716,14 +723,14 @@
 			}]
 			x: -6.0d
 			y: 2.4d
-			rewards: [{
-				id: "55E3A54E69309AB0"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "017C328715E79D93"
+			rewards: [{
+				id: "26CFC27B8E21F67F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "09B4C8CD003EC009"
 				item: { count: 1, id: "lendersdelight:cursium_knife" }
@@ -731,14 +738,14 @@
 			}]
 			x: -4.0d
 			y: 2.4d
-			rewards: [{
-				id: "26CFC27B8E21F67F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3FE6F16386409325"
+			rewards: [{
+				id: "21C7A626F0C09F96"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "5F10590CC5186422"
 				item: { count: 1, id: "lendersdelight:ender_blood" }
@@ -746,14 +753,14 @@
 			}]
 			x: -2.0d
 			y: 2.4d
-			rewards: [{
-				id: "21C7A626F0C09F96"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "6C0F124E47A96033"
+			rewards: [{
+				id: "05397AEE6F75CE82"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "59F067D5FA044CB8"
 				item: { count: 1, id: "lendersdelight:ender_blood_glazed_maledictus_heart" }
@@ -761,14 +768,14 @@
 			}]
 			x: 0.0d
 			y: 2.4d
-			rewards: [{
-				id: "05397AEE6F75CE82"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "745546E0E5F7EDA0"
+			rewards: [{
+				id: "4D4A98FC27CF6E1F"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "2F5700C86C6C635B"
 				item: { count: 1, id: "lendersdelight:glazed_remnant_skull" }
@@ -776,14 +783,14 @@
 			}]
 			x: 2.0d
 			y: 2.4d
-			rewards: [{
-				id: "4D4A98FC27CF6E1F"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "20CB7239F50FB963"
+			rewards: [{
+				id: "03158ABE1C5DB41A"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "739AC95FD30350D3"
 				item: { count: 1, id: "lendersdelight:grilled_lionfish" }
@@ -791,14 +798,14 @@
 			}]
 			x: 4.0d
 			y: 2.4d
-			rewards: [{
-				id: "03158ABE1C5DB41A"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "7C0B585317C8D3E5"
+			rewards: [{
+				id: "65216D1ADAA8AD25"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "47FD19E7B0059BCB"
 				item: { count: 1, id: "lendersdelight:ham_of_berserker" }
@@ -806,14 +813,14 @@
 			}]
 			x: 6.0d
 			y: 2.4d
-			rewards: [{
-				id: "65216D1ADAA8AD25"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "5A414F3379FED96C"
+			rewards: [{
+				id: "2A419ABAA473A2DB"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "1DA5C7AF4A836EFD"
 				item: { count: 1, id: "lendersdelight:honey_glazed_horn" }
@@ -821,14 +828,14 @@
 			}]
 			x: 8.0d
 			y: 2.4d
-			rewards: [{
-				id: "2A419ABAA473A2DB"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "6C31C5FB150B8E3D"
+			rewards: [{
+				id: "5C1FAC3DBFD45F2E"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "2EE95CAA149096F1"
 				item: { count: 1, id: "lendersdelight:ignitium_knife" }
@@ -836,14 +843,14 @@
 			}]
 			x: -8.0d
 			y: 4.0d
-			rewards: [{
-				id: "5C1FAC3DBFD45F2E"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "33838DDD32424BCC"
+			rewards: [{
+				id: "0424346CC474E138"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "425D28A53FD418E0"
 				item: { count: 1, id: "lendersdelight:improved_dog_food" }
@@ -851,14 +858,14 @@
 			}]
 			x: -6.0d
 			y: 4.0d
-			rewards: [{
-				id: "0424346CC474E138"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "2DD095920578F1CA"
+			rewards: [{
+				id: "7B2C531C6AE0FFEE"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "4A6C416C36B3D371"
 				item: { count: 1, id: "lendersdelight:koboleton_pumpkin" }
@@ -866,14 +873,14 @@
 			}]
 			x: -4.0d
 			y: 4.0d
-			rewards: [{
-				id: "7B2C531C6AE0FFEE"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "51907871D2479750"
+			rewards: [{
+				id: "50D014201004F264"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "4FDDBA748BC5315C"
 				item: { count: 1, id: "lendersdelight:lacrima_anchor_knife" }
@@ -881,14 +888,14 @@
 			}]
 			x: -2.0d
 			y: 4.0d
-			rewards: [{
-				id: "50D014201004F264"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3559A09DB15BCC0B"
+			rewards: [{
+				id: "11633C298A0D1057"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "138E55F1C15AC982"
 				item: { count: 1, id: "lendersdelight:leviathan_and_abyssal_egg" }
@@ -896,14 +903,14 @@
 			}]
 			x: 0.0d
 			y: 4.0d
-			rewards: [{
-				id: "11633C298A0D1057"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3B7DB290787BED47"
+			rewards: [{
+				id: "2CE56DF943FBD80A"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "00D4D690F3DF47DB"
 				item: { count: 1, id: "lendersdelight:lionfish_roll" }
@@ -911,14 +918,14 @@
 			}]
 			x: 2.0d
 			y: 4.0d
-			rewards: [{
-				id: "2CE56DF943FBD80A"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "754D6FF927079B55"
+			rewards: [{
+				id: "1C40324F209F3235"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "673019CEE484F4F0"
 				item: { count: 1, id: "lendersdelight:maledictus_heart_stew" }
@@ -926,14 +933,14 @@
 			}]
 			x: 4.0d
 			y: 4.0d
-			rewards: [{
-				id: "1C40324F209F3235"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3B23555454A351E5"
+			rewards: [{
+				id: "4C713FAC2FD2D4F9"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "64A390042458D0B2"
 				item: { count: 1, id: "lendersdelight:pasta_with_witherite" }
@@ -941,14 +948,14 @@
 			}]
 			x: 6.0d
 			y: 4.0d
-			rewards: [{
-				id: "4C713FAC2FD2D4F9"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "70668863ACA6F422"
+			rewards: [{
+				id: "6CA30EAF79342DF5"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "3883D387291CE302"
 				item: { count: 1, id: "lendersdelight:red_coral_stew" }
@@ -956,14 +963,14 @@
 			}]
 			x: 8.0d
 			y: 4.0d
-			rewards: [{
-				id: "6CA30EAF79342DF5"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "06E46DDD6123F7F7"
+			rewards: [{
+				id: "4665D3832A5FB7C0"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "208B55DCBF0E7784"
 				item: { count: 1, id: "lendersdelight:scylla_snake_glazed_cindaria_hat" }
@@ -971,14 +978,14 @@
 			}]
 			x: -5.0d
 			y: 5.6d
-			rewards: [{
-				id: "4665D3832A5FB7C0"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "4B1723D598F880F3"
+			rewards: [{
+				id: "54FF912831F2B848"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "066D98932B5198FE"
 				item: { count: 1, id: "lendersdelight:sea_meat_salad" }
@@ -986,14 +993,14 @@
 			}]
 			x: -3.0d
 			y: 5.6d
-			rewards: [{
-				id: "54FF912831F2B848"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "72DB4BB42479DCA7"
+			rewards: [{
+				id: "625005A4B906AAE1"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0642C6C72F23802D"
 				item: { count: 1, id: "lendersdelight:urchinkin_pumpkin" }
@@ -1001,14 +1008,14 @@
 			}]
 			x: -1.0d
 			y: 5.6d
-			rewards: [{
-				id: "625005A4B906AAE1"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "5C1448382C010240"
+			rewards: [{
+				id: "4FE201352B8B4F88"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "73E30FB042EF8C1A"
 				item: { count: 1, id: "lendersdelight:void_custard" }
@@ -1016,14 +1023,14 @@
 			}]
 			x: 1.0d
 			y: 5.6d
-			rewards: [{
-				id: "4FE201352B8B4F88"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "464F0401C586D203"
+			rewards: [{
+				id: "400CB3B4FA127DD0"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "0E325F790E685059"
 				item: { count: 1, id: "lendersdelight:void_popsicle" }
@@ -1031,14 +1038,14 @@
 			}]
 			x: 3.0d
 			y: 5.6d
-			rewards: [{
-				id: "400CB3B4FA127DD0"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4891D57F280B5CBF"
+			rewards: [{
+				id: "5C52EE03326771BB"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "19C8C7E1DD047C90"
 				item: { count: 1, id: "lendersdelight:witherite_knife" }
@@ -1046,11 +1053,6 @@
 			}]
 			x: 5.0d
 			y: 5.6d
-			rewards: [{
-				id: "5C52EE03326771BB"
-				type: "xp"
-				xp: 10
-			}]
 		}
 	]
 }

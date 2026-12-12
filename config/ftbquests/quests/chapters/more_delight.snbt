@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "more_delight"
 	group: "5C913BC4F177E1BC"
-	icon: { id: "moredelight:loaded_hamburger" }
+	icon: {
+		id: "moredelight:loaded_hamburger"
+	}
 	id: "624223A6219323D4"
 	images: [{
 		height: 3.8d
@@ -14,11 +16,16 @@
 		x: 0.0d
 		y: -5.3d
 	}]
-	order_index: 23
+	order_index: 21
 	quest_links: [ ]
 	quests: [
 		{
 			id: "57AAE539DCF52259"
+			rewards: [{
+				id: "275D87049B17F1EA"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "77F10D5D56C93EA4"
 				item: { count: 1, id: "moredelight:bread_slice" }
@@ -26,14 +33,14 @@
 			}]
 			x: -8.0d
 			y: -2.4d
-			rewards: [{
-				id: "275D87049B17F1EA"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "73A14F0598116C6E"
+			rewards: [{
+				id: "7D4B7EF9A04FF600"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "21D9C019CFF9D7B6"
 				item: { count: 1, id: "moredelight:diced_potatoes" }
@@ -41,14 +48,14 @@
 			}]
 			x: -6.0d
 			y: -2.4d
-			rewards: [{
-				id: "7D4B7EF9A04FF600"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "6C9E2C5CEC323543"
+			rewards: [{
+				id: "3CE06A4F3E1C4DBB"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "237AE7A327883752"
 				item: { count: 1, id: "moredelight:hamburger_with_cheese" }
@@ -56,14 +63,14 @@
 			}]
 			x: -4.0d
 			y: -2.4d
-			rewards: [{
-				id: "3CE06A4F3E1C4DBB"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "4D5FCACA2C1423C5"
+			rewards: [{
+				id: "44862EA6BDA71EC3"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "0D25171BEA6EE3A0"
 				item: { count: 1, id: "moredelight:omelette" }
@@ -71,14 +78,14 @@
 			}]
 			x: -2.0d
 			y: -2.4d
-			rewards: [{
-				id: "44862EA6BDA71EC3"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "4D404ACC86C4C040"
+			rewards: [{
+				id: "532D993E92A9F287"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "19E4B24FC5CCF68F"
 				item: { count: 1, id: "moredelight:toast" }
@@ -86,14 +93,14 @@
 			}]
 			x: 0.0d
 			y: -2.4d
-			rewards: [{
-				id: "532D993E92A9F287"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "7CA7703C30D20BC9"
+			rewards: [{
+				id: "05C4CD78B98EE268"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "035C6117E2C66C37"
 				item: { count: 1, id: "moredelight:toast_with_cheese" }
@@ -101,14 +108,14 @@
 			}]
 			x: 2.0d
 			y: -2.4d
-			rewards: [{
-				id: "05C4CD78B98EE268"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3B84FD93E61AFEDE"
+			rewards: [{
+				id: "34ED6D24D93198C8"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "40F2A34F70955854"
 				item: { count: 1, id: "moredelight:toast_with_peanut_butter" }
@@ -116,14 +123,14 @@
 			}]
 			x: 4.0d
 			y: -2.4d
-			rewards: [{
-				id: "34ED6D24D93198C8"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4728D59BA2C7E2D1"
+			rewards: [{
+				id: "2E2E8F80553FCA89"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "3638B5E93360C951"
 				item: { count: 1, id: "moredelight:carrot_soup" }
@@ -131,14 +138,14 @@
 			}]
 			x: 6.0d
 			y: -2.4d
-			rewards: [{
-				id: "2E2E8F80553FCA89"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "7B79BFD377EAEAEF"
+			rewards: [{
+				id: "5A08EA0FDF8590BD"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "129CC3FD4C96912D"
 				item: { count: 1, id: "moredelight:chicken_salad" }
@@ -146,14 +153,14 @@
 			}]
 			x: 8.0d
 			y: -2.4d
-			rewards: [{
-				id: "5A08EA0FDF8590BD"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "01CDD6E328D9B898"
+			rewards: [{
+				id: "4A33E0108077BB6C"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "7D4F7CF5379A2900"
 				item: { count: 1, id: "moredelight:chicken_sandwich_with_egg_and_tomato" }
@@ -161,14 +168,14 @@
 			}]
 			x: -8.0d
 			y: -0.8d
-			rewards: [{
-				id: "4A33E0108077BB6C"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "637D9440A5EE4453"
+			rewards: [{
+				id: "783B871976C1AA74"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "6C4A7350B0B54ED4"
 				item: { count: 1, id: "moredelight:chocolate_popsicle" }
@@ -176,14 +183,14 @@
 			}]
 			x: -6.0d
 			y: -0.8d
-			rewards: [{
-				id: "783B871976C1AA74"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "594E4C7CE993F84B"
+			rewards: [{
+				id: "29BC7F9821D82A10"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "2F2A1279BD07E1A6"
 				item: { count: 1, id: "moredelight:cooked_rice_with_beef" }
@@ -191,14 +198,14 @@
 			}]
 			x: -4.0d
 			y: -0.8d
-			rewards: [{
-				id: "29BC7F9821D82A10"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "4C2B93B6B4646F2B"
+			rewards: [{
+				id: "5C7DFD747F137796"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "4A273F572AA20EB2"
 				item: { count: 1, id: "moredelight:cooked_rice_with_chicken_cuts" }
@@ -206,14 +213,14 @@
 			}]
 			x: -2.0d
 			y: -0.8d
-			rewards: [{
-				id: "5C7DFD747F137796"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "17279833F72C4EE3"
+			rewards: [{
+				id: "41B919DF386B850E"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "389A1E9127A3EC62"
 				item: { count: 1, id: "moredelight:cooked_rice_with_porkchop" }
@@ -221,14 +228,14 @@
 			}]
 			x: 0.0d
 			y: -0.8d
-			rewards: [{
-				id: "41B919DF386B850E"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "3103654A172E7B24"
+			rewards: [{
+				id: "274506978C87EB9A"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "24F60C7BC97B2BDB"
 				item: { count: 1, id: "moredelight:creamy_pasta_with_chicken_cuts" }
@@ -236,14 +243,14 @@
 			}]
 			x: 2.0d
 			y: -0.8d
-			rewards: [{
-				id: "274506978C87EB9A"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "483CB4AB3D6DFDDC"
+			rewards: [{
+				id: "1D679DCAD475E9AE"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "15626B68362CD1FD"
 				item: { count: 1, id: "moredelight:creamy_pasta_with_ham" }
@@ -251,14 +258,14 @@
 			}]
 			x: 4.0d
 			y: -0.8d
-			rewards: [{
-				id: "1D679DCAD475E9AE"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "4C604F837E9E28EB"
+			rewards: [{
+				id: "0289D12459EF67BE"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "00F7CAAC81F47E26"
 				item: { count: 1, id: "moredelight:diced_potatoes_with_beef" }
@@ -266,14 +273,14 @@
 			}]
 			x: 6.0d
 			y: -0.8d
-			rewards: [{
-				id: "0289D12459EF67BE"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "24256BBED9503843"
+			rewards: [{
+				id: "7D53E99C0FC35769"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "1CD6BB555B5781EB"
 				item: { count: 1, id: "moredelight:diced_potatoes_with_chicken_cuts" }
@@ -281,14 +288,14 @@
 			}]
 			x: 8.0d
 			y: -0.8d
-			rewards: [{
-				id: "7D53E99C0FC35769"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "5E075E2D1CA45751"
+			rewards: [{
+				id: "31BCBF6BB6F8B1B8"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "06DFB85BE7D23682"
 				item: { count: 1, id: "moredelight:diced_potatoes_with_egg_and_tomato" }
@@ -296,14 +303,14 @@
 			}]
 			x: -8.0d
 			y: 0.8d
-			rewards: [{
-				id: "31BCBF6BB6F8B1B8"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "42719A4DD21B52FE"
+			rewards: [{
+				id: "7F894DF5978117CC"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "026D042DBA0B7217"
 				item: { count: 1, id: "moredelight:diced_potatoes_with_porkchop" }
@@ -311,14 +318,14 @@
 			}]
 			x: -6.0d
 			y: 0.8d
-			rewards: [{
-				id: "7F894DF5978117CC"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "7F985173BA377395"
+			rewards: [{
+				id: "1866E4C1B9B65FED"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "44A52358C5183599"
 				item: { count: 1, id: "moredelight:egg_with_bacon_sandwich" }
@@ -326,14 +333,14 @@
 			}]
 			x: -4.0d
 			y: 0.8d
-			rewards: [{
-				id: "1866E4C1B9B65FED"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "27B4E6484DC87172"
+			rewards: [{
+				id: "768A61E8B8D1106B"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "179B5F26733E5536"
 				item: { count: 1, id: "moredelight:hamburger_with_egg" }
@@ -341,14 +348,14 @@
 			}]
 			x: -2.0d
 			y: 0.8d
-			rewards: [{
-				id: "768A61E8B8D1106B"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "56E409D85E6C8E4B"
+			rewards: [{
+				id: "46F46E8DE9E20E63"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "736B189EB0EE3AA8"
 				item: { count: 1, id: "moredelight:loaded_hamburger" }
@@ -356,14 +363,14 @@
 			}]
 			x: 0.0d
 			y: 0.8d
-			rewards: [{
-				id: "46F46E8DE9E20E63"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "520777F7DCF5091B"
+			rewards: [{
+				id: "3138B0FD87E632CC"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "3F71151733E9C40A"
 				item: { count: 1, id: "moredelight:mashed_potatoes" }
@@ -371,14 +378,14 @@
 			}]
 			x: 2.0d
 			y: 0.8d
-			rewards: [{
-				id: "3138B0FD87E632CC"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "64D3BC6E32B67073"
+			rewards: [{
+				id: "1C8F8A16EE0AC1B0"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "18293EF6D1941619"
 				item: { count: 1, id: "moredelight:porkchop_sandwich" }
@@ -386,14 +393,14 @@
 			}]
 			x: 4.0d
 			y: 0.8d
-			rewards: [{
-				id: "1C8F8A16EE0AC1B0"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "44849C3310983292"
+			rewards: [{
+				id: "5E59373648ED40A3"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "315698A74D9F0DEC"
 				item: { count: 1, id: "moredelight:potato_salad" }
@@ -401,14 +408,14 @@
 			}]
 			x: 6.0d
 			y: 0.8d
-			rewards: [{
-				id: "5E59373648ED40A3"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "737604BE8D80EED4"
+			rewards: [{
+				id: "41CBB8B508B5B443"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "01B4CAABCD60594C"
 				item: { count: 1, id: "moredelight:simple_hamburger" }
@@ -416,14 +423,14 @@
 			}]
 			x: 8.0d
 			y: 0.8d
-			rewards: [{
-				id: "41CBB8B508B5B443"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "4F94651B725604BD"
+			rewards: [{
+				id: "1C03848EFC175F3A"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "2399408E34979DFC"
 				item: { count: 1, id: "moredelight:steak_sandwich" }
@@ -431,14 +438,14 @@
 			}]
 			x: -8.0d
 			y: 2.4d
-			rewards: [{
-				id: "1C03848EFC175F3A"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "5ABBFB52D7EABD4F"
+			rewards: [{
+				id: "188EE0F97E3F39D8"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0A51EC971D83756E"
 				item: { count: 1, id: "moredelight:stone_knife" }
@@ -446,14 +453,14 @@
 			}]
 			x: -6.0d
 			y: 2.4d
-			rewards: [{
-				id: "188EE0F97E3F39D8"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "773E7E80C6F099D9"
+			rewards: [{
+				id: "772242FE1616C169"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "162758857E75FA5C"
 				item: { count: 1, id: "moredelight:toast_with_chocolate" }
@@ -461,14 +468,14 @@
 			}]
 			x: -4.0d
 			y: 2.4d
-			rewards: [{
-				id: "772242FE1616C169"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "2202D98A9E236016"
+			rewards: [{
+				id: "65AFF20123C41E90"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "1B456B348A8C6B73"
 				item: { count: 1, id: "moredelight:toast_with_egg" }
@@ -476,14 +483,14 @@
 			}]
 			x: -2.0d
 			y: 2.4d
-			rewards: [{
-				id: "65AFF20123C41E90"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "4ADE4AF108BCF961"
+			rewards: [{
+				id: "607343C7A7EC04FA"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "64B74637D11B7404"
 				item: { count: 1, id: "moredelight:toast_with_glow_berries" }
@@ -491,14 +498,14 @@
 			}]
 			x: 0.0d
 			y: 2.4d
-			rewards: [{
-				id: "607343C7A7EC04FA"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "0523097AE7695AEA"
+			rewards: [{
+				id: "5748918B34957B9C"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7DDF2EA11822DB84"
 				item: { count: 1, id: "moredelight:toast_with_honey" }
@@ -506,14 +513,14 @@
 			}]
 			x: 2.0d
 			y: 2.4d
-			rewards: [{
-				id: "5748918B34957B9C"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "61489529F92FA8FF"
+			rewards: [{
+				id: "70E60098D3F49DC9"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "763CAA6C4C39ECE8"
 				item: { count: 1, id: "moredelight:toast_with_sweet_berries" }
@@ -521,14 +528,14 @@
 			}]
 			x: 4.0d
 			y: 2.4d
-			rewards: [{
-				id: "70E60098D3F49DC9"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1D45DF30C959BE64"
+			rewards: [{
+				id: "045BE9D22D0E8F29"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0F310C5610FB64A5"
 				item: { count: 1, id: "moredelight:tomato_sandwich" }
@@ -536,14 +543,14 @@
 			}]
 			x: 6.0d
 			y: 2.4d
-			rewards: [{
-				id: "045BE9D22D0E8F29"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "49508FCFE6163F6B"
+			rewards: [{
+				id: "5A3DEF6705EE4F0B"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "705D01399C39D157"
 				item: { count: 1, id: "moredelight:wooden_knife" }
@@ -551,11 +558,6 @@
 			}]
 			x: 8.0d
 			y: 2.4d
-			rewards: [{
-				id: "5A3DEF6705EE4F0B"
-				type: "xp"
-				xp: 13
-			}]
 		}
 	]
 }

@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "critters_and_companions"
 	group: "3F9A7C21D5B80E46"
-	icon: { id: "crittersandcompanions:koi_fish" }
+	icon: {
+		id: "crittersandcompanions:koi_fish"
+	}
 	id: "52C455FCD3A33B15"
 	images: [{
 		height: 5.6d
@@ -18,13 +20,18 @@
 	quest_links: [ ]
 	quests: [
 		{
-			icon: { id: "crittersandcompanions:dragonfly_spawn_egg" }
+			icon: {
+				id: "crittersandcompanions:dragonfly_spawn_egg"
+			}
 			id: "441E733904E60868"
 			rewards: [
 				{
 					count: 5
 					id: "3BC593E405D5B57D"
-					item: { count: 1, id: "minecraft:spider_eye" }
+					item: {
+						count: 1
+						id: "minecraft:spider_eye"
+					}
 					type: "item"
 				}
 				{
@@ -45,8 +52,15 @@
 			y: -1.6d
 		}
 		{
-			icon: { id: "crittersandcompanions:dumbo_octopus_spawn_egg" }
+			icon: {
+				id: "crittersandcompanions:dumbo_octopus_spawn_egg"
+			}
 			id: "72BA6D63F55229FE"
+			rewards: [{
+				id: "4C41B79225D64B7A"
+				type: "xp"
+				xp: 25
+			}]
 			tasks: [{
 				id: "4E97A463D8359E00"
 				observation_type: "entity_type"
@@ -57,20 +71,20 @@
 			}]
 			x: -8.0d
 			y: -1.6d
-			rewards: [{
-				id: "4C41B79225D64B7A"
-				type: "xp"
-				xp: 25
-			}]
 		}
 		{
-			icon: { id: "crittersandcompanions:ferret_spawn_egg" }
+			icon: {
+				id: "crittersandcompanions:ferret_spawn_egg"
+			}
 			id: "4A4EA2498D570641"
 			rewards: [
 				{
 					count: 5
 					id: "437404148756D1BF"
-					item: { count: 1, id: "minecraft:chicken" }
+					item: {
+						count: 1
+						id: "minecraft:chicken"
+					}
 					type: "item"
 				}
 				{
@@ -91,13 +105,18 @@
 			y: -1.6d
 		}
 		{
-			icon: { id: "crittersandcompanions:jumping_spider_spawn_egg" }
+			icon: {
+				id: "crittersandcompanions:jumping_spider_spawn_egg"
+			}
 			id: "3FD25FA97189B88F"
 			rewards: [
 				{
 					count: 5
 					id: "45E77ED9D3EF1455"
-					item: { count: 1, id: "crittersandcompanions:dragonfly_wing" }
+					item: {
+						count: 1
+						id: "crittersandcompanions:dragonfly_wing"
+					}
 					type: "item"
 				}
 				{
@@ -118,8 +137,15 @@
 			y: -1.6d
 		}
 		{
-			icon: { id: "crittersandcompanions:koi_fish_spawn_egg" }
+			icon: {
+				id: "crittersandcompanions:koi_fish_spawn_egg"
+			}
 			id: "58DDFD2B036AD9B4"
+			rewards: [{
+				id: "0ED339F7270E6F55"
+				type: "xp"
+				xp: 21
+			}]
 			tasks: [{
 				id: "7FABC108934C4208"
 				observation_type: "entity_type"
@@ -130,15 +156,17 @@
 			}]
 			x: 6.0d
 			y: -1.6d
-			rewards: [{
-				id: "0ED339F7270E6F55"
-				type: "xp"
-				xp: 21
-			}]
 		}
 		{
-			icon: { id: "crittersandcompanions:leaf_insect_spawn_egg" }
+			icon: {
+				id: "crittersandcompanions:leaf_insect_spawn_egg"
+			}
 			id: "46D1EBA547936930"
+			rewards: [{
+				id: "1894F74CE98B511B"
+				type: "xp"
+				xp: 22
+			}]
 			tasks: [{
 				id: "50FBCBEAB17EAA08"
 				observation_type: "entity_type"
@@ -149,20 +177,20 @@
 			}]
 			x: 2.0d
 			y: -1.6d
-			rewards: [{
-				id: "1894F74CE98B511B"
-				type: "xp"
-				xp: 22
-			}]
 		}
 		{
-			icon: { id: "crittersandcompanions:otter_spawn_egg" }
+			icon: {
+				id: "crittersandcompanions:otter_spawn_egg"
+			}
 			id: "074BFEEAC5EE0A09"
 			rewards: [
 				{
 					count: 5
 					id: "2E1188FEE9009A53"
-					item: { count: 1, id: "minecraft:cod" }
+					item: {
+						count: 1
+						id: "minecraft:cod"
+					}
 					type: "item"
 				}
 				{
@@ -183,13 +211,18 @@
 			y: -1.6d
 		}
 		{
-			icon: { id: "crittersandcompanions:red_panda_spawn_egg" }
+			icon: {
+				id: "crittersandcompanions:red_panda_spawn_egg"
+			}
 			id: "623DCDF031086D75"
 			rewards: [
 				{
 					count: 5
 					id: "23F4DC7D85F5AA09"
-					item: { count: 1, id: "minecraft:bamboo" }
+					item: {
+						count: 1
+						id: "minecraft:bamboo"
+					}
 					type: "item"
 				}
 				{
@@ -210,8 +243,15 @@
 			y: -1.6d
 		}
 		{
-			icon: { id: "crittersandcompanions:sea_bunny_spawn_egg" }
+			icon: {
+				id: "crittersandcompanions:sea_bunny_spawn_egg"
+			}
 			id: "0F2434F693B90069"
+			rewards: [{
+				id: "40D6DD8AB9AEC0F1"
+				type: "xp"
+				xp: 23
+			}]
 			tasks: [{
 				id: "4931C5ABBE12B9F3"
 				observation_type: "entity_type"
@@ -222,15 +262,17 @@
 			}]
 			x: 4.0d
 			y: -1.6d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:shima_enaga_spawn_egg"
+			}
+			id: "361BFC0743C2BB53"
 			rewards: [{
-				id: "40D6DD8AB9AEC0F1"
+				id: "10050BD38D654B01"
 				type: "xp"
 				xp: 23
 			}]
-		}
-		{
-			icon: { id: "crittersandcompanions:shima_enaga_spawn_egg" }
-			id: "361BFC0743C2BB53"
 			tasks: [{
 				id: "17A335CACA7E0AB4"
 				observation_type: "entity_type"
@@ -241,14 +283,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
-			rewards: [{
-				id: "10050BD38D654B01"
-				type: "xp"
-				xp: 23
-			}]
 		}
 		{
 			id: "34A7622B0450116A"
+			rewards: [{
+				id: "0E6918635460BCD2"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "2F7FC6010915DD33"
 				item: { count: 1, id: "crittersandcompanions:silk_cocoon" }
@@ -256,14 +298,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
-			rewards: [{
-				id: "0E6918635460BCD2"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "5F65124AE3DCC02C"
+			rewards: [{
+				id: "2BC75A17F296CF15"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "00484C81333DB1B8"
 				item: { count: 1, id: "crittersandcompanions:sea_bunny_slime_bottle" }
@@ -271,14 +313,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
-			rewards: [{
-				id: "2BC75A17F296CF15"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "272274EB6533B440"
+			rewards: [{
+				id: "6D25F60CB0E2E5F8"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "7C9C3D4043E3C7BA"
 				item: { count: 1, id: "crittersandcompanions:silk" }
@@ -286,14 +328,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
-			rewards: [{
-				id: "6D25F60CB0E2E5F8"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "40F114417E2AB07B"
+			rewards: [{
+				id: "735B1479FED5E323"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "192AC0479FA0A4DC"
 				item: { count: 1, id: "crittersandcompanions:pearl" }
@@ -301,14 +343,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-			rewards: [{
-				id: "735B1479FED5E323"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "589DF1BE5E911231"
+			rewards: [{
+				id: "52FCED54282C2138"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "795B1112E66E5F8A"
 				item: { count: 1, id: "crittersandcompanions:koi_fish" }
@@ -316,14 +358,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
-			rewards: [{
-				id: "52FCED54282C2138"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "764F0CBA5C67B148"
+			rewards: [{
+				id: "5C00048A00D42D56"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "212090708DB37EC8"
 				item: { count: 1, id: "crittersandcompanions:dragonfly_wing" }
@@ -331,14 +373,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
-			rewards: [{
-				id: "5C00048A00D42D56"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "0DF6F8917612EEB7"
+			rewards: [{
+				id: "57072821BA611373"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "06FECEBF9CF8F87F"
 				item: { count: 1, id: "crittersandcompanions:clam" }
@@ -346,14 +388,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
-			rewards: [{
-				id: "57072821BA611373"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "07A39BBEF31B9BEA"
+			rewards: [{
+				id: "0924204F5451E28F"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "4D873985CD189CA7"
 				item: { count: 1, id: "crittersandcompanions:sea_bunny_slime_block" }
@@ -361,14 +403,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
-			rewards: [{
-				id: "0924204F5451E28F"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "5B306F22E35328F5"
+			rewards: [{
+				id: "5010985D8FC3DD99"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "0CC3E83B84FE3740"
 				item: { count: 1, id: "crittersandcompanions:silk_lead" }
@@ -376,14 +418,14 @@
 			}]
 			x: -8.0d
 			y: 1.6d
-			rewards: [{
-				id: "5010985D8FC3DD99"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "17E914AA9C5E940A"
+			rewards: [{
+				id: "49B4EB6139970B72"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "3CE3846B0CB7040F"
 				item: { count: 1, id: "crittersandcompanions:grappling_hook" }
@@ -391,14 +433,14 @@
 			}]
 			x: -6.0d
 			y: 1.6d
-			rewards: [{
-				id: "49B4EB6139970B72"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "64547F579C5CB952"
+			rewards: [{
+				id: "52811BDAD6CC99DF"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "4B41590D2B7555E0"
 				item: { count: 1, id: "crittersandcompanions:pearl_necklace_1" }
@@ -406,14 +448,14 @@
 			}]
 			x: -4.0d
 			y: 1.6d
-			rewards: [{
-				id: "52811BDAD6CC99DF"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "650B724ECC0F7207"
+			rewards: [{
+				id: "3B9344F4BE3740A8"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "1CC442468004B760"
 				item: { count: 1, id: "crittersandcompanions:pearl_necklace_2" }
@@ -421,14 +463,14 @@
 			}]
 			x: -2.0d
 			y: 1.6d
-			rewards: [{
-				id: "3B9344F4BE3740A8"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "266A8DF47946687E"
+			rewards: [{
+				id: "41BEA1AF42EBB322"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7CACD16CE9A63FBD"
 				item: { count: 1, id: "crittersandcompanions:pearl_necklace_3" }
@@ -436,14 +478,14 @@
 			}]
 			x: 0.0d
 			y: 1.6d
-			rewards: [{
-				id: "41BEA1AF42EBB322"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "01DD96BA06BAAA17"
+			rewards: [{
+				id: "11E48A81663FD10E"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "3834A7547E613852"
 				item: { count: 1, id: "crittersandcompanions:iron_dragonfly_armor" }
@@ -451,14 +493,14 @@
 			}]
 			x: 2.0d
 			y: 1.6d
-			rewards: [{
-				id: "11E48A81663FD10E"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "10FFC9BF094A29AC"
+			rewards: [{
+				id: "4ED9C4851549DF38"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "4825E077E19D8405"
 				item: { count: 1, id: "crittersandcompanions:gold_dragonfly_armor" }
@@ -466,14 +508,14 @@
 			}]
 			x: 4.0d
 			y: 1.6d
-			rewards: [{
-				id: "4ED9C4851549DF38"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "275EE3FB80B8E804"
+			rewards: [{
+				id: "4AA5810339FE0B3E"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "7EE6683EE925F901"
 				item: { count: 1, id: "crittersandcompanions:diamond_dragonfly_armor" }
@@ -481,11 +523,6 @@
 			}]
 			x: 6.0d
 			y: 1.6d
-			rewards: [{
-				id: "4AA5810339FE0B3E"
-				type: "xp"
-				xp: 14
-			}]
 		}
 	]
 }

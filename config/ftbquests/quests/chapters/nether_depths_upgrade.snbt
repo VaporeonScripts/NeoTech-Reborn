@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "nether_depths_upgrade"
 	group: "3F9A7C21D5B80E46"
-	icon: { id: "netherdepthsupgrade:eyeball" }
+	icon: {
+		id: "netherdepthsupgrade:eyeball"
+	}
 	id: "4299A3AE3A2741E6"
 	images: [{
 		height: 5.38d
@@ -18,10 +20,19 @@
 	quest_links: [ ]
 	quests: [
 		{
-			icon: { id: "netherdepthsupgrade:blazefish_spawn_egg" }
+			icon: {
+				id: "netherdepthsupgrade:blazefish_spawn_egg"
+			}
 			id: "484443C853A57CA9"
+			rewards: [{
+				id: "168685280EF1447B"
+				type: "xp"
+				xp: 22
+			}]
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:blazefish" }
+				icon: {
+					id: "netherdepthsupgrade:blazefish"
+				}
 				id: "23B36CD1EB85DEE5"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -31,17 +42,21 @@
 			}]
 			x: -8.0d
 			y: -1.6d
-			rewards: [{
-				id: "168685280EF1447B"
-				type: "xp"
-				xp: 22
-			}]
 		}
 		{
-			icon: { id: "netherdepthsupgrade:bonefish_spawn_egg" }
+			icon: {
+				id: "netherdepthsupgrade:bonefish_spawn_egg"
+			}
 			id: "01B12B7FFA070C7A"
+			rewards: [{
+				id: "2ABC827F85E9E509"
+				type: "xp"
+				xp: 21
+			}]
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:bonefish" }
+				icon: {
+					id: "netherdepthsupgrade:bonefish"
+				}
 				id: "08BF8DD7D09C412B"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -51,17 +66,21 @@
 			}]
 			x: -8.0d
 			y: -3.2d
-			rewards: [{
-				id: "2ABC827F85E9E509"
-				type: "xp"
-				xp: 21
-			}]
 		}
 		{
-			icon: { id: "netherdepthsupgrade:eyeball_fish_spawn_egg" }
+			icon: {
+				id: "netherdepthsupgrade:eyeball_fish_spawn_egg"
+			}
 			id: "3D8E3E08800D6B25"
+			rewards: [{
+				id: "1F303ED281D91555"
+				type: "xp"
+				xp: 20
+			}]
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:eyeball_fish" }
+				icon: {
+					id: "netherdepthsupgrade:eyeball_fish"
+				}
 				id: "31D12D55BE055743"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -71,17 +90,21 @@
 			}]
 			x: -6.0d
 			y: -3.2d
-			rewards: [{
-				id: "1F303ED281D91555"
-				type: "xp"
-				xp: 20
-			}]
 		}
 		{
-			icon: { id: "netherdepthsupgrade:fortress_grouper_spawn_egg" }
+			icon: {
+				id: "netherdepthsupgrade:fortress_grouper_spawn_egg"
+			}
 			id: "7CAD6F5FD19F422A"
+			rewards: [{
+				id: "441992B459923E72"
+				type: "xp"
+				xp: 23
+			}]
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:fortress_grouper" }
+				icon: {
+					id: "netherdepthsupgrade:fortress_grouper"
+				}
 				id: "36C58BFDFAF743B0"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -91,17 +114,21 @@
 			}]
 			x: 6.0d
 			y: -3.2d
+		}
+		{
+			icon: {
+				id: "netherdepthsupgrade:glowdine_spawn_egg"
+			}
+			id: "70133C70616F462D"
 			rewards: [{
-				id: "441992B459923E72"
+				id: "761EB3BCB0E1BFB8"
 				type: "xp"
 				xp: 23
 			}]
-		}
-		{
-			icon: { id: "netherdepthsupgrade:glowdine_spawn_egg" }
-			id: "70133C70616F462D"
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:glowdine" }
+				icon: {
+					id: "netherdepthsupgrade:glowdine"
+				}
 				id: "551A604AAA683ECD"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -111,17 +138,21 @@
 			}]
 			x: -4.0d
 			y: -3.2d
-			rewards: [{
-				id: "761EB3BCB0E1BFB8"
-				type: "xp"
-				xp: 23
-			}]
 		}
 		{
-			icon: { id: "netherdepthsupgrade:lava_pufferfish_spawn_egg" }
+			icon: {
+				id: "netherdepthsupgrade:lava_pufferfish_spawn_egg"
+			}
 			id: "5EED1E866583EB08"
+			rewards: [{
+				id: "66DB6B37224E9593"
+				type: "xp"
+				xp: 22
+			}]
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:lava_pufferfish" }
+				icon: {
+					id: "netherdepthsupgrade:lava_pufferfish"
+				}
 				id: "643F5B773F63D66F"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -131,17 +162,21 @@
 			}]
 			x: -2.0d
 			y: -3.2d
+		}
+		{
+			icon: {
+				id: "netherdepthsupgrade:magmacubefish_spawn_egg"
+			}
+			id: "34B279B7D71377AD"
 			rewards: [{
-				id: "66DB6B37224E9593"
+				id: "2116E54A7FE08DBB"
 				type: "xp"
 				xp: 22
 			}]
-		}
-		{
-			icon: { id: "netherdepthsupgrade:magmacubefish_spawn_egg" }
-			id: "34B279B7D71377AD"
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:magmacubefish" }
+				icon: {
+					id: "netherdepthsupgrade:magmacubefish"
+				}
 				id: "09FF6E9DFC0A2B5C"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -151,17 +186,21 @@
 			}]
 			x: 8.0d
 			y: -3.2d
-			rewards: [{
-				id: "2116E54A7FE08DBB"
-				type: "xp"
-				xp: 22
-			}]
 		}
 		{
-			icon: { id: "netherdepthsupgrade:obsidianfish_spawn_egg" }
+			icon: {
+				id: "netherdepthsupgrade:obsidianfish_spawn_egg"
+			}
 			id: "71786D188DA89497"
+			rewards: [{
+				id: "24D8A15C0727DC59"
+				type: "xp"
+				xp: 25
+			}]
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:obsidianfish" }
+				icon: {
+					id: "netherdepthsupgrade:obsidianfish"
+				}
 				id: "0F105E332444BA5A"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -171,17 +210,21 @@
 			}]
 			x: 0.0d
 			y: -3.2d
-			rewards: [{
-				id: "24D8A15C0727DC59"
-				type: "xp"
-				xp: 25
-			}]
 		}
 		{
-			icon: { id: "netherdepthsupgrade:searing_cod_spawn_egg" }
+			icon: {
+				id: "netherdepthsupgrade:searing_cod_spawn_egg"
+			}
 			id: "04FF49B47F45A9DC"
+			rewards: [{
+				id: "689B725606294725"
+				type: "xp"
+				xp: 21
+			}]
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:searing_cod" }
+				icon: {
+					id: "netherdepthsupgrade:searing_cod"
+				}
 				id: "413AB77A5F33D3D9"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -191,17 +234,21 @@
 			}]
 			x: 2.0d
 			y: -3.2d
-			rewards: [{
-				id: "689B725606294725"
-				type: "xp"
-				xp: 21
-			}]
 		}
 		{
-			icon: { id: "netherdepthsupgrade:soulsucker_spawn_egg" }
+			icon: {
+				id: "netherdepthsupgrade:soulsucker_spawn_egg"
+			}
 			id: "451476202E38D0ED"
+			rewards: [{
+				id: "292533D13E41B3F6"
+				type: "xp"
+				xp: 25
+			}]
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:soulsucker" }
+				icon: {
+					id: "netherdepthsupgrade:soulsucker"
+				}
 				id: "4A7A88F71B813896"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -211,17 +258,21 @@
 			}]
 			x: -6.0d
 			y: -1.6d
-			rewards: [{
-				id: "292533D13E41B3F6"
-				type: "xp"
-				xp: 25
-			}]
 		}
 		{
-			icon: { id: "netherdepthsupgrade:wither_bonefish_spawn_egg" }
+			icon: {
+				id: "netherdepthsupgrade:wither_bonefish_spawn_egg"
+			}
 			id: "1A4E3B914563A80D"
+			rewards: [{
+				id: "7CAF2A5E674FBC13"
+				type: "xp"
+				xp: 22
+			}]
 			tasks: [{
-				icon: { id: "netherdepthsupgrade:wither_bonefish" }
+				icon: {
+					id: "netherdepthsupgrade:wither_bonefish"
+				}
 				id: "41679F80A57E49ED"
 				observation_type: "entity_type"
 				observe_type: 5
@@ -231,14 +282,14 @@
 			}]
 			x: 4.0d
 			y: -3.2d
-			rewards: [{
-				id: "7CAF2A5E674FBC13"
-				type: "xp"
-				xp: 22
-			}]
 		}
 		{
 			id: "64CB900464405F43"
+			rewards: [{
+				id: "131AE021E0687728"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "48A9FD9A35FB09EA"
 				item: { count: 1, id: "netherdepthsupgrade:lava_pufferfish" }
@@ -246,14 +297,14 @@
 			}]
 			x: 4.0d
 			y: -1.6d
-			rewards: [{
-				id: "131AE021E0687728"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "46862A8A47B77832"
+			rewards: [{
+				id: "2266F4DCD69308D9"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "12FFFAD03F18FF88"
 				item: { count: 1, id: "netherdepthsupgrade:obsidianfish" }
@@ -261,14 +312,14 @@
 			}]
 			x: 6.0d
 			y: -1.6d
-			rewards: [{
-				id: "2266F4DCD69308D9"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "5884A2742F12B99C"
+			rewards: [{
+				id: "7F0658847106EC1F"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "561DCF37FDC31C27"
 				item: { count: 1, id: "netherdepthsupgrade:searing_cod" }
@@ -276,14 +327,14 @@
 			}]
 			x: 8.0d
 			y: -1.6d
-			rewards: [{
-				id: "7F0658847106EC1F"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "5B2D76811C18738B"
+			rewards: [{
+				id: "649563550B0CFF7F"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "7D89A92B52501E46"
 				item: { count: 1, id: "netherdepthsupgrade:bonefish" }
@@ -291,14 +342,14 @@
 			}]
 			x: -8.0d
 			y: 0.0d
-			rewards: [{
-				id: "649563550B0CFF7F"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "0EC2A3BFD80149E8"
+			rewards: [{
+				id: "5DFF978906887A01"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "7BF30B1A15FB80B0"
 				item: { count: 1, id: "netherdepthsupgrade:wither_bonefish" }
@@ -306,14 +357,14 @@
 			}]
 			x: -6.0d
 			y: 0.0d
-			rewards: [{
-				id: "5DFF978906887A01"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "575AD9037E34EB86"
+			rewards: [{
+				id: "0BC7BDE039BF9C3D"
+				type: "xp"
+				xp: 11
+			}]
 			tasks: [{
 				id: "1FE34B2D8EC1CB83"
 				item: { count: 1, id: "netherdepthsupgrade:blazefish" }
@@ -321,14 +372,14 @@
 			}]
 			x: -2.0d
 			y: 0.0d
-			rewards: [{
-				id: "0BC7BDE039BF9C3D"
-				type: "xp"
-				xp: 11
-			}]
 		}
 		{
 			id: "403FB684396C0260"
+			rewards: [{
+				id: "4487B4D8A61E6150"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "5021155B2869F666"
 				item: { count: 1, id: "netherdepthsupgrade:magmacubefish" }
@@ -336,14 +387,14 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-			rewards: [{
-				id: "4487B4D8A61E6150"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "1E2675DE5E5E2DCE"
+			rewards: [{
+				id: "0D7F7C65F17D244E"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "4674D9E5A31EEC0F"
 				item: { count: 1, id: "netherdepthsupgrade:glowdine" }
@@ -351,14 +402,14 @@
 			}]
 			x: 2.0d
 			y: 0.0d
-			rewards: [{
-				id: "0D7F7C65F17D244E"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3582D152F66E7373"
+			rewards: [{
+				id: "5CF4077BD8BA6CAD"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "07741797BFAECC92"
 				item: { count: 1, id: "netherdepthsupgrade:soulsucker" }
@@ -366,14 +417,14 @@
 			}]
 			x: 4.0d
 			y: 0.0d
-			rewards: [{
-				id: "5CF4077BD8BA6CAD"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "2F087F639B9F4BF5"
+			rewards: [{
+				id: "41721AE03B848052"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "040A7E5C7009105B"
 				item: { count: 1, id: "netherdepthsupgrade:fortress_grouper" }
@@ -381,14 +432,14 @@
 			}]
 			x: 6.0d
 			y: 0.0d
-			rewards: [{
-				id: "41721AE03B848052"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "1BD97B2643DE2DFD"
+			rewards: [{
+				id: "024B32E560DE8783"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "5F654142AF5D8545"
 				item: { count: 1, id: "netherdepthsupgrade:eyeball_fish" }
@@ -396,14 +447,14 @@
 			}]
 			x: -4.0d
 			y: 0.0d
-			rewards: [{
-				id: "024B32E560DE8783"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "427B0C93353C0E1F"
+			rewards: [{
+				id: "6C1A233ED279AF07"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "0B9F83747BECDA0F"
 				item: { count: 1, id: "netherdepthsupgrade:lava_fishing_rod" }
@@ -411,14 +462,14 @@
 			}]
 			x: -4.0d
 			y: -1.6d
-			rewards: [{
-				id: "6C1A233ED279AF07"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "3D1B619D7EE11B1A"
+			rewards: [{
+				id: "4CD114CA10C23414"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "66E3D3793F4E5EA6"
 				item: { count: 1, id: "netherdepthsupgrade:crimson_kelp" }
@@ -426,14 +477,14 @@
 			}]
 			x: -2.0d
 			y: -1.6d
-			rewards: [{
-				id: "4CD114CA10C23414"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "0112B29FE36D0E26"
+			rewards: [{
+				id: "692E63F014F820A0"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "031947AA60B5F4BE"
 				item: { count: 1, id: "netherdepthsupgrade:warped_kelp" }
@@ -441,14 +492,14 @@
 			}]
 			x: 0.0d
 			y: -1.6d
-			rewards: [{
-				id: "692E63F014F820A0"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "34F48B302CC52251"
+			rewards: [{
+				id: "0C0F0B9389C466F7"
+				type: "xp"
+				xp: 14
+			}]
 			tasks: [{
 				id: "19AEC0AC659CA545"
 				item: { count: 1, id: "netherdepthsupgrade:lava_sponge" }
@@ -456,14 +507,14 @@
 			}]
 			x: 2.0d
 			y: -1.6d
-			rewards: [{
-				id: "0C0F0B9389C466F7"
-				type: "xp"
-				xp: 14
-			}]
 		}
 		{
 			id: "482A47406F97EF30"
+			rewards: [{
+				id: "5C6F41FF5145B616"
+				type: "xp"
+				xp: 10
+			}]
 			tasks: [{
 				id: "4EA435B3FE6B6138"
 				item: { count: 1, id: "netherdepthsupgrade:soul_sucker_leather" }
@@ -471,14 +522,14 @@
 			}]
 			x: 8.0d
 			y: 0.0d
-			rewards: [{
-				id: "5C6F41FF5145B616"
-				type: "xp"
-				xp: 10
-			}]
 		}
 		{
 			id: "092BADC0DB79F099"
+			rewards: [{
+				id: "192238E99420B9CE"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "16F31D033C68F1F5"
 				item: { count: 1, id: "netherdepthsupgrade:fortress_grouper_plate" }
@@ -486,14 +537,14 @@
 			}]
 			x: -8.0d
 			y: 1.6d
-			rewards: [{
-				id: "192238E99420B9CE"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "21B6B9CD042578F1"
+			rewards: [{
+				id: "00247916305FCCA4"
+				type: "xp"
+				xp: 12
+			}]
 			tasks: [{
 				id: "370BE845943226A1"
 				item: { count: 1, id: "netherdepthsupgrade:eyeball" }
@@ -501,37 +552,29 @@
 			}]
 			x: -6.0d
 			y: 1.6d
-			rewards: [{
-				id: "00247916305FCCA4"
-				type: "xp"
-				xp: 12
-			}]
 		}
 		{
 			id: "6FA0C0A903774E02"
-			tasks: [{
-				id: "3AA96E5080C05D3B"
-				item: {
-					components: {
-						"minecraft:enchantments": {
-							levels: { "minecraft:soul_speed": 3 }
-						}
-					}
-					count: 1
-					id: "netherdepthsupgrade:soul_sucker_boots"
-				}
-				type: "item"
-			}]
-			x: -4.0d
-			y: 1.6d
 			rewards: [{
 				id: "350260127ED59A05"
 				type: "xp"
 				xp: 14
 			}]
+			tasks: [{
+				id: "3AA96E5080C05D3B"
+				item: { components: { "minecraft:enchantments": { levels: { "minecraft:soul_speed": 3 } } }, count: 1, id: "netherdepthsupgrade:soul_sucker_boots" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.6d
 		}
 		{
 			id: "32F01160F9044099"
+			rewards: [{
+				id: "58AD61F5D0FF5AB1"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "7010B61F9111DDAA"
 				item: { count: 1, id: "netherdepthsupgrade:lava_glass" }
@@ -539,14 +582,14 @@
 			}]
 			x: -2.0d
 			y: 1.6d
-			rewards: [{
-				id: "58AD61F5D0FF5AB1"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "5642305ACEBE51A7"
+			rewards: [{
+				id: "02F1EC0110034D1F"
+				type: "xp"
+				xp: 15
+			}]
 			tasks: [{
 				id: "35BFC68DCA976EFA"
 				item: { count: 1, id: "netherdepthsupgrade:warped_kelp_block" }
@@ -554,14 +597,14 @@
 			}]
 			x: 0.0d
 			y: 1.6d
-			rewards: [{
-				id: "02F1EC0110034D1F"
-				type: "xp"
-				xp: 15
-			}]
 		}
 		{
 			id: "3EE6B5114E8D2762"
+			rewards: [{
+				id: "4CA48F2679968768"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "21D2FE30ABE8409B"
 				item: { count: 1, id: "netherdepthsupgrade:warped_kelp_carpet_block" }
@@ -569,14 +612,14 @@
 			}]
 			x: 2.0d
 			y: 1.6d
-			rewards: [{
-				id: "4CA48F2679968768"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "36E7158A6D4DB4E5"
+			rewards: [{
+				id: "1A3854F593B6C6D6"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "3092F410761C20C4"
 				item: { count: 1, id: "netherdepthsupgrade:crimson_kelp_block" }
@@ -584,14 +627,14 @@
 			}]
 			x: 4.0d
 			y: 1.6d
-			rewards: [{
-				id: "1A3854F593B6C6D6"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "06514C5E66752037"
+			rewards: [{
+				id: "7E0FD8624C9F737A"
+				type: "xp"
+				xp: 13
+			}]
 			tasks: [{
 				id: "74C2ADCE7855D340"
 				item: { count: 1, id: "netherdepthsupgrade:crimson_kelp_carpet_block" }
@@ -599,53 +642,36 @@
 			}]
 			x: 6.0d
 			y: 1.6d
-			rewards: [{
-				id: "7E0FD8624C9F737A"
-				type: "xp"
-				xp: 13
-			}]
 		}
 		{
 			id: "6AF0367176E4B18D"
-			tasks: [{
-				id: "1A5D346A0E54A23F"
-				item: {
-					components: {
-						"minecraft:potion_contents": { potion: "netherdepthsupgrade:lava_vision" }
-					}
-					count: 1
-					id: "minecraft:potion"
-				}
-				type: "item"
-			}]
-			x: 8.0d
-			y: 1.6d
 			rewards: [{
 				id: "3AC40F62A02F1548"
 				type: "xp"
 				xp: 14
 			}]
+			tasks: [{
+				id: "1A5D346A0E54A23F"
+				item: { components: { "minecraft:potion_contents": { potion: "netherdepthsupgrade:lava_vision" } }, count: 1, id: "minecraft:potion" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.6d
 		}
 		{
 			id: "20FEF3BAA684DDC1"
-			tasks: [{
-				id: "6B450FA596D021AF"
-				item: {
-					components: {
-						"minecraft:potion_contents": { potion: "netherdepthsupgrade:lava_vision" }
-					}
-					count: 1
-					id: "minecraft:tipped_arrow"
-				}
-				type: "item"
-			}]
-			x: -8.0d
-			y: 3.2d
 			rewards: [{
 				id: "625A6193B4396367"
 				type: "xp"
 				xp: 12
 			}]
+			tasks: [{
+				id: "6B450FA596D021AF"
+				item: { components: { "minecraft:potion_contents": { potion: "netherdepthsupgrade:lava_vision" } }, count: 1, id: "minecraft:tipped_arrow" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.2d
 		}
 	]
 }
