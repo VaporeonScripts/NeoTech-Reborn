@@ -43,54 +43,54 @@
 	# Default: 20
 	# Range: 1 ~ 100
 	hollowEndPercent = 20
-	#Thick mist over the cold peat bogs.
+	#Mist in the Fen biome.
 	fogFen = true
-	#Mist rising from the reeds and pools.
+	#Mist in the Marshland biome.
 	fogMarshland = true
-	#Mist hanging over the murky water.
+	#Mist in the Swamp biome.
 	fogSwamp = true
-	#Humid haze between the mangrove roots.
+	#Mist in the Mangrove Swamp biome.
 	fogMangroveSwamp = true
-	#Mist rising from the water at dawn.
+	#Mist in the River biome.
 	fogRiver = true
-	#Cold mist over the frozen river.
+	#Mist in the Frozen River biome.
 	fogFrozenRiver = true
-	#Mist over the cold rivers of snowy regions.
+	#Mist in the Cold River biome.
 	fogColdRiver = true
-	#Steamy haze over the jungle rivers.
+	#Mist in the Jungle River biome.
 	fogJungleRiver = true
-	#Light morning mist between the trees.
+	#Mist in the Forest biome.
 	fogForest = true
-	#Soft mist over the flower meadows.
+	#Mist in the Flower Forest biome.
 	fogFlowerForest = true
-	#Pale mist between the birch trunks.
+	#Mist in the Birch Forest biome.
 	fogBirchForest = true
-	#Mist between the tall birches.
+	#Mist in the Old Growth Birch Forest biome.
 	fogOldGrowthBirchForest = true
-	#Gloomy mist under the dense canopy.
+	#Mist in the Dark Forest biome.
 	fogDarkForest = true
-	#Pink-tinted haze among the blossoms.
+	#Mist in the Cherry Grove biome.
 	fogCherryGrove = true
-	#Cool mist between the spruces.
+	#Mist in the Taiga biome.
 	fogTaiga = true
-	#Thick mist in the ancient spruce forest.
+	#Mist in the Old Growth Spruce Taiga biome.
 	fogOldGrowthSpruceTaiga = true
-	#Thick mist in the ancient pine forest.
+	#Mist in the Old Growth Pine Taiga biome.
 	fogOldGrowthPineTaiga = true
-	#Light mist between the aspens.
+	#Mist in the Aspen Forest biome.
 	fogAspenForest = true
-	#Cold mist between the larches.
+	#Mist in the Larch Forest biome.
 	fogLarchForest = true
-	#Low clouds drifting through the woods.
+	#Mist in the Highland Woods biome.
 	fogHighlandWoods = true
-	#Soft mist over the glade.
+	#Mist in the Flower Glade biome.
 	fogFlowerGlade = true
-	#Golden morning haze over the glade.
+	#Mist in the Golden Glade biome.
 	fogGoldenGlade = true
-	#Mist creeping out of the forest.
+	#Mist in the Forest Edge biome.
 	fogForestEdge = true
 
-#Fine-tuning of the effects.
+#The Luck effect of the Completionist Banner.
 [Effects]
 
 	#Luck for players near a placed Completionist Banner.
@@ -106,7 +106,7 @@
 		# Range: 0 ~ 4
 		bannerEffectAmplifier = 1
 
-#Fireflies, falling leaves and biome colors.
+#Fireflies, falling leaves, biome and water colors.
 [Misc]
 	#Fireflies appear at night around lanterns, Wild Vines, Cattail, Reed and Flowering Lily Pads.
 	enableFireflies = true
@@ -118,3 +118,5 @@
 	fallingLeavesDensity = 100
 	#Blooming Nature tints grass and foliage in vanilla biomes. Turn it off to use the colormap of your resource pack.
 	enableBiomeColors = true
+	#Blooming Nature tints the water in vanilla biomes like Jungle and Taiga. Turn it off to keep the vanilla water color.
+	enableWaterColors = true

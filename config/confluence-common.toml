@@ -36,12 +36,6 @@
 [PlayerDeath]
 	showMoneyDrops = true
 	dropsTombstone = false
-	# Default: 3
-	# Range: > 0
-	defaultRespawnTimeMin = 1
-	# Default: 8
-	# Range: > 0
-	defaultRespawnTimeMax = 1
 	# Default: 9
 	# Range: > 0
 	bossRespawnTimeMin = 1
@@ -188,6 +182,33 @@
 	npcAutoRespawn = true
 	#Broadcast NPC death messages independently of arrival and departure messages.
 	broadcastNpcDeathMsg = true
+	#OFF keeps the usual routine during the scheduled rest period.
+	#RETURN_HOME keeps residents at home during that period.
+	#REST_AT_HOME lets residents sleep in an available bed or rest on a chair at home.
+	#Allowed Values: OFF, RETURN_HOME, REST_AT_HOME
+	npcNightRoutine = "RETURN_HOME"
+	#Hour to start resting, using the in-game 24-hour clock.
+	# Default: 19
+	# Range: 0 ~ 23
+	npcRestStartHour = 19
+	# Default: 30
+	# Range: 0 ~ 59
+	npcRestStartMinute = 30
+	#Hour to resume normal activities. Matching start and end times disable this schedule.
+	# Default: 4
+	# Range: 0 ~ 23
+	npcRestEndHour = 4
+	# Default: 30
+	# Range: 0 ~ 59
+	npcRestEndMinute = 30
+	#Lower duration of a short chair rest, in real seconds at 20 TPS. Reversed bounds are sorted.
+	# Default: 12
+	# Range: 1 ~ 300
+	npcDaytimeRestMinSeconds = 12
+	#Upper duration of a short chair rest, in real seconds at 20 TPS.
+	# Default: 20
+	# Range: 1 ~ 300
+	npcDaytimeRestMaxSeconds = 20
 
 [Enemies]
 	#Enable the existing enemy faction friendly-fire protection. Does not change enemy targeting.

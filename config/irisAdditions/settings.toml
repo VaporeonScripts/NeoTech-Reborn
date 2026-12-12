@@ -1,5 +1,5 @@
 # This file stores configuration options for the IrisAdditions mod
-# Made for version 1.4.0+mc1.21.1-neoforge
+# Made for version 1.5.1+mc1.21.1-neoforge
 # Thank you for using IrisAdditions - SpacEagle17
 
 [features]
@@ -18,6 +18,10 @@
 	# Invisibly saves the settings of the active shader pack in the screenshots you take. Dropping such a screenshot onto the shader pack screen imports them again.
 	# Default = true
 	shaderSettingsInScreenshots = true
+
+	# Scrolls shaderpack names which are too long for the list, instead of cutting them off.
+	# Default = true
+	scrollingPackNames = true
 
 	# Shows the description of a shader setting after hovering over it for half as long.
 	# Default = true
@@ -52,9 +56,9 @@
 	# Default = true
 	atMidBlockHighCoordinatesFix = true
 
-	# Shows the selected shader pack in the middle of the shader pack list when opening it.
+	# Fixes blocks drawn outside of chunks, such as ones from mods, having a light level of 1 in at_midBlock.w. Changing this needs the game to be restarted.
 	# Default = true
-	selectedPackCenteredFix = true
+	atMidBlockLightLevelFix = true
 
 	# Stops empty values in the properties files from counting as entries, which spams the log with duplicate warnings in debug mode. Changing this needs the shaders to be reloaded.
 	# Default = true
@@ -72,9 +76,9 @@
 	# Default = true
 	amdVramCheckFix = true
 
-	# Fixes held blocks with a lowered light level in the blockstate, such as light blocks, counting as full brightness in shaders.
+	# Fixes water having weird occasional different shaded squares with Distant Horizons and Shaders
 	# Default = true
-	heldLightLevelFix = true
+	dhWaterCullingFix = true
 
 [debug]
 	# Option that enables or disables debug logging. Alternatively, one can also set the JVM argument -DebugIrisAdditions=true/false which takes priority over this setting.

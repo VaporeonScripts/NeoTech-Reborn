@@ -292,7 +292,7 @@
 			# /rtp max distance from spawn point
 			# Default: 25000
 			# Range: 0 ~ 30000000
-			max_distance: 28000
+			max_distance: 20000
 			
 			# Number of tries before /rtp gives up
 			# Default: 100
@@ -302,7 +302,7 @@
 			# /rtp min distance from spawn point
 			# Default: 500
 			# Range: 0 ~ 30000000
-			min_distance: 800
+			min_distance: 1000
 			
 			# Warm-up time before /rtp command executes (in seconds)
 			# You can override this with FTB Ranks using ftbessentials.rtp.warmup

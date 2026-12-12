@@ -22,6 +22,12 @@
 		terraStyleFood = false
 		#Allowed Values: LEGACY, OVERLAY
 		foodStyle = "OVERLAY"
+		# Default: 0
+		# Range: -8192 ~ 8192
+		foodLayoutX = 0
+		# Default: 0
+		# Range: -8192 ~ 8192
+		foodLayoutY = 0
 
 	[HUD.Mana]
 		#Allowed Values: LEGACY, OVERLAY
@@ -37,18 +43,54 @@
 		terraStyleArmor = true
 		#Allowed Values: LEGACY_HORIZONTAL, LEGACY_DIAGONAL, LEGACY_VERTICAL, OVERLAY
 		armorStyle = "OVERLAY"
+		# Default: 0
+		# Range: -8192 ~ 8192
+		armorLayoutX = 0
+		# Default: 0
+		# Range: -8192 ~ 8192
+		armorLayoutY = 0
 
 	[HUD.Boss]
 		#Allowed Values: VANILLA, STATIC, DYNAMIC
 		bossBarStyle = "STATIC"
 		#Show exact health values on custom boss bars.
 		bossBarNumbersVisible = true
+		# Default: 0
+		# Range: -8192 ~ 8192
+		bossLayoutX = 0
+		# Default: 0
+		# Range: -8192 ~ 8192
+		bossLayoutY = 0
+		# Default: 0
+		# Range: -8192 ~ 8192
+		bossBarNameX = 0
+		# Default: 0
+		# Range: -8192 ~ 8192
+		bossBarNameY = 0
+		# Default: 0
+		# Range: -8192 ~ 8192
+		bossBarValueX = 0
+		# Default: 0
+		# Range: -8192 ~ 8192
+		bossBarValueY = 0
+		#Position of boss names around custom boss bars.
+		#Allowed Values: TOP, BOTTOM, LEFT, RIGHT
+		bossBarNamePosition = "TOP"
+		#Position of health values around custom boss bars.
+		#Allowed Values: BOTTOM, LEFT, RIGHT
+		bossBarNumberPosition = "BOTTOM"
 
 	[HUD.Soulcerer]
 		#Allowed Values: LEGACY, OVERLAY
 		soulStyle = "OVERLAY"
 		#Allowed Values: ROULETTE_WHEEL_BIG, ROULETTE_WHEEL_SMALL, CARD_HORIZONTAL_L, CARD_HORIZONTAL_R
 		soulcererQuickSkillStyle = "ROULETTE_WHEEL_SMALL"
+		# Default: 0
+		# Range: -8192 ~ 8192
+		soulLayoutX = 0
+		# Default: 0
+		# Range: -8192 ~ 8192
+		soulLayoutY = 0
 
 	[HUD.Crosshair]
 		crosshairAnimation = true
@@ -71,22 +113,29 @@
 	bloodyEffect = true
 	#Allowed Values: OFF, CONFLUENCE, CONFLUENCE_VANILLA, ALL
 	goreEffect = "CONFLUENCE"
-	#Allowed Values: PARTICLE, VIRTUAL, OFF
+	#Allowed Values: VIRTUAL, OFF
 	damageIndicator = "OFF"
-	#Allowed Values: PARTICLE, VIRTUAL, OFF
+	#Allowed Values: VIRTUAL, OFF
 	healIndicator = "OFF"
-	#Replace spiders and sand poachers with non-spider models. Requires a game restart.
 	enableNonSpiderModel = false
-	#Mute every Warden sound: footsteps, heartbeat, roars, sonic boom and so on. Client-side only, disabled by default.
 	muteWardenSound = false
 	#Allowed Values: SIMULTANEOUS, SEQUENTIAL
 	destroyerShellBurstMode = "SIMULTANEOUS"
+	weaponPlayerAnimation = true
+	#Fade nearby virtual entities in first person.
+	virtualEntityFirstPersonFade = true
 
 [GUI]
 	achievementToast = false
-	# Default: 71
-	# Range: 0 ~ 1000
-	customTitle = 71
+	customTitle = []
+	#Saved horizontal NPC dialog position relative to its default.
+	# Default: 0
+	# Range: -8192 ~ 8192
+	npcDialogOffsetX = 0
+	#Saved vertical NPC dialog position relative to its default.
+	# Default: 0
+	# Range: -8192 ~ 8192
+	npcDialogOffsetY = 0
 
 	[GUI.ItemTooltips]
 		#Show weapon / soul skill damage and cooldown with base stats, excluding player equipment and effects. Disabled by default to show the final values with player bonuses and cooldown reductions.
@@ -103,8 +152,6 @@
 		# Default: 255
 		# Range: 0 ~ 255
 		soulcererBackgroundContrast = 255
-		soulcererBackgroundTree = true
-		soulcererBackgroundMagic = true
 
 [Biome]
 	# Default: 10

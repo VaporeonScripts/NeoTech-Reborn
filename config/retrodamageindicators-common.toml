@@ -85,3 +85,12 @@
 	# Default: 11184810
 	# Range: 0 ~ 16777215
 	mod_source_color = 16777215
+	#Whether the hud indicator can target entities behind blocks you can walk through, like grass, flowers or torches.
+	hud_see_through_passable_blocks = true
+	#Color theme of the hud indicator frame: GOLD, SILVER, RED, BLUE, GREEN, PURPLE, CYAN, PINK, DARK or CUSTOM.
+	#Allowed Values: GOLD, SILVER, RED, BLUE, GREEN, PURPLE, CYAN, PINK, DARK, CUSTOM
+	hud_theme = "CUSTOM"
+	#Frame color used by the CUSTOM theme, as an RGB integer (e.g. 0xFF4A4A).
+	# Default: 16730698
+	# Range: 0 ~ 16777215
+	hud_theme_custom_color = 55722

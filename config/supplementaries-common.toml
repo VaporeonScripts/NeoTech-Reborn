@@ -312,207 +312,6 @@
 			# Range: 0 ~ 10000
 			glowing_duration = 200
 
-[building]
-	lapis_bricks = true
-	deepslate_lamp = true
-	end_stone_lamp = true
-	blackstone_lamp = true
-	stone_lamp = true
-	stone_tile = true
-	blackstone_tile = true
-	#Buntings are automatically disabled if 'rope' feature is disabled
-	bunting = true
-	pancake = true
-	checker_block = true
-	raked_gravel = true
-	feather_block = true
-	statue = true
-	doormat = true
-	flint_block = true
-	fine_wood = true
-	candle_holder = true
-	fire_pit = true
-	wicker_fence = true
-	redstone_lantern = true
-
-	[building.sconce]
-		enabled = true
-		sconce_lever = true
-
-	[building.blackboard]
-		enabled = true
-		#Enable to draw directly on a blackboard using any dye. Gui still only works in black and white
-		colored_blackboard = false
-		#Interaction mode for blackboards
-		#Allowed Values: BOTH, GUI, MANUAL
-		interaction_mode = "BOTH"
-		#Opening a blackboard gui also shows up to a 3x3 of connected blackboards so you can draw on all of them at once
-		connected_gui = true
-
-	[building.gravel_bricks]
-		enabled = true
-		#Allows gravel bricks to break when fallen upon or when an entity walks on them with enough falling speed
-		allow_breaking = true
-
-	[building.slidy_block]
-		enabled = true
-		#Slidy block speed
-		# Default: 0.125
-		# Range: 0.0 ~ 1.0
-		speed = 0.125
-
-	[building.timber_frame]
-		enabled = true
-		#Allow placing a timber frame directly on a block by holding shift
-		swap_on_shift = false
-		#Allows axes to remove a framed block leaving the contained block intact
-		axes_strip = true
-		#Replace a timber frame with wattle and daub block when daub is placed in it
-		replace_daub = true
-
-	[building.iron_gate]
-		enabled = true
-		#Allows two iron gates to be opened simultaneously when on top of the other
-		double_opening = true
-		#Makes iron (ang gold) gates behave like their door counterpart so for example iron gates will only be openable by redstone
-		door-like_gates = false
-
-	[building.item_shelf]
-		enabled = true
-		#Makes item shelves climbable
-		climbable_shelves = false
-
-	[building.sugar_cube]
-		enabled = true
-		#Duration in seconts of speed effect garanted to horses that eat a sugar cube
-		# Default: 10
-		# Range: 0 ~ 1000
-		horse_speed_duration = 10
-
-	[building.planter]
-		enabled = true
-		#Makes so saplings that grow in a planter will break it turning into rooted dirt
-		broken_by_sapling = false
-		#When Farmers Delight is on planter will also act like rich soil and use it in its recipe
-		rich_soil_planter = true
-
-	[building.notice_board]
-		enabled = true
-		#Allows notice boards to accept and display any item, not just maps and books
-		allow_any_item = false
-		#Enables a GUI for the block. Not needed as the block just holds one item which you can place by clicking on it
-		gui = true
-
-	[building.pedestal]
-		enabled = true
-		#If enabled end crystals placed on a pedestals will provide an enchantment power bonus equivalent to 3 bookshelves
-		# Default: 3.0
-		# Range: 0.0 ~ 100.0
-		crystal_enchanting = 3.0
-
-	[building.ash]
-		enabled = true
-		#Burnable blocks will have a chance to create ash layers when burned. Greater this number the greater the chance will be
-		# Default: 1.0
-		# Range: 0.0 ~ 1.0
-		ash_from_fire_chance = 1.0
-		#Burning mobs will drop ash when they die
-		ash_from_burning_mobs = true
-		#Allows rain to wash away ash layers overtime
-		rain_wash_ash = true
-		#Use a datapack to tweak rarity
-		basalt_ash = true
-
-	[building.flag]
-		enabled = true
-		#Allows right/left clicking on a stick to lower/raise a flag attached to it
-		stick_pole = true
-		#Maximum allowed pole length
-		# Default: 16
-		# Range: 0 ~ 256
-		pole_length = 16
-
-	[building.goblet]
-		enabled = true
-		#Allows drinking from goblets
-		allow_drinking = true
-
-	[building.globe]
-		enabled = true
-		#Sepia globes are automatically disabled if 'antique_ink' feature is disabled
-		sepia_globe = true
-		#Displays current coordinates when using a globe
-		show_coordinates = true
-
-	[building.way_sign]
-		enabled = true
-
-		[building.way_sign.road_signs]
-			#Entirely disables them from spawning
-			enabled = true
-			#With this option road signs will display the distance to the structure that they are pointing to
-			show_distance_text = true
-			#Maximum distance in chunks that road signs will search for structures
-			# Default: 200
-			# Range: 0 ~ 1000
-			max_search_radius = 200
-			#Speeds up way sign feature searching by making the search stop at the first found structure. This means that way signs won't point to the nearest structure anymore
-			exit_search_early = true
-			#Maximum number of structure types from the tag that road signs will attempt to look for every time. Decreasing might speed up search at the cost of making them not point to the nearest structure out of all. Also if made too low and in cases it were to pick a structure that only spawns very rarely, this would actually slow down the search instead of speeding it up
-			# Default: 12
-			# Range: 1 ~ 100
-			max_structures_searches = 12
-
-	[building.daub]
-		enabled = true
-		wattle_and_daub = true
-
-	[building.ash_bricks]
-		enabled = true
-
-	[building.hat_stand]
-		enabled = true
-		#Allow all items to go on hat stand
-		unrestricted = false
-
-	[building.awning]
-		enabled = true
-		#Allows having slanted awnings. Disabled if you feel its cursed.
-		slant = true
-		#Allows entities to fall through awnings, when shifting.
-		shift_through = true
-		#Bouncing angle of slanted awnings
-		# Default: 69.44395478041653
-		# Range: 0.0 ~ 90.0
-		angle = 69.44395478041653
-
-	[building.flower_box]
-		enabled = true
-		#Makes so flower boxes can only contain one tall flower item per block
-		simple_mode = false
-
-	[building.netherite_doors]
-		door = true
-		trapdoor = true
-		#Makes netherite doors and trapdoors unbreakable
-		unbreakable = false
-
-	[building.spider_head]
-		enabled = true
-
-	[building.barnacles]
-		enabled = true
-
-	[building.gold_bars]
-		enabled = true
-
-	[building.pignata]
-		enabled = true
-		#Ticks a pignata takes to heal one heart of damage
-		# Default: 10
-		# Range: 1 ~ 1000
-		heal_interval = 10
-
 [tools]
 	candy = true
 	altimeter = true
@@ -851,3 +650,204 @@
 		item_lore = true
 		#Adds recipes to craft suspicious gravel and suspicious sand
 		sus_recipes = true
+
+[building]
+	lapis_bricks = true
+	deepslate_lamp = true
+	end_stone_lamp = true
+	redstone_lantern = true
+	blackstone_lamp = true
+	stone_lamp = true
+	stone_tile = true
+	blackstone_tile = true
+	#Buntings are automatically disabled if 'rope' feature is disabled
+	bunting = true
+	pancake = true
+	checker_block = true
+	raked_gravel = true
+	feather_block = true
+	statue = true
+	doormat = true
+	flint_block = true
+	fine_wood = true
+	candle_holder = true
+	fire_pit = true
+	wicker_fence = true
+
+	[building.spider_head]
+		enabled = true
+
+	[building.barnacles]
+		enabled = true
+
+	[building.blackboard]
+		enabled = true
+		#Enable to draw directly on a blackboard using any dye. Gui still only works in black and white
+		colored_blackboard = false
+		#Interaction mode for blackboards
+		#Allowed Values: BOTH, GUI, MANUAL
+		interaction_mode = "BOTH"
+		#Opening a blackboard gui also shows up to a 3x3 of connected blackboards so you can draw on all of them at once
+		connected_gui = true
+
+	[building.gravel_bricks]
+		enabled = true
+		#Allows gravel bricks to break when fallen upon or when an entity walks on them with enough falling speed
+		allow_breaking = true
+
+	[building.slidy_block]
+		enabled = true
+		#Slidy block speed
+		# Default: 0.125
+		# Range: 0.0 ~ 1.0
+		speed = 0.125
+
+	[building.timber_frame]
+		enabled = true
+		#Allow placing a timber frame directly on a block by holding shift
+		swap_on_shift = false
+		#Allows axes to remove a framed block leaving the contained block intact
+		axes_strip = true
+		#Replace a timber frame with wattle and daub block when daub is placed in it
+		replace_daub = true
+
+	[building.iron_gate]
+		enabled = true
+		#Allows two iron gates to be opened simultaneously when on top of the other
+		double_opening = true
+		#Makes iron (ang gold) gates behave like their door counterpart so for example iron gates will only be openable by redstone
+		door-like_gates = false
+
+	[building.gold_bars]
+		enabled = true
+
+	[building.item_shelf]
+		enabled = true
+		#Makes item shelves climbable
+		climbable_shelves = false
+
+	[building.sugar_cube]
+		enabled = true
+		#Duration in seconts of speed effect garanted to horses that eat a sugar cube
+		# Default: 10
+		# Range: 0 ~ 1000
+		horse_speed_duration = 10
+
+	[building.planter]
+		enabled = true
+		#Makes so saplings that grow in a planter will break it turning into rooted dirt
+		broken_by_sapling = false
+		#When Farmers Delight is on planter will also act like rich soil and use it in its recipe
+		rich_soil_planter = true
+
+	[building.notice_board]
+		enabled = true
+		#Allows notice boards to accept and display any item, not just maps and books
+		allow_any_item = false
+		#Enables a GUI for the block. Not needed as the block just holds one item which you can place by clicking on it
+		gui = true
+
+	[building.pedestal]
+		enabled = true
+		#If enabled end crystals placed on a pedestals will provide an enchantment power bonus equivalent to 3 bookshelves
+		# Default: 3.0
+		# Range: 0.0 ~ 100.0
+		crystal_enchanting = 3.0
+
+	[building.ash]
+		enabled = true
+		#Burnable blocks will have a chance to create ash layers when burned. Greater this number the greater the chance will be
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		ash_from_fire_chance = 1.0
+		#Burning mobs will drop ash when they die
+		ash_from_burning_mobs = true
+		#Allows rain to wash away ash layers overtime
+		rain_wash_ash = true
+		#Use a datapack to tweak rarity
+		basalt_ash = true
+
+	[building.flag]
+		enabled = true
+		#Allows right/left clicking on a stick to lower/raise a flag attached to it
+		stick_pole = true
+		#Maximum allowed pole length
+		# Default: 16
+		# Range: 0 ~ 256
+		pole_length = 16
+
+	[building.goblet]
+		enabled = true
+		#Allows drinking from goblets
+		allow_drinking = true
+
+	[building.globe]
+		enabled = true
+		#Displays current coordinates when using a globe
+		show_coordinates = true
+		#Sepia globes are automatically disabled if 'antique_ink' feature is disabled
+		sepia_globe = true
+
+	[building.way_sign]
+		enabled = true
+
+		[building.way_sign.road_signs]
+			#Entirely disables them from spawning
+			enabled = true
+			#With this option road signs will display the distance to the structure that they are pointing to
+			show_distance_text = true
+			#Maximum distance in chunks that road signs will search for structures
+			# Default: 200
+			# Range: 0 ~ 1000
+			max_search_radius = 200
+			#Speeds up way sign feature searching by making the search stop at the first found structure. This means that way signs won't point to the nearest structure anymore
+			exit_search_early = true
+			#Maximum number of structure types from the tag that road signs will attempt to look for every time. Decreasing might speed up search at the cost of making them not point to the nearest structure out of all. Also if made too low and in cases it were to pick a structure that only spawns very rarely, this would actually slow down the search instead of speeding it up
+			# Default: 12
+			# Range: 1 ~ 100
+			max_structures_searches = 12
+
+	[building.daub]
+		enabled = true
+		wattle_and_daub = true
+
+	[building.ash_bricks]
+		enabled = true
+
+	[building.hat_stand]
+		enabled = true
+		#Allow all items to go on hat stand
+		unrestricted = false
+
+	[building.awning]
+		enabled = true
+		#Allows having slanted awnings. Disabled if you feel its cursed.
+		slant = true
+		#Allows entities to fall through awnings, when shifting.
+		shift_through = true
+		#Bouncing angle of slanted awnings
+		# Default: 69.44395478041653
+		# Range: 0.0 ~ 90.0
+		angle = 69.44395478041653
+
+	[building.flower_box]
+		enabled = true
+		#Makes so flower boxes can only contain one tall flower item per block
+		simple_mode = true
+
+	[building.netherite_doors]
+		door = true
+		trapdoor = true
+		#Makes netherite doors and trapdoors unbreakable
+		unbreakable = false
+
+	[building.sconce]
+		enabled = true
+		sconce_lever = true
+
+	[building.pignata]
+		enabled = true
+		#Ticks a pignata takes to heal one heart of damage
+		# Default: 10
+		# Range: 1 ~ 1000
+		heal_interval = 10
