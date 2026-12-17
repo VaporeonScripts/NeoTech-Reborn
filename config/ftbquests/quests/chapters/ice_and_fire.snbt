@@ -549,7 +549,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["3303204FEC0006DC"]
+			dependencies: ["60048ED7688488B6"]
 			icon: {
 				id: "iceandfire:dragon_seeker"
 			}
@@ -575,8 +575,8 @@
 				item: { count: 1, id: "iceandfire:dragon_seeker" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 1.5d
+			x: 10.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["725CE4E0FE293C44"]
@@ -606,11 +606,14 @@
 				item: { count: 1, id: "iceandfire:epic_dragon_seeker" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 3.0d
+			x: 10.0d
+			y: 8.0d
 		}
 		{
-			dependencies: ["22AFFF032C2E0135"]
+			dependencies: [
+				"22AFFF032C2E0135"
+				"5E9F1C47B5A120B5"
+			]
 			icon: {
 				id: "iceandfire:legendary_dragon_seeker"
 			}
@@ -636,11 +639,11 @@
 				item: { count: 1, id: "iceandfire:legendary_dragon_seeker" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 4.5d
+			x: 10.0d
+			y: 9.5d
 		}
 		{
-			dependencies: ["288C3B724B670E48"]
+			dependencies: ["0A06B6EE97E5F1AC"]
 			icon: {
 				id: "iceandfire:fire_dragon_heart"
 			}
@@ -672,7 +675,7 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["288C3B724B670E48"]
+			dependencies: ["0A06B6EE97E5F1AC"]
 			icon: {
 				id: "iceandfire:ice_dragon_heart"
 			}
@@ -704,7 +707,7 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["288C3B724B670E48"]
+			dependencies: ["0A06B6EE97E5F1AC"]
 			icon: {
 				id: "iceandfire:lightning_dragon_heart"
 			}
@@ -1604,7 +1607,7 @@
 				type: "item"
 			}]
 			x: 8.0d
-			y: 6.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["50C4FD10B73D0C41"]

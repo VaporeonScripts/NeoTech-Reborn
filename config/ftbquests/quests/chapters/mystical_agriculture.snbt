@@ -3937,5 +3937,257 @@
 			x: 1.0d
 			y: 11.2d
 		}
+		{
+			icon: {
+				id: "mysticalagriculture:inferium_farmland"
+			}
+			id: "1D7A7FF4F9016E95"
+			rewards: [
+				{
+					id: "385861DF972534D0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "41826B49BD65FD2E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "62A3E1C1F20CCBD8"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:imperium_farmland)item(mysticalagriculture:inferium_farmland)item(mysticalagriculture:prudentium_farmland)item(mysticalagriculture:supremium_farmland)item(mysticalagriculture:tertium_farmland))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 19.5d
+		}
+		{
+			id: "21802CD9FDC9988B"
+			rewards: [
+				{
+					id: "51CD682EEDD1EF0A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "44AD92E71EE41D7E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "67DA37ACDF0A1904"
+				item: { count: 1, id: "mysticalagriculture:watering_can" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 21.5d
+		}
+		{
+			id: "2226DB3621E79742"
+			rewards: [
+				{
+					id: "69BA46DBA346EAEF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "397A4A944D067385"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3310C7299DF89B11"
+				item: { count: 1, id: "mysticalagriculture:wand" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["2226DB3621E79742"]
+			id: "1F061EDB9DB1DCAA"
+			rewards: [
+				{
+					id: "4F69F3649840B085"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "278AA046FA87A34D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "77A78C1FE7000025"
+					item: { count: 1, id: "mysticalagriculture:water_seeds" }
+					type: "item"
+				}
+				{
+					id: "2CC945A177472D4D"
+					item: { count: 1, id: "mysticalagriculture:fire_seeds" }
+					type: "item"
+				}
+				{
+					id: "3664856D10CDFE27"
+					item: { count: 1, id: "mysticalagriculture:earth_seeds" }
+					type: "item"
+				}
+				{
+					id: "2123B8186EB8B343"
+					item: { count: 1, id: "mysticalagriculture:air_seeds" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 23.5d
+		}
+		{
+			id: "2336344C493A7BBF"
+			rewards: [
+				{
+					id: "108E9592FEDF75E5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "746519E8AB17D312"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "6D7E68AC6DAB93E4"
+				item: { count: 1, id: "mysticalagriculture:soul_jar" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 25.5d
+		}
+		{
+			id: "69D9A792E89F8E36"
+			rewards: [
+				{
+					id: "42F0172537D03C4B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3B1239BCD249A17B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "273D496176D1454B"
+				item: { count: 1, id: "mysticalagriculture:inferium_sickle" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["69D9A792E89F8E36"]
+			icon: {
+				id: "mysticalagriculture:speed_i_augment"
+			}
+			id: "6A4B4BEF7A1D75E5"
+			rewards: [
+				{
+					id: "14B6FAC2BCE96E07"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1161EFEEF18FFA8E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7C00EF0D5635118F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:absorption_i_augment)item(mysticalagriculture:absorption_ii_augment)item(mysticalagriculture:absorption_iii_augment)item(mysticalagriculture:absorption_iv_augment)item(mysticalagriculture:absorption_v_augment)item(mysticalagriculture:attack_aoe_i_augment)item(mysticalagriculture:attack_aoe_ii_augment)item(mysticalagriculture:attack_aoe_iii_augment)item(mysticalagriculture:blindness_resistance_augment)item(mysticalagriculture:fire_resistance_augment)item(mysticalagriculture:flight_augment)item(mysticalagriculture:haste_i_augment)item(mysticalagriculture:haste_ii_augment)item(mysticalagriculture:haste_iii_augment)item(mysticalagriculture:health_boost_i_augment)item(mysticalagriculture:health_boost_ii_augment)item(mysticalagriculture:health_boost_iii_augment)item(mysticalagriculture:health_boost_iv_augment)item(mysticalagriculture:health_boost_v_augment)item(mysticalagriculture:hunger_resistance_augment)item(mysticalagriculture:jump_boost_i_augment)item(mysticalagriculture:jump_boost_ii_augment)item(mysticalagriculture:jump_boost_iii_augment)item(mysticalagriculture:luck_i_augment)item(mysticalagriculture:luck_ii_augment)item(mysticalagriculture:luck_iii_augment)item(mysticalagriculture:mining_aoe_i_augment)item(mysticalagriculture:mining_aoe_ii_augment)item(mysticalagriculture:mining_aoe_iii_augment)item(mysticalagriculture:mining_aoe_iv_augment)item(mysticalagriculture:mining_fatigue_resistance_augment)item(mysticalagriculture:nausea_resistance_augment)item(mysticalagriculture:night_vision_augment)item(mysticalagriculture:no_fall_damage_augment)item(mysticalagriculture:pathing_aoe_i_augment)item(mysticalagriculture:pathing_aoe_ii_augment)item(mysticalagriculture:pathing_aoe_iii_augment)item(mysticalagriculture:pathing_aoe_iv_augment)item(mysticalagriculture:poison_resistance_augment)item(mysticalagriculture:slow_falling_augment)item(mysticalagriculture:slowness_resistance_augment)item(mysticalagriculture:speed_i_augment)item(mysticalagriculture:speed_ii_augment)item(mysticalagriculture:speed_iii_augment)item(mysticalagriculture:step_assist_augment)item(mysticalagriculture:strength_i_augment)item(mysticalagriculture:strength_ii_augment)item(mysticalagriculture:strength_iii_augment)item(mysticalagriculture:tilling_aoe_i_augment)item(mysticalagriculture:tilling_aoe_ii_augment)item(mysticalagriculture:tilling_aoe_iii_augment)item(mysticalagriculture:tilling_aoe_iv_augment)item(mysticalagriculture:unattuned_augment)item(mysticalagriculture:water_breathing_augment)item(mysticalagriculture:weakness_resistance_augment)item(mysticalagriculture:wither_resistance_augment))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 27.5d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:inferium_growth_accelerator"
+			}
+			id: "7FD6A3985B9043E7"
+			rewards: [
+				{
+					id: "6AAF39CDCEEA08D7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "32CFA72DEE3ED74A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "546AD36C57916C97"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mysticalagriculture:awakened_supremium_growth_accelerator)item(mysticalagriculture:imperium_growth_accelerator)item(mysticalagriculture:inferium_growth_accelerator)item(mysticalagriculture:prudentium_growth_accelerator)item(mysticalagriculture:supremium_growth_accelerator)item(mysticalagriculture:tertium_growth_accelerator))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 29.5d
+		}
+		{
+			dependencies: ["69D9A792E89F8E36"]
+			id: "79F1F1D56D232D8A"
+			rewards: [
+				{
+					id: "3DC17A19A99F0340"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6C4C9C0F149C4184"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1CF67C10081A7569"
+				item: { count: 1, id: "mysticalagradditions:supremium_paxel" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["2226DB3621E79742"]
+			id: "1C77B587500750FB"
+			rewards: [
+				{
+					id: "30B6C39E2404A7BD"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "716312CC3242F340"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "33992CDEF87BB8D5"
+				item: { count: 1, id: "mysticalagradditions:nether_star_crux" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 23.5d
+		}
 	]
 }

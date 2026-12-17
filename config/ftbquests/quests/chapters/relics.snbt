@@ -10,9 +10,7 @@
 					abilities: {
 						rewind: {
 							stats: {
-								time: {
-									initialQuality: 1
-								}
+								time: { }
 							}
 						}
 					}
@@ -1847,7 +1845,7 @@
 			}]
 			tasks: [{
 				id: "05DA6803108B7C5B"
-				item: { components: { "relics:data": { abilities: { abilities: { guts: { stats: { damage_perchantage: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:guts_orb" }
+				item: { components: { "relics:data": { abilities: { abilities: { guts: { stats: { damage_perchantage: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:guts_orb" }
 				type: "item"
 			}]
 			x: -5.6d
@@ -1892,7 +1890,7 @@
 			}]
 			tasks: [{
 				id: "15F11BC9C97B8282"
-				item: { components: { "relics:data": { abilities: { abilities: { as_one: { stats: { accel_cooldown: { initialQuality: 7 }, initial_boost: { initialQuality: 9 } } }, condemn: { stats: { cooldown: { initialQuality: 5 }, damage: { initialQuality: 6 } } }, divine_judgement: { stats: { cooldown: { initialQuality: 10 }, damage: { initialQuality: 4 } } }, zenith: { stats: { revive_cooldown: { initialQuality: 4 }, stat_boost: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:made_in_heaven" }
+				item: { components: { "relics:data": { abilities: { abilities: { as_one: { stats: { accel_cooldown: { initialQuality: 8 }, initial_boost: { initialQuality: 7 } } }, condemn: { stats: { cooldown: { initialQuality: 9 }, damage: { initialQuality: 4 } } }, divine_judgement: { stats: { cooldown: { initialQuality: 2 }, damage: { initialQuality: 10 } } }, zenith: { stats: { revive_cooldown: { initialQuality: 7 }, stat_boost: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:made_in_heaven" }
 				type: "item"
 			}]
 			x: -0.8d
@@ -1907,7 +1905,7 @@
 			}]
 			tasks: [{
 				id: "7E47504ECF5EB2AC"
-				item: { components: { "relics:data": { abilities: { abilities: { heavy_hitter: { stats: { perch: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:mass_gauntlet" }
+				item: { components: { "relics:data": { abilities: { abilities: { heavy_hitter: { stats: { perch: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:mass_gauntlet" }
 				type: "item"
 			}]
 			x: 0.8d
@@ -1922,7 +1920,7 @@
 			}]
 			tasks: [{
 				id: "648984449B3573F1"
-				item: { components: { "relics:data": { abilities: { abilities: { nope: { stats: { speed: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:eject_button" }
+				item: { components: { "relics:data": { abilities: { abilities: { nope: { stats: { speed: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:eject_button" }
 				type: "item"
 			}]
 			x: 2.4d
@@ -1937,7 +1935,7 @@
 			}]
 			tasks: [{
 				id: "38E36ADE8EA1DA43"
-				item: { components: { "relics:data": { abilities: { abilities: { dynamic_thread: { stats: { perch: { initialQuality: 9 } } }, impact_shield: { stats: { flat_chance: { initialQuality: 3 }, per_armor: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:shieldweave_cape" }
+				item: { components: { "relics:data": { abilities: { abilities: { dynamic_thread: { stats: { perch: { initialQuality: 6 } } }, impact_shield: { stats: { flat_chance: { initialQuality: 1 }, per_armor: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:shieldweave_cape" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -1952,7 +1950,7 @@
 			}]
 			tasks: [{
 				id: "1A0C492C487CAE21"
-				item: { components: { "relics:data": { abilities: { abilities: { mend_moisturize: { stats: { multip: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:axolotl_cream" }
+				item: { components: { "relics:data": { abilities: { abilities: { mend_moisturize: { stats: { multip: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:axolotl_cream" }
 				type: "item"
 			}]
 			x: 5.6d
@@ -1967,7 +1965,7 @@
 			}]
 			tasks: [{
 				id: "3167D43D41749B64"
-				item: { components: { "relics:data": { abilities: { abilities: { corrosive: { stats: { seconds: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:sentient_rust" }
+				item: { components: { "relics:data": { abilities: { abilities: { corrosive: { stats: { seconds: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:sentient_rust" }
 				type: "item"
 			}]
 			x: -5.6d
@@ -1982,7 +1980,7 @@
 			}]
 			tasks: [{
 				id: "2134CB2EDDAA05CE"
-				item: { components: { "relics:data": { abilities: { abilities: { bubble_shield: { stats: { cooldown: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:opal_necklace" }
+				item: { components: { "relics:data": { abilities: { abilities: { bubble_shield: { stats: { cooldown: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:opal_necklace" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -1997,7 +1995,7 @@
 			}]
 			tasks: [{
 				id: "3834FA47E2838A63"
-				item: { components: { "relics:data": { abilities: { abilities: { futility: { }, monotony: { }, regrets: { stats: { debuff: { initialQuality: 5 } } }, revenge: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:tyrant_mask" }
+				item: { components: { "relics:data": { abilities: { abilities: { futility: { }, monotony: { }, regrets: { stats: { debuff: { initialQuality: 7 } } }, revenge: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:tyrant_mask" }
 				type: "item"
 			}]
 			x: -2.4d
@@ -2012,7 +2010,7 @@
 			}]
 			tasks: [{
 				id: "632282A6F7587566"
-				item: { components: { "relics:data": { abilities: { abilities: { epitaph: { stats: { cooldown: { } } }, talk_to_the_wind: { stats: { chance: { initialQuality: 10 }, seconds: { } } }, the_court: { stats: { threshold: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:king_crimson" }
+				item: { components: { "relics:data": { abilities: { abilities: { epitaph: { stats: { cooldown: { initialQuality: 1 } } }, talk_to_the_wind: { stats: { chance: { initialQuality: 7 }, seconds: { initialQuality: 8 } } }, the_court: { stats: { threshold: { initialQuality: 9 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:king_crimson" }
 				type: "item"
 			}]
 			x: -0.8d
@@ -2027,7 +2025,7 @@
 			}]
 			tasks: [{
 				id: "0D57EC94D4FE7A85"
-				item: { components: { "relics:data": { abilities: { abilities: { never_die: { stats: { potency: { initialQuality: 9 } } }, pig_king: { stats: { perch: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:crown_of_the_legend" }
+				item: { components: { "relics:data": { abilities: { abilities: { never_die: { stats: { potency: { initialQuality: 8 } } }, pig_king: { stats: { perch: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:crown_of_the_legend" }
 				type: "item"
 			}]
 			x: 0.8d
@@ -2042,7 +2040,7 @@
 			}]
 			tasks: [{
 				id: "40074EDC96004CC8"
-				item: { components: { "relics:data": { abilities: { abilities: { cyberpsychosis: { stats: { chance: { initialQuality: 6 }, duration: { initialQuality: 2 } } }, seeker: { stats: { cooldown: { initialQuality: 3 }, duration: { initialQuality: 4 }, range: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:bionic_eye" }
+				item: { components: { "relics:data": { abilities: { abilities: { cyberpsychosis: { stats: { chance: { initialQuality: 4 }, duration: { initialQuality: 9 } } }, seeker: { stats: { cooldown: { }, duration: { initialQuality: 3 }, range: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:bionic_eye" }
 				type: "item"
 			}]
 			x: 2.4d
@@ -2057,7 +2055,7 @@
 			}]
 			tasks: [{
 				id: "63BD237E08229960"
-				item: { components: { "relics:data": { abilities: { abilities: { cyberpsychosis: { stats: { chance: { }, duration: { initialQuality: 8 } } }, pyromania: { stats: { duration: { } } }, thermal_discharge: { stats: { damage: { initialQuality: 2 }, radius: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:thermoseismic_heart" }
+				item: { components: { "relics:data": { abilities: { abilities: { cyberpsychosis: { stats: { chance: { initialQuality: 8 }, duration: { initialQuality: 8 } } }, pyromania: { stats: { duration: { initialQuality: 8 } } }, thermal_discharge: { stats: { damage: { initialQuality: 7 }, radius: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:thermoseismic_heart" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -2072,7 +2070,7 @@
 			}]
 			tasks: [{
 				id: "546577067F0F7357"
-				item: { components: { "relics:data": { abilities: { abilities: { cyberpsychosis: { stats: { chance: { initialQuality: 6 }, duration: { initialQuality: 10 } } }, suspension: { stats: { max_reduction: { initialQuality: 3 }, min_reduction: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:biojoint" }
+				item: { components: { "relics:data": { abilities: { abilities: { cyberpsychosis: { stats: { chance: { initialQuality: 9 }, duration: { initialQuality: 5 } } }, suspension: { stats: { max_reduction: { initialQuality: 3 }, min_reduction: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:biojoint" }
 				type: "item"
 			}]
 			x: 5.6d
@@ -2087,7 +2085,7 @@
 			}]
 			tasks: [{
 				id: "34BCCBE5AB3F0365"
-				item: { components: { "relics:data": { abilities: { abilities: { just_one_more: { stats: { damage_reduction_per: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:whims_of_fate" }
+				item: { components: { "relics:data": { abilities: { abilities: { just_one_more: { stats: { damage_reduction_per: { initialQuality: 2 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:whims_of_fate" }
 				type: "item"
 			}]
 			x: -5.6d
@@ -2117,7 +2115,7 @@
 			}]
 			tasks: [{
 				id: "0E698A01B9DAB8AF"
-				item: { components: { "relics:data": { abilities: { abilities: { bind: { stats: { healing_amount: { initialQuality: 8 } } }, soar: { stats: { leap_power: { initialQuality: 1 }, speed_duration: { initialQuality: 5 } } }, unravel: { stats: { damage: { initialQuality: 8 }, slow_duration: { initialQuality: 3 } } }, weaver: { stats: { passive_regen_time: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:weavers_spool" }
+				item: { components: { "relics:data": { abilities: { abilities: { bind: { stats: { healing_amount: { initialQuality: 3 } } }, soar: { stats: { leap_power: { }, speed_duration: { initialQuality: 7 } } }, unravel: { stats: { damage: { }, slow_duration: { } } }, weaver: { stats: { passive_regen_time: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:weavers_spool" }
 				type: "item"
 			}]
 			x: -2.4d
@@ -2132,7 +2130,7 @@
 			}]
 			tasks: [{
 				id: "1C45D6307C389C32"
-				item: { components: { "relics:data": { abilities: { abilities: { moody: { stats: { multip: { initialQuality: 10 }, reduction: { } } }, tranquillity: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:moodworm" }
+				item: { components: { "relics:data": { abilities: { abilities: { moody: { stats: { multip: { initialQuality: 1 }, reduction: { initialQuality: 2 } } }, tranquillity: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:moodworm" }
 				type: "item"
 			}]
 			x: -0.8d
@@ -2162,7 +2160,7 @@
 			}]
 			tasks: [{
 				id: "472453E62F730A27"
-				item: { components: { "relics:data": { abilities: { abilities: { entropy: { stats: { perch: { initialQuality: 8 } } }, event_horizon: { stats: { cooldown: { initialQuality: 9 }, duration: { initialQuality: 4 } } }, flow_of_calamity: { stats: { cooldown: { initialQuality: 6 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:wonder_of_u" }
+				item: { components: { "relics:data": { abilities: { abilities: { entropy: { stats: { perch: { initialQuality: 8 } } }, event_horizon: { stats: { cooldown: { }, duration: { initialQuality: 5 } } }, flow_of_calamity: { stats: { cooldown: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:wonder_of_u" }
 				type: "item"
 			}]
 			x: 2.4d
@@ -2177,7 +2175,7 @@
 			}]
 			tasks: [{
 				id: "0C3DB3C1F4E02934"
-				item: { components: { "relics:data": { abilities: { abilities: { all_in: { stats: { damage_boost: { initialQuality: 7 } } }, bonk: { stats: { chance: { initialQuality: 5 }, duration: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:gravitum_glove" }
+				item: { components: { "relics:data": { abilities: { abilities: { all_in: { stats: { damage_boost: { initialQuality: 7 } } }, bonk: { stats: { chance: { initialQuality: 1 }, duration: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:gravitum_glove" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -2192,7 +2190,7 @@
 			}]
 			tasks: [{
 				id: "694A457F627E22E3"
-				item: { components: { "relics:data": { abilities: { abilities: { acquired_immunity: { }, cyberpsychosis: { stats: { chance: { initialQuality: 9 }, duration: { } } }, fortification: { stats: { increase: { initialQuality: 7 }, reduction: { initialQuality: 2 } } }, inoculation: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:vertebrax" }
+				item: { components: { "relics:data": { abilities: { abilities: { acquired_immunity: { }, cyberpsychosis: { stats: { chance: { initialQuality: 4 }, duration: { initialQuality: 10 } } }, fortification: { stats: { increase: { initialQuality: 5 }, reduction: { initialQuality: 1 } } }, inoculation: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:vertebrax" }
 				type: "item"
 			}]
 			x: 5.6d
@@ -2207,7 +2205,7 @@
 			}]
 			tasks: [{
 				id: "24707FC6556F1A1C"
-				item: { components: { "relics:data": { abilities: { abilities: { persistent: { stats: { cooldown: { initialQuality: 8 } } }, ripen: { stats: { cooldown: { initialQuality: 8 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:epoch_apple" }
+				item: { components: { "relics:data": { abilities: { abilities: { persistent: { stats: { cooldown: { initialQuality: 5 } } }, ripen: { stats: { cooldown: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:epoch_apple" }
 				type: "item"
 			}]
 			x: -5.6d
@@ -2222,7 +2220,7 @@
 			}]
 			tasks: [{
 				id: "58A41EF6FF8DB7CF"
-				item: { components: { "relics:data": { abilities: { abilities: { elevated_steps: { stats: { gravity_reduction: { initialQuality: 3 } } }, leap: { stats: { jump_force: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:gravitum_strider" }
+				item: { components: { "relics:data": { abilities: { abilities: { elevated_steps: { stats: { gravity_reduction: { initialQuality: 6 } } }, leap: { stats: { jump_force: { initialQuality: 10 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:gravitum_strider" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -2237,7 +2235,7 @@
 			}]
 			tasks: [{
 				id: "3CBCCBFE139D32C0"
-				item: { components: { "relics:data": { abilities: { abilities: { blindside: { }, two_fold: { stats: { bigger_strike_per: { initialQuality: 3 }, smaller_strike_per: { } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:twin_fangs" }
+				item: { components: { "relics:data": { abilities: { abilities: { blindside: { }, two_fold: { stats: { bigger_strike_per: { initialQuality: 8 }, smaller_strike_per: { initialQuality: 4 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:twin_fangs" }
 				type: "item"
 			}]
 			x: -2.4d
@@ -2252,7 +2250,7 @@
 			}]
 			tasks: [{
 				id: "0DB71C9C83851E2B"
-				item: { components: { "relics:data": { abilities: { abilities: { blood_bond: { }, head_start: { stats: { damage_perch: { initialQuality: 9 }, hit_count: { initialQuality: 6 } } }, modal_soul: { stats: { speed_perch: { initialQuality: 1 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:swiftedge" }
+				item: { components: { "relics:data": { abilities: { abilities: { blood_bond: { }, head_start: { stats: { damage_perch: { initialQuality: 5 }, hit_count: { initialQuality: 1 } } }, modal_soul: { stats: { speed_perch: { initialQuality: 5 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:swiftedge" }
 				type: "item"
 			}]
 			x: -0.8d
@@ -2267,7 +2265,7 @@
 			}]
 			tasks: [{
 				id: "2B4B81D40D221F7C"
-				item: { components: { "relics:data": { abilities: { abilities: { blood_bond: { }, head_start: { stats: { damage_reduction: { }, hit_count: { initialQuality: 10 } } }, peaceland: { stats: { heal_amount: { initialQuality: 8 }, overheal_amount: { initialQuality: 3 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:runic_plate" }
+				item: { components: { "relics:data": { abilities: { abilities: { blood_bond: { }, head_start: { stats: { damage_reduction: { initialQuality: 10 }, hit_count: { initialQuality: 3 } } }, peaceland: { stats: { heal_amount: { initialQuality: 5 }, overheal_amount: { initialQuality: 7 } } } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:runic_plate" }
 				type: "item"
 			}]
 			x: 0.8d
@@ -2297,7 +2295,7 @@
 			}]
 			tasks: [{
 				id: "75D20C7414C1ACCE"
-				item: { components: { "relics:data": { abilities: { abilities: { home_1: { stats: { cooldown: { initialQuality: 4 } } }, home_2: { stats: { cooldown: { initialQuality: 7 } } }, keepsake: { }, petal_pouch: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:homeward" }
+				item: { components: { "relics:data": { abilities: { abilities: { home_1: { stats: { cooldown: { initialQuality: 9 } } }, home_2: { stats: { cooldown: { initialQuality: 9 } } }, keepsake: { }, petal_pouch: { } }, synergies: { } }, leveling: { }, statistic: { } } }, count: 1, id: "morerelics:homeward" }
 				type: "item"
 			}]
 			x: 4.0d

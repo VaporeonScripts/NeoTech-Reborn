@@ -1357,5 +1357,521 @@
 			x: -11.0d
 			y: -8.0d
 		}
+		{
+			id: "20D4D750FA00D093"
+			rewards: [
+				{
+					id: "44DCF2121B8C2196"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "18B1C150C7275382"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "210691EB45426F4B"
+				item: { count: 1, id: "immersiveengineering:manual" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["20D4D750FA00D093"]
+			id: "3A6255832A919A3A"
+			rewards: [
+				{
+					id: "5D36BCFC1C0887EB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "281C4D6D78848F9C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				count: 16L
+				id: "1A8DBB2E85A42BE0"
+				item: { count: 1, id: "immersiveengineering:coal_coke" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3A6255832A919A3A"]
+			icon: {
+				id: "immersiveengineering:treated_wood_horizontal"
+			}
+			id: "7D315921D55E17C6"
+			rewards: [
+				{
+					id: "4C946BEBD997E6DD"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "253BA836C5ACD822"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "5FD81985D2553305"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:treated_wood_horizontal)item(immersiveengineering:treated_wood_packaged)item(immersiveengineering:treated_wood_vertical))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7D315921D55E17C6"]
+			id: "48CB5394FB0BBE6F"
+			rewards: [
+				{
+					id: "4D92AB3505E4F1F0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "34E6256BC998684E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "5442C35D9956DF4F"
+				item: { count: 1, id: "immersiveengineering:stick_treated" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"7D315921D55E17C6"
+				"20D4D750FA00D093"
+			]
+			id: "5981905BE1292D19"
+			rewards: [
+				{
+					id: "289569EE9DF5F512"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "77D7940EC5DDEDCA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2D44C9987FA05C8F"
+				item: { count: 1, id: "immersiveengineering:transformer" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3A6255832A919A3A"]
+			id: "21C1BA6C758FBD03"
+			rewards: [
+				{
+					id: "1E0408ACA08D616D"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "580A6742DCB8F878"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "30992559A21C56FC"
+				item: { count: 1, id: "immersiveengineering:component_steel" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3A6255832A919A3A"]
+			icon: {
+				id: "immersiveengineering:steel_scaffolding_standard"
+			}
+			id: "5B6D4FEB7248F639"
+			rewards: [
+				{
+					id: "22419EAE7F18B852"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7F76FE60D9861B88"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "6CD698647D178419"
+				item: { components: { "ftbfiltersystem:filter": "or(item(immersiveengineering:steel_scaffolding_grate_top)item(immersiveengineering:steel_scaffolding_standard)item(immersiveengineering:steel_scaffolding_wooden_top))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"21C1BA6C758FBD03"
+				"5981905BE1292D19"
+				"3A6255832A919A3A"
+			]
+			id: "4AF0C205BCB7BAD1"
+			rewards: [
+				{
+					id: "593ABAF296E91B41"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "6B58B3E064D04BE6"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "2A8087C8549C4774"
+				item: { count: 1, id: "immersiveengineering:graphite_electrode" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["4AF0C205BCB7BAD1"]
+			id: "6B748F424206F561"
+			rewards: [
+				{
+					id: "2AFCD9C2B1ADA8DF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5DC8458A29973B37"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "7AEEE55CD090F425"
+				item: { count: 1, id: "immersiveengineering:slag" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"7D315921D55E17C6"
+				"5B6D4FEB7248F639"
+			]
+			id: "598DC2782A85460E"
+			rewards: [
+				{
+					id: "6C6FD6221741D167"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1E0AD03878F7D2BE"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "35E8F5613C5189C3"
+					item: { count: 1, id: "immersiveengineering:sample_drill" }
+					type: "item"
+				}
+				{
+					id: "23DB37928167671D"
+					item: { count: 1, id: "immersiveengineering:coresample" }
+					type: "item"
+				}
+			]
+			x: -11.0d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"21C1BA6C758FBD03"
+				"598DC2782A85460E"
+				"5981905BE1292D19"
+				"3A6255832A919A3A"
+			]
+			id: "57F9406FD3887EE8"
+			rewards: [
+				{
+					id: "4680C0DFC42241A8"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2FFABD39FAE4225E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_excavator"
+				criterion: ""
+				id: "72A02857B767A311"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7D315921D55E17C6"]
+			id: "1D4DBF4936E67AE4"
+			rewards: [
+				{
+					id: "3AE84191402DA8DE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5907B96341E0190C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2BB25593AA524F40"
+					item: { count: 1, id: "immersiveengineering:plantoil_bucket" }
+					type: "item"
+				}
+				{
+					id: "31D8AA3D98518AB8"
+					item: { count: 1, id: "immersiveengineering:ethanol_bucket" }
+					type: "item"
+				}
+			]
+			x: -11.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1D4DBF4936E67AE4"]
+			id: "4F5B420A2E8A6D13"
+			rewards: [
+				{
+					id: "3A0C5F98D44766B8"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4D1F17493E00B9D7"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "393CE35861BC7E35"
+				item: { count: 1, id: "immersiveengineering:biodiesel_bucket" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"4F5B420A2E8A6D13"
+				"21C1BA6C758FBD03"
+			]
+			id: "5534F463BA092EA4"
+			rewards: [
+				{
+					id: "530346D768D11FD6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "475F313A29849D50"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "115B8D883304812A"
+				item: { count: 1, id: "immersiveengineering:radiator" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["21C1BA6C758FBD03"]
+			id: "60A6A049484D8AFE"
+			rewards: [
+				{
+					id: "1FD14237C44796F3"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "4EE69D786A1DCFF9"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5CA06483063D6FFB"
+					item: { count: 1, id: "immersiveengineering:drill" }
+					type: "item"
+				}
+				{
+					id: "15D82D16B9960B39"
+					item: { count: 1, id: "immersiveengineering:drillhead_steel" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["3A6255832A919A3A"]
+			id: "1538F0BB1E97B75F"
+			rewards: [
+				{
+					id: "56D52B93D43C9064"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3B80D729F13B7853"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "272D539409472714"
+					item: { count: 1, id: "immersiveengineering:armor_steel_helmet" }
+					type: "item"
+				}
+				{
+					id: "4A888BC700A80779"
+					item: { count: 1, id: "immersiveengineering:armor_steel_chestplate" }
+					type: "item"
+				}
+				{
+					id: "66179CC94041A4A1"
+					item: { count: 1, id: "immersiveengineering:armor_steel_leggings" }
+					type: "item"
+				}
+				{
+					id: "64EC1C2768C59AF2"
+					item: { count: 1, id: "immersiveengineering:armor_steel_boots" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["21C1BA6C758FBD03"]
+			id: "6483D5691A166B1D"
+			rewards: [
+				{
+					id: "28CFC79EF4A76AC9"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "75C4DBA71F951DAC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "36F463E94E69E1E7"
+				item: { count: 1, id: "immersiveengineering:skyhook" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 15.5d
+		}
+		{
+			dependencies: [
+				"7D315921D55E17C6"
+				"21C1BA6C758FBD03"
+			]
+			id: "778456AD4BAF40C6"
+			rewards: [
+				{
+					id: "2D1CE81E130B25FE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "10EDAEBAF50C20C2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2C104090E217B82B"
+				item: { count: 1, id: "immersiveengineering:revolver" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["7D315921D55E17C6"]
+			id: "7E6FEA3C4CC2790D"
+			rewards: [
+				{
+					id: "659ED4D435F0A7E7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4C3508920B4171B5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6E9E11048B8EBDCE"
+				item: { count: 1, id: "immersiveengineering:toolbox" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 13.5d
+		}
 	]
 }

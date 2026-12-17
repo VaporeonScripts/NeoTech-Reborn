@@ -1924,5 +1924,223 @@
 			x: 16.0d
 			y: 6.4d
 		}
+		{
+			dependencies: ["5B2EBBB8B9D00976"]
+			id: "23D1D0AFE8F0981A"
+			rewards: [
+				{
+					id: "2CECDA57FB08F9C4"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3BB6B9D7D6E8C6C6"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7F4BD50E0FA0C553"
+				item: { count: 1, id: "pneumaticcraft:manometer" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			id: "5B2EBBB8B9D00976"
+			rewards: [
+				{
+					id: "77FE4B4428DF6C4F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "523194687B5128D0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "5F43AFC1C5ECAE13"
+				item: { count: 1, id: "pneumaticcraft:reinforced_bricks" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5B2EBBB8B9D00976"]
+			id: "278EAA3C0F3621E7"
+			rewards: [
+				{
+					id: "57F3432B7C6C14F5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "33BBB761E6E18E8A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "41D974012A5DCA0C"
+					item: { count: 1, id: "pneumaticcraft:heat_sink" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "71006E74277E45E0"
+					item: { count: 1, id: "pneumaticcraft:heat_pipe" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5B2EBBB8B9D00976"]
+			id: "7F37442FBA24BE06"
+			rewards: [
+				{
+					id: "7DB30BA971670CCA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "322F041D11E8223D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "37ED36D5E59B8AE5"
+				item: { count: 1, id: "pneumaticcraft:reinforced_pressure_chamber_valve" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"5B2EBBB8B9D00976"
+				"278EAA3C0F3621E7"
+			]
+			id: "40FCF2600643B143"
+			rewards: [
+				{
+					id: "257C801F45426D98"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "694CEE189EA28694"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "4D96C07BF778C5A3"
+				item: { count: 1, id: "pneumaticcraft:volume_upgrade" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.5d
+		}
+		{
+			id: "716D6D7370D508CE"
+			rewards: [
+				{
+					id: "2DCE257C266E7541"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "502DCFC3EB6424BF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "5EF6C3D8D0E9D40E"
+				item: { count: 1, id: "pneumaticcraft:omnidirectional_hopper" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["5B2EBBB8B9D00976"]
+			id: "4546E638FB8445F8"
+			rewards: [
+				{
+					id: "2D59E25B881B139F"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "47F2893B0B95E971"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2288DA5EB2E75ABA"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_helmet" }
+					type: "item"
+				}
+				{
+					id: "563C2A75B81033CE"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_chestplate" }
+					type: "item"
+				}
+				{
+					id: "57FCE258F1C6A099"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_leggings" }
+					type: "item"
+				}
+				{
+					id: "34A95C05786984AC"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_boots" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"4546E638FB8445F8"
+				"5B2EBBB8B9D00976"
+			]
+			id: "550D365FC8002CDE"
+			rewards: [
+				{
+					id: "3EB30BAC613A035B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "10FD5FAA07DD42A8"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "53F22C2A1D43A38B"
+				item: { count: 1, id: "pneumaticcraft:jet_boots_upgrade_1" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
 	]
 }

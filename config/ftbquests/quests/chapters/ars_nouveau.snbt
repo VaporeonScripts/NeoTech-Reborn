@@ -84,8 +84,8 @@
 				item: { count: 1, id: "ars_nouveau:source_gem" }
 				type: "item"
 			}]
-			x: -26.0d
-			y: 17.6d
+			x: -11.0d
+			y: 16.6d
 		}
 		{
 			dependencies: ["317BA35A84E61CEB"]
@@ -202,8 +202,8 @@
 					type: "item"
 				}
 			]
-			x: -30.0d
-			y: 16.0d
+			x: -15.0d
+			y: 15.0d
 		}
 		{
 			id: "365250D4F5B19F71"
@@ -229,8 +229,8 @@
 				item: { count: 1, id: "ars_nouveau:worn_notebook" }
 				type: "item"
 			}]
-			x: -28.0d
-			y: 16.0d
+			x: -13.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["5C0234DC4B2D451C"]
@@ -257,8 +257,8 @@
 				item: { count: 1, id: "ars_nouveau:sourcestone" }
 				type: "item"
 			}]
-			x: -26.0d
-			y: 19.2d
+			x: -11.0d
+			y: 18.2d
 		}
 		{
 			dependencies: ["6E1B7E482248CD70"]
@@ -293,8 +293,8 @@
 				item: { count: 1, id: "ars_nouveau:gilded_sourcestone_small_bricks" }
 				type: "item"
 			}]
-			x: -26.0d
-			y: 20.8d
+			x: -11.0d
+			y: 19.8d
 		}
 		{
 			dependencies: ["5C0234DC4B2D451C"]
@@ -328,8 +328,8 @@
 				item: { count: 1, id: "ars_nouveau:sconce" }
 				type: "item"
 			}]
-			x: -24.0d
-			y: 17.6d
+			x: -9.0d
+			y: 16.6d
 		}
 		{
 			dependencies: ["2A5282A6DA2EC003"]
@@ -5182,8 +5182,8 @@
 				item: { count: 1, id: "ars_nouveau:sourceberry_bush" }
 				type: "item"
 			}]
-			x: -28.0d
-			y: 12.8d
+			x: -13.0d
+			y: 11.8d
 		}
 		{
 			dependencies: ["7E4D92A6BD9831D4"]
@@ -5210,8 +5210,8 @@
 				item: { count: 1, id: "ars_nouveau:source_berry_pie" }
 				type: "item"
 			}]
-			x: -28.0d
-			y: 11.2d
+			x: -13.0d
+			y: 10.2d
 		}
 		{
 			dependencies: ["317BA35A84E61CEB"]
@@ -6084,8 +6084,8 @@
 				item: { count: 1, id: "ars_nouveau:source_berry_roll" }
 				type: "item"
 			}]
-			x: -28.0d
-			y: 9.6d
+			x: -13.0d
+			y: 8.6d
 		}
 		{
 			dependencies: ["2F02E4C86BE994F2"]
@@ -6154,8 +6154,8 @@
 				item: { count: 1, id: "ars_nouveau:source_gem_block" }
 				type: "item"
 			}]
-			x: -26.0d
-			y: 16.0d
+			x: -11.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["46053853A84567F9"]
@@ -6573,6 +6573,263 @@
 			]
 			x: 28.0d
 			y: -6.4d
+		}
+		{
+			id: "7A85309DFE3BFC68"
+			rewards: [
+				{
+					id: "5F7B5FDE3A59AB3B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1929E28F25441323"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "605BBADF616720E2"
+					item: { count: 1, id: "ars_nouveau:wilden_horn" }
+					type: "item"
+				}
+				{
+					id: "69C0C126E1C547D1"
+					item: { count: 1, id: "ars_nouveau:wilden_spike" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7A85309DFE3BFC68"]
+			icon: {
+				id: "ars_nouveau:familiar_starbuncle"
+			}
+			id: "37C356C5E9411855"
+			rewards: [
+				{
+					id: "408F3C54FC14D1FA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "772842DCE68EA177"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "571B39B59CFC27A9"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ars_nouveau:familiar_amethyst_golem)item(ars_nouveau:familiar_bookwyrm)item(ars_nouveau:familiar_drygmy)item(ars_nouveau:familiar_starbuncle)item(ars_nouveau:familiar_whirlisprig)item(ars_nouveau:familiar_wixie))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7A85309DFE3BFC68"]
+			icon: {
+				id: "ars_elemental:lesser_fire_focus"
+			}
+			id: "663393F20B93C556"
+			rewards: [
+				{
+					id: "2B90145552F5A173"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "71433D82F180ED00"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "21EE115BC7F87399"
+				item: { components: { "ftbfiltersystem:filter": "or(item(ars_elemental:lesser_air_focus)item(ars_elemental:lesser_earth_focus)item(ars_elemental:lesser_fire_focus)item(ars_elemental:lesser_water_focus))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"663393F20B93C556"
+				"7A85309DFE3BFC68"
+			]
+			id: "4FE5A5E757311ED4"
+			rewards: [
+				{
+					id: "6CFA713C574116DF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5980FBBFE03F8F93"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1BC7D119ADC3D0D2"
+					item: { count: 1, id: "ars_elemental:fire_hood" }
+					type: "item"
+				}
+				{
+					id: "52BAE55D24D9E2D5"
+					item: { count: 1, id: "ars_elemental:fire_robes" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["37C356C5E9411855"]
+			id: "54FC0B6ECCBC9FC6"
+			rewards: [
+				{
+					id: "3DE36972EF65CCC6"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "42DFA39BC5E37811"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "32F66D389EC31624"
+				item: { count: 1, id: "ars_elemental:siren_charm" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["54FC0B6ECCBC9FC6"]
+			id: "10456F6B2BE799ED"
+			rewards: [
+				{
+					id: "54E8838375842B44"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1D5C4417D254D4AF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "410A1B5A45330541"
+				item: { count: 1, id: "ars_elemental:mermaid_rock" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 11.0d
+		}
+		{
+			id: "2AC79C98F92E79C3"
+			rewards: [
+				{
+					id: "47ED5FEBD57A2E1B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2175A4BCBD7CE7EB"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "30B173520C19802F"
+				item: { count: 1, id: "ars_elemental:curio_bag" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["7A85309DFE3BFC68"]
+			id: "444E6C9F5B833F74"
+			rewards: [
+				{
+					id: "49BC99F373530EF3"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2AF87E3790755463"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "11F411DA644292B2"
+				item: { count: 1, id: "ars_additions:warp_index" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 12.0d
+		}
+		{
+			id: "17177D0F63DCCCDD"
+			rewards: [
+				{
+					id: "2AD6E705A25B1381"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "11895442FE5BCB35"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2B32EE06F5F81086"
+				item: { count: 1, id: "ars_additions:handy_haversack" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7A85309DFE3BFC68"]
+			id: "1D69F98337329BB9"
+			rewards: [
+				{
+					id: "23C5B99CA78D6537"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3BE40258D6604774"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7E741754D0E84815"
+					item: { count: 1, id: "ars_additions:fall_prevention_charm" }
+					type: "item"
+				}
+				{
+					id: "6718B17A627D9308"
+					item: { count: 1, id: "ars_additions:fire_resistance_charm" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 9.0d
 		}
 	]
 }

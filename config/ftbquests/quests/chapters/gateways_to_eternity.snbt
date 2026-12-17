@@ -331,51 +331,6 @@
 			dependencies: ["226966EFFCBD028F"]
 			icon: {
 				components: {
-					"gateways:gateway": "gateways:iron_automaton"
-				}
-				id: "gateways:gate_pearl"
-			}
-			id: "3E6D97D2F24D23BA"
-			rewards: [
-				{
-					count: 4
-					id: "7D5577193083B1CE"
-					item: {
-						count: 1
-						id: "minecraft:iron_block"
-					}
-					type: "item"
-				}
-				{
-					id: "1F9EEB9C94FB0409"
-					type: "xp"
-					xp: 100
-				}
-			]
-			shape: "circle"
-			tasks: [
-				{
-					id: "3F7A69A737B658F5"
-					item: { components: { "gateways:gateway": "gateways:iron_automaton" }, count: 1, id: "gateways:gate_pearl" }
-					type: "item"
-				}
-				{
-					id: "1E4965B70D994139"
-					item: { count: 1, id: "minecraft:iron_block" }
-					type: "item"
-				}
-				{
-					id: "6EC743FA3F2C73E6"
-					type: "checkmark"
-				}
-			]
-			x: 1.0d
-			y: 1.25d
-		}
-		{
-			dependencies: ["3E6D97D2F24D23BA"]
-			icon: {
-				components: {
 					"gateways:gateway": "gateways:hellish_fortress"
 				}
 				id: "gateways:gate_pearl"
@@ -413,47 +368,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.5d
-			y: 1.25d
-		}
-		{
-			dependencies: ["53D9C969BFA74E3A"]
-			icon: {
-				components: {
-					"gateways:gateway": "gateways:endless/automaton_fabricator"
-				}
-				id: "gateways:gate_pearl"
-			}
-			id: "60656A98A9255303"
-			rewards: [
-				{
-					id: "59447D5E250DE961"
-					item: {
-						count: 1
-						id: "minecraft:netherite_block"
-					}
-					type: "item"
-				}
-				{
-					id: "44E7E9C3F7B719AF"
-					type: "xp"
-					xp: 300
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "4139EA981CAB8995"
-					item: { components: { "gateways:gateway": "gateways:endless/automaton_fabricator" }, count: 1, id: "gateways:gate_pearl" }
-					type: "item"
-				}
-				{
-					id: "0671F72EC332794B"
-					item: { count: 1, id: "minecraft:netherite_ingot" }
-					type: "item"
-				}
-			]
-			x: 4.0d
+			x: 1.0d
 			y: 1.25d
 		}
 		{
@@ -463,7 +378,6 @@
 				"2EE5912548E287F9"
 				"17E64FA2127F3656"
 				"226966EFFCBD028F"
-				"3E6D97D2F24D23BA"
 				"53D9C969BFA74E3A"
 			]
 			icon: {

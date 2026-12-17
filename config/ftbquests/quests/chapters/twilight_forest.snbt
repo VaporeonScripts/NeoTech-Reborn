@@ -1984,10 +1984,10 @@
 										snow: {
 											stats: {
 												linger_duration: {
-													initialQuality: 6
+													initialQuality: 4
 												}
 												speed_bonus: {
-													initialQuality: 9
+													initialQuality: 7
 												}
 											}
 										}
@@ -2177,6 +2177,122 @@
 			}]
 			x: -14.0d
 			y: -2.4d
+		}
+		{
+			id: "7B3EE1F2283206AD"
+			rewards: [
+				{
+					id: "6B4A25B31E330F2E"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7A6C8D79FAE000C7"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "1DCAA2D83277F97D"
+				item: { count: 1, id: "twilightforest:torchberries" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.8d
+		}
+		{
+			id: "4A9A6AAB8158F01E"
+			rewards: [
+				{
+					id: "63B54E28DAC6D463"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "525130F6774DAB22"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3807A461DE09D999"
+				item: { count: 1, id: "twilightforest:uncrafting_table" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["30BBA584619AF960"]
+			id: "39C6755F5FFAADBE"
+			rewards: [
+				{
+					id: "1CEDE89958765D4B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "569CD0786173767E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 6L
+				id: "7B5C28468BCDE45D"
+				item: { count: 1, id: "twilightforest:naga_scale" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["47A13F2B2331B0CC"]
+			id: "2CFE677D82C2CC18"
+			rewards: [
+				{
+					id: "788003742C085821"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "25F39C80664A1555"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 9L
+				id: "15AE2D11497BB10B"
+				item: { count: 1, id: "twilightforest:armor_shard" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["1E5766EA0B9E55D3"]
+			id: "3734E0D180D56D62"
+			rewards: [
+				{
+					id: "2F701626D6171AC5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2FACB83511D6FD0E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "50C93476643D7ACE"
+				item: { count: 1, id: "twilightforest:giant_pickaxe" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
 		}
 	]
 }

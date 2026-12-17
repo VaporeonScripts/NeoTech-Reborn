@@ -4198,5 +4198,435 @@
 			x: 0.0d
 			y: -0.8d
 		}
+		{
+			id: "71B14433846BB0AE"
+			rewards: [
+				{
+					id: "3AA80BE1F2F02C65"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "53E11071A49D564F"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "76145B9DF0C02167"
+				item: { count: 1, id: "productivetrees:pollen" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: 14.4d
+		}
+		{
+			id: "125587C764CA4836"
+			rewards: [
+				{
+					id: "7BD62E243CF3DBBA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2C1C020D2B2BE27A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "769BD15A07106138"
+					item: { count: 1, id: "productivetrees:lemon" }
+					type: "item"
+				}
+				{
+					id: "25C1FF0E69B9E3E6"
+					item: { count: 1, id: "productivetrees:orange" }
+					type: "item"
+				}
+				{
+					id: "789AC334715A9D2C"
+					item: { count: 1, id: "productivetrees:lime" }
+					type: "item"
+				}
+			]
+			x: -19.2d
+			y: 17.0d
+		}
+		{
+			id: "146459496ACFB981"
+			rewards: [
+				{
+					id: "36FBCABA7E80448D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E82190C75D80EB9"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7050F85FBBF43791"
+					item: { count: 1, id: "productivetrees:peach" }
+					type: "item"
+				}
+				{
+					id: "3FAFD5C6322B2913"
+					item: { count: 1, id: "productivetrees:apricot" }
+					type: "item"
+				}
+				{
+					id: "25E7524EC2E75181"
+					item: { count: 1, id: "productivetrees:plum" }
+					type: "item"
+				}
+			]
+			x: -19.2d
+			y: 19.6d
+		}
+		{
+			id: "3BC4EEDC7F54097F"
+			rewards: [
+				{
+					id: "5EFD685C2B7C8B54"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "66B8BF9B0659B9CD"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "10CDECD169F7E90F"
+					item: { count: 1, id: "productivetrees:granny_smith_apple" }
+					type: "item"
+				}
+				{
+					id: "55560EA58D41E540"
+					item: { count: 1, id: "productivetrees:golden_delicious_apple" }
+					type: "item"
+				}
+				{
+					id: "200B436399F38A3D"
+					item: { count: 1, id: "productivetrees:beliy_naliv_apple" }
+					type: "item"
+				}
+			]
+			x: -15.4d
+			y: 27.4d
+		}
+		{
+			id: "680E08DEC5D2E867"
+			rewards: [
+				{
+					id: "17E169DD3A91F8C9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1610319982DA7EF7"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 3L
+					id: "54584433A5401FF1"
+					item: { count: 1, id: "productivetrees:walnut" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "665ED9F8D4372BE5"
+					item: { count: 1, id: "productivetrees:hazelnut" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "3C01B7B1173D876D"
+					item: { count: 1, id: "productivetrees:pecan" }
+					type: "item"
+				}
+			]
+			x: -10.2d
+			y: 19.6d
+		}
+		{
+			dependencies: ["680E08DEC5D2E867"]
+			icon: {
+				id: "productivetrees:roasted_walnut"
+			}
+			id: "2463ED15986BA620"
+			rewards: [
+				{
+					id: "5FE4F013A1FA2313"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5D7FA88451BA253E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7CE42ED8EA392F00"
+					item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:roasted_almond)item(productivetrees:roasted_almond_crate)item(productivetrees:roasted_beechnut)item(productivetrees:roasted_beechnut_crate)item(productivetrees:roasted_brazil_nut)item(productivetrees:roasted_brazil_nut_crate)item(productivetrees:roasted_butternut)item(productivetrees:roasted_butternut_crate)item(productivetrees:roasted_candlenut)item(productivetrees:roasted_candlenut_crate)item(productivetrees:roasted_cashew)item(productivetrees:roasted_cashew_crate)item(productivetrees:roasted_chestnut)item(productivetrees:roasted_chestnut_crate)item(productivetrees:roasted_coffee_bean)item(productivetrees:roasted_coffee_bean_crate)item(productivetrees:roasted_ginkgo_nut)item(productivetrees:roasted_ginkgo_nut_crate)item(productivetrees:roasted_hazelnut)item(productivetrees:roasted_hazelnut_crate)item(productivetrees:roasted_pecan)item(productivetrees:roasted_pecan_crate)item(productivetrees:roasted_pistachio)item(productivetrees:roasted_pistachio_crate)item(productivetrees:roasted_walnut)item(productivetrees:roasted_walnut_crate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "379E88F9C14EF340"
+					item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:roasted_almond)item(productivetrees:roasted_almond_crate)item(productivetrees:roasted_beechnut)item(productivetrees:roasted_beechnut_crate)item(productivetrees:roasted_brazil_nut)item(productivetrees:roasted_brazil_nut_crate)item(productivetrees:roasted_butternut)item(productivetrees:roasted_butternut_crate)item(productivetrees:roasted_candlenut)item(productivetrees:roasted_candlenut_crate)item(productivetrees:roasted_cashew)item(productivetrees:roasted_cashew_crate)item(productivetrees:roasted_chestnut)item(productivetrees:roasted_chestnut_crate)item(productivetrees:roasted_coffee_bean)item(productivetrees:roasted_coffee_bean_crate)item(productivetrees:roasted_ginkgo_nut)item(productivetrees:roasted_ginkgo_nut_crate)item(productivetrees:roasted_hazelnut)item(productivetrees:roasted_hazelnut_crate)item(productivetrees:roasted_pecan)item(productivetrees:roasted_pecan_crate)item(productivetrees:roasted_pistachio)item(productivetrees:roasted_pistachio_crate)item(productivetrees:roasted_walnut)item(productivetrees:roasted_walnut_crate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -19.2d
+			y: 22.2d
+		}
+		{
+			id: "71A94C868451B291"
+			rewards: [
+				{
+					id: "72113DC67FCCDC6A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7DA53B2CE8BF14B8"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "10A0F55EFE7B68A8"
+				item: { count: 1, id: "productivetrees:roasted_coffee_bean" }
+				type: "item"
+			}]
+			x: -15.4d
+			y: 22.2d
+		}
+		{
+			id: "6AE8D7A688B48DA5"
+			rewards: [
+				{
+					id: "2AB8DF4EF9E41205"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6C7EFB7DE64CE93C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DC447597567E41A"
+					item: { count: 1, id: "productivetrees:banana" }
+					type: "item"
+				}
+				{
+					id: "5611A208F758CD27"
+					item: { count: 1, id: "productivetrees:coconut" }
+					type: "item"
+				}
+				{
+					id: "751AA8D408067528"
+					item: { count: 1, id: "productivetrees:mango" }
+					type: "item"
+				}
+			]
+			x: -12.8d
+			y: 17.0d
+		}
+		{
+			id: "359E6EC467C75692"
+			rewards: [
+				{
+					id: "4DEBE1C0EB932DCF"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6D76EE7B33087F41"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "67622051A6657D65"
+					item: { count: 1, id: "productivetrees:cinnamon" }
+					type: "item"
+				}
+				{
+					id: "240C8476C0F35347"
+					item: { count: 1, id: "productivetrees:clove" }
+					type: "item"
+				}
+				{
+					id: "152DDBA5B8E16F60"
+					item: { count: 1, id: "productivetrees:nutmeg" }
+					type: "item"
+				}
+			]
+			x: -10.2d
+			y: 27.4d
+		}
+		{
+			id: "1B4ACD41434DA49C"
+			rewards: [
+				{
+					id: "770C292766A730CC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "751F987CC27DA9A0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5C6A7DD4BA337BEB"
+				item: { count: 1, id: "productivetrees:stripper" }
+				type: "item"
+			}]
+			x: -6.4d
+			y: 20.9d
+		}
+		{
+			dependencies: ["1B4ACD41434DA49C"]
+			id: "64D618436A4D4785"
+			rewards: [
+				{
+					id: "4362CD81F92A92B4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7946DE8586EC751C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "57D6CA95AB882205"
+				item: { count: 1, id: "productivetrees:cork" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: 24.8d
+		}
+		{
+			id: "32974CD94D5EB248"
+			rewards: [
+				{
+					id: "42A1AD04338C9276"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "551A2DB377762F35"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "67E9A7387CCE03B1"
+					item: { count: 1, id: "productivetrees:haematoxylin" }
+					type: "item"
+				}
+				{
+					id: "6995C8104720E8A4"
+					item: { count: 1, id: "productivetrees:fustic" }
+					type: "item"
+				}
+			]
+			x: -10.2d
+			y: 30.0d
+		}
+		{
+			icon: {
+				id: "productivetrees:advanced_teak_beehive"
+			}
+			id: "3CFCDFAD1A97A922"
+			rewards: [
+				{
+					id: "6A0320EF55FD9A6E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "350476B322EA89BD"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5FFEB468EE566785"
+				item: { components: { "ftbfiltersystem:filter": "or(item(productivetrees:advanced_alder_beehive)item(productivetrees:advanced_allspice_beehive)item(productivetrees:advanced_almond_beehive)item(productivetrees:advanced_apricot_beehive)item(productivetrees:advanced_aquilaria_beehive)item(productivetrees:advanced_asai_palm_beehive)item(productivetrees:advanced_ash_beehive)item(productivetrees:advanced_aspen_beehive)item(productivetrees:advanced_avocado_beehive)item(productivetrees:advanced_balsa_beehive)item(productivetrees:advanced_balsam_fir_beehive)item(productivetrees:advanced_banana_beehive)item(productivetrees:advanced_bay_leaf_beehive)item(productivetrees:advanced_beech_beehive)item(productivetrees:advanced_beliy_naliv_apple_beehive)item(productivetrees:advanced_black_cherry_beehive)item(productivetrees:advanced_black_ember_beehive)item(productivetrees:advanced_black_locust_beehive)item(productivetrees:advanced_blackthorn_beehive)item(productivetrees:advanced_blue_mahoe_beehive)item(productivetrees:advanced_blue_yonder_beehive)item(productivetrees:advanced_boxwood_beehive)item(productivetrees:advanced_brazil_nut_beehive)item(productivetrees:advanced_brazilwood_beehive)item(productivetrees:advanced_breadfruit_beehive)item(productivetrees:advanced_brown_amber_beehive)item(productivetrees:advanced_buddhas_hand_beehive)item(productivetrees:advanced_bull_pine_beehive)item(productivetrees:advanced_butternut_beehive)item(productivetrees:advanced_cacao_beehive)item(productivetrees:advanced_candlenut_beehive)item(productivetrees:advanced_carob_beehive)item(productivetrees:advanced_cashew_beehive)item(productivetrees:advanced_cave_dweller_beehive)item(productivetrees:advanced_cedar_beehive)item(productivetrees:advanced_cempedak_beehive)item(productivetrees:advanced_ceylon_ebony_beehive)item(productivetrees:advanced_cherry_plum_beehive)item(productivetrees:advanced_cinnamon_beehive)item(productivetrees:advanced_citron_beehive)item(productivetrees:advanced_clove_beehive)item(productivetrees:advanced_cocobolo_beehive)item(productivetrees:advanced_coconut_beehive)item(productivetrees:advanced_coffea_beehive)item(productivetrees:advanced_copoazu_beehive)item(productivetrees:advanced_copper_beech_beehive)item(productivetrees:advanced_cork_oak_beehive)item(productivetrees:advanced_cultivated_pear_beehive)item(productivetrees:advanced_date_palm_beehive)item(productivetrees:advanced_dogwood_beehive)item(productivetrees:advanced_douglas_fir_beehive)item(productivetrees:advanced_elm_beehive)item(productivetrees:advanced_european_larch_beehive)item(productivetrees:advanced_finger_lime_beehive)item(productivetrees:advanced_firecracker_beehive)item(productivetrees:advanced_flickering_sun_beehive)item(productivetrees:advanced_flowering_crabapple_beehive)item(productivetrees:advanced_foggy_blast_beehive)item(productivetrees:advanced_ginkgo_beehive)item(productivetrees:advanced_golden_delicious_apple_beehive)item(productivetrees:advanced_grandidiers_baobab_beehive)item(productivetrees:advanced_granny_smith_apple_beehive)item(productivetrees:advanced_grapefruit_beehive)item(productivetrees:advanced_great_sallow_beehive)item(productivetrees:advanced_greenheart_beehive)item(productivetrees:advanced_hawthorn_beehive)item(productivetrees:advanced_hazel_beehive)item(productivetrees:advanced_holly_beehive)item(productivetrees:advanced_hornbeam_beehive)item(productivetrees:advanced_ipe_beehive)item(productivetrees:advanced_iroko_beehive)item(productivetrees:advanced_jackfruit_beehive)item(productivetrees:advanced_juniper_beehive)item(productivetrees:advanced_kapok_beehive)item(productivetrees:advanced_key_lime_beehive)item(productivetrees:advanced_kumquat_beehive)item(productivetrees:advanced_lawson_cypress_beehive)item(productivetrees:advanced_lemon_beehive)item(productivetrees:advanced_lime_beehive)item(productivetrees:advanced_loblolly_pine_beehive)item(productivetrees:advanced_logwood_beehive)item(productivetrees:advanced_mahogany_beehive)item(productivetrees:advanced_mandarin_beehive)item(productivetrees:advanced_mango_beehive)item(productivetrees:advanced_monkey_puzzle_beehive)item(productivetrees:advanced_moonlight_magic_crepe_myrtle_beehive)item(productivetrees:advanced_myrtle_ebony_beehive)item(productivetrees:advanced_nectarine_beehive)item(productivetrees:advanced_night_fuchsia_beehive)item(productivetrees:advanced_nutmeg_beehive)item(productivetrees:advanced_old_fustic_beehive)item(productivetrees:advanced_olive_beehive)item(productivetrees:advanced_orange_beehive)item(productivetrees:advanced_osage_orange_beehive)item(productivetrees:advanced_padauk_beehive)item(productivetrees:advanced_pandanus_beehive)item(productivetrees:advanced_papaya_beehive)item(productivetrees:advanced_peach_beehive)item(productivetrees:advanced_pecan_beehive)item(productivetrees:advanced_persimmon_beehive)item(productivetrees:advanced_pink_ipe_beehive)item(productivetrees:advanced_pink_ivory_beehive)item(productivetrees:advanced_pistachio_beehive)item(productivetrees:advanced_plantain_beehive)item(productivetrees:advanced_plum_beehive)item(productivetrees:advanced_pomegranate_beehive)item(productivetrees:advanced_pomelo_beehive)item(productivetrees:advanced_prairie_crabapple_beehive)item(productivetrees:advanced_purple_blackthorn_beehive)item(productivetrees:advanced_purple_crepe_myrtle_beehive)item(productivetrees:advanced_purple_ipe_beehive)item(productivetrees:advanced_purple_spiral_beehive)item(productivetrees:advanced_purpleheart_beehive)item(productivetrees:advanced_rainbow_gum_beehive)item(productivetrees:advanced_red_banana_beehive)item(productivetrees:advanced_red_crepe_myrtle_beehive)item(productivetrees:advanced_red_delicious_apple_beehive)item(productivetrees:advanced_red_maple_beehive)item(productivetrees:advanced_rippling_willow_beehive)item(productivetrees:advanced_rose_gum_beehive)item(productivetrees:advanced_rosewood_beehive)item(productivetrees:advanced_rowan_beehive)item(productivetrees:advanced_rubber_tree_beehive)item(productivetrees:advanced_salak_beehive)item(productivetrees:advanced_sand_pear_beehive)item(productivetrees:advanced_sandalwood_beehive)item(productivetrees:advanced_satsuma_beehive)item(productivetrees:advanced_sequoia_beehive)item(productivetrees:advanced_silver_fir_beehive)item(productivetrees:advanced_silver_lime_beehive)item(productivetrees:advanced_slimy_delight_beehive)item(productivetrees:advanced_socotra_dragon_beehive)item(productivetrees:advanced_soul_tree_beehive)item(productivetrees:advanced_sour_cherry_beehive)item(productivetrees:advanced_soursop_beehive)item(productivetrees:advanced_sparkle_cherry_beehive)item(productivetrees:advanced_star_anise_beehive)item(productivetrees:advanced_star_fruit_beehive)item(productivetrees:advanced_sugar_apple_beehive)item(productivetrees:advanced_sugar_maple_beehive)item(productivetrees:advanced_swamp_gum_beehive)item(productivetrees:advanced_sweet_chestnut_beehive)item(productivetrees:advanced_sweet_crabapple_beehive)item(productivetrees:advanced_sweetgum_beehive)item(productivetrees:advanced_sycamore_fig_beehive)item(productivetrees:advanced_tangerine_beehive)item(productivetrees:advanced_teak_beehive)item(productivetrees:advanced_thunder_bolt_beehive)item(productivetrees:advanced_time_traveller_beehive)item(productivetrees:advanced_tuscarora_crepe_myrtle_beehive)item(productivetrees:advanced_walnut_beehive)item(productivetrees:advanced_water_wonder_beehive)item(productivetrees:advanced_wenge_beehive)item(productivetrees:advanced_western_hemlock_beehive)item(productivetrees:advanced_white_ipe_beehive)item(productivetrees:advanced_white_poplar_beehive)item(productivetrees:advanced_white_willow_beehive)item(productivetrees:advanced_whitebeam_beehive)item(productivetrees:advanced_wild_cherry_beehive)item(productivetrees:advanced_yellow_meranti_beehive)item(productivetrees:advanced_yew_beehive)item(productivetrees:advanced_zebrano_beehive))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -12.8d
+			y: 14.4d
+		}
+		{
+			id: "34685232729804A5"
+			rewards: [
+				{
+					id: "44D4669FC5FFE044"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5A0763409196924A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7D4D89565D9D8707"
+				item: { count: 1, id: "productivetrees:planet_peach" }
+				type: "item"
+			}]
+			x: -21.8d
+			y: 24.8d
+		}
+		{
+			id: "5DA9885F44C1305E"
+			rewards: [
+				{
+					id: "3E48733A4C297068"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1B07931DD0E60C96"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3EDBD0D1684B22FC"
+				item: { count: 1, id: "productivetrees:time_traveller_display" }
+				type: "item"
+			}]
+			x: -25.6d
+			y: 24.8d
+		}
 	]
 }
