@@ -1,0 +1,684 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "illager_invasion"
+	group: "6B63167E1B82FEE2"
+	icon: {
+		id: "illagerinvasion:hallowed_gem"
+	}
+	id: "76C15BF604E279B9"
+	images: [{
+		height: 5.6d
+		id: "5C60BF804F2FEAC8"
+		image: "neotechreborn:textures/quests/illager_invasion_title.png"
+		rotation: 0.0d
+		width: 15.2d
+		x: -6.4d
+		y: -11.6d
+	}]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "21E2A0C3E4FE4B7F"
+			rewards: [{
+				id: "1BD4878B107421A0"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6B15CF023B337450"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "41DAC82E78A6010D"
+			rewards: [
+				{
+					id: "6BDEAA65E77821ED"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "573F8FB832579D88"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:adventure/voluntary_exile"
+				criterion: ""
+				id: "17CBACB293133B37"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: -7.8d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "779CB0831F65E0F6"
+			rewards: [
+				{
+					id: "578FF56D4EE56E78"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5539CF693639B940"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "illagerinvasion:basher"
+				id: "488C13EE7EDE8F25"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "4AEC4824F706542F"
+			rewards: [
+				{
+					id: "5239E05CF29BB6EE"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "35DD1A79E5082C5C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "illagerinvasion:provoker"
+				id: "2D5C6626A0CEC66E"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "35947E09524610D5"
+			rewards: [
+				{
+					id: "380E276707DD7537"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "7090D481B518996D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "illagerinvasion:sorcerer"
+				id: "1013E257DD153F7F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "50AAE09C20FD5175"
+			rewards: [
+				{
+					id: "3DD8692843E7F95B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "46ABE2AAD2E9FF49"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "illagerinvasion:necromancer"
+				id: "5AEA0E62759C491F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.8d
+			y: 2.6d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "58AAF15F19911F28"
+			rewards: [
+				{
+					id: "18B4F671D33DDDC7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3BA81AA490B8A72D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "illagerinvasion:archivist"
+				id: "2E3B02E9409ED191"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.8d
+			y: 5.2d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "1BBF5AC2110CE1D7"
+			rewards: [
+				{
+					id: "3F5EA5CCA5158F3E"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "23FBE9E185F68991"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "illagerinvasion:marauder"
+				id: "5D138F2DE5D48BC4"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.8d
+			y: 7.8d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "38C0549EE9F26A2C"
+			rewards: [
+				{
+					id: "388446846971CE44"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "433ECD407F453235"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "illagerinvasion:alchemist"
+				id: "5591D49A247823FE"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.4d
+			y: -7.8d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "166E044D301AC510"
+			rewards: [
+				{
+					id: "2174C2461A0D5AE9"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "7A9352FBDF6C9184"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "illagerinvasion:firecaller"
+				id: "276F03EE1A16B6F8"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.4d
+			y: -5.2d
+		}
+		{
+			dependencies: ["779CB0831F65E0F6"]
+			id: "638B6EC6D3CAD650"
+			rewards: [
+				{
+					id: "5858E999FFF14667"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "11C5176C2E188F85"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "illagerinvasion:inquisitor"
+				id: "37F491F30FFECC36"
+				type: "kill"
+				value: 1L
+			}]
+			x: -12.8d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"35947E09524610D5"
+				"50AAE09C20FD5175"
+			]
+			id: "2E25A267D7C06C34"
+			rewards: [
+				{
+					id: "49C92910402A7786"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "6F908A8FAFE65B1D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "illagerinvasion:invoker"
+				id: "4548428DC92AFFAE"
+				type: "kill"
+				value: 1L
+			}]
+			x: -12.8d
+			y: 7.8d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "6BA65A9097B1ABF8"
+			rewards: [
+				{
+					id: "19FC79C1AD982FF7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7A01D213AF049955"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:illusioner"
+				id: "3EEAB4238A2A6224"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.4d
+			y: -2.6d
+		}
+		{
+			dependencies: ["638B6EC6D3CAD650"]
+			id: "49E9B273AACCBF90"
+			rewards: [
+				{
+					id: "116C8B19A99D701C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3C10898EA11A3861"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "403E08C1CE6610B6"
+				item: { count: 1, id: "illagerinvasion:platinum_sheet" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: -1.3d
+		}
+		{
+			dependencies: ["49E9B273AACCBF90"]
+			id: "6F6D2FF0EF5BAD09"
+			rewards: [
+				{
+					id: "3BC44390B05C9CA0"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1213ED7EA6C90139"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "76E4213F3246487C"
+				item: { count: 1, id: "illagerinvasion:platinum_infused_hatchet" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"35947E09524610D5"
+				"6BA65A9097B1ABF8"
+			]
+			id: "2DA2BF0D0B524BD0"
+			rewards: [
+				{
+					id: "67F6D862AEAB4D38"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4107DDCA320ABDF3"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "71B98DBD5703A2F9"
+				item: { count: 1, id: "illagerinvasion:hallowed_gem" }
+				type: "item"
+			}]
+			x: -12.8d
+			y: 5.2d
+		}
+		{
+			dependencies: ["2DA2BF0D0B524BD0"]
+			id: "508A8338ED9D776A"
+			rewards: [
+				{
+					id: "61FC2D179631602B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "432660400E358739"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1CC6D7B7B94D83F9"
+				item: { count: 1, id: "illagerinvasion:horn_of_sight" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: 1.3d
+		}
+		{
+			dependencies: ["2E25A267D7C06C34"]
+			id: "2C24B1867E990766"
+			rewards: [
+				{
+					id: "52D62195FB45823F"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "256B14D3782047E4"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7E54499842BE7FD1"
+				item: { count: 1, id: "illagerinvasion:imbuing_table" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: 3.9d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "5F0B51DC971CB18D"
+			rewards: [
+				{
+					id: "6ABE787E159E2E55"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "59DCBD0036A59E57"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7276B8F0176BB7DA"
+				item: { count: 1, id: "illagerinvasion:lost_candle" }
+				type: "item"
+			}]
+			x: -6.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "6B0D0A337BC7C621"
+			rewards: [
+				{
+					id: "67DCF65EAED6D35B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "682A0E0618FE45BA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "277411A52E71B567"
+				structure: "illagerinvasion:illager_fort"
+				type: "structure"
+			}]
+			x: -6.4d
+			y: 2.6d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "5149F9E4045EF1BE"
+			rewards: [
+				{
+					id: "2ED5DEF1673F0185"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4CC8013BDEA01693"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3FA160354E9AC50A"
+				structure: "illagerinvasion:illusioner_tower"
+				type: "structure"
+			}]
+			x: -6.4d
+			y: 5.2d
+		}
+		{
+			dependencies: ["6B0D0A337BC7C621"]
+			id: "3C79717AC90EF58D"
+			rewards: [
+				{
+					id: "38AA4955D1E4FC1D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4CC5E5D015EEB95C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "49836F57A1A130D1"
+				structure: "illagerinvasion:labyrinth"
+				type: "structure"
+			}]
+			x: -15.4d
+			y: -1.3d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "2C5D8C82C6B35B0A"
+			rewards: [
+				{
+					id: "310004594F35CCD9"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "11723F7A3759CB39"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "33DDD243F0241970"
+				structure: "illagerinvasion:sorcerer_hut"
+				type: "structure"
+			}]
+			x: -6.4d
+			y: 7.8d
+		}
+		{
+			dependencies: ["21E2A0C3E4FE4B7F"]
+			id: "4542B5F832B4F109"
+			rewards: [
+				{
+					id: "5FD6159508B592DE"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "468A47035AEACDA8"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "66CB090842760242"
+				structure: "illagerinvasion:firecaller_hut"
+				type: "structure"
+			}]
+			x: -9.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["41DAC82E78A6010D"]
+			id: "38A0B1EF40811F10"
+			rewards: [
+				{
+					id: "35AA010B8435D09F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1750D2E2F7EF8D0B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:adventure/hero_of_the_village"
+				criterion: ""
+				id: "542C9BEFDD000794"
+				type: "advancement"
+			}]
+			x: -12.8d
+			y: -7.8d
+		}
+		{
+			dependencies: ["41DAC82E78A6010D"]
+			id: "68384AC744F8ACB5"
+			rewards: [
+				{
+					id: "6F841FC9C7EA2104"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3561F7C7B5E6DD42"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "raided:electromancer"
+				id: "3A5D7FE898B98E15"
+				type: "kill"
+				value: 1L
+			}]
+			x: -12.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["41DAC82E78A6010D"]
+			id: "10C6A3782B44C4E4"
+			rewards: [
+				{
+					id: "450D2C2EC479277E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "269738A6BF38BD5B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "raided:incinerator"
+				id: "1C33DF8AE0BC826F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -12.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["41DAC82E78A6010D"]
+			id: "773719C05C542149"
+			rewards: [
+				{
+					id: "7DB2B4913DA9B643"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "14586B5B9FE7CF72"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "raided:savager"
+				id: "13090241B4B1A40C"
+				type: "kill"
+				value: 1L
+			}]
+			x: -12.8d
+			y: 0.0d
+		}
+	]
+}

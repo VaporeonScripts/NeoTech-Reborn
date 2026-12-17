@@ -1,0 +1,1440 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fish_of_thieves"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "fishofthieves:wrecker_bucket"
+	}
+	id: "269B6923BBD25052"
+	images: [{
+		height: 5.6d
+		id: "1546B97030319CF0"
+		image: "neotechreborn:textures/quests/fish_of_thieves_title.png"
+		rotation: 0.0d
+		width: 14.0d
+		x: -21.7d
+		y: -11.6d
+	}]
+	order_index: 28
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2EC30569DC7FB80C"
+			rewards: [
+				{
+					id: "10C1EB1133DECE1D"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "5281E83BF4A2CFAE"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "5ED216C0E20B04BC"
+				item: { count: 1, id: "fishofthieves:pondie" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["2EC30569DC7FB80C"]
+			id: "56421B565DE0C171"
+			rewards: [
+				{
+					id: "2A97757DEE14EFE1"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7FE5FC4504D12B0B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1912167BF3A0BA53"
+				item: { count: 1, id: "fishofthieves:earthworms" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: -7.8d
+		}
+		{
+			dependencies: ["56421B565DE0C171"]
+			id: "5B15712D356CCFA6"
+			rewards: [
+				{
+					id: "5CBCA5E4F9AC4C69"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "10732DEB71E2BD8E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5339F7B1043F5248"
+				item: { count: 1, id: "fishofthieves:grubs" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: -7.8d
+		}
+		{
+			dependencies: ["56421B565DE0C171"]
+			id: "592B3CF1BA9EAB32"
+			rewards: [
+				{
+					id: "66E4EE144D0DD1E9"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "7598C76AABD99872"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3398740CEB5F63FF"
+				item: { count: 1, id: "fishofthieves:leeches" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: -5.2d
+		}
+		{
+			dependencies: ["56421B565DE0C171"]
+			icon: {
+				id: "fishofthieves:earthworms"
+			}
+			id: "67DD72A25CC07CB5"
+			rewards: [{
+				id: "4655D4994BBB9EB9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "220B8CE7C5D4969F"
+				item: { components: { "ftbfiltersystem:filter": "or(item(fishofthieves:earthworms)item(fishofthieves:grubs)item(fishofthieves:leeches))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2EC30569DC7FB80C"]
+			id: "4CDAB1DC7F232136"
+			rewards: [
+				{
+					id: "3F6E0739ED7B5AFE"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "5574C1EB877DD8AC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4CEF8738645021A0"
+				item: { count: 1, id: "fishofthieves:pondie_bucket" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "406357BB3828D3C9"
+			rewards: [
+				{
+					id: "6340FCAC81726C9E"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "660482C3E91BAD95"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7E5CD3687BCA880C"
+				item: { count: 1, id: "fishofthieves:splashtail_bucket" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "7D9A3F40B40B070D"
+			rewards: [
+				{
+					id: "7AF23C8A58D0E3D4"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "28E15EC6654B79AD"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5BB76D963BE6FA5B"
+				item: { count: 1, id: "fishofthieves:wildsplash_bucket" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: 2.6d
+		}
+		{
+			dependencies: ["406357BB3828D3C9"]
+			id: "7499129E017071A4"
+			rewards: [
+				{
+					id: "4293602E0911711D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6AA68F352E65036D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2990228080A62229"
+				item: { count: 1, id: "fishofthieves:stormfish_bucket" }
+				type: "item"
+			}]
+			x: -16.6d
+			y: -7.8d
+		}
+		{
+			dependencies: ["7D9A3F40B40B070D"]
+			id: "2F9BD3CD92322B79"
+			rewards: [
+				{
+					id: "2FC0C4911071B934"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3DBBF522E6BFF77D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "693BFD1FF868911D"
+				item: { count: 1, id: "fishofthieves:islehopper_bucket" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: 2.6d
+		}
+		{
+			dependencies: ["406357BB3828D3C9"]
+			id: "1AF1EC8E6B4A84DD"
+			rewards: [
+				{
+					id: "671F2F890487245B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7092359892FEC051"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "62D89013ADD1FEB7"
+				item: { count: 1, id: "fishofthieves:plentifin_bucket" }
+				type: "item"
+			}]
+			x: -16.6d
+			y: -5.2d
+		}
+		{
+			dependencies: ["1AF1EC8E6B4A84DD"]
+			id: "5B9E21CE21994C09"
+			rewards: [
+				{
+					id: "1C0862F86C05F94B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6B54BAF3D095BCDA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "439C31920CEF1C5D"
+				item: { count: 1, id: "fishofthieves:ancientscale_bucket" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: -2.6d
+		}
+		{
+			dependencies: ["406357BB3828D3C9"]
+			id: "6EFF841D7BCFB8E0"
+			rewards: [
+				{
+					id: "2DCC980A02773B14"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "73761D9B47794C0A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "626B972FD36B429C"
+				item: { count: 1, id: "fishofthieves:wrecker_bucket" }
+				type: "item"
+			}]
+			x: -16.6d
+			y: -2.6d
+		}
+		{
+			dependencies: ["2F9BD3CD92322B79"]
+			id: "6BEE570CCA5BBBE7"
+			rewards: [
+				{
+					id: "7E0D2CA864C26CCB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2B4C4C740BF34EEC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "788FF8C189E60121"
+				item: { count: 1, id: "fishofthieves:devilfish_bucket" }
+				type: "item"
+			}]
+			x: -25.6d
+			y: 2.6d
+		}
+		{
+			dependencies: ["2F9BD3CD92322B79"]
+			id: "79273461EC8AD7BF"
+			rewards: [
+				{
+					id: "12E2A3576F0DFD9B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "479DDB2DF2AF5481"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "75F93AF02EC376EF"
+				item: { count: 1, id: "fishofthieves:battlegill_bucket" }
+				type: "item"
+			}]
+			x: -25.6d
+			y: 5.2d
+		}
+		{
+			dependencies: [
+				"4CDAB1DC7F232136"
+				"406357BB3828D3C9"
+				"6EFF841D7BCFB8E0"
+			]
+			icon: {
+				id: "fishofthieves:cooked_pondie"
+			}
+			id: "340D1393410E874C"
+			rewards: [
+				{
+					id: "52FF6D613A3B1EFF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7A8158931CCDAFE2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "7001981023AE56AF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(fishofthieves:cooked_ancientscale)item(fishofthieves:cooked_battlegill)item(fishofthieves:cooked_devilfish)item(fishofthieves:cooked_islehopper)item(fishofthieves:cooked_plentifin)item(fishofthieves:cooked_pondie)item(fishofthieves:cooked_splashtail)item(fishofthieves:cooked_stormfish)item(fishofthieves:cooked_wildsplash)item(fishofthieves:cooked_wrecker))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: 7.8d
+		}
+		{
+			dependencies: ["406357BB3828D3C9"]
+			id: "471836B4F8B8E289"
+			rewards: [
+				{
+					id: "7B9A84C9F5789AA6"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "1C494229EF14ECFF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4B13A4C52DCA7E62"
+				item: { count: 1, id: "fishofthieves:fish_bone" }
+				type: "item"
+			}]
+			x: -16.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4CDAB1DC7F232136"
+				"406357BB3828D3C9"
+				"7D9A3F40B40B070D"
+				"7499129E017071A4"
+				"2F9BD3CD92322B79"
+				"1AF1EC8E6B4A84DD"
+				"5B9E21CE21994C09"
+				"6EFF841D7BCFB8E0"
+				"6BEE570CCA5BBBE7"
+				"79273461EC8AD7BF"
+			]
+			id: "1EF42FF9F006713B"
+			rewards: [
+				{
+					id: "492027C5C6715A2B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3C8B47A2FE69833D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "fishofthieves:fish_collectors"
+				criterion: ""
+				id: "4892349B362B2A22"
+				type: "advancement"
+			}]
+			x: -32.0d
+			y: -2.6d
+		}
+		{
+			dependencies: ["1EF42FF9F006713B"]
+			id: "5BD0200D3587FA21"
+			rewards: [
+				{
+					id: "2899585C5F0B07EA"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "62262559777F4839"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:master_fish_collectors"
+				criterion: ""
+				id: "2CE2A601DC8DA482"
+				type: "advancement"
+			}]
+			x: -35.8d
+			y: -1.3d
+		}
+		{
+			dependencies: ["5BD0200D3587FA21"]
+			id: "3DCA480083830BD7"
+			rewards: [
+				{
+					id: "2D5AB9189F151B91"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "507746B52133F9CB"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:legendary_fish_collectors"
+				criterion: ""
+				id: "70272D437C15D44E"
+				type: "advancement"
+			}]
+			x: -39.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3DCA480083830BD7"
+				"458ECACBD4B53841"
+			]
+			id: "406E4CAE5E058F62"
+			rewards: [
+				{
+					id: "41AA7DEE988776DA"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "30EBE9DCE88C4FFD"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:treasured_fish_collectors"
+				criterion: ""
+				id: "122C721D7C039177"
+				type: "advancement"
+			}]
+			x: -43.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			icon: {
+				id: "fishofthieves:oak_fish_plaque"
+			}
+			id: "622A709CF570E525"
+			rewards: [
+				{
+					id: "23269063823970DD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5872BE6DE89AAC8D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "42F7AC2E2E744DFF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(fishofthieves:acacia_fish_plaque)item(fishofthieves:bamboo_fish_plaque)item(fishofthieves:birch_fish_plaque)item(fishofthieves:cherry_fish_plaque)item(fishofthieves:coconut_fish_plaque)item(fishofthieves:crimson_fish_plaque)item(fishofthieves:dark_oak_fish_plaque)item(fishofthieves:jungle_fish_plaque)item(fishofthieves:mangrove_fish_plaque)item(fishofthieves:oak_fish_plaque)item(fishofthieves:spruce_fish_plaque)item(fishofthieves:warped_fish_plaque))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: 7.8d
+		}
+		{
+			dependencies: ["622A709CF570E525"]
+			icon: {
+				id: "fishofthieves:iron_frame_oak_fish_plaque"
+			}
+			id: "17057B3AFF3677F8"
+			rewards: [
+				{
+					id: "5C0154DBB9B2B6A9"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "54C5DF045A32E0C8"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DEA29CB37FF0DF6"
+					item: { components: { "ftbfiltersystem:filter": "or(item(fishofthieves:iron_frame_acacia_fish_plaque)item(fishofthieves:iron_frame_bamboo_fish_plaque)item(fishofthieves:iron_frame_birch_fish_plaque)item(fishofthieves:iron_frame_cherry_fish_plaque)item(fishofthieves:iron_frame_coconut_fish_plaque)item(fishofthieves:iron_frame_crimson_fish_plaque)item(fishofthieves:iron_frame_dark_oak_fish_plaque)item(fishofthieves:iron_frame_jungle_fish_plaque)item(fishofthieves:iron_frame_mangrove_fish_plaque)item(fishofthieves:iron_frame_oak_fish_plaque)item(fishofthieves:iron_frame_spruce_fish_plaque)item(fishofthieves:iron_frame_warped_fish_plaque))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "7CB07FF3D3947440"
+					item: { components: { "ftbfiltersystem:filter": "or(item(fishofthieves:copper_frame_acacia_fish_plaque)item(fishofthieves:copper_frame_bamboo_fish_plaque)item(fishofthieves:copper_frame_birch_fish_plaque)item(fishofthieves:copper_frame_cherry_fish_plaque)item(fishofthieves:copper_frame_coconut_fish_plaque)item(fishofthieves:copper_frame_crimson_fish_plaque)item(fishofthieves:copper_frame_dark_oak_fish_plaque)item(fishofthieves:copper_frame_jungle_fish_plaque)item(fishofthieves:copper_frame_mangrove_fish_plaque)item(fishofthieves:copper_frame_oak_fish_plaque)item(fishofthieves:copper_frame_spruce_fish_plaque)item(fishofthieves:copper_frame_warped_fish_plaque))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "3658716825BF9FF1"
+					item: { components: { "ftbfiltersystem:filter": "or(item(fishofthieves:golden_frame_acacia_fish_plaque)item(fishofthieves:golden_frame_bamboo_fish_plaque)item(fishofthieves:golden_frame_birch_fish_plaque)item(fishofthieves:golden_frame_cherry_fish_plaque)item(fishofthieves:golden_frame_coconut_fish_plaque)item(fishofthieves:golden_frame_crimson_fish_plaque)item(fishofthieves:golden_frame_dark_oak_fish_plaque)item(fishofthieves:golden_frame_jungle_fish_plaque)item(fishofthieves:golden_frame_mangrove_fish_plaque)item(fishofthieves:golden_frame_oak_fish_plaque)item(fishofthieves:golden_frame_spruce_fish_plaque)item(fishofthieves:golden_frame_warped_fish_plaque))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -19.2d
+			y: 7.8d
+		}
+		{
+			dependencies: ["17057B3AFF3677F8"]
+			icon: {
+				id: "fishofthieves:gilded_oak_fish_plaque"
+			}
+			id: "730B952907BFFD75"
+			rewards: [
+				{
+					id: "19C0A1B839B3FE5E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "49C4820A0976CC58"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "12FCC22C5C82446C"
+				item: { components: { "ftbfiltersystem:filter": "or(item(fishofthieves:gilded_acacia_fish_plaque)item(fishofthieves:gilded_bamboo_fish_plaque)item(fishofthieves:gilded_birch_fish_plaque)item(fishofthieves:gilded_cherry_fish_plaque)item(fishofthieves:gilded_coconut_fish_plaque)item(fishofthieves:gilded_crimson_fish_plaque)item(fishofthieves:gilded_dark_oak_fish_plaque)item(fishofthieves:gilded_jungle_fish_plaque)item(fishofthieves:gilded_mangrove_fish_plaque)item(fishofthieves:gilded_oak_fish_plaque)item(fishofthieves:gilded_spruce_fish_plaque)item(fishofthieves:gilded_warped_fish_plaque))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -28.2d
+			y: 3.9d
+		}
+		{
+			dependencies: ["7499129E017071A4"]
+			id: "204A48F13ACC5753"
+			rewards: [
+				{
+					id: "20467C7C024377E3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3C44E31F94E2F154"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:lightning_straight_to_my_fish"
+				criterion: ""
+				id: "4C4539DEBAA6F16A"
+				type: "advancement"
+			}]
+			x: -23.0d
+			y: -7.8d
+		}
+		{
+			dependencies: ["6BEE570CCA5BBBE7"]
+			id: "4A90BF48E01C8EEA"
+			rewards: [
+				{
+					id: "5868FF5B7C43C17B"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "1694019B97054E46"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:feed_axolotl_with_lava_devilfish"
+				criterion: ""
+				id: "25D434D9C7174D7F"
+				type: "advancement"
+			}]
+			x: -35.8d
+			y: 3.9d
+		}
+		{
+			dependencies: ["79273461EC8AD7BF"]
+			id: "3D45307885CFF662"
+			rewards: [
+				{
+					id: "31B8D809F2590012"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "70747F8DDFE0CE18"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:drunken_sailor"
+				criterion: ""
+				id: "2EB562B6C13DB4AF"
+				type: "advancement"
+			}]
+			x: -32.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["79273461EC8AD7BF"]
+			id: "76E3B4DA83953A25"
+			rewards: [
+				{
+					id: "23130B34226B1860"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5AC3FBAF9C820F6C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:so_chill"
+				criterion: ""
+				id: "113E6C5CB4C3DFD5"
+				type: "advancement"
+			}]
+			x: -32.0d
+			y: 7.8d
+		}
+		{
+			dependencies: ["2EC30569DC7FB80C"]
+			id: "73C5CF9E96D5A0B5"
+			rewards: [
+				{
+					id: "5DEF9E4B24D6BC53"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3E08F2CC144267AC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:lost_sally"
+				criterion: ""
+				id: "5B7A9E63A71B787C"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["1AF1EC8E6B4A84DD"]
+			id: "7D1520815955B92C"
+			rewards: [
+				{
+					id: "16ACFCD6B4267C5E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3AEB4B699CB93FF7"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:spyglass_at_plentifins"
+				criterion: ""
+				id: "66C4AD697D1CA03A"
+				type: "advancement"
+			}]
+			x: -23.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "2DA6E51F8CB8ACC3"
+			rewards: [
+				{
+					id: "1F22CFC018B13DBE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3073E4A363630B3B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:play_jukebox_near_fish"
+				criterion: ""
+				id: "792F5B6A20E21DB2"
+				type: "advancement"
+			}]
+			x: -12.8d
+			y: -1.3d
+		}
+		{
+			dependencies: ["7D9A3F40B40B070D"]
+			id: "2F85F9DF413E7411"
+			rewards: [
+				{
+					id: "644D64512D2207AB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1CA4C0F644185818"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:shoal_hunter"
+				criterion: ""
+				id: "7CD692E562D294E8"
+				type: "advancement"
+			}]
+			x: -19.2d
+			y: 5.2d
+		}
+		{
+			dependencies: ["6EFF841D7BCFB8E0"]
+			id: "458ECACBD4B53841"
+			rewards: [
+				{
+					id: "106EA63A3B90402E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A642E6991ABC91A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "11E6A1E814DC9F3F"
+				structure: "fishofthieves:seapost"
+				type: "structure"
+			}]
+			x: -25.6d
+			y: -5.2d
+		}
+		{
+			dependencies: ["458ECACBD4B53841"]
+			icon: {
+				id: "fishofthieves:kraken_pottery_sherd"
+			}
+			id: "703250FFFD4AE8D4"
+			rewards: [
+				{
+					id: "19E4154C466730DC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "58D1D90991962240"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2AA14BC1F0311D7E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(fishofthieves:kraken_pottery_sherd)item(fishofthieves:megalodon_pottery_sherd))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -32.0d
+			y: -7.8d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "780EBAA6FBD167B0"
+			rewards: [
+				{
+					id: "4348F9C13149DD55"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "526EFAD40FF72752"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:explore_tropical_island"
+				criterion: ""
+				id: "434E5206DEDBC4D3"
+				type: "advancement"
+			}]
+			x: -16.6d
+			y: 2.6d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "537F3186D1F17637"
+			rewards: [
+				{
+					id: "39B4884F4153925C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6B7C2AB6B008BFCE"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7782B41AEE91D338"
+				item: { count: 1, id: "fishofthieves:coconut" }
+				type: "item"
+			}]
+			x: -16.6d
+			y: 5.2d
+		}
+		{
+			dependencies: ["537F3186D1F17637"]
+			id: "26C0805A2E24C68D"
+			rewards: [
+				{
+					id: "6D7AB43FB1E80D92"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "76706D23BA840A81"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4C2005FE92968326"
+					item: { count: 1, id: "fishofthieves:coconut_planks" }
+					type: "item"
+				}
+				{
+					id: "4C1D8B3B39F02784"
+					item: { count: 1, id: "fishofthieves:coconut_stairs" }
+					type: "item"
+				}
+				{
+					id: "72939A091BEE11A7"
+					item: { count: 1, id: "fishofthieves:coconut_door" }
+					type: "item"
+				}
+			]
+			x: -28.2d
+			y: -1.3d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "5E91C91C3EB9967D"
+			rewards: [
+				{
+					id: "554397A107576C21"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3F45170D1853B5CC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7AB946CB000F3F7F"
+				item: { count: 1, id: "fishofthieves:banana" }
+				type: "item"
+			}]
+			x: -16.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "6F5B290349F1C540"
+			rewards: [
+				{
+					id: "4E39FE65934FF782"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "52C74923E279A547"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2BD596C5EBF3E9F1"
+				item: { count: 1, id: "fishofthieves:mango" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: -7.8d
+		}
+		{
+			dependencies: ["6F5B290349F1C540"]
+			id: "7077AFEECDA03C64"
+			rewards: [
+				{
+					id: "4E2E615281ED3717"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5BC4E196FB9E8AE9"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:mango_gravity"
+				criterion: ""
+				id: "5881D293E6CF28A6"
+				type: "advancement"
+			}]
+			x: -23.0d
+			y: -5.2d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "4F92C18F2812A5C7"
+			rewards: [
+				{
+					id: "77401C4F56FCE268"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "63F0B6FE12B6BC7D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "77437D1F4EDF4FDF"
+				item: { count: 1, id: "fishofthieves:pineapple" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: -5.2d
+		}
+		{
+			dependencies: ["4F92C18F2812A5C7"]
+			id: "25475FD0009E2C23"
+			rewards: [
+				{
+					id: "7A46172EF2CD3A84"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2F6ED5F7127E66DB"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:equip_pineapple_block"
+				criterion: ""
+				id: "20ADF412371B9968"
+				type: "advancement"
+			}]
+			x: -23.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "468B9BCBDB99C55E"
+			rewards: [
+				{
+					id: "2C3844925580A6CF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "348D7BA8AF610C0B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3350AEB60FAB1530"
+				item: { count: 1, id: "fishofthieves:pomegranate" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"468B9BCBDB99C55E"
+				"340D1393410E874C"
+			]
+			id: "72EF1913AF3F7783"
+			rewards: [
+				{
+					id: "5CCEDD5239A88180"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "7FC449FBD556DCA2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:crush_pomegranate"
+				criterion: ""
+				id: "240F260DD469954C"
+				type: "advancement"
+			}]
+			x: -32.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["4CDAB1DC7F232136"]
+			id: "6A15E1A191078E42"
+			rewards: [
+				{
+					id: "272182799A70E199"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "53E0C4702ACA657D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5ECED5BDC143AD20"
+					item: { count: 1, id: "fishofthieves:pink_plumeria" }
+					type: "item"
+				}
+				{
+					id: "5C0051FA774E0DCD"
+					item: { count: 1, id: "fishofthieves:light_blue_plumeria" }
+					type: "item"
+				}
+				{
+					id: "286AA05505838E1E"
+					item: { count: 1, id: "fishofthieves:white_plumeria" }
+					type: "item"
+				}
+			]
+			x: -19.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"537F3186D1F17637"
+				"5E91C91C3EB9967D"
+			]
+			id: "357B189E1264A852"
+			rewards: [
+				{
+					id: "74D567C53EC6C2FD"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "47543B4180221EE4"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:island_rainwater"
+				criterion: ""
+				id: "5760E1E2954E59B5"
+				type: "advancement"
+			}]
+			x: -28.2d
+			y: 1.3d
+		}
+		{
+			dependencies: [
+				"537F3186D1F17637"
+				"5E91C91C3EB9967D"
+				"6F5B290349F1C540"
+				"4F92C18F2812A5C7"
+				"468B9BCBDB99C55E"
+			]
+			id: "36AFA712BEA87C60"
+			rewards: [
+				{
+					id: "3A526B505FC6EF7B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4738540E539A9587"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:fruit_diet"
+				criterion: ""
+				id: "4B7B7609ABA23C40"
+				type: "advancement"
+			}]
+			x: -25.6d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"36AFA712BEA87C60"
+				"458ECACBD4B53841"
+			]
+			id: "27DB8F26653FFD60"
+			rewards: [
+				{
+					id: "33C6CD25A19C8BE1"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "6CEC3C294422A862"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5B4BF1DCD802CB1A"
+				item: { count: 1, id: "fishofthieves:guardian_fruit" }
+				type: "item"
+			}]
+			x: -32.0d
+			y: -5.2d
+		}
+		{
+			dependencies: ["27DB8F26653FFD60"]
+			id: "5F62F1D0ED37F8B4"
+			rewards: [
+				{
+					id: "640CF5982D0B3705"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "572F01C67050C860"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "fishofthieves:taste_the_deep"
+				criterion: ""
+				id: "2A54CD3A826A78E3"
+				type: "advancement"
+			}]
+			x: -35.8d
+			y: -3.9d
+		}
+		{
+			id: "59F7DE6C5AA69264"
+			rewards: [
+				{
+					id: "2F1BDA029C82A7E3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6096DD95C99B8FE5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2B9D3FBA236E0EBC"
+				item: { count: 1, id: "aquaculturedelight:crispy_fried_perch" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.3d
+		}
+		{
+			dependencies: ["59F7DE6C5AA69264"]
+			id: "4EA99566A991C087"
+			rewards: [
+				{
+					id: "32AA5C49419B89D1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "201BBFE6D74F5A17"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6AFECB3F3AEA39F2"
+				item: { count: 1, id: "aquaculturedelight:bass_stew" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59F7DE6C5AA69264"]
+			id: "46FE08BB056A2E4F"
+			rewards: [
+				{
+					id: "2AE8F908EAB77EAF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "222DD901313C19AA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6B3C2BC09A0005FD"
+				item: { count: 1, id: "aquaculturedelight:fish_and_chips" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: 2.6d
+		}
+		{
+			dependencies: ["59F7DE6C5AA69264"]
+			id: "1DFFD4D8B4221B29"
+			rewards: [
+				{
+					id: "5FE270216DF6F976"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "54A31844838C26F0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "254A38C75AB428EE"
+				item: { count: 1, id: "aquaculturedelight:tuna_spaghetti" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: 5.2d
+		}
+		{
+			dependencies: ["59F7DE6C5AA69264"]
+			id: "439E3F5D52FC1C73"
+			rewards: [
+				{
+					id: "1CCFB03CD655CCE1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3614833C2D440A81"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "27EF3CD9FAB6543B"
+				item: { count: 1, id: "aquaculturedelight:poor_fisher_chowder" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: 7.8d
+		}
+		{
+			dependencies: ["59F7DE6C5AA69264"]
+			id: "33BEE894E8815AA5"
+			rewards: [
+				{
+					id: "1A0CF50C5029792A"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "161D38D6FE8F6433"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "107B4235F73C67AB"
+				item: { count: 1, id: "aquaculturedelight:jellyfish_jelly" }
+				type: "item"
+			}]
+			x: -6.4d
+			y: -2.6d
+		}
+		{
+			dependencies: ["59F7DE6C5AA69264"]
+			id: "697B304B893DADB1"
+			rewards: [
+				{
+					id: "2A0748A67A86BD4B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5EED0CBDF98BF6DC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6B1FD76CB79C27DB"
+				item: { count: 1, id: "aquaculturedelight:unusual_fish_soup" }
+				type: "item"
+			}]
+			x: -6.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59F7DE6C5AA69264"]
+			id: "4AFCA019954CEDE0"
+			rewards: [
+				{
+					id: "46D92D825DA8BC20"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2C0B563A84678609"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "24208EB7597E5697"
+				item: { count: 1, id: "aquaculturedelight:neptunium_knife" }
+				type: "item"
+			}]
+			x: -6.4d
+			y: 2.6d
+		}
+	]
+}

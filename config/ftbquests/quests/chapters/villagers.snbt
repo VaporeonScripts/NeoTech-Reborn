@@ -1,0 +1,776 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "villagers"
+	group: "3F9A7C21D5B80E46"
+	icon: {
+		id: "easy_villagers:trader"
+	}
+	id: "7FC2D44BC9D5D600"
+	images: [{
+		height: 3.8d
+		id: "2EBAF18A3DAB6C89"
+		image: "neotechreborn:textures/quests/villagers_title.png"
+		rotation: 0.0d
+		width: 14.8d
+		x: -11.4d
+		y: -10.7d
+	}]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "253D3C0065D6559D"
+			rewards: [{
+				id: "4BE9F14353E1BC4B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "194DCF5AC0DD3EDD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["253D3C0065D6559D"]
+			id: "35F8D1F1409D1F9C"
+			rewards: [
+				{
+					id: "3B01A9A9E62EA1A3"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "5DE5B72FB2A09128"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "morevillagers:first_trade"
+				criterion: ""
+				id: "54AEE3CB6AB2FDCC"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: -6.5d
+		}
+		{
+			dependencies: ["253D3C0065D6559D"]
+			icon: {
+				id: "minecraft:blast_furnace"
+			}
+			id: "7F6E0440AD9F0AC5"
+			rewards: [
+				{
+					id: "78A052F29656F015"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "16E77A60E6EB95BC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6B52F5C20C4C89C6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:blast_furnace)item(minecraft:smoker)item(minecraft:cartography_table)item(minecraft:brewing_stand)item(minecraft:composter)item(minecraft:barrel)item(minecraft:fletching_table)item(minecraft:cauldron)item(minecraft:lectern)item(minecraft:stonecutter)item(minecraft:loom)item(minecraft:smithing_table)item(minecraft:grindstone)item(morevillagers:oceanography_table)item(morevillagers:decayed_workbench)item(morevillagers:woodworking_table)item(morevillagers:purpur_altar)item(morevillagers:blueprint_table)item(morevillagers:gardening_table)item(morevillagers:hunting_post)item(morevillagers:mining_bench))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: -3.9d
+		}
+		{
+			dependencies: ["7F6E0440AD9F0AC5"]
+			id: "125787BD56136B4E"
+			rewards: [
+				{
+					id: "2E99AAD7B37FE06D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "51ED284F6A66C26D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "593FE701D6CD7B64"
+				item: { count: 1, id: "morevillagers:oceanography_table" }
+				type: "item"
+			}]
+			x: -11.4d
+			y: -2.6d
+		}
+		{
+			dependencies: ["7F6E0440AD9F0AC5"]
+			id: "7C33EC581E08E1B2"
+			rewards: [
+				{
+					id: "403B0C06E9B2D4F9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "72056165E67EE4FC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7E015C8ADD7A8490"
+				item: { count: 1, id: "morevillagers:woodworking_table" }
+				type: "item"
+			}]
+			x: -11.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F6E0440AD9F0AC5"]
+			id: "55E5009565F28533"
+			rewards: [
+				{
+					id: "15F18239D5EC1CD6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3754D7C4ACA72BE4"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "72A641A2094E6F86"
+				item: { count: 1, id: "morevillagers:gardening_table" }
+				type: "item"
+			}]
+			x: -11.4d
+			y: 2.6d
+		}
+		{
+			dependencies: ["7F6E0440AD9F0AC5"]
+			id: "38EB75BE69A8BBB1"
+			rewards: [
+				{
+					id: "72CA4E28BC9668EC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "15BFB4A646BA0419"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "206A526F4E4D9E70"
+				item: { count: 1, id: "morevillagers:hunting_post" }
+				type: "item"
+			}]
+			x: -11.4d
+			y: 5.2d
+		}
+		{
+			dependencies: ["7F6E0440AD9F0AC5"]
+			id: "3F1D571318FB6AA0"
+			rewards: [
+				{
+					id: "5967CC6BF1F09EE8"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "547098A8A18AEB4D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "653D60DAE8B60547"
+				item: { count: 1, id: "morevillagers:mining_bench" }
+				type: "item"
+			}]
+			x: -11.4d
+			y: 7.8d
+		}
+		{
+			dependencies: ["7F6E0440AD9F0AC5"]
+			id: "7B3EDCAA6B470117"
+			rewards: [
+				{
+					id: "4F36A805A59A9E1F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "597C735922079A91"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "55F6AD67A2CD7740"
+				item: { count: 1, id: "morevillagers:blueprint_table" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: -7.8d
+		}
+		{
+			dependencies: ["7F6E0440AD9F0AC5"]
+			id: "2708D3C31C04B822"
+			rewards: [
+				{
+					id: "7AF4EE19E85A3325"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "18245A5B5DBE8493"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "19CC60E70B4FCF01"
+				item: { count: 1, id: "morevillagers:decayed_workbench" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: -5.2d
+		}
+		{
+			dependencies: ["7F6E0440AD9F0AC5"]
+			id: "38C832FCD509141A"
+			rewards: [
+				{
+					id: "6AAC0C466FDFDA8D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "338CCA0471A00D75"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "70F0787DF572ECA0"
+				item: { count: 1, id: "morevillagers:purpur_altar" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"125787BD56136B4E"
+				"7C33EC581E08E1B2"
+				"55E5009565F28533"
+				"38EB75BE69A8BBB1"
+				"3F1D571318FB6AA0"
+				"7B3EDCAA6B470117"
+				"2708D3C31C04B822"
+				"38C832FCD509141A"
+			]
+			id: "181ACBFE98E0DB61"
+			rewards: [
+				{
+					id: "215BB7E4993B699D"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4D060CCFB3AB077C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "44EF3FD0AB614DEB"
+					item: { count: 1, id: "minecraft:blast_furnace" }
+					type: "item"
+				}
+				{
+					id: "2B9B42BD9367F2CC"
+					item: { count: 1, id: "minecraft:smoker" }
+					type: "item"
+				}
+				{
+					id: "56409057CBDDFDFB"
+					item: { count: 1, id: "minecraft:cartography_table" }
+					type: "item"
+				}
+				{
+					id: "42FC8B175E2FDC7C"
+					item: { count: 1, id: "minecraft:brewing_stand" }
+					type: "item"
+				}
+				{
+					id: "5DA572B427C3F4E1"
+					item: { count: 1, id: "minecraft:composter" }
+					type: "item"
+				}
+				{
+					id: "4C27E2DC14D54A11"
+					item: { count: 1, id: "minecraft:barrel" }
+					type: "item"
+				}
+				{
+					id: "7BFED9BD04FE04CB"
+					item: { count: 1, id: "minecraft:fletching_table" }
+					type: "item"
+				}
+				{
+					id: "2CB202077E086785"
+					item: { count: 1, id: "minecraft:cauldron" }
+					type: "item"
+				}
+				{
+					id: "5EF78B9CBAE420A6"
+					item: { count: 1, id: "minecraft:lectern" }
+					type: "item"
+				}
+				{
+					id: "5230538C49A03926"
+					item: { count: 1, id: "minecraft:stonecutter" }
+					type: "item"
+				}
+				{
+					id: "5FB92FE520DAC204"
+					item: { count: 1, id: "minecraft:loom" }
+					type: "item"
+				}
+				{
+					id: "2F7CF7FD6675F510"
+					item: { count: 1, id: "minecraft:smithing_table" }
+					type: "item"
+				}
+				{
+					id: "2FBE8460DCD48FA0"
+					item: { count: 1, id: "minecraft:grindstone" }
+					type: "item"
+				}
+				{
+					id: "5D0D8D4C07D780CC"
+					item: { count: 1, id: "morevillagers:oceanography_table" }
+					type: "item"
+				}
+				{
+					id: "6B5443F0DFAA9B74"
+					item: { count: 1, id: "morevillagers:decayed_workbench" }
+					type: "item"
+				}
+				{
+					id: "34995B184D6D2A2F"
+					item: { count: 1, id: "morevillagers:woodworking_table" }
+					type: "item"
+				}
+				{
+					id: "671E124FF30662CF"
+					item: { count: 1, id: "morevillagers:purpur_altar" }
+					type: "item"
+				}
+				{
+					id: "2F2D36F160ABA0D3"
+					item: { count: 1, id: "morevillagers:blueprint_table" }
+					type: "item"
+				}
+				{
+					id: "5B762F88168CB685"
+					item: { count: 1, id: "morevillagers:gardening_table" }
+					type: "item"
+				}
+				{
+					id: "534357983C9C3B69"
+					item: { count: 1, id: "morevillagers:hunting_post" }
+					type: "item"
+				}
+				{
+					id: "164D7CE175528F89"
+					item: { count: 1, id: "morevillagers:mining_bench" }
+					type: "item"
+				}
+			]
+			x: -20.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35F8D1F1409D1F9C"]
+			id: "5656DFEC6315B5C6"
+			rewards: [
+				{
+					id: "1F8CD021108BB893"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "49DAF743DE4E1AFD"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "morevillagers:buy_map"
+				criterion: ""
+				id: "40049FFFF42A3DB1"
+				type: "advancement"
+			}]
+			x: -11.4d
+			y: -7.8d
+		}
+		{
+			dependencies: ["2708D3C31C04B822"]
+			id: "2EBA1B44239E2558"
+			rewards: [
+				{
+					id: "32CF660D350DE29E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "60A731FEF26CEFD3"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "morevillagers:nether_trade"
+				criterion: ""
+				id: "7FB9897D9D12DD83"
+				type: "advancement"
+			}]
+			x: -20.4d
+			y: -5.2d
+		}
+		{
+			dependencies: ["38C832FCD509141A"]
+			id: "75CF81F8EE9D4ABC"
+			rewards: [
+				{
+					id: "51FA295A07251D81"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "47F8143CED1FC59E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "morevillagers:end_trade"
+				criterion: ""
+				id: "4956AA6237F06357"
+				type: "advancement"
+			}]
+			x: -20.4d
+			y: -2.6d
+		}
+		{
+			dependencies: ["35F8D1F1409D1F9C"]
+			id: "61608593CE1DDD4A"
+			rewards: [
+				{
+					id: "3A537829A7D914F5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1AE3F2291E949474"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "morevillagers:master_trade"
+				criterion: ""
+				id: "27A521AD98AC7E0F"
+				type: "advancement"
+			}]
+			x: -11.4d
+			y: -5.2d
+		}
+		{
+			dependencies: ["181ACBFE98E0DB61"]
+			id: "5949B45633BF4C7D"
+			rewards: [
+				{
+					id: "41662CD98D1F58D3"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "765185F4E0483032"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "morevillagers:all_professions_traded"
+				criterion: ""
+				id: "45011E4C1F5BBA91"
+				type: "advancement"
+			}]
+			x: -24.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["253D3C0065D6559D"]
+			id: "3ED2F97BDD5A3808"
+			rewards: [
+				{
+					id: "1EF0D7DE003DA65C"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2CF2A890A2472101"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "morevillagers:all_villages"
+				criterion: ""
+				id: "7DBAAEF66D131C41"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: -1.3d
+		}
+		{
+			dependencies: ["253D3C0065D6559D"]
+			id: "5482A8BF04E6AEB7"
+			rewards: [
+				{
+					id: "6979B32D625C458B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "5D0DED114C28C403"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "morevillagers:tame_cat"
+				criterion: ""
+				id: "22A01258A6401FF7"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: 1.3d
+		}
+		{
+			dependencies: ["253D3C0065D6559D"]
+			id: "3A807A13EC67EA0E"
+			rewards: [
+				{
+					id: "6E4432F36D3FDFD5"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5B951E5F663C3C93"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "789A323D2261BE0E"
+				item: { count: 1, id: "easy_villagers:villager" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: 3.9d
+		}
+		{
+			dependencies: ["3A807A13EC67EA0E"]
+			id: "36CB4FDA9391A403"
+			rewards: [
+				{
+					id: "5D7CDD96D35D6945"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7212F1EF7B1F03ED"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2801C6EC7BAC1CB3"
+				item: { count: 1, id: "easy_villagers:trader" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36CB4FDA9391A403"]
+			id: "651FAA8B99DB99E0"
+			rewards: [
+				{
+					id: "2B7A9768380EFAA5"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2821488F39B44329"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "175FBBFB8304210E"
+				item: { count: 1, id: "easy_villagers:auto_trader" }
+				type: "item"
+			}]
+			x: -20.4d
+			y: 2.6d
+		}
+		{
+			dependencies: ["3A807A13EC67EA0E"]
+			id: "63BCB33FD89DE0F6"
+			rewards: [
+				{
+					id: "6F9B275F30FC5FA5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "55551EC9326DF1C5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3D8B62F427D77383"
+				item: { count: 1, id: "easy_villagers:breeder" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["63BCB33FD89DE0F6"]
+			id: "3D8BB6E261708B9B"
+			rewards: [
+				{
+					id: "45668C62F6BCEAF2"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5C3D5C2FE6913181"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2141F28DAD9ABDB5"
+				item: { count: 1, id: "easy_villagers:incubator" }
+				type: "item"
+			}]
+			x: -20.4d
+			y: 5.2d
+		}
+		{
+			dependencies: ["3A807A13EC67EA0E"]
+			id: "4F9F80908F2ED177"
+			rewards: [
+				{
+					id: "162E285E0C469043"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4DA08E4A93D35043"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6BE85F71626436F8"
+				item: { count: 1, id: "easy_villagers:farmer" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["3A807A13EC67EA0E"]
+			id: "51AD44EC8D555B45"
+			rewards: [
+				{
+					id: "46C6D5C53BABE9F4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6848A1695F6381B0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6CD1B48AE0D23A0A"
+				item: { count: 1, id: "easy_villagers:iron_farm" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 7.8d
+		}
+		{
+			dependencies: ["3A807A13EC67EA0E"]
+			id: "706562B5DB1EBD66"
+			rewards: [
+				{
+					id: "449751EC3320A121"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "570A9FB28BD734E2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6A678AF80D4B97CF"
+				item: { count: 1, id: "easy_villagers:converter" }
+				type: "item"
+			}]
+			x: -16.6d
+			y: -1.3d
+		}
+		{
+			dependencies: ["253D3C0065D6559D"]
+			id: "4DB237D3B177F621"
+			rewards: [{
+				id: "635889983D4AA391"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				advancement: "morevillagers:kill_villager"
+				criterion: ""
+				id: "67095571BF4AA8B7"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: 6.5d
+		}
+	]
+}

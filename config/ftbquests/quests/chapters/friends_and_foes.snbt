@@ -1,0 +1,805 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "friends_and_foes"
+	group: "6B63167E1B82FEE2"
+	icon: {
+		id: "friendsandfoes:wildfire_crown"
+	}
+	id: "2AC735515CD9959E"
+	images: [{
+		height: 5.6d
+		id: "3E745C36616CE39E"
+		image: "neotechreborn:textures/quests/friends_and_foes_title.png"
+		rotation: 0.0d
+		width: 18.4d
+		x: -9.0d
+		y: -11.6d
+	}]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "534AE5B0516155E5"
+			rewards: [{
+				id: "7AFF49B943506150"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "1F438667DC925BA2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "3E99BEF435E723E7"
+			rewards: [
+				{
+					id: "45AEBADE3184E2AD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3B56E0CCB649D10E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:adventure/summon_copper_golem"
+				criterion: ""
+				id: "3B738F7A3A63232A"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: -7.8d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "208FA30927DF2CA9"
+			rewards: [
+				{
+					id: "6EECA2AA818C72E3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4D05BB4B525DCC79"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:husbandry/tame_a_glare"
+				criterion: ""
+				id: "2DD0309C627EA4D8"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "667851CA35FF8565"
+			rewards: [
+				{
+					id: "13F93230EEF7828C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1040B51A1C137F8A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:husbandry/shear_a_moobloom"
+				criterion: ""
+				id: "21CEAF8134C1873A"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["667851CA35FF8565"]
+			id: "3E9CBA450B00B89C"
+			rewards: [
+				{
+					id: "765EDABD7DE7C25B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "4451580872AA33C7"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "732E6696B8A50188"
+				item: { count: 1, id: "friendsandfoes:buttercup" }
+				type: "item"
+			}]
+			x: -12.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "2AB3944518CA9541"
+			rewards: [
+				{
+					id: "18E84A5E4CBB2730"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2C076D0CE741FBED"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "friendsandfoes:crab"
+				id: "539E91AB0DAC8B0D"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AB3944518CA9541"]
+			id: "7C46F753CB2DAC56"
+			rewards: [
+				{
+					id: "36A2CE35805C3AD7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5DF51F31E51E9F52"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7C9775BE62AD138E"
+				item: { count: 1, id: "friendsandfoes:crab_claw" }
+				type: "item"
+			}]
+			x: -12.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AB3944518CA9541"]
+			id: "7851FF969DC8C9A3"
+			rewards: [
+				{
+					id: "5AE5D281E848A669"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6771ECE32EA80602"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1797D1574FF82F8E"
+				item: { count: 1, id: "friendsandfoes:crab_egg" }
+				type: "item"
+			}]
+			x: -12.8d
+			y: 2.6d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "7EACEDE6435E5C94"
+			rewards: [
+				{
+					id: "3FBDE2996F3BEDA6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "528956E41E15D8A4"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "friendsandfoes:penguin"
+				id: "66B4C0711071CD33"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.8d
+			y: 2.6d
+		}
+		{
+			dependencies: ["7EACEDE6435E5C94"]
+			id: "7C9B6FA1333E7A51"
+			rewards: [
+				{
+					id: "795FDC41058D21E1"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2EF8149C504A6E64"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1F2127830E50191A"
+				item: { count: 1, id: "friendsandfoes:penguin_feather" }
+				type: "item"
+			}]
+			x: -15.4d
+			y: -5.2d
+		}
+		{
+			dependencies: ["7EACEDE6435E5C94"]
+			id: "69459A6970A29F11"
+			rewards: [
+				{
+					id: "51C5D02C03B8D359"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "73CBC46A49E2462A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "18083619F689A307"
+				item: { count: 1, id: "friendsandfoes:penguin_egg" }
+				type: "item"
+			}]
+			x: -15.4d
+			y: -2.6d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "38E3CC7670FC0977"
+			rewards: [
+				{
+					id: "6D8C47FEA0119711"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5AB794D69B4F12E5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:adventure/complete_hide_and_seek_game"
+				criterion: ""
+				id: "326CB2078F95DC24"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: 5.2d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "11B9A10861C199D9"
+			rewards: [
+				{
+					id: "610A05E7AF5108AC"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7175EA62F35E5DDF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "friendsandfoes:tuff_golem"
+				id: "621024E33E54B4A2"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.8d
+			y: 7.8d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			icon: {
+				id: "friendsandfoes:acacia_beehive"
+			}
+			id: "1D06438634841786"
+			rewards: [
+				{
+					id: "3D36E510D06856D7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4BAD1A80B457C4C5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1372D47002FC070F"
+					item: { count: 1, id: "minecraft:beehive" }
+					type: "item"
+				}
+				{
+					id: "439E91CC585BD7B0"
+					item: { count: 1, id: "friendsandfoes:acacia_beehive" }
+					type: "item"
+				}
+				{
+					id: "78B1CC60A394CB5B"
+					item: { count: 1, id: "friendsandfoes:bamboo_beehive" }
+					type: "item"
+				}
+				{
+					id: "5EA79D2C64241B81"
+					item: { count: 1, id: "friendsandfoes:birch_beehive" }
+					type: "item"
+				}
+				{
+					id: "43A81EE460B275B5"
+					item: { count: 1, id: "friendsandfoes:cherry_beehive" }
+					type: "item"
+				}
+				{
+					id: "51628BDC2D5CD0CB"
+					item: { count: 1, id: "friendsandfoes:crimson_beehive" }
+					type: "item"
+				}
+				{
+					id: "134ED3F5CE674975"
+					item: { count: 1, id: "friendsandfoes:dark_oak_beehive" }
+					type: "item"
+				}
+				{
+					id: "38D823C08FEA3AFD"
+					item: { count: 1, id: "friendsandfoes:jungle_beehive" }
+					type: "item"
+				}
+				{
+					id: "5B9D40EDA78D7F24"
+					item: { count: 1, id: "friendsandfoes:mangrove_beehive" }
+					type: "item"
+				}
+				{
+					id: "215A64F49888AD35"
+					item: { count: 1, id: "friendsandfoes:spruce_beehive" }
+					type: "item"
+				}
+				{
+					id: "34091244B180A024"
+					item: { count: 1, id: "friendsandfoes:warped_beehive" }
+					type: "item"
+				}
+			]
+			x: -6.4d
+			y: -7.8d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			icon: {
+				id: "friendsandfoes:copper_button"
+			}
+			id: "3BFE7985A825191C"
+			rewards: [
+				{
+					id: "5F1FD47FC81C052C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5C7B54E64CDC6364"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1725EFF1CE0505CD"
+				item: { components: { "ftbfiltersystem:filter": "or(item(friendsandfoes:copper_button)item(friendsandfoes:exposed_copper_button)item(friendsandfoes:oxidized_copper_button)item(friendsandfoes:waxed_copper_button)item(friendsandfoes:waxed_exposed_copper_button)item(friendsandfoes:waxed_oxidized_copper_button)item(friendsandfoes:waxed_weathered_copper_button)item(friendsandfoes:weathered_copper_button))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -6.4d
+			y: -5.2d
+		}
+		{
+			dependencies: ["3BFE7985A825191C"]
+			id: "62456A5FA558953C"
+			rewards: [
+				{
+					id: "721955F3889FFB05"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2828372EB43EBEF1"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "72E31AD8AA647DD8"
+				item: { count: 1, id: "friendsandfoes:oxidized_copper_button" }
+				type: "item"
+			}]
+			x: -12.8d
+			y: -7.8d
+		}
+		{
+			dependencies: ["3BFE7985A825191C"]
+			id: "3F218564175877A3"
+			rewards: [
+				{
+					id: "70EF2C58BD247D61"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3DE3CFD931C9F664"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3BB9BAF3484DBCA2"
+				item: { count: 1, id: "friendsandfoes:oxidized_lightning_rod" }
+				type: "item"
+			}]
+			x: -12.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["3F218564175877A3"]
+			id: "4AF27F99CA55C524"
+			rewards: [
+				{
+					id: "5D5562F615F8E769"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "341582CDC1F2BA30"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5B976716F82919EC"
+				item: { count: 1, id: "friendsandfoes:waxed_oxidized_lightning_rod" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: -1.3d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "3F6A286FA3C51A3D"
+			rewards: [
+				{
+					id: "7FB904979787EA84"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "72697D8F7E233F43"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:adventure/it_bites"
+				criterion: ""
+				id: "7DE62A278CD0B72A"
+				type: "advancement"
+			}]
+			x: -6.4d
+			y: -2.6d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "2CE27D6749632300"
+			rewards: [
+				{
+					id: "76209554448CCAEF"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "7FF2E121A15E4024"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:adventure/kill_barnacle"
+				criterion: ""
+				id: "5835F415CDA8E838"
+				type: "advancement"
+			}]
+			x: -6.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2CE27D6749632300"]
+			id: "420E6DA839301402"
+			rewards: [
+				{
+					id: "435B3B1DE43378B5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "479D0039DF432E2F"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2CD4FDACFBCA3E36"
+				item: { count: 1, id: "friendsandfoes:barnacle_tooth" }
+				type: "item"
+			}]
+			x: -12.8d
+			y: 5.2d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "66C3B85919139A24"
+			rewards: [
+				{
+					id: "234C21777D13D92D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7EBAE8C08FE2C929"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:adventure/kill_iceologer"
+				criterion: ""
+				id: "1CF4AD58E4129842"
+				type: "advancement"
+			}]
+			x: -6.4d
+			y: 2.6d
+		}
+		{
+			dependencies: ["66C3B85919139A24"]
+			id: "550D00028BFA002E"
+			rewards: [
+				{
+					id: "31421692BB62864E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "577712116DD0CC5E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7784DAB42375D8A4"
+				item: { count: 1, id: "friendsandfoes:totem_of_freezing" }
+				type: "item"
+			}]
+			x: -15.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "15ECD20C7719C642"
+			rewards: [
+				{
+					id: "268F4BC4709BC415"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "180FB9B884E2A233"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:adventure/kill_illusioner"
+				criterion: ""
+				id: "1D23FA9613EE0402"
+				type: "advancement"
+			}]
+			x: -6.4d
+			y: 5.2d
+		}
+		{
+			dependencies: ["15ECD20C7719C642"]
+			id: "4FAF203CD52FFA61"
+			rewards: [
+				{
+					id: "4B7C97130312F8F3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "70E99F34F1095E26"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "22CD0C5BDA13D277"
+				item: { count: 1, id: "friendsandfoes:totem_of_illusion" }
+				type: "item"
+			}]
+			x: -15.4d
+			y: 5.2d
+		}
+		{
+			dependencies: [
+				"66C3B85919139A24"
+				"15ECD20C7719C642"
+			]
+			id: "7139DCF29E059ECA"
+			rewards: [
+				{
+					id: "3769ADCECA9DAA80"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "513E6B6617A6366F"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:adventure/the_magicians"
+				criterion: ""
+				id: "2528F5C250195DAA"
+				type: "advancement"
+			}]
+			x: -15.4d
+			y: 2.6d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "7C6A03F1EC85B2D3"
+			rewards: [
+				{
+					id: "296ADB91E17F97DA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "398D5C1155EC1024"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:adventure/activate_zombie_horse_trap"
+				criterion: ""
+				id: "4ABD2D9A48F9CB9C"
+				type: "advancement"
+			}]
+			x: -6.4d
+			y: 7.8d
+		}
+		{
+			dependencies: ["534AE5B0516155E5"]
+			id: "5290493379BB2A98"
+			rewards: [
+				{
+					id: "261789EF3452B889"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "612D59D8670219E1"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:nether/find_citadel"
+				criterion: ""
+				id: "1486F9AF7B7A3927"
+				type: "advancement"
+			}]
+			x: -9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5290493379BB2A98"]
+			id: "145A1048B008B351"
+			rewards: [
+				{
+					id: "55D7232D57BBF0D5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "109E93804F387DF9"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "friendsandfoes:nether/kill_wildfire"
+				criterion: ""
+				id: "2E8ECA7F126FFFF0"
+				type: "advancement"
+			}]
+			x: -12.8d
+			y: 7.8d
+		}
+		{
+			dependencies: ["145A1048B008B351"]
+			id: "3B30CDD25DB552A4"
+			rewards: [
+				{
+					id: "12D574DB118C7EA5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000AB98131A00CE"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2B5CABE985869DEA"
+				item: { count: 1, id: "friendsandfoes:wildfire_crown_fragment" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: 1.3d
+		}
+		{
+			dependencies: ["3B30CDD25DB552A4"]
+			id: "13BB1F819E08835E"
+			rewards: [
+				{
+					id: "219CF0E4ED7375F6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "264E3A6800BBACA2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3BD141CC09D08377"
+				item: { count: 1, id: "friendsandfoes:wildfire_crown" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: 0.0d
+		}
+	]
+}

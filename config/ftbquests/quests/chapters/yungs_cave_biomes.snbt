@@ -1,0 +1,352 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "yungs_cave_biomes"
+	group: "3F9A7C21D5B80E46"
+	icon: {
+		id: "yungscavebiomes:prickly_peach"
+	}
+	id: "66A949E79FCD1497"
+	images: [{
+		height: 5.6d
+		id: "198AC8FCED725F7A"
+		image: "neotechreborn:textures/quests/yungs_cave_biomes_title.png"
+		rotation: 0.0d
+		width: 17.6d
+		x: -7.6d
+		y: -11.6d
+	}]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "50C4443FABC1D99F"
+			rewards: [{
+				id: "36EE9A2EBC84B7B9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2BCBD1DEBC3F7913"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50C4443FABC1D99F"]
+			id: "353B4E7263637FF4"
+			rewards: [
+				{
+					id: "30F2394CCF593FCC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7DAED8D8B0FDA26C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "yungscavebiomes:lost_caves"
+				criterion: ""
+				id: "6E25D80C82E0D9DF"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: -1.3d
+		}
+		{
+			dependencies: ["353B4E7263637FF4"]
+			id: "244533AA649E2582"
+			rewards: [
+				{
+					id: "28BA8C3C537F1124"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6D4716C121F95B30"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "yungscavebiomes:sandstorm_end"
+				criterion: ""
+				id: "564E6EDF30AA75B0"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: -7.8d
+		}
+		{
+			dependencies: ["353B4E7263637FF4"]
+			id: "47E91B7841BECA63"
+			rewards: [
+				{
+					id: "49E27B822888B85B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2E616012AE7417A2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "yungscavebiomes:the_snack_that_bites_back"
+				criterion: ""
+				id: "12BCF9EA728BEF5D"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: -5.2d
+		}
+		{
+			dependencies: ["47E91B7841BECA63"]
+			id: "6104EDD412D53A31"
+			rewards: [
+				{
+					id: "4AC6C7A423E951C1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4870CC1727A8ED77"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "yungscavebiomes:poke_the_cactus"
+				criterion: ""
+				id: "391D9EF574B3573D"
+				type: "advancement"
+			}]
+			x: -14.0d
+			y: -3.9d
+		}
+		{
+			dependencies: ["353B4E7263637FF4"]
+			id: "59F85251787E892A"
+			rewards: [
+				{
+					id: "1CE3EDDFB59706CE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5F9C1C714020421B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2D2E7B538711EBAE"
+				type: "checkmark"
+			}]
+			x: -7.6d
+			y: -2.6d
+		}
+		{
+			dependencies: ["59F85251787E892A"]
+			id: "254C6DDC8715EA43"
+			rewards: [
+				{
+					id: "62C2F1CF9A0344F9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "520E63922ECBF1EB"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "535AA1C97F6EAAD0"
+					item: { count: 1, id: "yungscavebiomes:hourglass_pottery_sherd" }
+					type: "item"
+				}
+				{
+					id: "3E5E4F86E06D6DF0"
+					item: { count: 1, id: "yungscavebiomes:clock_pottery_sherd" }
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["59F85251787E892A"]
+			id: "1968E8D45B62A567"
+			rewards: [
+				{
+					id: "73C358518FE3DFAE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2FE776B57A88E853"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4822C670EDA806BB"
+				item: { count: 1, id: "yungscavebiomes:ancient_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 1.3d
+		}
+		{
+			dependencies: ["353B4E7263637FF4"]
+			id: "1E99B556B382E89C"
+			rewards: [
+				{
+					id: "66CBA48D65EEFB52"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "37453FEA073B8A74"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "7B4ADB4007253BC3"
+				item: { count: 1, id: "yungscavebiomes:chiseled_ancient_sandstone" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50C4443FABC1D99F"]
+			id: "5CE3ABF5CC6A1516"
+			rewards: [
+				{
+					id: "39E74BD21F0A6238"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "37FF53A448E89A14"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "yungscavebiomes:frosted_caves"
+				criterion: ""
+				id: "65BD083CF838BD3D"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: 1.3d
+		}
+		{
+			dependencies: ["5CE3ABF5CC6A1516"]
+			id: "46782D03B2227839"
+			rewards: [
+				{
+					id: "184A73BD711AA5E3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "44FF8081AD9EE2C5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "yungscavebiomes:mine_enchanted_ice"
+				criterion: ""
+				id: "52D5E680EFEB804C"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: 5.2d
+		}
+		{
+			dependencies: ["46782D03B2227839"]
+			id: "47F178FAAC7A726C"
+			rewards: [
+				{
+					id: "7991DA0CFB08A45C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "38E8C34F7A798171"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3CFD75996485BA35"
+				item: { count: 1, id: "yungscavebiomes:rare_ice" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 3.9d
+		}
+		{
+			dependencies: ["5CE3ABF5CC6A1516"]
+			id: "72F157E8B0C33272"
+			rewards: [
+				{
+					id: "338D7C3D86829009"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3D285B006B1E7285"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "18A765D6EB4D7E01"
+				item: { count: 1, id: "yungscavebiomes:frost_lily" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["5CE3ABF5CC6A1516"]
+			id: "41ABA7B06C37C515"
+			rewards: [
+				{
+					id: "41F1C8D3B2FA199C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "20D79E771E7A0165"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "yungscavebiomes:frost_potion"
+				criterion: ""
+				id: "1EB5F02F6B1DE39D"
+				type: "advancement"
+			}]
+			x: -10.2d
+			y: 0.0d
+		}
+	]
+}

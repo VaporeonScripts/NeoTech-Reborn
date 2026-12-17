@@ -1,0 +1,336 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "builders_workshop"
+	group: "7E64D61002F15440"
+	icon: {
+		id: "rechiseled:chisel"
+	}
+	id: "449E42D6BDCB2932"
+	images: [{
+		height: 5.6d
+		id: "5A0617337BF4F1B1"
+		image: "neotechreborn:textures/quests/builders_workshop_title.png"
+		rotation: 0.0d
+		width: 15.6d
+		x: -7.6d
+		y: -11.6d
+	}]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "35601FAAE16D432A"
+			rewards: [{
+				id: "6CACA8662A3C82F4"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "48C4338B1C1DACC4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35601FAAE16D432A"]
+			id: "234D109B6764D16F"
+			rewards: [
+				{
+					id: "68B4C95FB846EA3E"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "220E068F990F47BF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "30A7BC6B58F470BA"
+				item: { count: 1, id: "rechiseled:chisel" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: -3.9d
+		}
+		{
+			dependencies: ["234D109B6764D16F"]
+			id: "3A1436E489FFAACE"
+			rewards: [{
+				id: "3FA17A2BF13545AA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "12454EF1BF1D1D88"
+				type: "checkmark"
+			}]
+			x: -7.6d
+			y: -7.8d
+		}
+		{
+			dependencies: ["35601FAAE16D432A"]
+			id: "1C47E9680F9C1CD0"
+			rewards: [
+				{
+					id: "2D72557D77C1B5E6"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "290F6836205C42E0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "50526214A51B65EE"
+				item: { count: 1, id: "framedblocks:framed_cube" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: -1.3d
+		}
+		{
+			dependencies: ["1C47E9680F9C1CD0"]
+			id: "6AD0A7782C4A1D1A"
+			rewards: [
+				{
+					id: "3154D671714CBC87"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5565BDFE00C7DB07"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "238933FAAD933A73"
+				item: { count: 1, id: "framedblocks:framing_saw" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6AD0A7782C4A1D1A"]
+			id: "7DC5DF23F8DAFFD3"
+			rewards: [
+				{
+					id: "49C723F07571EA85"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "584E69C5B463ACE5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6E8B95251CCDD576"
+					item: { count: 1, id: "framedblocks:framed_slope" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "642690529186DDA3"
+					item: { count: 1, id: "framedblocks:framed_stairs" }
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: -5.2d
+		}
+		{
+			dependencies: ["1C47E9680F9C1CD0"]
+			id: "7A26D9F06D129841"
+			rewards: [
+				{
+					id: "18F60C62F08F2AD6"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "678C6345AB5D80DE"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "77A8E74FA2DD2092"
+					item: { count: 1, id: "framedblocks:framed_hammer" }
+					type: "item"
+				}
+				{
+					id: "43EDC3927C1D4FD6"
+					item: { count: 1, id: "framedblocks:framed_wrench" }
+					type: "item"
+				}
+			]
+			x: -7.6d
+			y: 2.6d
+		}
+		{
+			dependencies: ["7A26D9F06D129841"]
+			id: "1C38A18B4328259F"
+			rewards: [
+				{
+					id: "755F161DA4800122"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4FFEB402BD151AEC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5F7C4E92FE05A310"
+				item: { count: 1, id: "framedblocks:framed_axe" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["7A26D9F06D129841"]
+			id: "3E7F9C51C771E015"
+			rewards: [
+				{
+					id: "10C4BAA8D07F6A97"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "56039B91B6F2F610"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6F4C41D42B1EEDB4"
+				item: { count: 1, id: "framedblocks:framed_blueprint" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["1C47E9680F9C1CD0"]
+			id: "580287570481EA5F"
+			rewards: [
+				{
+					id: "47E6384D066BCAFC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "55B5494D7AB4DE4A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "73C52E29A0D479F4"
+				item: { count: 1, id: "framedblocks:framed_glowing_cube" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: 5.2d
+		}
+		{
+			dependencies: ["1C47E9680F9C1CD0"]
+			id: "4FE7394B4127C41F"
+			rewards: [
+				{
+					id: "282C8DDCF4D3F2F0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "28B86EDC086EC44B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "163E562B1DC69197"
+				item: { count: 1, id: "framedblocks:framed_reinforcement" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["1C47E9680F9C1CD0"]
+			id: "62EF2D602762344B"
+			rewards: [
+				{
+					id: "5C7D35E23DC654FE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "731D30A3A4D9D780"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "73F48CA03AD4B784"
+				item: { count: 1, id: "framedblocks:framed_secret_storage" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: -2.6d
+		}
+		{
+			dependencies: ["6AD0A7782C4A1D1A"]
+			id: "645B8062828C2DCB"
+			rewards: [
+				{
+					id: "7DE515E55BD649DC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3817502FA5DAA436"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "716BDF8DA317A305"
+					item: { count: 1, id: "framedblocks:framed_item_frame" }
+					type: "item"
+				}
+				{
+					id: "1E392B6207C35805"
+					item: { count: 1, id: "framedblocks:framed_tank" }
+					type: "item"
+				}
+				{
+					id: "51D14F36BA922C58"
+					item: { count: 1, id: "framedblocks:framed_collapsible_block" }
+					type: "item"
+				}
+			]
+			x: -14.0d
+			y: -2.6d
+		}
+	]
+}

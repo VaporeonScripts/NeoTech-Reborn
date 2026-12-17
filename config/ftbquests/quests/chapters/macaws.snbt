@@ -1,0 +1,1108 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "macaws"
+	group: "7E64D61002F15440"
+	icon: {
+		id: "mcwroofs:oak_roof"
+	}
+	id: "680D1695573F6B69"
+	images: [{
+		height: 3.8d
+		id: "5339C883CBFA7AAC"
+		image: "neotechreborn:textures/quests/macaws_title.png"
+		rotation: 0.0d
+		width: 11.6d
+		x: -10.9d
+		y: -10.7d
+	}]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "47696A402A0C2225"
+			rewards: [{
+				id: "6AA9D0B87841D783"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "38E10A10F1069E00"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47696A402A0C2225"]
+			icon: {
+				id: "mcwroofs:oak_roof"
+			}
+			id: "2FF68B0CCD429D47"
+			rewards: [
+				{
+					id: "20EB5F1BAAE2CA02"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "610D2FA3951A2EA9"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "79851EACEECB8146"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwroofs:acacia_roof)item(mcwroofs:bamboo_roof)item(mcwroofs:birch_roof)item(mcwroofs:cherry_roof)item(mcwroofs:crimson_roof)item(mcwroofs:dark_oak_roof)item(mcwroofs:jungle_roof)item(mcwroofs:mangrove_roof)item(mcwroofs:oak_roof)item(mcwroofs:spruce_roof)item(mcwroofs:warped_roof))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "76B4CEBC5D5472A0"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwroofs:acacia_steep_roof)item(mcwroofs:bamboo_steep_roof)item(mcwroofs:birch_steep_roof)item(mcwroofs:cherry_steep_roof)item(mcwroofs:crimson_steep_roof)item(mcwroofs:dark_oak_steep_roof)item(mcwroofs:jungle_steep_roof)item(mcwroofs:mangrove_steep_roof)item(mcwroofs:oak_steep_roof)item(mcwroofs:spruce_steep_roof)item(mcwroofs:warped_steep_roof))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -3.8d
+			y: -7.8d
+		}
+		{
+			dependencies: ["2FF68B0CCD429D47"]
+			icon: {
+				id: "mcwroofs:oak_top_roof"
+			}
+			id: "6748FF4A0E8E2680"
+			rewards: [
+				{
+					id: "7FC76A151208DCAD"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5076A4A4F38E03CA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "67FAF51D926DB037"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mcwroofs:acacia_top_roof)item(mcwroofs:bamboo_top_roof)item(mcwroofs:birch_top_roof)item(mcwroofs:cherry_top_roof)item(mcwroofs:crimson_top_roof)item(mcwroofs:dark_oak_top_roof)item(mcwroofs:jungle_top_roof)item(mcwroofs:mangrove_top_roof)item(mcwroofs:oak_top_roof)item(mcwroofs:spruce_top_roof)item(mcwroofs:warped_top_roof))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: -7.8d
+		}
+		{
+			dependencies: ["2FF68B0CCD429D47"]
+			icon: {
+				id: "mcwroofs:cobblestone_roof"
+			}
+			id: "694DD168EE7C86C7"
+			rewards: [
+				{
+					id: "7222A42A487230BC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2D6BB0C9EB602C1E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "58217B0A7119B3EF"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwroofs:andesite_roof)item(mcwroofs:blackstone_roof)item(mcwroofs:bricks_roof)item(mcwroofs:cobblestone_roof)item(mcwroofs:deepslate_roof)item(mcwroofs:diorite_roof)item(mcwroofs:granite_roof)item(mcwroofs:mud_brick_roof)item(mcwroofs:nether_bricks_roof)item(mcwroofs:red_sandstone_roof)item(mcwroofs:sandstone_roof)item(mcwroofs:stone_bricks_roof)item(mcwroofs:stone_roof))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6052F03C78E9C8E5"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwroofs:black_concrete_roof)item(mcwroofs:blue_concrete_roof)item(mcwroofs:brown_concrete_roof)item(mcwroofs:cyan_concrete_roof)item(mcwroofs:gray_concrete_roof)item(mcwroofs:green_concrete_roof)item(mcwroofs:light_blue_concrete_roof)item(mcwroofs:light_gray_concrete_roof)item(mcwroofs:lime_concrete_roof)item(mcwroofs:magenta_concrete_roof)item(mcwroofs:orange_concrete_roof)item(mcwroofs:pink_concrete_roof)item(mcwroofs:purple_concrete_roof)item(mcwroofs:red_concrete_roof)item(mcwroofs:white_concrete_roof)item(mcwroofs:yellow_concrete_roof))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -10.2d
+			y: -5.2d
+		}
+		{
+			dependencies: ["47696A402A0C2225"]
+			icon: {
+				id: "mcwdoors:oak_barn_door"
+			}
+			id: "33C607211B960B8B"
+			rewards: [
+				{
+					id: "75C823FDF8B1DC27"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3A038A31881E6A69"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "79C53C146381166C"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwdoors:acacia_barn_door)item(mcwdoors:bamboo_barn_door)item(mcwdoors:birch_barn_door)item(mcwdoors:cherry_barn_door)item(mcwdoors:crimson_barn_door)item(mcwdoors:dark_oak_barn_door)item(mcwdoors:jungle_barn_door)item(mcwdoors:mangrove_barn_door)item(mcwdoors:oak_barn_door)item(mcwdoors:spruce_barn_door)item(mcwdoors:warped_barn_door))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "2CFC2E6B832D80CE"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwdoors:acacia_cottage_door)item(mcwdoors:bamboo_cottage_door)item(mcwdoors:birch_cottage_door)item(mcwdoors:cherry_cottage_door)item(mcwdoors:crimson_cottage_door)item(mcwdoors:dark_oak_cottage_door)item(mcwdoors:jungle_cottage_door)item(mcwdoors:mangrove_cottage_door)item(mcwdoors:oak_cottage_door)item(mcwdoors:warped_cottage_door))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -3.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["33C607211B960B8B"]
+			icon: {
+				id: "mcwdoors:oak_stable_door"
+			}
+			id: "3F4A25BC1B5513BA"
+			rewards: [
+				{
+					id: "341D9447950E341A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2D1178FC79CFA623"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5CAFBEF5392BCC81"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mcwdoors:acacia_stable_door)item(mcwdoors:bamboo_stable_door)item(mcwdoors:birch_stable_door)item(mcwdoors:cherry_stable_door)item(mcwdoors:crimson_stable_door)item(mcwdoors:dark_oak_stable_door)item(mcwdoors:jungle_stable_door)item(mcwdoors:mangrove_stable_door)item(mcwdoors:oak_stable_door)item(mcwdoors:spruce_stable_door)item(mcwdoors:warped_stable_door))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: -2.6d
+		}
+		{
+			dependencies: ["33C607211B960B8B"]
+			icon: {
+				id: "mcwdoors:garage_white_door"
+			}
+			id: "1BAD72BD56275E3C"
+			rewards: [
+				{
+					id: "513CF07F6926953A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6A7D7B40CCDD209C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2D8A9A10F0B4E58A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mcwdoors:garage_black_door)item(mcwdoors:garage_gray_door)item(mcwdoors:garage_silver_door)item(mcwdoors:garage_white_door))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33C607211B960B8B"]
+			id: "7F86EC0CEEFEA1AB"
+			rewards: [
+				{
+					id: "2F6E831BB2F72255"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "341C779130E403CD"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1DA3303D10091802"
+					item: { count: 1, id: "mcwdoors:iron_portcullis" }
+					type: "item"
+				}
+				{
+					id: "19D988208010D2E2"
+					item: { count: 1, id: "mcwdoors:wooden_portcullis" }
+					type: "item"
+				}
+			]
+			x: -10.2d
+			y: 2.6d
+		}
+		{
+			dependencies: ["33C607211B960B8B"]
+			icon: {
+				id: "mcwdoors:metal_reinforced_door"
+			}
+			id: "34EC1DB7519ABE1E"
+			rewards: [
+				{
+					id: "61051BD1D84BFCFC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "25B3A0EBA7F1CAF0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "60EC81EB8569180E"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwdoors:metal_hospital_door)item(mcwdoors:metal_reinforced_door)item(mcwdoors:metal_warning_door)item(mcwdoors:metal_windowed_door))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "1453AD9B5BB3EA3C"
+					item: { count: 1, id: "mcwdoors:jail_door" }
+					type: "item"
+				}
+			]
+			x: -10.2d
+			y: 5.2d
+		}
+		{
+			dependencies: ["33C607211B960B8B"]
+			icon: {
+				id: "mcwtrpdoors:oak_barn_trapdoor"
+			}
+			id: "3750637C2EB84700"
+			rewards: [
+				{
+					id: "294922E1A134B218"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "63348F8FA1E5A4E7"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "51942D48B1A1A149"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwtrpdoors:acacia_barn_trapdoor)item(mcwtrpdoors:bamboo_barn_trapdoor)item(mcwtrpdoors:birch_barn_trapdoor)item(mcwtrpdoors:cherry_barn_trapdoor)item(mcwtrpdoors:crimson_barn_trapdoor)item(mcwtrpdoors:dark_oak_barn_trapdoor)item(mcwtrpdoors:jungle_barn_trapdoor)item(mcwtrpdoors:mangrove_barn_trapdoor)item(mcwtrpdoors:oak_barn_trapdoor)item(mcwtrpdoors:spruce_barn_trapdoor)item(mcwtrpdoors:warped_barn_trapdoor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2A374BD2938A35B4"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwtrpdoors:acacia_cottage_trapdoor)item(mcwtrpdoors:bamboo_cottage_trapdoor)item(mcwtrpdoors:birch_cottage_trapdoor)item(mcwtrpdoors:cherry_cottage_trapdoor)item(mcwtrpdoors:crimson_cottage_trapdoor)item(mcwtrpdoors:dark_oak_cottage_trapdoor)item(mcwtrpdoors:jungle_cottage_trapdoor)item(mcwtrpdoors:mangrove_cottage_trapdoor)item(mcwtrpdoors:oak_cottage_trapdoor)item(mcwtrpdoors:warped_cottage_trapdoor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -10.2d
+			y: 7.8d
+		}
+		{
+			dependencies: ["47696A402A0C2225"]
+			icon: {
+				id: "mcwwindows:oak_window"
+			}
+			id: "1B4FAB9B3A72B247"
+			rewards: [
+				{
+					id: "7CE268B7E4B22C57"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "50A33F0B3399F805"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7818D59DEC96E032"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:acacia_window)item(mcwwindows:birch_window)item(mcwwindows:cherry_window)item(mcwwindows:dark_oak_window)item(mcwwindows:jungle_window)item(mcwwindows:mangrove_window)item(mcwwindows:oak_window)item(mcwwindows:spruce_window))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "551022558BF16CC1"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:acacia_four_window)item(mcwwindows:birch_four_window)item(mcwwindows:cherry_four_window)item(mcwwindows:dark_oak_four_window)item(mcwwindows:jungle_four_window)item(mcwwindows:mangrove_four_window)item(mcwwindows:oak_four_window)item(mcwwindows:spruce_four_window))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -3.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["1B4FAB9B3A72B247"]
+			icon: {
+				id: "mcwwindows:oak_curtain_rod"
+			}
+			id: "13DE9D170A728ECA"
+			rewards: [
+				{
+					id: "309AF72D9AE886EF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5CB7804FE85F48FC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "74D79DA6BB40890B"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:acacia_curtain_rod)item(mcwwindows:birch_curtain_rod)item(mcwwindows:cherry_curtain_rod)item(mcwwindows:crimson_curtain_rod)item(mcwwindows:dark_oak_curtain_rod)item(mcwwindows:jungle_curtain_rod)item(mcwwindows:mangrove_curtain_rod)item(mcwwindows:oak_curtain_rod)item(mcwwindows:spruce_curtain_rod)item(mcwwindows:warped_curtain_rod))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5F4776429BD2ADBE"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:black_curtain)item(mcwwindows:blue_curtain)item(mcwwindows:brown_curtain)item(mcwwindows:cyan_curtain)item(mcwwindows:gray_curtain)item(mcwwindows:green_curtain)item(mcwwindows:light_blue_curtain)item(mcwwindows:light_gray_curtain)item(mcwwindows:lime_curtain)item(mcwwindows:magenta_curtain)item(mcwwindows:orange_curtain)item(mcwwindows:pink_curtain)item(mcwwindows:purple_curtain)item(mcwwindows:red_curtain)item(mcwwindows:white_curtain)item(mcwwindows:yellow_curtain))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -12.8d
+			y: -7.8d
+		}
+		{
+			dependencies: ["1B4FAB9B3A72B247"]
+			icon: {
+				id: "mcwwindows:oak_shutter"
+			}
+			id: "55A377365E794007"
+			rewards: [
+				{
+					id: "405E58737CC7DD55"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4FF249224208BB7C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "3F18F5395E59B46D"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:acacia_shutter)item(mcwwindows:bamboo_shutter)item(mcwwindows:birch_shutter)item(mcwwindows:cherry_shutter)item(mcwwindows:crimson_shutter)item(mcwwindows:dark_oak_shutter)item(mcwwindows:jungle_shutter)item(mcwwindows:mangrove_shutter)item(mcwwindows:oak_shutter)item(mcwwindows:spruce_shutter)item(mcwwindows:warped_shutter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4CCCD7EB35091831"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:acacia_blinds)item(mcwwindows:birch_blinds)item(mcwwindows:cherry_blinds)item(mcwwindows:crimson_blinds)item(mcwwindows:dark_oak_blinds)item(mcwwindows:jungle_blinds)item(mcwwindows:mangrove_blinds)item(mcwwindows:oak_blinds)item(mcwwindows:spruce_blinds)item(mcwwindows:warped_blinds))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -12.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["1B4FAB9B3A72B247"]
+			icon: {
+				id: "mcwwindows:red_mosaic_glass"
+			}
+			id: "3644FCEE378CD4BB"
+			rewards: [
+				{
+					id: "4A8FA83BE3A88926"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "428456281020B27D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "7589D0FC79000092"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:black_mosaic_glass)item(mcwwindows:blue_mosaic_glass)item(mcwwindows:brown_mosaic_glass)item(mcwwindows:cyan_mosaic_glass)item(mcwwindows:gray_mosaic_glass)item(mcwwindows:green_mosaic_glass)item(mcwwindows:light_blue_mosaic_glass)item(mcwwindows:light_gray_mosaic_glass)item(mcwwindows:lime_mosaic_glass)item(mcwwindows:magenta_mosaic_glass)item(mcwwindows:orange_mosaic_glass)item(mcwwindows:pink_mosaic_glass)item(mcwwindows:purple_mosaic_glass)item(mcwwindows:red_mosaic_glass)item(mcwwindows:white_mosaic_glass)item(mcwwindows:yellow_mosaic_glass))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -12.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["1B4FAB9B3A72B247"]
+			icon: {
+				id: "mcwwindows:stone_brick_arrow_slit"
+			}
+			id: "74D438DC951769C0"
+			rewards: [
+				{
+					id: "19E4CEEAFBB3DBC2"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "60AB84B6BDCB4094"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "5E077FB6488B5232"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:blackstone_brick_arrow_slit)item(mcwwindows:cobblestone_arrow_slit)item(mcwwindows:dark_prismarine_brick_arrow_slit)item(mcwwindows:ender_brick_arrow_slit)item(mcwwindows:mud_brick_arrow_slit)item(mcwwindows:nether_brick_arrow_slit)item(mcwwindows:prismarine_brick_arrow_slit)item(mcwwindows:stone_brick_arrow_slit))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6FB6A22D8A13C263"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwwindows:blackstone_brick_gothic)item(mcwwindows:dark_prismarine_brick_gothic)item(mcwwindows:end_brick_gothic)item(mcwwindows:mud_brick_gothic)item(mcwwindows:nether_brick_gothic)item(mcwwindows:prismarine_brick_gothic)item(mcwwindows:stone_brick_gothic))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -12.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47696A402A0C2225"]
+			icon: {
+				id: "mcwfences:oak_picket_fence"
+			}
+			id: "7162299589888479"
+			rewards: [
+				{
+					id: "630893C510A5D3F9"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1A3CA342A80B2834"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4345EAAFAE408BE9"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfences:acacia_picket_fence)item(mcwfences:bamboo_picket_fence)item(mcwfences:birch_picket_fence)item(mcwfences:cherry_picket_fence)item(mcwfences:crimson_picket_fence)item(mcwfences:dark_oak_picket_fence)item(mcwfences:jungle_picket_fence)item(mcwfences:mangrove_picket_fence)item(mcwfences:oak_picket_fence)item(mcwfences:spruce_picket_fence)item(mcwfences:warped_picket_fence))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "346B19E85BF9BB5A"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfences:acacia_curved_gate)item(mcwfences:bamboo_curved_gate)item(mcwfences:birch_curved_gate)item(mcwfences:cherry_curved_gate)item(mcwfences:crimson_curved_gate)item(mcwfences:dark_oak_curved_gate)item(mcwfences:jungle_curved_gate)item(mcwfences:mangrove_curved_gate)item(mcwfences:oak_curved_gate)item(mcwfences:spruce_curved_gate)item(mcwfences:warped_curved_gate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -3.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7162299589888479"]
+			icon: {
+				id: "mcwfences:oak_hedge"
+			}
+			id: "6F226ED2232A64F7"
+			rewards: [
+				{
+					id: "621DD260412EEA63"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "78B85261871B897A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "7F1F3142A319EA59"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mcwfences:acacia_hedge)item(mcwfences:azalea_hedge)item(mcwfences:birch_hedge)item(mcwfences:cherry_hedge)item(mcwfences:dark_oak_hedge)item(mcwfences:jungle_hedge)item(mcwfences:mangrove_hedge)item(mcwfences:oak_hedge)item(mcwfences:spruce_hedge))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -15.4d
+			y: -7.8d
+		}
+		{
+			dependencies: ["7162299589888479"]
+			icon: {
+				id: "mcwfences:stone_pillar_wall"
+			}
+			id: "250498B4C9A75A9A"
+			rewards: [
+				{
+					id: "5BF899A151AE2CBB"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2B3B9907DDBB3B95"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "16306AD5ABFEF1D7"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfences:andesite_pillar_wall)item(mcwfences:blackstone_pillar_wall)item(mcwfences:deepslate_brick_pillar_wall)item(mcwfences:deepslate_pillar_wall)item(mcwfences:diorite_pillar_wall)item(mcwfences:end_brick_pillar_wall)item(mcwfences:granite_pillar_wall)item(mcwfences:mud_brick_pillar_wall)item(mcwfences:nether_brick_pillar_wall)item(mcwfences:prismarine_pillar_wall)item(mcwfences:quartz_pillar_wall)item(mcwfences:red_sandstone_pillar_wall)item(mcwfences:sandstone_pillar_wall)item(mcwfences:stone_pillar_wall))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6D3F6CB81CE726CA"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfences:andesite_grass_topped_wall)item(mcwfences:blackstone_grass_topped_wall)item(mcwfences:deepslate_brick_grass_topped_wall)item(mcwfences:deepslate_grass_topped_wall)item(mcwfences:diorite_grass_topped_wall)item(mcwfences:end_brick_grass_topped_wall)item(mcwfences:granite_grass_topped_wall)item(mcwfences:mud_brick_grass_topped_wall)item(mcwfences:nether_brick_grass_topped_wall)item(mcwfences:prismarine_grass_topped_wall)item(mcwfences:quartz_grass_topped_wall)item(mcwfences:red_sandstone_grass_topped_wall)item(mcwfences:sandstone_grass_topped_wall)item(mcwfences:stone_grass_topped_wall))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -15.4d
+			y: -5.2d
+		}
+		{
+			dependencies: ["7162299589888479"]
+			id: "3F6B1E9464B27136"
+			rewards: [
+				{
+					id: "32BA108367A0CAD9"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "244AE53B2CB05C50"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4B47EAC6F8EBAD28"
+				item: { count: 1, id: "mcwfences:wooden_cheval_de_frise" }
+				type: "item"
+			}]
+			x: -15.4d
+			y: -2.6d
+		}
+		{
+			dependencies: ["47696A402A0C2225"]
+			icon: {
+				id: "mcwstairs:oak_terrace_stairs"
+			}
+			id: "153AD66573F8B674"
+			rewards: [
+				{
+					id: "733B33E569829B2F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6D77C923ABB28BD5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6FC5DD5D460092B3"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwstairs:acacia_terrace_stairs)item(mcwstairs:birch_terrace_stairs)item(mcwstairs:cherry_terrace_stairs)item(mcwstairs:crimson_terrace_stairs)item(mcwstairs:dark_oak_terrace_stairs)item(mcwstairs:jungle_terrace_stairs)item(mcwstairs:mangrove_terrace_stairs)item(mcwstairs:oak_terrace_stairs)item(mcwstairs:spruce_terrace_stairs)item(mcwstairs:warped_terrace_stairs))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3D7E05652E19C744"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwstairs:acacia_skyline_stairs)item(mcwstairs:birch_skyline_stairs)item(mcwstairs:cherry_skyline_stairs)item(mcwstairs:crimson_skyline_stairs)item(mcwstairs:dark_oak_skyline_stairs)item(mcwstairs:jungle_skyline_stairs)item(mcwstairs:mangrove_skyline_stairs)item(mcwstairs:oak_skyline_stairs)item(mcwstairs:spruce_skyline_stairs)item(mcwstairs:warped_skyline_stairs))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -3.8d
+			y: 2.6d
+		}
+		{
+			dependencies: ["153AD66573F8B674"]
+			icon: {
+				id: "mcwstairs:oak_railing"
+			}
+			id: "14FBA982B243EB94"
+			rewards: [
+				{
+					id: "6C0C120688F11448"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2077AD2B0D61FBFF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "1D3BAAD2D0CD8F86"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwstairs:acacia_railing)item(mcwstairs:birch_railing)item(mcwstairs:cherry_railing)item(mcwstairs:crimson_railing)item(mcwstairs:dark_oak_railing)item(mcwstairs:jungle_railing)item(mcwstairs:mangrove_railing)item(mcwstairs:oak_railing)item(mcwstairs:spruce_railing)item(mcwstairs:warped_railing))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7C0267267D63F2D1"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwstairs:acacia_balcony)item(mcwstairs:birch_balcony)item(mcwstairs:cherry_balcony)item(mcwstairs:crimson_balcony)item(mcwstairs:dark_oak_balcony)item(mcwstairs:jungle_balcony)item(mcwstairs:mangrove_balcony)item(mcwstairs:oak_balcony)item(mcwstairs:spruce_balcony)item(mcwstairs:warped_balcony))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -15.4d
+			y: 5.2d
+		}
+		{
+			dependencies: ["14FBA982B243EB94"]
+			icon: {
+				id: "mcwstairs:oak_platform"
+			}
+			id: "57553EE69EC5B70F"
+			rewards: [
+				{
+					id: "1B07A3094910CDCC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "16366CBFC87A2BFA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "1F90D8B645BC2FC2"
+				item: { components: { "ftbfiltersystem:filter": "or(item(mcwstairs:acacia_platform)item(mcwstairs:birch_platform)item(mcwstairs:cherry_platform)item(mcwstairs:crimson_platform)item(mcwstairs:dark_oak_platform)item(mcwstairs:jungle_platform)item(mcwstairs:mangrove_platform)item(mcwstairs:oak_platform)item(mcwstairs:spruce_platform)item(mcwstairs:warped_platform))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -21.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47696A402A0C2225"]
+			icon: {
+				id: "mcwpaths:cobblestone_basket_weave_paving"
+			}
+			id: "72DAAFF0C6C7BA8B"
+			rewards: [
+				{
+					id: "11B0C04CE92A831A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "406EDDEF0A7CFB9E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "794FBE7AF889D964"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwpaths:andesite_basket_weave_paving)item(mcwpaths:blackstone_basket_weave_paving)item(mcwpaths:brick_basket_weave_paving)item(mcwpaths:cobbled_deepslate_basket_weave_paving)item(mcwpaths:cobblestone_basket_weave_paving)item(mcwpaths:dark_prismarine_basket_weave_paving)item(mcwpaths:deepslate_basket_weave_paving)item(mcwpaths:diorite_basket_weave_paving)item(mcwpaths:granite_basket_weave_paving)item(mcwpaths:mossy_cobblestone_basket_weave_paving)item(mcwpaths:mud_brick_basket_weave_paving)item(mcwpaths:red_sandstone_basket_weave_paving)item(mcwpaths:sandstone_basket_weave_paving))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "39AA97FF78186423"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwpaths:andesite_flagstone)item(mcwpaths:blackstone_flagstone)item(mcwpaths:brick_flagstone)item(mcwpaths:cobbled_deepslate_flagstone)item(mcwpaths:dark_prismarine_flagstone)item(mcwpaths:deepslate_flagstone)item(mcwpaths:diorite_flagstone)item(mcwpaths:granite_flagstone)item(mcwpaths:mossy_stone_flagstone)item(mcwpaths:mud_brick_flagstone)item(mcwpaths:red_sandstone_flagstone)item(mcwpaths:sandstone_flagstone)item(mcwpaths:stone_flagstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -3.8d
+			y: 5.2d
+		}
+		{
+			dependencies: ["72DAAFF0C6C7BA8B"]
+			icon: {
+				id: "mcwpaths:stone_running_bond"
+			}
+			id: "3DED33FDA2CD9992"
+			rewards: [
+				{
+					id: "216AA18939A6F587"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "662022209BAB8103"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "46D9E4006B493C3B"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwpaths:andesite_running_bond)item(mcwpaths:blackstone_running_bond)item(mcwpaths:brick_running_bond)item(mcwpaths:cobbled_deepslate_running_bond)item(mcwpaths:dark_prismarine_running_bond)item(mcwpaths:deepslate_running_bond)item(mcwpaths:diorite_running_bond)item(mcwpaths:granite_running_bond)item(mcwpaths:mossy_stone_running_bond)item(mcwpaths:mud_brick_running_bond)item(mcwpaths:red_sandstone_running_bond)item(mcwpaths:sandstone_running_bond)item(mcwpaths:stone_running_bond))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "12719E1DB09A4D3A"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwpaths:andesite_crystal_floor)item(mcwpaths:blackstone_crystal_floor)item(mcwpaths:brick_crystal_floor)item(mcwpaths:cobbled_deepslate_crystal_floor)item(mcwpaths:dark_prismarine_crystal_floor)item(mcwpaths:deepslate_crystal_floor)item(mcwpaths:diorite_crystal_floor)item(mcwpaths:granite_crystal_floor)item(mcwpaths:mossy_stone_crystal_floor)item(mcwpaths:mud_brick_crystal_floor)item(mcwpaths:red_sandstone_crystal_floor)item(mcwpaths:sandstone_crystal_floor)item(mcwpaths:stone_crystal_floor))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -15.4d
+			y: 7.8d
+		}
+		{
+			dependencies: ["47696A402A0C2225"]
+			icon: {
+				id: "mcwbridges:rope_oak_bridge"
+			}
+			id: "470C7687B76C97B2"
+			rewards: [
+				{
+					id: "6CD3F23882637303"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "72CC86740CB48BD1"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1710DD723D915A36"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwbridges:rope_acacia_bridge)item(mcwbridges:rope_birch_bridge)item(mcwbridges:rope_cherry_bridge)item(mcwbridges:rope_crimson_bridge)item(mcwbridges:rope_dark_oak_bridge)item(mcwbridges:rope_jungle_bridge)item(mcwbridges:rope_mangrove_bridge)item(mcwbridges:rope_oak_bridge)item(mcwbridges:rope_spruce_bridge)item(mcwbridges:rope_warped_bridge))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2D032B95405D297C"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwbridges:acacia_bridge_pier)item(mcwbridges:bamboo_bridge_pier)item(mcwbridges:birch_bridge_pier)item(mcwbridges:cherry_bridge_pier)item(mcwbridges:crimson_bridge_pier)item(mcwbridges:dark_oak_bridge_pier)item(mcwbridges:jungle_bridge_pier)item(mcwbridges:mangrove_bridge_pier)item(mcwbridges:oak_bridge_pier)item(mcwbridges:spruce_bridge_pier)item(mcwbridges:warped_bridge_pier))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -3.8d
+			y: 7.8d
+		}
+		{
+			dependencies: ["470C7687B76C97B2"]
+			id: "581B1E4C2622C506"
+			rewards: [
+				{
+					id: "4E8C64A24F4B88EF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "292FC3A0DCD7EAA3"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "57FA0077CC160E2E"
+				item: { count: 1, id: "mcwbridges:pliers" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["470C7687B76C97B2"]
+			icon: {
+				id: "mcwbridges:stone_brick_bridge"
+			}
+			id: "2F4A382F1A6E4F56"
+			rewards: [
+				{
+					id: "2ABA581304393AA4"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3C4BE91F99438075"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1E25F2F41B28B9C4"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwbridges:andesite_bridge)item(mcwbridges:balustrade_andesite_bridge)item(mcwbridges:balustrade_blackstone_bridge)item(mcwbridges:balustrade_bricks_bridge)item(mcwbridges:balustrade_cobblestone_bridge)item(mcwbridges:balustrade_deepslate_bricks_bridge)item(mcwbridges:balustrade_diorite_bridge)item(mcwbridges:balustrade_end_stone_bricks_bridge)item(mcwbridges:balustrade_granite_bridge)item(mcwbridges:balustrade_mossy_cobblestone_bridge)item(mcwbridges:balustrade_mossy_stone_bricks_bridge)item(mcwbridges:balustrade_mud_bricks_bridge)item(mcwbridges:balustrade_nether_bricks_bridge)item(mcwbridges:balustrade_orange_sandstone_bridge)item(mcwbridges:balustrade_prismarine_bricks_bridge)item(mcwbridges:balustrade_sandstone_bridge)item(mcwbridges:balustrade_stone_bricks_bridge)item(mcwbridges:blackstone_bridge)item(mcwbridges:brick_bridge)item(mcwbridges:cobblestone_bridge)item(mcwbridges:deepslate_brick_bridge)item(mcwbridges:diorite_bridge)item(mcwbridges:end_stone_bricks_bridge)item(mcwbridges:granite_bridge)item(mcwbridges:mossy_cobblestone_bridge)item(mcwbridges:mossy_stone_brick_bridge)item(mcwbridges:mud_brick_bridge)item(mcwbridges:nether_bricks_bridge)item(mcwbridges:orange_sandstone_bridge)item(mcwbridges:prismarine_bricks_bridge)item(mcwbridges:sandstone_bridge)item(mcwbridges:stone_brick_bridge))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "48DD16E3E6340EEB"
+					item: { count: 1, id: "mcwbridges:iron_bridge" }
+					type: "item"
+				}
+			]
+			x: -18.0d
+			y: 1.3d
+		}
+		{
+			dependencies: ["47696A402A0C2225"]
+			icon: {
+				id: "mcwfurnitures:oak_chair"
+			}
+			id: "3755C1898D4F0A1C"
+			rewards: [
+				{
+					id: "62AE7B52D5595131"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "113B93C799592474"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "60040C8E9320B419"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:acacia_chair)item(mcwfurnitures:birch_chair)item(mcwfurnitures:cherry_chair)item(mcwfurnitures:crimson_chair)item(mcwfurnitures:dark_oak_chair)item(mcwfurnitures:jungle_chair)item(mcwfurnitures:mangrove_chair)item(mcwfurnitures:oak_chair)item(mcwfurnitures:spruce_chair)item(mcwfurnitures:warped_chair))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "21E62AFC02CEFCDA"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:acacia_table)item(mcwfurnitures:birch_table)item(mcwfurnitures:cherry_table)item(mcwfurnitures:crimson_table)item(mcwfurnitures:dark_oak_table)item(mcwfurnitures:jungle_table)item(mcwfurnitures:mangrove_table)item(mcwfurnitures:oak_table)item(mcwfurnitures:spruce_table)item(mcwfurnitures:warped_table))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -6.4d
+			y: -1.3d
+		}
+		{
+			dependencies: ["3755C1898D4F0A1C"]
+			icon: {
+				id: "mcwfurnitures:oak_kitchen_cabinet"
+			}
+			id: "52FFEA335F657001"
+			rewards: [
+				{
+					id: "48071A11556306D9"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "32A5ECA65FB41EC9"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "5C96B218C8827827"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:acacia_kitchen_cabinet)item(mcwfurnitures:birch_kitchen_cabinet)item(mcwfurnitures:cherry_kitchen_cabinet)item(mcwfurnitures:crimson_kitchen_cabinet)item(mcwfurnitures:dark_oak_kitchen_cabinet)item(mcwfurnitures:jungle_kitchen_cabinet)item(mcwfurnitures:mangrove_kitchen_cabinet)item(mcwfurnitures:oak_kitchen_cabinet)item(mcwfurnitures:spruce_kitchen_cabinet)item(mcwfurnitures:warped_kitchen_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "55E3647F9BA4C27F"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:acacia_kitchen_sink)item(mcwfurnitures:birch_kitchen_sink)item(mcwfurnitures:cherry_kitchen_sink)item(mcwfurnitures:crimson_kitchen_sink)item(mcwfurnitures:dark_oak_kitchen_sink)item(mcwfurnitures:jungle_kitchen_sink)item(mcwfurnitures:mangrove_kitchen_sink)item(mcwfurnitures:oak_kitchen_sink)item(mcwfurnitures:spruce_kitchen_sink)item(mcwfurnitures:warped_kitchen_sink))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "13979448331508EF"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:acacia_counter)item(mcwfurnitures:birch_counter)item(mcwfurnitures:cherry_counter)item(mcwfurnitures:crimson_counter)item(mcwfurnitures:dark_oak_counter)item(mcwfurnitures:jungle_counter)item(mcwfurnitures:mangrove_counter)item(mcwfurnitures:oak_counter)item(mcwfurnitures:spruce_counter)item(mcwfurnitures:warped_counter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -12.8d
+			y: 2.6d
+		}
+		{
+			dependencies: ["3755C1898D4F0A1C"]
+			icon: {
+				id: "mcwfurnitures:oak_wardrobe"
+			}
+			id: "5601171FCA7E400B"
+			rewards: [
+				{
+					id: "62482DA938FC1575"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5D6B08A4E623747F"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6B6C07F32D42AB66"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:acacia_wardrobe)item(mcwfurnitures:birch_wardrobe)item(mcwfurnitures:cherry_wardrobe)item(mcwfurnitures:crimson_wardrobe)item(mcwfurnitures:dark_oak_wardrobe)item(mcwfurnitures:jungle_wardrobe)item(mcwfurnitures:mangrove_wardrobe)item(mcwfurnitures:oak_wardrobe)item(mcwfurnitures:spruce_wardrobe)item(mcwfurnitures:warped_wardrobe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "21E7F493D1B07FDA"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:acacia_drawer)item(mcwfurnitures:birch_drawer)item(mcwfurnitures:cherry_drawer)item(mcwfurnitures:crimson_drawer)item(mcwfurnitures:dark_oak_drawer)item(mcwfurnitures:jungle_drawer)item(mcwfurnitures:mangrove_drawer)item(mcwfurnitures:oak_drawer)item(mcwfurnitures:spruce_drawer)item(mcwfurnitures:warped_drawer))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "4C32AF9CFC206C5E"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:acacia_end_table)item(mcwfurnitures:birch_end_table)item(mcwfurnitures:cherry_end_table)item(mcwfurnitures:crimson_end_table)item(mcwfurnitures:dark_oak_end_table)item(mcwfurnitures:jungle_end_table)item(mcwfurnitures:mangrove_end_table)item(mcwfurnitures:oak_end_table)item(mcwfurnitures:spruce_end_table)item(mcwfurnitures:warped_end_table))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -12.8d
+			y: 5.2d
+		}
+		{
+			dependencies: ["3755C1898D4F0A1C"]
+			icon: {
+				id: "mcwfurnitures:red_couch"
+			}
+			id: "4E1F42CE3A661183"
+			rewards: [
+				{
+					id: "6B34A22BDBBB11C0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "653737CC6C2EAD31"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "7EA140A7843A2726"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:black_couch)item(mcwfurnitures:blue_couch)item(mcwfurnitures:brown_couch)item(mcwfurnitures:cyan_couch)item(mcwfurnitures:gray_couch)item(mcwfurnitures:green_couch)item(mcwfurnitures:light_blue_couch)item(mcwfurnitures:light_gray_couch)item(mcwfurnitures:lime_couch)item(mcwfurnitures:magenta_couch)item(mcwfurnitures:orange_couch)item(mcwfurnitures:pink_couch)item(mcwfurnitures:purple_couch)item(mcwfurnitures:red_couch)item(mcwfurnitures:white_couch)item(mcwfurnitures:yellow_couch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "387011A437AAA84B"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwfurnitures:black_chaise)item(mcwfurnitures:blue_chaise)item(mcwfurnitures:brown_chaise)item(mcwfurnitures:cyan_chaise)item(mcwfurnitures:gray_chaise)item(mcwfurnitures:green_chaise)item(mcwfurnitures:light_blue_chaise)item(mcwfurnitures:light_gray_chaise)item(mcwfurnitures:lime_chaise)item(mcwfurnitures:magenta_chaise)item(mcwfurnitures:orange_chaise)item(mcwfurnitures:pink_chaise)item(mcwfurnitures:purple_chaise)item(mcwfurnitures:red_chaise)item(mcwfurnitures:white_chaise)item(mcwfurnitures:yellow_chaise))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -12.8d
+			y: 7.8d
+		}
+		{
+			dependencies: ["47696A402A0C2225"]
+			id: "6A2D3E7FDF745AA4"
+			rewards: [
+				{
+					id: "28FE3BB5BEC01503"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "21D8D3B777DB6442"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "69BC1B99E5B57BE8"
+					item: { count: 1, id: "mcwholidays:christmas_tree_top" }
+					type: "item"
+				}
+				{
+					id: "15F988954134F0AC"
+					item: { count: 1, id: "mcwholidays:carved_friendly_pumpkin" }
+					type: "item"
+				}
+			]
+			x: -6.4d
+			y: 1.3d
+		}
+		{
+			dependencies: ["6A2D3E7FDF745AA4"]
+			id: "289C4001A4243A02"
+			rewards: [
+				{
+					id: "13740E6E3F1BB283"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "61771B2AC6547372"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "224B84ACE87C113C"
+					item: { count: 1, id: "mcwholidays:ghost" }
+					type: "item"
+				}
+				{
+					id: "34C38B119B4B6124"
+					item: { count: 1, id: "mcwholidays:gravestone" }
+					type: "item"
+				}
+				{
+					id: "70118A3656F4A01C"
+					item: { count: 1, id: "mcwholidays:bat_sleeping" }
+					type: "item"
+				}
+			]
+			x: -15.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A2D3E7FDF745AA4"]
+			icon: {
+				id: "mcwholidays:red_balloon"
+			}
+			id: "54ED83F57B463DA4"
+			rewards: [
+				{
+					id: "30804093245152E0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1B5F984AB3732A9F"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "57FB850CDDEF6075"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwholidays:black_balloon)item(mcwholidays:candy_cane_balloon)item(mcwholidays:ghost_balloon)item(mcwholidays:golden_balloon)item(mcwholidays:green_balloon)item(mcwholidays:orange_balloon)item(mcwholidays:pumpkin_balloon)item(mcwholidays:red_balloon)item(mcwholidays:santa_balloon)item(mcwholidays:skeleton_balloon)item(mcwholidays:spider_balloon)item(mcwholidays:tree_balloon)item(mcwholidays:white_balloon))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "786C00D64F081B31"
+					item: { components: { "ftbfiltersystem:filter": "or(item(mcwholidays:black_balloon)item(mcwholidays:candy_cane_balloon)item(mcwholidays:ghost_balloon)item(mcwholidays:golden_balloon)item(mcwholidays:green_balloon)item(mcwholidays:orange_balloon)item(mcwholidays:pumpkin_balloon)item(mcwholidays:red_balloon)item(mcwholidays:santa_balloon)item(mcwholidays:skeleton_balloon)item(mcwholidays:spider_balloon)item(mcwholidays:tree_balloon)item(mcwholidays:white_balloon))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -15.4d
+			y: 2.6d
+		}
+	]
+}

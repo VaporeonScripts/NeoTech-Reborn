@@ -1,0 +1,625 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "furniture"
+	group: "7E64D61002F15440"
+	icon: {
+		id: "refurbished_furniture:oak_chair"
+	}
+	id: "4BDDE735DC9A02A2"
+	images: [{
+		height: 3.8d
+		id: "692EA7FE06C6B721"
+		image: "neotechreborn:textures/quests/furniture_title.png"
+		rotation: 0.0d
+		width: 14.8d
+		x: -19.2d
+		y: -8.1d
+	}]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5A03DF3D885C07E1"
+			rewards: [{
+				id: "538F62300256AA54"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "7FAA56971D43C8B3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A03DF3D885C07E1"]
+			icon: {
+				id: "handcrafted:oak_chair"
+			}
+			id: "61EE8DDD77A99969"
+			rewards: [
+				{
+					id: "256EDA1C2E13B750"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5392C77FDAEDBF17"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "13AB90DB44A1A0AB"
+					item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:acacia_chair)item(handcrafted:bamboo_chair)item(handcrafted:birch_chair)item(handcrafted:cherry_chair)item(handcrafted:crimson_chair)item(handcrafted:dark_oak_chair)item(handcrafted:jungle_chair)item(handcrafted:mangrove_chair)item(handcrafted:oak_chair)item(handcrafted:spruce_chair)item(handcrafted:warped_chair))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "180EA27176083E4E"
+					item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:acacia_table)item(handcrafted:bamboo_table)item(handcrafted:birch_table)item(handcrafted:cherry_table)item(handcrafted:crimson_table)item(handcrafted:dark_oak_table)item(handcrafted:jungle_table)item(handcrafted:mangrove_table)item(handcrafted:oak_table)item(handcrafted:spruce_table)item(handcrafted:warped_table))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -3.8d
+			y: -5.2d
+		}
+		{
+			dependencies: ["61EE8DDD77A99969"]
+			id: "7848B135D6C69A70"
+			rewards: [
+				{
+					id: "5CE8742AD7B6CDBD"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7E503BF4EF921733"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "20A74EBCFFBA90DF"
+				item: { count: 1, id: "handcrafted:hammer" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: -7.8d
+		}
+		{
+			dependencies: ["61EE8DDD77A99969"]
+			icon: {
+				id: "handcrafted:oak_fancy_bed"
+			}
+			id: "5C388A64C3588D16"
+			rewards: [
+				{
+					id: "43A93F78B0C350A7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1F7568E9E984B2B0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4B17EF2107D69321"
+				item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:acacia_fancy_bed)item(handcrafted:bamboo_fancy_bed)item(handcrafted:birch_fancy_bed)item(handcrafted:cherry_fancy_bed)item(handcrafted:crimson_fancy_bed)item(handcrafted:dark_oak_fancy_bed)item(handcrafted:jungle_fancy_bed)item(handcrafted:mangrove_fancy_bed)item(handcrafted:oak_fancy_bed)item(handcrafted:spruce_fancy_bed)item(handcrafted:warped_fancy_bed))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.6d
+			y: -5.2d
+		}
+		{
+			dependencies: ["61EE8DDD77A99969"]
+			icon: {
+				id: "handcrafted:oak_counter"
+			}
+			id: "76411B1336748420"
+			rewards: [
+				{
+					id: "7B15DB6966C58CD6"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "1E450D2E61A73646"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "13A9B06D685CF4FA"
+					item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:acacia_counter)item(handcrafted:bamboo_counter)item(handcrafted:birch_counter)item(handcrafted:cherry_counter)item(handcrafted:crimson_counter)item(handcrafted:dark_oak_counter)item(handcrafted:jungle_counter)item(handcrafted:mangrove_counter)item(handcrafted:oak_counter)item(handcrafted:spruce_counter)item(handcrafted:warped_counter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "7EB15397A0A12A49"
+					item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:acacia_cupboard)item(handcrafted:bamboo_cupboard)item(handcrafted:birch_cupboard)item(handcrafted:cherry_cupboard)item(handcrafted:crimson_cupboard)item(handcrafted:dark_oak_cupboard)item(handcrafted:jungle_cupboard)item(handcrafted:mangrove_cupboard)item(handcrafted:oak_cupboard)item(handcrafted:spruce_cupboard)item(handcrafted:warped_cupboard))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -7.6d
+			y: -2.6d
+		}
+		{
+			dependencies: ["61EE8DDD77A99969"]
+			icon: {
+				id: "handcrafted:white_plate"
+			}
+			id: "274E650E8686DF62"
+			rewards: [
+				{
+					id: "265655225A6A9D96"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "17AB346C8833F2FB"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "71825D51784470A8"
+					item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:blue_plate)item(handcrafted:terracotta_plate)item(handcrafted:white_plate)item(handcrafted:wood_plate)item(handcrafted:yellow_plate))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7B8CEB9B0F9379CD"
+					item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:blue_cup)item(handcrafted:terracotta_cup)item(handcrafted:white_cup)item(handcrafted:wood_cup)item(handcrafted:yellow_cup))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -7.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61EE8DDD77A99969"]
+			icon: {
+				id: "handcrafted:creeper_trophy"
+			}
+			id: "31F7F429C493E4FA"
+			rewards: [
+				{
+					id: "7B9640AA9B7F8451"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14EB692C1DB73638"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "40FACED56266A8B2"
+					item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:bear_trophy)item(handcrafted:blaze_trophy)item(handcrafted:creeper_trophy)item(handcrafted:evoker_trophy)item(handcrafted:fox_trophy)item(handcrafted:goat_trophy)item(handcrafted:phantom_trophy)item(handcrafted:pillager_trophy)item(handcrafted:pufferfish_trophy)item(handcrafted:salmon_trophy)item(handcrafted:silverfish_trophy)item(handcrafted:skeleton_horse_trophy)item(handcrafted:skeleton_trophy)item(handcrafted:spider_trophy)item(handcrafted:tropical_fish_trophy)item(handcrafted:vindicator_trophy)item(handcrafted:witch_trophy)item(handcrafted:wither_skeleton_trophy)item(handcrafted:wolf_trophy))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "353B91D9BFBAF74B"
+					item: { components: { "ftbfiltersystem:filter": "or(item(handcrafted:bear_trophy)item(handcrafted:blaze_trophy)item(handcrafted:creeper_trophy)item(handcrafted:evoker_trophy)item(handcrafted:fox_trophy)item(handcrafted:goat_trophy)item(handcrafted:phantom_trophy)item(handcrafted:pillager_trophy)item(handcrafted:pufferfish_trophy)item(handcrafted:salmon_trophy)item(handcrafted:silverfish_trophy)item(handcrafted:skeleton_horse_trophy)item(handcrafted:skeleton_trophy)item(handcrafted:spider_trophy)item(handcrafted:tropical_fish_trophy)item(handcrafted:vindicator_trophy)item(handcrafted:witch_trophy)item(handcrafted:wither_skeleton_trophy)item(handcrafted:wolf_trophy))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -7.6d
+			y: 2.6d
+		}
+		{
+			dependencies: ["31F7F429C493E4FA"]
+			id: "2DB2DE53AF03804C"
+			rewards: [
+				{
+					id: "716A3BA8A5E246CD"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2E3FB7ACB8F11938"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "11F2D825FD876AD3"
+				item: { count: 1, id: "handcrafted:wither_skeleton_trophy" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: 5.2d
+		}
+		{
+			dependencies: ["5A03DF3D885C07E1"]
+			id: "6B39E8354DCBF2DE"
+			rewards: [
+				{
+					id: "40143F635FB37165"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "25F3467CCB94DE86"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3C4C18184816167F"
+				item: { count: 1, id: "refurbished_furniture:workbench" }
+				type: "item"
+			}]
+			x: -3.8d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"6B39E8354DCBF2DE"
+				"33018EC879361818"
+			]
+			icon: {
+				id: "refurbished_furniture:oak_kitchen_sink"
+			}
+			id: "6B7F36C976B6A340"
+			rewards: [
+				{
+					id: "38AB500246351C46"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3E74FABD37D42203"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2B04F06F26ECFF88"
+					item: { count: 1, id: "refurbished_furniture:light_fridge" }
+					type: "item"
+				}
+				{
+					id: "2BBF1D46774F9FCE"
+					item: { count: 1, id: "refurbished_furniture:light_stove" }
+					type: "item"
+				}
+				{
+					id: "5F751E041E4FF7B3"
+					item: { components: { "ftbfiltersystem:filter": "or(item(refurbished_furniture:acacia_kitchen_sink)item(refurbished_furniture:birch_kitchen_sink)item(refurbished_furniture:cherry_kitchen_sink)item(refurbished_furniture:crimson_kitchen_sink)item(refurbished_furniture:dark_oak_kitchen_sink)item(refurbished_furniture:jungle_kitchen_sink)item(refurbished_furniture:lime_kitchen_sink)item(refurbished_furniture:mangrove_kitchen_sink)item(refurbished_furniture:oak_kitchen_sink)item(refurbished_furniture:orange_kitchen_sink)item(refurbished_furniture:spruce_kitchen_sink)item(refurbished_furniture:warped_kitchen_sink))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -19.2d
+			y: -5.2d
+		}
+		{
+			dependencies: ["6B7F36C976B6A340"]
+			icon: {
+				id: "refurbished_furniture:oak_cutting_board"
+			}
+			id: "103552C20679C29A"
+			rewards: [
+				{
+					id: "276DF0B91EFBC23B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5B25F82CC9D29197"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6C9D3D032AF78061"
+					item: { components: { "ftbfiltersystem:filter": "or(item(refurbished_furniture:acacia_cutting_board)item(refurbished_furniture:birch_cutting_board)item(refurbished_furniture:cherry_cutting_board)item(refurbished_furniture:crimson_cutting_board)item(refurbished_furniture:dark_oak_cutting_board)item(refurbished_furniture:jungle_cutting_board)item(refurbished_furniture:mangrove_cutting_board)item(refurbished_furniture:oak_cutting_board)item(refurbished_furniture:spruce_cutting_board)item(refurbished_furniture:warped_cutting_board))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "2C93038C3CD3F558"
+					item: { count: 1, id: "refurbished_furniture:frying_pan" }
+					type: "item"
+				}
+				{
+					id: "4A23D4B9A18AE011"
+					item: { count: 1, id: "refurbished_furniture:spatula" }
+					type: "item"
+				}
+			]
+			x: -25.6d
+			y: -2.6d
+		}
+		{
+			dependencies: ["6B7F36C976B6A340"]
+			id: "35052D052D3B31FA"
+			rewards: [
+				{
+					id: "36DC4909CBB04D14"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3DD62295E909C8A5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4A38D6FD9AE1D49A"
+				item: { count: 1, id: "refurbished_furniture:toast" }
+				type: "item"
+			}]
+			x: -25.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6B39E8354DCBF2DE"]
+			id: "33018EC879361818"
+			rewards: [
+				{
+					id: "3925C1023F949D1D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6C458C970437B4EA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "72F4981F6E41FCBA"
+					item: { count: 1, id: "refurbished_furniture:light_electricity_generator" }
+					type: "item"
+				}
+				{
+					id: "60A4A1A73A39C5D6"
+					item: { count: 1, id: "refurbished_furniture:wrench" }
+					type: "item"
+				}
+			]
+			x: -7.6d
+			y: 5.2d
+		}
+		{
+			dependencies: ["33018EC879361818"]
+			icon: {
+				id: "refurbished_furniture:oak_light_ceiling_fan"
+			}
+			id: "2BCEB00932324A41"
+			rewards: [
+				{
+					id: "389EDF59687EF24C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6171BA3148BDF9E7"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "507B8D69C185D37C"
+					item: { count: 1, id: "refurbished_furniture:light_ceiling_light" }
+					type: "item"
+				}
+				{
+					id: "74521B5C25BCE445"
+					item: { components: { "ftbfiltersystem:filter": "or(item(refurbished_furniture:acacia_light_ceiling_fan)item(refurbished_furniture:birch_light_ceiling_fan)item(refurbished_furniture:cherry_light_ceiling_fan)item(refurbished_furniture:crimson_light_ceiling_fan)item(refurbished_furniture:dark_oak_light_ceiling_fan)item(refurbished_furniture:jungle_light_ceiling_fan)item(refurbished_furniture:mangrove_light_ceiling_fan)item(refurbished_furniture:oak_light_ceiling_fan)item(refurbished_furniture:spruce_light_ceiling_fan)item(refurbished_furniture:warped_light_ceiling_fan))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -19.2d
+			y: 7.8d
+		}
+		{
+			dependencies: ["33018EC879361818"]
+			id: "28E08A2CA961A59F"
+			rewards: [
+				{
+					id: "4D2547965E10219D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1CD5E70B917587D0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "6898234DA44C7012"
+					item: { count: 1, id: "refurbished_furniture:television" }
+					type: "item"
+				}
+				{
+					id: "14B0E53B888B5E1D"
+					item: { count: 1, id: "refurbished_furniture:television_remote" }
+					type: "item"
+				}
+			]
+			x: -21.8d
+			y: -2.6d
+		}
+		{
+			dependencies: ["33018EC879361818"]
+			id: "38A0B552F11423C0"
+			rewards: [
+				{
+					id: "4516034387194948"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "69881C6536187EA5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6A2376E64874FAAB"
+				item: { count: 1, id: "refurbished_furniture:computer" }
+				type: "item"
+			}]
+			x: -21.8d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6B39E8354DCBF2DE"
+				"33018EC879361818"
+			]
+			icon: {
+				id: "refurbished_furniture:oak_mail_box"
+			}
+			id: "50D2C118D8F73EA8"
+			rewards: [
+				{
+					id: "4872D3585E408BFD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6632BA576AA046C6"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "56B86D68E56807D7"
+				item: { components: { "ftbfiltersystem:filter": "or(item(refurbished_furniture:acacia_mail_box)item(refurbished_furniture:birch_mail_box)item(refurbished_furniture:cherry_mail_box)item(refurbished_furniture:crimson_mail_box)item(refurbished_furniture:dark_oak_mail_box)item(refurbished_furniture:jungle_mail_box)item(refurbished_furniture:mangrove_mail_box)item(refurbished_furniture:oak_mail_box)item(refurbished_furniture:spruce_mail_box)item(refurbished_furniture:warped_mail_box))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: -2.6d
+		}
+		{
+			dependencies: ["50D2C118D8F73EA8"]
+			id: "6D569FB315D56551"
+			rewards: [
+				{
+					id: "55BFCD8DB44D8B8C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "150929DA29FD33A4"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "23DE090B600920ED"
+				item: { count: 1, id: "refurbished_furniture:post_box" }
+				type: "item"
+			}]
+			x: -25.6d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"6B39E8354DCBF2DE"
+				"33018EC879361818"
+			]
+			id: "6B1CFE11ADBF61F4"
+			rewards: [
+				{
+					id: "654E1D56C1875930"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7FFF12E014AB45A5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7697AEAEDCF02653"
+				item: { count: 1, id: "refurbished_furniture:doorbell" }
+				type: "item"
+			}]
+			x: -19.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6B39E8354DCBF2DE"
+				"33018EC879361818"
+			]
+			icon: {
+				id: "refurbished_furniture:oak_toilet"
+			}
+			id: "2BFDC03D6435FF17"
+			rewards: [
+				{
+					id: "6875D140E9D5DCD5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6F136F487F1689CA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "23A5E71AC9479D9F"
+					item: { components: { "ftbfiltersystem:filter": "or(item(refurbished_furniture:acacia_toilet)item(refurbished_furniture:birch_toilet)item(refurbished_furniture:cherry_toilet)item(refurbished_furniture:crimson_toilet)item(refurbished_furniture:dark_oak_toilet)item(refurbished_furniture:jungle_toilet)item(refurbished_furniture:lime_toilet)item(refurbished_furniture:mangrove_toilet)item(refurbished_furniture:oak_toilet)item(refurbished_furniture:orange_toilet)item(refurbished_furniture:spruce_toilet)item(refurbished_furniture:warped_toilet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "287AE92ADD9CDAD1"
+					item: { components: { "ftbfiltersystem:filter": "or(item(refurbished_furniture:acacia_bath)item(refurbished_furniture:birch_bath)item(refurbished_furniture:cherry_bath)item(refurbished_furniture:crimson_bath)item(refurbished_furniture:dark_oak_bath)item(refurbished_furniture:jungle_bath)item(refurbished_furniture:lime_bath)item(refurbished_furniture:mangrove_bath)item(refurbished_furniture:oak_bath)item(refurbished_furniture:orange_bath)item(refurbished_furniture:spruce_bath)item(refurbished_furniture:warped_bath))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -19.2d
+			y: 2.6d
+		}
+		{
+			dependencies: ["33018EC879361818"]
+			id: "1B9CEED9D0C6FE21"
+			rewards: [
+				{
+					id: "3B1576A4A8F9168A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "18F44E6C919844A5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "47D6198395647404"
+				item: { count: 1, id: "refurbished_furniture:recycle_bin" }
+				type: "item"
+			}]
+			x: -21.8d
+			y: 2.6d
+		}
+	]
+}
