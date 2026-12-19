@@ -1,10 +1,5 @@
-#Whether to log the dirt block on common setup
-logDirtBlock = true
-#A magic number
-# Default: 42
-# Range: > 0
-magicNumber = 42
-#What you want the introduction message to be for the magic number
-magicNumberIntroduction = "The magic number is... "
-#A list of items to log on common setup.
-items = ["minecraft:iron_ingot"]
+[oven]
+	#If true, the Oven works on its own like the Farmer's Delight Stove: it is placed lit, can be lit with
+	#Flint and Steel or a Fire Charge, and put out with a Shovel or Water Bucket.
+	#If false, the Oven only works with a heat source below it.
+	ovenWorksWithoutHeatSource = true

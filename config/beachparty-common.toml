@@ -1,12 +1,77 @@
-spawnPalms = true
-spawnSeashells = true
-spawnSandwaves = true
+#What generates on beaches in new chunks.
+["World Generation"]
+	#Palm trees generate on beaches.
+	enablePalmTrees = true
+	#Seashells are scattered across beaches.
+	enableSeashells = true
+	#Sandwave patterns appear on beaches.
+	enableSandwaves = true
 
-[messageInABottle]
-	allowSpawning = true
+#Everything that happens on the beach.
+[Beach]
+	#Messages in a Bottle wash up on beaches.
+	enableMessageInABottle = true
+	#How many Messages in a Bottle can lie around near a player at once.
 	# Default: 2
-	# Range: > 1
-	maxCount = 2
+	# Range: 1 ~ 64
+	messageInABottleMaxCount = 2
+	#Every how many ticks a new Message in a Bottle may wash up. 20 ticks = 1 second.
 	# Default: 6000
-	# Range: > 20
-	spawnInterval = 6000
+	# Range: 20 ~ 72000
+	messageInABottleInterval = 6000
+	#Sandcastles crumble into sand when something steps on them. Petrified sandcastles stay.
+	enableSandcastleTrampling = true
+	#Fire damage in percent that a Beach Parasol nearby takes away.
+	# Default: 4
+	# Range: 0 ~ 100
+	parasolFireProtection = 4
+
+#What the beach clothes and swim gear do while worn.
+[Wearables]
+	#Fire damage in percent that the Beach Hat takes away.
+	# Default: 8
+	# Range: 0 ~ 100
+	beachHatFireProtection = 8
+	#Fire damage in percent that Sunglasses take away.
+	# Default: 12
+	# Range: 0 ~ 100
+	sunglassesFireProtection = 12
+	#Fall damage in percent that Swim Wings take away.
+	# Default: 50
+	# Range: 0 ~ 100
+	swimWingsFallProtection = 50
+	#Swimming speed while wearing Trunks or a Bikini. 1.0 = normal speed.
+	# Default: 1.08
+	# Range: 0.5 ~ 2.0
+	swimSuitSpeedMultiplier = 1.08
+	#Swimming speed while wearing a Rubber Ring. 1.0 = normal speed.
+	# Default: 1.17
+	# Range: 0.5 ~ 2.0
+	rubberRingSpeedMultiplier = 1.17
+
+#Info tooltips that appear when looking at a block. Only affects your own screen.
+["Info Tooltips"]
+	#Shows an info tooltip when looking at the Mini Fridge.
+	showMiniFridgeInfo = true
+	#Shows an info tooltip when looking at the Palm Bar.
+	showPalmBarInfo = true
+	#Shows an info tooltip when looking at the Radio.
+	showRadioInfo = true
+	#Shows an info tooltip when looking at a Sun Lounger.
+	showSunLoungerInfo = true
+	#Shows an info tooltip when looking at a Wet Hay Block.
+	showWetHayBaleInfo = true
+
+#Fine-tuning of the effects.
+[Effects]
+
+	#The Completionist Banner grants Water Breathing to players nearby.
+	[Effects."Completionist Banner Effect"]
+		#Radius in blocks in which the Completionist Banner grants Water Breathing.
+		# Default: 6
+		# Range: 1 ~ 32
+		bannerEffectRadius = 6
+		#Water Breathing level of the Completionist Banner. 0 = Water Breathing I.
+		# Default: 1
+		# Range: 0 ~ 4
+		bannerEffectAmplifier = 1

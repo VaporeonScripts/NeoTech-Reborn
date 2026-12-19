@@ -1,5 +1,5 @@
 # This file stores configuration options for the IrisAdditions mod
-# Made for version 1.5.1+mc1.21.1-neoforge
+# Made for version 1.6.2+mc1.21.1-neoforge
 # Thank you for using IrisAdditions - SpacEagle17
 
 [features]
@@ -27,6 +27,14 @@
 	# Default = true
 	shorterHoverTime = true
 
+	# Lets shaders recognise Distant Horizons clouds by the cloud renderStage, like in newer Iris. Changing this needs the shaders to be reloaded.
+	# Default = true
+	dhCloudRenderStage = true
+
+	# Lets shaders recognise particles and weather by the IDs in their particle.properties, like in newer Iris. Changing this needs the game to be restarted.
+	# Default = true
+	particleProperties = true
+
 	# Lets shaders use 32 colortex's instead of 16. Changing this needs the game to be restarted.
 	# Default = true
 	moreColorBuffers = true
@@ -46,6 +54,10 @@
 	# Lets shaders recognise more things, such as name tags or the death rays of the Ender Dragon. Changing this needs the shaders to be reloaded.
 	# Default = true
 	entityIdBackports = true
+
+	# Much faster first load on AMD, and faster reloads on 1.20.1. Reload shaders to apply.
+	# Default = true
+	parallelShaderCompile = true
 
 [fixes]
 	# Stops the shader settings from jumping back to the main screen when hiding the GUI after applying changes.
@@ -79,6 +91,10 @@
 	# Fixes water having weird occasional different shaded squares with Distant Horizons and Shaders
 	# Default = true
 	dhWaterCullingFix = true
+
+	# Fixes vanilla clouds not showing with shaders.
+	# Default = true
+	vanillaCloudsFix = true
 
 [debug]
 	# Option that enables or disables debug logging. Alternatively, one can also set the JVM argument -DebugIrisAdditions=true/false which takes priority over this setting.

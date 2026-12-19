@@ -68,3 +68,25 @@
 	# Default: 4
 	# Range: 1 ~ 200
 	multipartPushIntervalTicks = 4
+	#When a dragon locks onto a player (its attack target becomes that player), show a
+	#short message above the hotbar. Sleeping dragons and dragon corpses do not count.
+	#Event-driven: the check runs only when a dragon's target or sleeping state changes,
+	#never on tick. Each dragon announces a given player once; it announces again only
+	#after staying off that player for dragonLockAlertResetTicks. Informational only -
+	#nothing about the fight changes. Also requires enabled = true.
+	dragonLockAlert = true
+	#How many ticks a dragon must stay off a player before it will announce locking
+	#onto that player again. 1200 = one minute. 0 means every re-lock is announced.
+	# Default: 1200
+	# Range: 0 ~ 72000
+	dragonLockAlertResetTicks = 1200
+	#When a pixie steals an item from a player's inventory, show a short message above
+	#the hotbar naming the stolen item and make that pixie glow so it can be found.
+	#Runs only on the theft branch itself, never per tick, and only when an item really
+	#left the inventory. Also requires enabled = true.
+	pixieTheftAlert = true
+	#How many ticks the glowing outline stays on a pixie after it steals an item.
+	#200 = ten seconds. 0 keeps the message but turns the highlight off.
+	# Default: 200
+	# Range: 0 ~ 6000
+	pixieGlowDurationTicks = 200

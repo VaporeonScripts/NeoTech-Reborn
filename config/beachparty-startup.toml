@@ -1,0 +1,98 @@
+#Hunger, saturation and effect duration in ticks of the food and drinks. Changes need a game restart.
+[Food]
+	#Hunger points restored by an Open Coconut. 2 points = 1 drumstick.
+	# Default: 3
+	# Range: 0 ~ 20
+	coconutOpenNutrition = 3
+	#Saturation given by an Open Coconut, multiplied with its hunger points.
+	# Default: 0.6
+	# Range: 0.0 ~ 2.0
+	coconutOpenSaturation = 0.6
+	#Hunger points restored by Raw Mussel Meat. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	rawMusselMeatNutrition = 1
+	#Saturation given by Raw Mussel Meat, multiplied with its hunger points.
+	# Default: 0.3
+	# Range: 0.0 ~ 2.0
+	rawMusselMeatSaturation = 0.3
+	#Hunger points restored by Cooked Mussel Meat. 2 points = 1 drumstick.
+	# Default: 5
+	# Range: 0 ~ 20
+	cookedMusselMeatNutrition = 5
+	#Saturation given by Cooked Mussel Meat, multiplied with its hunger points.
+	# Default: 0.6
+	# Range: 0.0 ~ 2.0
+	cookedMusselMeatSaturation = 0.6
+	#Hunger points restored by a Coconut Cocktail. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	coconutCocktailNutrition = 1
+	#Saturation given by a Coconut Cocktail, multiplied with its hunger points.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	coconutCocktailSaturation = 1.0
+	#How long the effect of a Coconut Cocktail lasts in ticks. 20 ticks = 1 second.
+	# Default: 900
+	# Range: 0 ~ 72000
+	coconutCocktailEffectDuration = 900
+	#Hunger points restored by a Sweetberry Cocktail. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	sweetberriesCocktailNutrition = 1
+	#Saturation given by a Sweetberry Cocktail, multiplied with its hunger points.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	sweetberriesCocktailSaturation = 1.0
+	#How long the effect of a Sweetberry Cocktail lasts in ticks. 20 ticks = 1 second.
+	# Default: 900
+	# Range: 0 ~ 72000
+	sweetberriesCocktailEffectDuration = 900
+	#Hunger points restored by a Cocoa Cocktail. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	cocoaCocktailNutrition = 1
+	#Saturation given by a Cocoa Cocktail, multiplied with its hunger points.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	cocoaCocktailSaturation = 1.0
+	#How long the effect of a Cocoa Cocktail lasts in ticks. 20 ticks = 1 second.
+	# Default: 900
+	# Range: 0 ~ 72000
+	cocoaCocktailEffectDuration = 900
+	#Hunger points restored by a Pumpkin Cocktail. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	pumpkinCocktailNutrition = 1
+	#Saturation given by a Pumpkin Cocktail, multiplied with its hunger points.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	pumpkinCocktailSaturation = 1.0
+	#How long the effect of a Pumpkin Cocktail lasts in ticks. 20 ticks = 1 second.
+	# Default: 900
+	# Range: 0 ~ 72000
+	pumpkinCocktailEffectDuration = 900
+	#Hunger points restored by a Honey Cocktail. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	honeyCocktailNutrition = 1
+	#Saturation given by a Honey Cocktail, multiplied with its hunger points.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	honeyCocktailSaturation = 1.0
+	#How long the effect of a Honey Cocktail lasts in ticks. 20 ticks = 1 second.
+	# Default: 900
+	# Range: 0 ~ 72000
+	honeyCocktailEffectDuration = 900
+	#Hunger points restored by a Melon Cocktail. 2 points = 1 drumstick.
+	# Default: 1
+	# Range: 0 ~ 20
+	melonCocktailNutrition = 1
+	#Saturation given by a Melon Cocktail, multiplied with its hunger points.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	melonCocktailSaturation = 1.0
+	#How long the effect of a Melon Cocktail lasts in ticks. 20 ticks = 1 second.
+	# Default: 900
+	# Range: 0 ~ 72000
+	melonCocktailEffectDuration = 900

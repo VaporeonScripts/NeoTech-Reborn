@@ -1,0 +1,13 @@
+[general]
+	#Enable category tabs on the left side of the Apothic Attributes GUI.
+	#是否启用 Apothic Attributes 属性界面左侧的分类书签页。
+	enabled = true
+	#Hide categories that currently contain no visible attributes (the 'All' tab is always shown).
+	#是否隐藏当前没有可见属性的分类（“全部”标签页始终显示）。
+	hideEmptyCategories = true
+	#Remember the last selected category tab when reopening the Attributes GUI.
+	#重新打开属性面板时是否记住上次选中的分类标签页。
+	rememberSelectedCategory = true
+	#Show the number of visible attributes in each category tab tooltip.
+	#悬停在分类书签上时是否显示该分类下的可见属性数量。
+	showCountInTooltip = true
