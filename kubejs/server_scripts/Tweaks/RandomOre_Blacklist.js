@@ -14,6 +14,7 @@ ServerEvents.tags('item', event => {
         'iceandfire:dragon_debug_stick',
         'confluence:boss_target_selector',
         'confluence:huang_li',
-        'modern_industrialization:quantum_sword'
+        'modern_industrialization:quantum_sword',
+        'l2archery:void_bow'
     ])
 })
