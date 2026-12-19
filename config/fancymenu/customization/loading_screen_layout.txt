@@ -344,7 +344,7 @@ layout_action_executable_blocks {
 }
 
 element {
-  color = #FFFFFFFF
+  color = #00D9AAFF
   element_type = drippy_vanilla_bar
   instance_identifier = 63fe2aff-8476-4013-8783-97da548ceb45-1726234918039
   appearance_delay = no_delay
@@ -399,6 +399,34 @@ element {
 }
 
 element {
+  element_type = text_v2
+  instance_identifier = 2f504f35-c8cf-5864-b9b4-b69a122b99a9-1797700000000
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -130
+  y = 16
+  width = 263
+  height = 14
+  stay_on_screen = false
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = false
+  source = ^^^%n%&7Loading {"placeholder":"drippy_gl_percent"}%%n%^^^
+  source_mode = direct
+  interactable = false
+  enable_scrolling = false
+  auto_line_wrapping = false
+  background = false
+  background_padding = 0
+}
+
+element {
   element_type = image
   instance_identifier = 2c31bb2d-0934-4414-9925-af0f1137f0a4-1751648319425
   appearance_delay = no_delay
@@ -450,7 +478,7 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
-  source = [source:local]/config/fancymenu/assets/main_logo.png
+  source = [source:local]/config/fancymenu/assets/logo_shine.apng
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
