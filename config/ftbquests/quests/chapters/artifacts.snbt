@@ -11,11 +11,13 @@
 						water_dash: {
 							stats: {
 								jump_bonus: {
-									initialQuality: 8
+									initialQuality: 4
 								}
-								recovery_time: { }
+								recovery_time: {
+									initialQuality: 6
+								}
 								speed_penalty: {
-									initialQuality: 1
+									initialQuality: 6
 								}
 							}
 						}
