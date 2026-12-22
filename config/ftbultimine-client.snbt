@@ -6,6 +6,12 @@
 
 {
 	general: {
+		# Maximum time in milliseconds between two taps of the Ultimine key to latch Ultimine on
+		# (press the key again to turn it off). Set to 0 to disable double-tap latching.
+		# Default: 300
+		# Range: 0 ~ 2000
+		double_tap_window_ms: 300
+		
 		# Does the player need to be holding the Ultimine key to cycle through shapes with the keyboard?
 		# Default: true
 		require_ultimine_key_for_cycling: true

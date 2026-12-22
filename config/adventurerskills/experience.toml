@@ -5,45 +5,45 @@
 # XP required = min(level ^ exponent * multiplier + base-xp, maximum-xp).
 # Exponent: 0.1-6. Multiplier: 0-1000. Base and maximum XP: 1-1000000.
 [level-curve]
-exponent = 1.45
-multiplier = 3.0
-base-xp = 95
-maximum-xp = 650
+exponent = 1.6
+multiplier = 4.0
+base-xp = 100
+maximum-xp = 1800
 
 # MOB KILLS
 # Regular kills use dropped XP and max health. Passive animals give a fixed amount.
 # Multipliers: 0-1000. Maximum XP per kill: 1-1000000. Passive animal XP: 0-1000000.
 # Limit per chunk: 1-10000. Reset: 1-86400 seconds.
 [mob-kills]
-dropped-xp-multiplier = 0.65
-max-health-multiplier = 0.025
-maximum-xp-per-kill = 18
-passive-animal-xp = 1
-limit-per-chunk = 20
-reset-after-seconds = 120
+dropped-xp-multiplier = 0.35
+max-health-multiplier = 0.015
+maximum-xp-per-kill = 12
+passive-animal-xp = 0
+limit-per-chunk = 15
+reset-after-seconds = 180
 
 # ENCHANTING
 # XP per enchanting level reported by Minecraft: 0-10000.
 [enchanting]
-xp-per-level = 2
+xp-per-level = 1
 
 # FISHING
 # XP for catching a fish: 0-10000.
 [fishing]
-xp-per-fish = 5
+xp-per-fish = 2
 
 # SPECIAL MOBS
 # Fixed XP per kill, instead of regular combat XP: 0-1000000.
 [special-mobs]
-wither-xp = 220
-ender-dragon-xp = 350
-warden-xp = 150
-elder-guardian-xp = 100
-ravager-xp = 50
-evoker-xp = 35
+wither-xp = 150
+ender-dragon-xp = 250
+warden-xp = 100
+elder-guardian-xp = 60
+ravager-xp = 30
+evoker-xp = 20
 
 # MINING
 # XP per naturally generated ore: 0-10000. Rare ores include diamond, emerald and ancient debris.
 [mining]
-xp-per-ore = 2
-xp-per-rare-ore = 6
+xp-per-ore = 1
+xp-per-rare-ore = 3

@@ -1,0 +1,2354 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_encased"
+	group: "10788EC10FFABF2A"
+	icon: {
+		id: "createcasing:brass_gearbox"
+	}
+	id: "36438ED7CCE9C2D7"
+	images: [{
+		height: 5.6d
+		id: "27F5022746B11A79"
+		image: "neotechreborn:textures/quests/create_encased_title.png"
+		rotation: 0.0d
+		width: 13.8d
+		x: 11.5d
+		y: -11.79d
+	}]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "createcasing:brass_gearbox"
+			}
+			id: "0B7DB4019B8B425A"
+			rewards: [{
+				id: "6689962EF929AAAA"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "5F4169B1089A01BC"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0B7DB4019B8B425A"]
+			id: "402FC61E9AC4868A"
+			rewards: [{
+				id: "178C427283F5B7ED"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "364A241B9128FB2B"
+				item: { count: 1, id: "createcasing:andesite_configurable_gearbox" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -7.5d
+		}
+		{
+			id: "779FEB6AC910B745"
+			rewards: [{
+				id: "19FCA071401838BD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1B69B8B9D7EEB3AE"
+				item: { count: 1, id: "createcasing:vertical_brass_gearbox" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			id: "504CA70AD699DE68"
+			rewards: [{
+				id: "0A87A2C1FBE11619"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7CEAD37DA78828F8"
+				item: { count: 1, id: "createcasing:brass_press" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			id: "522DF5D90B0FB7B6"
+			rewards: [{
+				id: "40E7B0366F986369"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2016FA88E5708F3B"
+				item: { count: 1, id: "createcasing:brass_mixer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			id: "3E774090DD6F919F"
+			rewards: [{
+				id: "2214D53C497DCE9C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "79C5EE77148E1793"
+				item: { count: 1, id: "createcasing:brass_depot" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			id: "3A0E91683411C084"
+			rewards: [{
+				id: "25DF043C2F831E1B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6C634927AE136E5C"
+				item: { count: 1, id: "createcasing:brass_encased_chain_drive" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			id: "7142917259B819F7"
+			rewards: [{
+				id: "7E1A6F54BD5B8658"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0F1B227229A99129"
+				item: { count: 1, id: "createcasing:brass_adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			id: "1C53C4EE7947A0BE"
+			rewards: [{
+				id: "792370CD2C00E1DC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7D109D6D76DBCA25"
+				item: { count: 1, id: "createcasing:brass_configurable_gearbox" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			id: "24C192786610202B"
+			rewards: [{
+				id: "134F62CAD0A8E2A9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0AA70ADEF1F1054A"
+				item: { count: 1, id: "createcasing:brass_chain_conveyor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			id: "30AB358C4D0E2802"
+			rewards: [{
+				id: "72CF777D7D385154"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3F577A44E813D078"
+				item: { count: 1, id: "createcasing:brass_gearshift" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.0d
+		}
+		{
+			id: "3F4012780E8E26BE"
+			rewards: [{
+				id: "2A4CBD7A8E29D51F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "64F3A21713FAABE3"
+				item: { count: 1, id: "createcasing:brass_clutch" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -1.0d
+		}
+		{
+			id: "3F99B9245F9780E8"
+			rewards: [{
+				id: "0A4AB13D09D049E3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0153D1EB145C76F6"
+				item: { count: 1, id: "createcasing:brass_deployer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -1.0d
+		}
+		{
+			id: "385D810045053338"
+			rewards: [{
+				id: "098BB11B227F26A8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6031582B3DF97477"
+				item: { count: 1, id: "createcasing:brass_portable_storage_interface" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -1.0d
+		}
+		{
+			id: "1E00D91E1BF4056C"
+			rewards: [{
+				id: "17264864A408EA41"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "045FEBEC30262FA1"
+				item: { count: 1, id: "createcasing:brass_encased_fan" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -1.0d
+		}
+		{
+			id: "5B4D163356C0F647"
+			rewards: [{
+				id: "259A9212D45D3FE6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "31E669C0C09CF3E9"
+				item: { count: 1, id: "createcasing:brass_mechanical_harvester" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -1.0d
+		}
+		{
+			id: "4AD5AE22A27D882D"
+			rewards: [{
+				id: "73932761F2D30DBB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7BACB2ADE4162AF0"
+				item: { count: 1, id: "createcasing:brass_mechanical_saw" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: -1.0d
+		}
+		{
+			id: "5D42380212AF4261"
+			rewards: [{
+				id: "0F2824120453852B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1C8F0B16BE7B489D"
+				item: { count: 1, id: "createcasing:brass_mechanical_drill" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: -1.0d
+		}
+		{
+			id: "5B0737D9E0E2296A"
+			rewards: [{
+				id: "7AE247E1BA9CDA1E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "084DC80A08244CD8"
+				item: { count: 1, id: "createcasing:brass_mechanical_plough" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -1.0d
+		}
+		{
+			id: "3A87F2412B63A0C0"
+			rewards: [{
+				id: "746A730E02FC8804"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "38F45FF6B3972E39"
+				item: { count: 1, id: "createcasing:brass_mechanical_roller" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: -1.0d
+		}
+		{
+			id: "28E51231D3C9C679"
+			rewards: [{
+				id: "0DEAF1A9BCCFBFFF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "62C341EB48FE1D96"
+				item: { count: 1, id: "createcasing:copper_gearbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			id: "0152C4F07DE096E8"
+			rewards: [{
+				id: "1380D6EFFD446B70"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1AD1D6C8CEE1DB4B"
+				item: { count: 1, id: "createcasing:vertical_copper_gearbox" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			id: "23D17AB6F57E7EAA"
+			rewards: [{
+				id: "4DFAAAFE3A321FAA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3ED42EF90866F469"
+				item: { count: 1, id: "createcasing:copper_press" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			id: "361D91E510C73B60"
+			rewards: [{
+				id: "0E1A33847D0EA635"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5BF02BC92DA11BB0"
+				item: { count: 1, id: "createcasing:copper_mixer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			id: "2130F3331A0E367C"
+			rewards: [{
+				id: "2ADFF240632FADC1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0FA8CA99767AA3F8"
+				item: { count: 1, id: "createcasing:copper_depot" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			id: "3625295127FD0F42"
+			rewards: [{
+				id: "1242A6758DBEA30F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7B0AF76A342D72CE"
+				item: { count: 1, id: "createcasing:copper_encased_chain_drive" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			id: "4DFE48F5D8036F78"
+			rewards: [{
+				id: "07AF2B4118483990"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0A98AE6816FA5333"
+				item: { count: 1, id: "createcasing:copper_adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			id: "1489C95C6E0EB90C"
+			rewards: [{
+				id: "7A9820B48C00C80D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2303C89A335F283E"
+				item: { count: 1, id: "createcasing:copper_configurable_gearbox" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			id: "1731BA468BFC5939"
+			rewards: [{
+				id: "005359B43EB3FAAA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "56B5E1BD130187FD"
+				item: { count: 1, id: "createcasing:copper_mechanical_roller" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: -2.5d
+		}
+		{
+			id: "08C631D205106AA4"
+			rewards: [{
+				id: "09A1C9DA28A86190"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3F94D14A4C2E9A2C"
+				item: { count: 1, id: "createcasing:copper_chain_conveyor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -2.5d
+		}
+		{
+			id: "3F6D44D9ABE5F9C6"
+			rewards: [{
+				id: "023E435A2134964B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "26B177833F44D086"
+				item: { count: 1, id: "createcasing:copper_gearshift" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -2.5d
+		}
+		{
+			id: "46602165BDE40B8C"
+			rewards: [{
+				id: "0F953356FF907216"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1E9836E662AED95B"
+				item: { count: 1, id: "createcasing:copper_clutch" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -2.5d
+		}
+		{
+			id: "328BD8259EFA1C28"
+			rewards: [{
+				id: "1DB25C6A6D199B16"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "517F2F58E2B5CBD1"
+				item: { count: 1, id: "createcasing:copper_deployer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -2.5d
+		}
+		{
+			id: "5824E1726EA132AC"
+			rewards: [{
+				id: "4AE590F024665F31"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "60D6D2270EBFFB27"
+				item: { count: 1, id: "createcasing:copper_portable_storage_interface" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -2.5d
+		}
+		{
+			id: "6BE3641A03803E62"
+			rewards: [{
+				id: "5C18A0AE961B1D6F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3AB7D9531C07C70A"
+				item: { count: 1, id: "createcasing:copper_encased_fan" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -2.5d
+		}
+		{
+			id: "6A2C43902914129F"
+			rewards: [{
+				id: "2CB29B54E88C8AB3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "48D5E91ED10931DB"
+				item: { count: 1, id: "createcasing:copper_mechanical_harvester" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -2.5d
+		}
+		{
+			id: "540349C5DD47CC0D"
+			rewards: [{
+				id: "4970020C93952518"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "781DBBDBCFCDD0AB"
+				item: { count: 1, id: "createcasing:copper_mechanical_saw" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: -2.5d
+		}
+		{
+			id: "0410DE0B2903080E"
+			rewards: [{
+				id: "778EA5E399F5208B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "02816128B5C8648A"
+				item: { count: 1, id: "createcasing:copper_mechanical_drill" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: -2.5d
+		}
+		{
+			id: "2CD4F9E683B7412C"
+			rewards: [{
+				id: "26D2DC5C1574B4A3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4070446B64423562"
+				item: { count: 1, id: "createcasing:copper_mechanical_plough" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: -2.5d
+		}
+		{
+			id: "173448CF5DA63E83"
+			rewards: [{
+				id: "4142C61EF5F82FD1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2C6E5E98A7F6C547"
+				item: { count: 1, id: "createcasing:railway_gearbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			id: "2C7EA179DBE9FD2D"
+			rewards: [{
+				id: "6469D1B16F533F41"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5DA8E3EBCE5AFCDA"
+				item: { count: 1, id: "createcasing:vertical_railway_gearbox" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			id: "0EEFE953566BBC51"
+			rewards: [{
+				id: "7ECCFB27EF81FD75"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1359F5A8255EF772"
+				item: { count: 1, id: "createcasing:railway_press" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			id: "43964988C65E0860"
+			rewards: [{
+				id: "4EFE748E4428A3F2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2684F8F099D7E009"
+				item: { count: 1, id: "createcasing:railway_mixer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			id: "7E216D169C498562"
+			rewards: [{
+				id: "6EDC6EC953F186EC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "261AAD9B7D255A00"
+				item: { count: 1, id: "createcasing:railway_depot" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			id: "4A2932CAFF0C5D0A"
+			rewards: [{
+				id: "529D9D3E16F3A8DF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "753EDEDE7DF5C276"
+				item: { count: 1, id: "createcasing:railway_encased_chain_drive" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			id: "227D8853CA1F026D"
+			rewards: [{
+				id: "5DC89FEE47B68186"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "371FDADE2C07980B"
+				item: { count: 1, id: "createcasing:railway_adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			id: "745528E876282392"
+			rewards: [{
+				id: "234CF883FA83DC34"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1A48843E5EB67DF5"
+				item: { count: 1, id: "createcasing:railway_configurable_gearbox" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.5d
+		}
+		{
+			id: "503E1CEA420FC1A9"
+			rewards: [{
+				id: "6584BA8D8EAFFBC3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1E28129DE054EF65"
+				item: { count: 1, id: "createcasing:railway_chain_conveyor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			id: "2EAB48041E93368F"
+			rewards: [{
+				id: "4434118F6AC3D68F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "775532DAD2009F8F"
+				item: { count: 1, id: "createcasing:railway_gearshift" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.5d
+		}
+		{
+			id: "23E11A35DB18A73C"
+			rewards: [{
+				id: "0214CC19A25006EF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FFA2C756963A6BE"
+				item: { count: 1, id: "createcasing:railway_clutch" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			id: "03827AB47C57AD29"
+			rewards: [{
+				id: "68C5F8DC1F398245"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "17A1B99A3E8D1B8B"
+				item: { count: 1, id: "createcasing:railway_deployer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.5d
+		}
+		{
+			id: "2129F6DA76C3D857"
+			rewards: [{
+				id: "6835B13ACFA41376"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "61DFD331C9056DAA"
+				item: { count: 1, id: "createcasing:railway_portable_storage_interface" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.5d
+		}
+		{
+			id: "73546F6807AC6167"
+			rewards: [{
+				id: "43DDA9C0225A739B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0AB3E3BAA65226FD"
+				item: { count: 1, id: "createcasing:railway_encased_fan" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 0.5d
+		}
+		{
+			id: "55DC074865188C73"
+			rewards: [{
+				id: "349EDCF83CCC4FF1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "47444B46DC39981F"
+				item: { count: 1, id: "createcasing:railway_mechanical_harvester" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 0.5d
+		}
+		{
+			id: "772E531BAFCA4197"
+			rewards: [{
+				id: "1A8CB57E513D4291"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3F0440CCF9CD5249"
+				item: { count: 1, id: "createcasing:railway_mechanical_saw" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 0.5d
+		}
+		{
+			id: "656D93F8EBC07998"
+			rewards: [{
+				id: "3CA3A579713A3699"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "66EB74CE5D9210B5"
+				item: { count: 1, id: "createcasing:railway_mechanical_drill" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 0.5d
+		}
+		{
+			id: "09696D205BF853DA"
+			rewards: [{
+				id: "7624F2CCCB3644DB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7A9AC5C108FFD96A"
+				item: { count: 1, id: "createcasing:railway_mechanical_plough" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 0.5d
+		}
+		{
+			id: "2E0091D63659ED26"
+			rewards: [{
+				id: "0F4B1D89E037933C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6A62066D2FB68BD7"
+				item: { count: 1, id: "createcasing:railway_mechanical_roller" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 0.5d
+		}
+		{
+			id: "70B3BD0784E094C7"
+			rewards: [{
+				id: "562BC4A74297769B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0292B52DE1FDEA1E"
+				item: { count: 1, id: "createcasing:shadow_steel_gearbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			id: "0F688C411855127D"
+			rewards: [{
+				id: "3A407F704CC2F5DF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6A4697AC2190B1F0"
+				item: { count: 1, id: "createcasing:vertical_shadow_steel_gearbox" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "5E68C1D7469B2D1E"
+			rewards: [{
+				id: "2D7F900DA8E9A82A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0442DB92C1680CE0"
+				item: { count: 1, id: "createcasing:shadow_steel_press" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			id: "1266D3561A74045A"
+			rewards: [{
+				id: "41F288F18E673760"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "79E93DB4A080D579"
+				item: { count: 1, id: "createcasing:shadow_steel_mixer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "4F710251760CD106"
+			rewards: [{
+				id: "6BB195BBDF8B24FA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "424B8F4DDB6ACEA0"
+				item: { count: 1, id: "createcasing:shadow_steel_depot" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			id: "05B005014F43FDC4"
+			rewards: [{
+				id: "1595074844FD1F64"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "05EFD1B06E2EE378"
+				item: { count: 1, id: "createcasing:shadow_steel_encased_chain_drive" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			id: "675E863F5BBDFAD3"
+			rewards: [{
+				id: "61674EF59127DFF8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7F84795C78F78F3F"
+				item: { count: 1, id: "createcasing:shadow_steel_adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			id: "63986C2AD9C09743"
+			rewards: [{
+				id: "68064F3AEF174FF3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "57E495A8AAA9BB1F"
+				item: { count: 1, id: "createcasing:shadow_steel_configurable_gearbox" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			id: "5EAFF445DA61011B"
+			rewards: [{
+				id: "4F88039BBA6763F2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5604C2945129A2AF"
+				item: { count: 1, id: "createcasing:shadow_steel_portable_storage_interface" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			id: "4F934CC69D310CDA"
+			rewards: [{
+				id: "37AE8B59278DE6F2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1ADFA6F7982E9F59"
+				item: { count: 1, id: "createcasing:shadow_steel_chain_conveyor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 2.0d
+		}
+		{
+			id: "4C0E091BA7BCFA47"
+			rewards: [{
+				id: "1566CB504F2BCEDE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "74AEB6BDF2604692"
+				item: { count: 1, id: "createcasing:shadow_steel_gearshift" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 2.0d
+		}
+		{
+			id: "3595225F50497805"
+			rewards: [{
+				id: "2AEFC182448C60A5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4709F6706983C16D"
+				item: { count: 1, id: "createcasing:shadow_steel_clutch" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			id: "6E8DA9D2F616A19A"
+			rewards: [{
+				id: "69A27131DD2825BD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "30D34B304F19213F"
+				item: { count: 1, id: "createcasing:shadow_steel_deployer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			id: "07054B14A27EDAB1"
+			rewards: [{
+				id: "3E8CD062F7F50CC0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "139E9B5B7D367FDD"
+				item: { count: 1, id: "createcasing:shadow_steel_encased_fan" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 2.0d
+		}
+		{
+			id: "1D58DB3A849DED78"
+			rewards: [{
+				id: "4D90A8516EFDED51"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2D1E3E0F0DEC9922"
+				item: { count: 1, id: "createcasing:shadow_steel_mechanical_harvester" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 2.0d
+		}
+		{
+			id: "196CA02430CBF596"
+			rewards: [{
+				id: "07E478380C61E930"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "73D3BEC35A0EC370"
+				item: { count: 1, id: "createcasing:shadow_steel_mechanical_saw" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 2.0d
+		}
+		{
+			id: "22687443FB80A8A6"
+			rewards: [{
+				id: "421ABE821A521E96"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "366F95E70B21F220"
+				item: { count: 1, id: "createcasing:shadow_steel_mechanical_drill" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 2.0d
+		}
+		{
+			id: "2A575639C8AB582E"
+			rewards: [{
+				id: "6338490ED0BEA6AC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5D9258589662DFE4"
+				item: { count: 1, id: "createcasing:shadow_steel_mechanical_plough" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 2.0d
+		}
+		{
+			id: "5BA347840DAC0633"
+			rewards: [{
+				id: "19E7EB5EF2793A80"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4290146CD1860916"
+				item: { count: 1, id: "createcasing:shadow_steel_mechanical_roller" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 2.0d
+		}
+		{
+			id: "4C562B919E737889"
+			rewards: [{
+				id: "6945F7BB04E79DEF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "78BCA2AED1022D79"
+				item: { count: 1, id: "createcasing:refined_radiance_gearbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			id: "380A3DFEF3AAFBAA"
+			rewards: [{
+				id: "6CBC5E79CE796853"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "29979C88D7F9AA1C"
+				item: { count: 1, id: "createcasing:vertical_refined_radiance_gearbox" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			id: "01AF3FABB12AC913"
+			rewards: [{
+				id: "09C371D831FBB1A5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "79CC11FB9EEA4EBE"
+				item: { count: 1, id: "createcasing:refined_radiance_press" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			id: "62605FB30B99041E"
+			rewards: [{
+				id: "566FF3F1D62CEA17"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1A04980987163CEB"
+				item: { count: 1, id: "createcasing:refined_radiance_mixer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			id: "20863CE88A221875"
+			rewards: [{
+				id: "6597E5E786A96EC0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6504B2F5A3728760"
+				item: { count: 1, id: "createcasing:refined_radiance_depot" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			id: "59A938EF9004FFB2"
+			rewards: [{
+				id: "75CD556E5FD4EE5C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "55ED9E29FE6406A2"
+				item: { count: 1, id: "createcasing:refined_radiance_encased_chain_drive" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			id: "181DC00C14E5EF0D"
+			rewards: [{
+				id: "58A532ADC9BC0D3B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "76DA4258B0EFEB1D"
+				item: { count: 1, id: "createcasing:refined_radiance_adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			id: "1A6C98EB443B22CD"
+			rewards: [{
+				id: "707662446F660E15"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2EA6AF6CEEAA06F0"
+				item: { count: 1, id: "createcasing:refined_radiance_configurable_gearbox" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.5d
+		}
+		{
+			id: "54773D27F11C9CC5"
+			rewards: [{
+				id: "0E338F7F44A7F1B6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "515952CFBF511037"
+				item: { count: 1, id: "createcasing:refined_radiance_chain_conveyor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 3.5d
+		}
+		{
+			id: "5FFD1D412D08731B"
+			rewards: [{
+				id: "70930DE332AECB6F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "64815044F191C7EC"
+				item: { count: 1, id: "createcasing:refined_radiance_gearshift" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 3.5d
+		}
+		{
+			id: "7083C7D72FDA1B64"
+			rewards: [{
+				id: "28422E58239A7C17"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2E0A67D7C3F3ECFD"
+				item: { count: 1, id: "createcasing:refined_radiance_clutch" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 3.5d
+		}
+		{
+			id: "7D53E73EC26985AA"
+			rewards: [{
+				id: "544B7ACAC12FDDCD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7A43D0EF35AB42F3"
+				item: { count: 1, id: "createcasing:refined_radiance_deployer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			id: "7D9182C0C9659377"
+			rewards: [{
+				id: "5A913E1993042629"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "45302BA4EE0084CF"
+				item: { count: 1, id: "createcasing:refined_radiance_portable_storage_interface" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 3.5d
+		}
+		{
+			id: "1BA9CB3A27954688"
+			rewards: [{
+				id: "60F2FAE64CEA4FC3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7106280554620736"
+				item: { count: 1, id: "createcasing:refined_radiance_encased_fan" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 3.5d
+		}
+		{
+			id: "08B8FE967AADE3F3"
+			rewards: [{
+				id: "5E848797C32DC20B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7CAFAEF4871A48C5"
+				item: { count: 1, id: "createcasing:refined_radiance_mechanical_harvester" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 3.5d
+		}
+		{
+			id: "7538BAC89FBF62F8"
+			rewards: [{
+				id: "0267BDA05773C452"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "20A578226360D045"
+				item: { count: 1, id: "createcasing:refined_radiance_mechanical_saw" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 3.5d
+		}
+		{
+			id: "43072AC3846304A3"
+			rewards: [{
+				id: "432FF61843D0A77F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5B1BB0C08E959297"
+				item: { count: 1, id: "createcasing:refined_radiance_mechanical_drill" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 3.5d
+		}
+		{
+			id: "57705C831C404DB2"
+			rewards: [{
+				id: "3D2FCFF39C111B78"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1E5EE9D56ADEB3E4"
+				item: { count: 1, id: "createcasing:refined_radiance_mechanical_plough" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 3.5d
+		}
+		{
+			id: "1C806082C8400722"
+			rewards: [{
+				id: "5EA67E1402DE41DC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5ADC4E2DDB902B4C"
+				item: { count: 1, id: "createcasing:refined_radiance_mechanical_roller" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 3.5d
+		}
+		{
+			id: "2121A47AED5640E2"
+			rewards: [{
+				id: "62A72B5874D4C573"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7E060AA041A494CC"
+				item: { count: 1, id: "createcasing:industrial_iron_gearbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			id: "38C394317A14C6EB"
+			rewards: [{
+				id: "009A8F64C4BC5AB7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1B0DDCDAEA0F1ACD"
+				item: { count: 1, id: "createcasing:vertical_industrial_iron_gearbox" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			id: "459ECEDC6EE7765C"
+			rewards: [{
+				id: "64BE2204FB8EBBC9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1950532462364162"
+				item: { count: 1, id: "createcasing:industrial_iron_press" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			id: "1DA6F90581F80A31"
+			rewards: [{
+				id: "5D729565EC9F6BAD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "06EB9AD47D5E6692"
+				item: { count: 1, id: "createcasing:industrial_iron_mixer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "4021343E733642A5"
+			rewards: [{
+				id: "4025EE1EF0B33C06"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5AB7539D9DEF22EC"
+				item: { count: 1, id: "createcasing:industrial_iron_chain_conveyor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 5.0d
+		}
+		{
+			id: "4C4E4C3F241BC7B7"
+			rewards: [{
+				id: "73C1325722FAFF41"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4FCDFF9CCA7B40F5"
+				item: { count: 1, id: "createcasing:industrial_iron_configurable_gearbox" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			id: "776C8EC4D8669529"
+			rewards: [{
+				id: "435C377587D748A9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2A2492B6BC84C86F"
+				item: { count: 1, id: "createcasing:industrial_iron_adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 5.0d
+		}
+		{
+			id: "3F4232A26493DBE4"
+			rewards: [{
+				id: "3F22E4DB30036FE5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4A6613495E08D13D"
+				item: { count: 1, id: "createcasing:industrial_iron_encased_chain_drive" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			id: "2DC5B277361FAC01"
+			rewards: [{
+				id: "12B4332D4392E1AD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3AC455B8C9459F63"
+				item: { count: 1, id: "createcasing:industrial_iron_depot" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			id: "6DAD8889BE398276"
+			rewards: [{
+				id: "22CD3A5DE076C3AE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "41768F0BEA824B82"
+				item: { count: 1, id: "createcasing:industrial_iron_deployer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 5.0d
+		}
+		{
+			id: "19D2C5BB17569F2F"
+			rewards: [{
+				id: "24FBDC47E31AAF95"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "431BD185505F8099"
+				item: { count: 1, id: "createcasing:industrial_iron_clutch" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 5.0d
+		}
+		{
+			id: "5C542455C62FB31C"
+			rewards: [{
+				id: "0957C49BE6AA6F66"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4D0CBFAA3DB505B2"
+				item: { count: 1, id: "createcasing:industrial_iron_gearshift" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 5.0d
+		}
+		{
+			id: "659709EDA86548AA"
+			rewards: [{
+				id: "0ED4DD2F68448E65"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7288AF53464EE6FC"
+				item: { count: 1, id: "createcasing:industrial_iron_mechanical_saw" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 5.0d
+		}
+		{
+			id: "64D66E518DB886DD"
+			rewards: [{
+				id: "6DDD95DAF89ADE46"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6C4B4461C14120F1"
+				item: { count: 1, id: "createcasing:industrial_iron_mechanical_drill" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 5.0d
+		}
+		{
+			id: "374EE9A851FA7F93"
+			rewards: [{
+				id: "5ADDB781586C5001"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "08695B7EFA25FEEA"
+				item: { count: 1, id: "createcasing:industrial_iron_mechanical_plough" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 5.0d
+		}
+		{
+			id: "5196EB0FFB5B6D7B"
+			rewards: [{
+				id: "702A98C6420892FD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "02D4B5F695EFA581"
+				item: { count: 1, id: "createcasing:industrial_iron_mechanical_roller" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 5.0d
+		}
+		{
+			id: "4116B992B66B3EB9"
+			rewards: [{
+				id: "01DB0792346F37DB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "406AFD546FF457FB"
+				item: { count: 1, id: "createcasing:industrial_iron_portable_storage_interface" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 5.0d
+		}
+		{
+			id: "04D07FC8A91ECFC8"
+			rewards: [{
+				id: "08A177D2C45BFDE7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "08611A52CAB06772"
+				item: { count: 1, id: "createcasing:industrial_iron_encased_fan" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 5.0d
+		}
+		{
+			id: "3373E64FAF8AFE6B"
+			rewards: [{
+				id: "7D6A1F9D54DCDE9D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "40B3175B043E675C"
+				item: { count: 1, id: "createcasing:weathered_iron_gearbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.5d
+		}
+		{
+			id: "729087FBED181FE6"
+			rewards: [{
+				id: "4B18E35DD1C3D89C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4DF7002F8863A166"
+				item: { count: 1, id: "createcasing:vertical_weathered_iron_gearbox" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			id: "21FC9D311818B3B4"
+			rewards: [{
+				id: "17DD30FC43EE2EDE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "64C9DAE0373CD2A5"
+				item: { count: 1, id: "createcasing:weathered_iron_press" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.5d
+		}
+		{
+			id: "473684252A3B96D1"
+			rewards: [{
+				id: "33F6EB81D0368F24"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1E64495055B2C505"
+				item: { count: 1, id: "createcasing:weathered_iron_mixer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			id: "46653B4F0C9312E1"
+			rewards: [{
+				id: "1F82CEC784779A8F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0CE4E0976BEC32DB"
+				item: { count: 1, id: "createcasing:weathered_iron_depot" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			id: "0F44D22CB87E5B92"
+			rewards: [{
+				id: "7D72990DDB837807"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7B557DE2031798D8"
+				item: { count: 1, id: "createcasing:weathered_iron_encased_chain_drive" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			id: "128B39B6C630F3EE"
+			rewards: [{
+				id: "750131514C470189"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "61586376B4ACE2B8"
+				item: { count: 1, id: "createcasing:weathered_iron_adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 6.5d
+		}
+		{
+			id: "28A89EA644A5ED8B"
+			rewards: [{
+				id: "7711D12821B34546"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "04372E119CC99971"
+				item: { count: 1, id: "createcasing:weathered_iron_configurable_gearbox" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.5d
+		}
+		{
+			id: "51C34526C591D4DF"
+			rewards: [{
+				id: "795364CEEAC1E7F8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7D07333EC9A94537"
+				item: { count: 1, id: "createcasing:weathered_iron_chain_conveyor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 6.5d
+		}
+		{
+			id: "0D2561E17302A78A"
+			rewards: [{
+				id: "1877B5CF3A9436BB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4F15935F50C75731"
+				item: { count: 1, id: "createcasing:weathered_iron_gearshift" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 6.5d
+		}
+		{
+			id: "052F8095A0E7D586"
+			rewards: [{
+				id: "3B72BAD8BA547641"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "49BD5A154B94D7F4"
+				item: { count: 1, id: "createcasing:weathered_iron_clutch" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 6.5d
+		}
+		{
+			id: "55FC8822C5BE3401"
+			rewards: [{
+				id: "672B18008ED471AC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6D34F06D86F9651C"
+				item: { count: 1, id: "createcasing:weathered_iron_deployer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 6.5d
+		}
+		{
+			id: "667F4FD74919EA1E"
+			rewards: [{
+				id: "03A6A198307C8C8F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "303BF565DE369C37"
+				item: { count: 1, id: "createcasing:weathered_iron_portable_storage_interface" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 6.5d
+		}
+		{
+			id: "1EA7D790C34AD71B"
+			rewards: [{
+				id: "3E7F480EE04F7421"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "21E3517C3393C2D7"
+				item: { count: 1, id: "createcasing:weathered_iron_encased_fan" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 6.5d
+		}
+		{
+			id: "310AFB6CAB94AF4C"
+			rewards: [{
+				id: "29BD367D33A15947"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6FE6FBB086DCBCB4"
+				item: { count: 1, id: "createcasing:weathered_iron_mechanical_harvester" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 6.5d
+		}
+		{
+			id: "2E5769FA7EC220BA"
+			rewards: [{
+				id: "188708B0AEDEC3B9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "42F8F4E1148E5285"
+				item: { count: 1, id: "createcasing:weathered_iron_mechanical_saw" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 6.5d
+		}
+		{
+			id: "7DE0C9C61FE3582C"
+			rewards: [{
+				id: "08B4485C70A9EBDB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "061BF6864B9EE857"
+				item: { count: 1, id: "createcasing:weathered_iron_mechanical_drill" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 6.5d
+		}
+		{
+			id: "02F3B85BF5B7EE2E"
+			rewards: [{
+				id: "3440227435A6468A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1BAC5F9426047477"
+				item: { count: 1, id: "createcasing:weathered_iron_mechanical_plough" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 6.5d
+		}
+		{
+			id: "40CD016C9131DE47"
+			rewards: [{
+				id: "312BA699EA935F2C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "13322FC814BB1D59"
+				item: { count: 1, id: "createcasing:weathered_iron_mechanical_roller" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 6.5d
+		}
+		{
+			id: "66D343FA3F48EDD9"
+			rewards: [{
+				id: "44A62BEE901BB92D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "07708DDF37BCA5FE"
+				item: { count: 1, id: "createcasing:creative_gearbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 8.0d
+		}
+		{
+			id: "4E82A5FAB83BBAF0"
+			rewards: [{
+				id: "7F0A209BFB9DDA50"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "18365289887082E5"
+				item: { count: 1, id: "createcasing:vertical_creative_gearbox" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "4CC1750DE0EB560E"
+			rewards: [{
+				id: "5F05DF9381295D12"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3817BA60CACF0A76"
+				item: { count: 1, id: "createcasing:creative_press" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 8.0d
+		}
+		{
+			id: "77B10E1CEABA9C93"
+			rewards: [{
+				id: "4B9EEBFCFB93AFEF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "63D7535A427B4DB1"
+				item: { count: 1, id: "createcasing:creative_mixer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "55B1633B8C862819"
+			rewards: [{
+				id: "7C48353BC50C6D98"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6E7185DA5DFCBCF1"
+				item: { count: 1, id: "createcasing:creative_depot" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 8.0d
+		}
+		{
+			id: "2A9FCBE7DF29B76B"
+			rewards: [{
+				id: "723AD7743AEBB469"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5D20DC2C6D118D84"
+				item: { count: 1, id: "createcasing:creative_encased_chain_drive" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			id: "51BCA263A11614E5"
+			rewards: [{
+				id: "0F7B8B2560939D4A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "715E5C5BE95C54C6"
+				item: { count: 1, id: "createcasing:creative_adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 8.0d
+		}
+		{
+			id: "24C49492F957E832"
+			rewards: [{
+				id: "25AB7BF17E000E9F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "011040E0FB1A5196"
+				item: { count: 1, id: "createcasing:creative_configurable_gearbox" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			id: "3CD34F191079805B"
+			rewards: [{
+				id: "18A7B443037610B1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "62614BF1B8CC7151"
+				item: { count: 1, id: "createcasing:creative_chain_conveyor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 8.0d
+		}
+		{
+			id: "408F12E7C7376E69"
+			rewards: [{
+				id: "4E9D9515CC118DE3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6641776D85A7C8CE"
+				item: { count: 1, id: "createcasing:creative_gearshift" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 8.0d
+		}
+		{
+			id: "24D60281091D3390"
+			rewards: [{
+				id: "012841C8F98C2A8A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2AB66C0504517F25"
+				item: { count: 1, id: "createcasing:creative_clutch" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 8.0d
+		}
+		{
+			id: "1A7631E3CC3343E1"
+			rewards: [{
+				id: "0707801923C43ED6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "57A9A84304115B08"
+				item: { count: 1, id: "createcasing:creative_deployer" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 8.0d
+		}
+		{
+			id: "1DA9FA2EB574FA99"
+			rewards: [{
+				id: "1F62709D4D392568"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "49EE8A5A3E12AF14"
+				item: { count: 1, id: "createcasing:creative_portable_storage_interface" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 8.0d
+		}
+		{
+			id: "67247B5C94E03AB2"
+			rewards: [{
+				id: "57C041EA09083D6A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "562D85A4343E27D0"
+				item: { count: 1, id: "createcasing:creative_encased_fan" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 8.0d
+		}
+		{
+			id: "7CF960D8FC04A66B"
+			rewards: [{
+				id: "6F206123AE6B70D7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "664AE265B22B1EFE"
+				item: { count: 1, id: "createcasing:creative_mechanical_harvester" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 8.0d
+		}
+		{
+			id: "22FF8C8125D89E76"
+			rewards: [{
+				id: "35ACF20D001EE16B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1E589AFE48BAFB0E"
+				item: { count: 1, id: "createcasing:creative_mechanical_saw" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 8.0d
+		}
+		{
+			id: "6D62E366776009AF"
+			rewards: [{
+				id: "6E4C3ABB3FD76CED"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "71189DF858E84421"
+				item: { count: 1, id: "createcasing:creative_mechanical_drill" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 8.0d
+		}
+		{
+			id: "074F7DFC40B377C2"
+			rewards: [{
+				id: "6E9EA99BB078A33D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "02743831FE87D208"
+				item: { count: 1, id: "createcasing:creative_mechanical_plough" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 8.0d
+		}
+		{
+			id: "64544BE194497A5A"
+			rewards: [{
+				id: "7D159CE07716B68B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FD8D1530CE47901"
+				item: { count: 1, id: "createcasing:creative_mechanical_roller" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0B7DB4019B8B425A"]
+			id: "77BC5E1EA24B2251"
+			rewards: [{
+				id: "7629BF66BB00F7EE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2A25F73AF28B7093"
+				item: { count: 1, id: "createcasing:chorium_ingot" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -7.5d
+		}
+		{
+			id: "5AF004EFD475F9E1"
+			rewards: [{
+				id: "5CC9AD61595C671B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "31E4530716043553"
+				item: { count: 1, id: "createcasing:brass_gearbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			id: "420443A46B12B8A7"
+			rewards: [{
+				id: "393C6AAF281FB228"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "72A094EDE3FC98AB"
+				item: { count: 1, id: "createcasing:industrial_iron_mechanical_harvester" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 5.0d
+		}
+	]
+}

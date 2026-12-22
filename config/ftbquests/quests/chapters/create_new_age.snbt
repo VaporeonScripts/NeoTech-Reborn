@@ -1,0 +1,672 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_new_age"
+	group: "10788EC10FFABF2A"
+	icon: {
+		id: "create_new_age:generator_coil"
+	}
+	id: "26D06E2E280F60E4"
+	images: [{
+		height: 5.6d
+		id: "04B2E1FC9EE66F16"
+		image: "neotechreborn:textures/quests/create_new_age_title.png"
+		rotation: 0.0d
+		width: 13.4d
+		x: -5.5d
+		y: -10.35d
+	}]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "26876C76F4308508"
+			rewards: [{
+				id: "5CFEA5D4FA865ABF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3AE4E41A4F68F060"
+				item: { count: 1, id: "create_new_age:thorium" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["73C4C36617AA4985"]
+			id: "253C31FF42E19E81"
+			rewards: [{
+				id: "26E83C4C6AA7B889"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4DAAA460D84AE204"
+				item: { count: 1, id: "create_new_age:basic_energiser" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4650F9DD9628FCB3"]
+			icon: {
+				id: "create_new_age:generator_coil"
+			}
+			id: "34453D6F228055B9"
+			rewards: [
+				{
+					id: "3120EA6CAF54AD90"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "51B434E0E1237DE2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 2L
+					id: "6692AA91D5456003"
+					item: { count: 1, id: "create_new_age:generator_coil" }
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "5EC39C0D1AAFCFD3"
+					item: { count: 1, id: "create:metal_girder" }
+					type: "item"
+				}
+				{
+					id: "0F937B9CAD358551"
+					item: { count: 1, id: "create_new_age:carbon_brushes" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["26876C76F4308508"]
+			id: "0C443048D6FD4384"
+			rewards: [{
+				id: "73EED3F23DDC6E21"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 32L
+				id: "4A0F54F0166EF890"
+				item: { count: 1, id: "create_new_age:radioactive_thorium" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0C443048D6FD4384"]
+			id: "5126CDD23C57D1A0"
+			rewards: [{
+				id: "0772AEEAA9EB477F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0AF5F24C99E00C10"
+				item: { count: 1, id: "create_new_age:nuclear_fuel" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			id: "52B101C9EE011623"
+			rewards: [{
+				id: "706C280DD45BB559"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5C509949D0BDB64E"
+				item: { count: 1, id: "create_new_age:basic_solar_heating_plate" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["52B101C9EE011623"]
+			id: "6FD6E8A4D4BF7BCC"
+			rewards: [{
+				id: "2F3EDEE5341043B1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 16L
+				id: "141817113B03F0B5"
+				item: { count: 1, id: "create_new_age:heat_pipe" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6FD6E8A4D4BF7BCC"]
+			id: "59E5F0C3E9C8428A"
+			rewards: [{
+				id: "4EA53A3D3723216A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 4L
+				id: "69844D4C115BC811"
+				item: { count: 1, id: "create_new_age:heater" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["52B101C9EE011623"]
+			id: "4C87BC23189428B7"
+			rewards: [{
+				id: "33C53BA61D03D585"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5F984892719F45AE"
+				item: { count: 1, id: "create_new_age:overcharged_iron" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4C87BC23189428B7"]
+			id: "001765A87BF360FA"
+			rewards: [{
+				id: "167AD4642D6A15A4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4A8F66EBC3E7FE11"
+				item: { count: 1, id: "create_new_age:advanced_solar_heating_plate" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["253C31FF42E19E81"]
+			id: "644C990B9D1873D7"
+			rewards: [{
+				id: "49E48874ED4FE457"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "41C470414D8741D2"
+				item: { count: 1, id: "create_new_age:overcharged_iron" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 2.0d
+		}
+		{
+			id: "4650F9DD9628FCB3"
+			rewards: [{
+				id: "4A293E9C4DCD28A0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 24L
+				id: "0F2184788A6ABA25"
+				item: { count: 1, id: "create_new_age:magnetite_block" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34453D6F228055B9"]
+			id: "4E8759E657424E1F"
+			rewards: [{
+				id: "28C7D6082CEE4CAA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 2L
+				id: "3785A4287C9468D4"
+				item: { count: 1, id: "create_new_age:electrical_connector" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4E8759E657424E1F"]
+			id: "73C4C36617AA4985"
+			rewards: [{
+				id: "25B3098CDAB1C3E4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5F1DBF964325709F"
+				item: { count: 1, id: "create_new_age:copper_wire" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1F1F41169F4A3BF4"]
+			id: "35340D0520696095"
+			rewards: [{
+				id: "0B294DE9D8C9DC17"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7E3EF57977E5DB42"
+				item: { count: 1, id: "create_new_age:advanced_energiser" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["253C31FF42E19E81"]
+			id: "1F1F41169F4A3BF4"
+			rewards: [{
+				id: "71E2CA3100ED7837"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7DC3BCDC9DB9EA66"
+				item: { count: 1, id: "create_new_age:overcharged_gold" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["35340D0520696095"]
+			id: "0C14C201F8A7F625"
+			rewards: [{
+				id: "3E36C6B8BC223C82"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7D908C511902FB94"
+				item: { count: 1, id: "create_new_age:overcharged_diamond" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0C14C201F8A7F625"]
+			id: "4BDABD6F89605C82"
+			rewards: [{
+				id: "624B09733B31DFDA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "596856231CC44F81"
+				item: { count: 1, id: "create_new_age:reinforced_energiser" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["73C4C36617AA4985"]
+			id: "28D55D1FE6506426"
+			rewards: [{
+				id: "1D71A2819A70BF8B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0C3B0AB59868D1A7"
+				item: { count: 1, id: "create_new_age:basic_motor" }
+				type: "item"
+			}]
+			x: -19.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["34453D6F228055B9"]
+			id: "40C3DACBCBF7A864"
+			rewards: [{
+				id: "5822C5FA366D4A0A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "635305CE9F2F87C6"
+				item: { count: 1, id: "create_new_age:redstone_magnet" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["34453D6F228055B9"]
+			id: "6D4CA784088C8D7E"
+			rewards: [{
+				id: "5AE6BC29162ABDD0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3B2FB2FFED984740"
+				item: { count: 1, id: "create_new_age:layered_magnet" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["34453D6F228055B9"]
+			id: "4F71601AF31EEF72"
+			rewards: [{
+				id: "660B3C646DD59540"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 2L
+				id: "6CAC2229D9DD74F1"
+				item: { count: 1, id: "create_new_age:fluxuated_magnetite" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["34453D6F228055B9"]
+			id: "1AA738FFFA50DC05"
+			rewards: [{
+				id: "3D066363910EF929"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 2L
+				id: "67E038CE26DF06F2"
+				item: { count: 1, id: "create_new_age:netherite_magnet" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["644C990B9D1873D7"]
+			id: "0B2D4AB3177B649F"
+			rewards: [{
+				id: "53A724A43CF6ED75"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "09CC1ABF4F45B42E"
+				item: { count: 1, id: "create_new_age:overcharged_iron_wire" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1F1F41169F4A3BF4"]
+			id: "2638A6DB41CD559F"
+			rewards: [{
+				id: "5288F7FE2725D232"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6ACEFDD97838DAAE"
+				item: { count: 1, id: "create_new_age:overcharged_golden_wire" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0C14C201F8A7F625"]
+			id: "43E1262F1512AE29"
+			rewards: [{
+				id: "0FB40718439A5C8A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "481807A8B2A370AE"
+				item: { count: 1, id: "create_new_age:overcharged_diamond_wire" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["28D55D1FE6506426"]
+			id: "77F879567EF5E3CA"
+			rewards: [{
+				id: "5C57BA4DC6598A56"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "76414F92544C1001"
+				item: { count: 1, id: "create_new_age:advanced_motor" }
+				type: "item"
+			}]
+			x: -21.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["26876C76F4308508"]
+			id: "026D5D48375F0386"
+			rewards: [{
+				id: "2CA577A591334169"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2AA06098C86ECF16"
+				item: { count: 1, id: "minecraft:stone" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["26876C76F4308508"]
+			id: "607D9EBE3387B06C"
+			rewards: [{
+				id: "436B83DD207290FE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5F637745DC8468C2"
+				item: { count: 1, id: "minecraft:clay" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"026D5D48375F0386"
+				"607D9EBE3387B06C"
+			]
+			id: "0F2A0AACB039FEE4"
+			rewards: [{
+				id: "7742F66639504C30"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "12AEB4915195B883"
+					item: { count: 1, id: "create:mechanical_mixer" }
+					type: "item"
+				}
+				{
+					id: "38BD74B7C591CA80"
+					item: { count: 1, id: "create:basin" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6FD6E8A4D4BF7BCC"]
+			id: "284324D514CBB4C6"
+			rewards: [{
+				id: "7DC92ADD97883746"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "10AD706F4FEA8B97"
+				item: { count: 1, id: "create_new_age:heat_pump" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["26876C76F4308508"]
+			id: "2071C1EAC9FE06D9"
+			rewards: [{
+				id: "52EF101020E239A2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 64L
+				id: "4FFB39515C2637ED"
+				item: { count: 1, id: "create_new_age:reactor_casing" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2071C1EAC9FE06D9"]
+			id: "02FC4D7250EDFBD4"
+			rewards: [{
+				id: "666C95F9343BE45C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "44099085F5621C1B"
+					item: { count: 1, id: "create_new_age:reactor_glass" }
+					type: "item"
+				}
+				{
+					id: "4869532C32045D3C"
+					item: { count: 1, id: "create_new_age:reactor_rod" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["023ABB5EAD089EF3"]
+			id: "6A211CC47EFDAF4A"
+			rewards: [{
+				id: "45EC5A35AB0935E2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5706BC03B073859D"
+					item: { count: 1, id: "create:andesite_funnel" }
+					type: "item"
+				}
+				{
+					id: "69A1149AAC98E3B9"
+					item: { count: 1, id: "create:brass_funnel" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"02FC4D7250EDFBD4"
+				"5126CDD23C57D1A0"
+			]
+			id: "023ABB5EAD089EF3"
+			rewards: [{
+				id: "669F2BD96A67B3CF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2042306087D0B576"
+					item: { count: 1, id: "create_new_age:reactor_fuel_acceptor" }
+					type: "item"
+				}
+				{
+					id: "6C5704FD2E3390B7"
+					item: { count: 1, id: "create_new_age:reactor_heat_vent" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			id: "0B8D3CAEBB79C58F"
+			rewards: [{
+				id: "3C948CB6CB9194B9"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "heart"
+			tasks: [
+				{
+					id: "417BBE112682237F"
+					item: { count: 1, id: "create_new_age:corium" }
+					type: "item"
+				}
+				{
+					id: "5022557870B466A2"
+					item: { count: 1, id: "create_new_age:solid_corium" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}

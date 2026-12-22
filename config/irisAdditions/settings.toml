@@ -1,5 +1,5 @@
 # This file stores configuration options for the IrisAdditions mod
-# Made for version 1.6.2+mc1.21.1-neoforge
+# Made for version 1.6.5+mc1.21.1-neoforge
 # Thank you for using IrisAdditions - SpacEagle17
 
 [features]
@@ -84,6 +84,10 @@
 	# Default = true
 	folderPackCheckFix = true
 
+	# Shows one short warning line in the log for a custom uniform the shader pack can't use, instead of a long stack trace. For example for biomes of newer Minecraft versions.
+	# Default = true
+	customUniformLogFix = true
+
 	# Fixes some shader packs not loading on AMD integrated graphics on Linux, because too little VRAM was detected. Changing this needs the shaders to be reloaded.
 	# Default = true
 	amdVramCheckFix = true
@@ -91,6 +95,10 @@
 	# Fixes water having weird occasional different shaded squares with Distant Horizons and Shaders
 	# Default = true
 	dhWaterCullingFix = true
+
+	# Fixes entities getting a stale item ID, which happens with mods that render items through the Fabric Rendering API, from Indium or Sodium.
+	# Default = true
+	staleItemIdFix = true
 
 	# Fixes vanilla clouds not showing with shaders.
 	# Default = true
