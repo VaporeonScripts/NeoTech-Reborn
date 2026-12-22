@@ -4189,5 +4189,120 @@
 			x: -4.0d
 			y: 20.0d
 		}
+		{
+			dependencies: ["33204911A3C82A1D"]
+			id: "37218C32B84526AF"
+			rewards: [
+				{
+					id: "598283B9E069A0DF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "615C4B6AB5A0122A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5992E435396D0F42"
+				item: { count: 1, id: "mysticalagriculture:prudentium_growth_accelerator" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 16.3d
+		}
+		{
+			dependencies: ["37218C32B84526AF"]
+			id: "3F748E817C31F22C"
+			rewards: [
+				{
+					id: "50141E041FB64C97"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6FED51E891079FC7"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "660E3CF324D58E0F"
+				item: { count: 1, id: "mysticalagriculture:tertium_growth_accelerator" }
+				type: "item"
+			}]
+			x: -18.5d
+			y: 15.3d
+		}
+		{
+			dependencies: ["3F748E817C31F22C"]
+			id: "68376465A4B9DC07"
+			rewards: [
+				{
+					id: "3200DC8E75A0ABCC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0147008204D20C6B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "18E543D6C08C114C"
+				item: { count: 1, id: "mysticalagriculture:imperium_growth_accelerator" }
+				type: "item"
+			}]
+			x: -20.0d
+			y: 14.3d
+		}
+		{
+			dependencies: ["010841FCF11E807B"]
+			id: "375188B3C3C24A36"
+			rewards: [
+				{
+					id: "76FD2C61C9354ECB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "07DE96D46A015CFB"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "513EA170116EFAD1"
+				item: { count: 1, id: "mysticalagriculture:supremium_growth_accelerator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.6d
+		}
+		{
+			dependencies: ["7DEB14F944374E25"]
+			id: "1C9C5D424EF6D4A2"
+			rewards: [
+				{
+					id: "233171CBDAAF2887"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7ED0D24D0DFFEA4A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0637D85E56E55E2A"
+				item: { count: 1, id: "mysticalagriculture:awakened_supremium_growth_accelerator" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.2d
+		}
 	]
 }

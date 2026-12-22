@@ -300,6 +300,9 @@
 		}
 		{
 			dependencies: ["6E3E449AF33D6E57"]
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
 			id: "263514F80166F55F"
 			rewards: [{
 				id: "44D01E284E0282EC"
@@ -308,14 +311,16 @@
 			}]
 			tasks: [{
 				id: "24AE88632D152243"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(eternal_starlight:golem_forge_locators)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -14.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["6E3E449AF33D6E57"]
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
 			id: "42661369E4C2C36A"
 			rewards: [{
 				id: "6C5B218C3967CF3D"
@@ -324,8 +329,7 @@
 			}]
 			tasks: [{
 				id: "62735FC0AFD1FD4B"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(eternal_starlight:cursed_garden_locators)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -18.0d
 			y: -1.6d

@@ -6332,5 +6332,143 @@
 			x: -12.0d
 			y: -3.2d
 		}
+		{
+			dependencies: ["7C07BB3BBB3FDF77"]
+			id: "3528AD6C95E466A3"
+			rewards: [
+				{
+					id: "09BC30FCC0F66B28"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4D233AFA83E2C09B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4516B50C23828998"
+				item: { count: 1, id: "mekanism:basic_mechanical_pipe" }
+				type: "item"
+			}]
+			x: -20.0d
+			y: 3.7d
+		}
+		{
+			dependencies: ["3528AD6C95E466A3"]
+			id: "58E06A3B9C6EA794"
+			rewards: [
+				{
+					id: "0AA5817D2D474011"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "01BA485823A28526"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5CF38AA60E964EE0"
+				item: { count: 1, id: "mekanism:advanced_mechanical_pipe" }
+				type: "item"
+			}]
+			x: -21.5d
+			y: 4.7d
+		}
+		{
+			dependencies: ["58E06A3B9C6EA794"]
+			id: "311E250D77E18E3F"
+			rewards: [
+				{
+					id: "3C3ED3A6D89B7DA6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "04A9D78C80489FD2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7F9E1C776C59C531"
+				item: { count: 1, id: "mekanism:elite_mechanical_pipe" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: 3.7d
+		}
+		{
+			dependencies: ["311E250D77E18E3F"]
+			id: "16F03C39910B23EE"
+			rewards: [
+				{
+					id: "19716346C2B1575D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7EBDE8257C22D3D1"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "34F7F0E28D66637D"
+				item: { count: 1, id: "mekanism:ultimate_mechanical_pipe" }
+				type: "item"
+			}]
+			x: -24.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["663B52B7C99A8858"]
+			id: "2D17DC1998F87181"
+			rewards: [
+				{
+					id: "2D1D6A89D6D0E74B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7CFACF6AFD1E5A0D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "19E3B612528BEBD2"
+				item: { count: 1, id: "mekanism:substrate" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: -15.9d
+		}
+		{
+			dependencies: ["578E1D412686F874"]
+			id: "09999F9EBB2CDD39"
+			rewards: [
+				{
+					id: "03FB8C0DFDF76ED2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "17DFC1D3561A76BE"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "507261B0B6E1DB21"
+				item: { count: 1, id: "mekanism:upgrade_stone_generator" }
+				type: "item"
+			}]
+			x: -28.0d
+			y: -1.2d
+		}
 	]
 }

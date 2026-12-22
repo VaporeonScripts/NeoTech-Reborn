@@ -1066,5 +1066,235 @@
 			x: 0.0d
 			y: -3.2d
 		}
+		{
+			dependencies: ["23734E69D74BA281"]
+			id: "4574C171AA1675C7"
+			rewards: [
+				{
+					id: "45AD42384551B17A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "13AF16758F6793CB"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7CD56830F3C32795"
+				item: { count: 1, id: "apotheosis:mysterious_scrap_metal" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.2d
+		}
+		{
+			dependencies: ["23734E69D74BA281"]
+			id: "5FC8201AEFADA8E3"
+			rewards: [
+				{
+					id: "5B385F0316B28527"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5C243D730E4C31B7"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "58797F9A0E86B0B5"
+				item: { count: 1, id: "apotheosis:timeworn_fabric" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["23734E69D74BA281"]
+			id: "02311B1E6699FF49"
+			rewards: [
+				{
+					id: "55B91A44D2BFFD6F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5BAC15F2A7387656"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "08DFE620919032FE"
+				item: { count: 1, id: "apotheosis:luminous_crystal_shard" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -0.3d
+		}
+		{
+			dependencies: ["23734E69D74BA281"]
+			id: "12B92643AD0FD662"
+			rewards: [
+				{
+					id: "7DFF9093A806469A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "20D7603209735C4D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "23A3E5252C6D9F0F"
+				item: { count: 1, id: "apotheosis:arcane_sands" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 6.7d
+		}
+		{
+			dependencies: ["23734E69D74BA281"]
+			id: "2185F8EF6423BF47"
+			rewards: [
+				{
+					id: "44E7DC6F75B6A632"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0FE46BBB7AC9E83D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "64F07ED6630E19B7"
+				item: { count: 1, id: "apotheosis:godforged_pearl" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["751144D1292A6218"]
+			id: "38139F640D24A35C"
+			rewards: [
+				{
+					id: "5F037327B86EC66B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1DACA2D3D8071ACE"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "18D0F9C894A077DC"
+				item: { count: 1, id: "apotheosis:gem_fused_slate" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.8d
+		}
+		{
+			dependencies: ["38139F640D24A35C"]
+			id: "4F6AB3E311F5693F"
+			rewards: [
+				{
+					id: "5E7BAC5EB865DA82"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1BDDF00CE9431ECA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "069892D440950D84"
+				item: { count: 1, id: "apotheosis:sigil_of_withdrawal" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.8d
+		}
+		{
+			dependencies: ["38139F640D24A35C"]
+			id: "2A2CC9D9899AF84A"
+			rewards: [
+				{
+					id: "122BAFB9FF840C67"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3994EFED7BED3F47"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1C7667C9D40E1347"
+				item: { count: 1, id: "apotheosis:sigil_of_unnaming" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["38139F640D24A35C"]
+			id: "4595A795B8A15083"
+			rewards: [
+				{
+					id: "65E4C3223B987039"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "21997FD4EED34C5E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1F6F2080C661257D"
+				item: { count: 1, id: "apotheosis:sigil_of_rebirth" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.8d
+		}
+		{
+			dependencies: ["2A2CC9D9899AF84A"]
+			id: "23E385EEE8E9B1DD"
+			rewards: [
+				{
+					id: "26B781E3FF67F23C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7D5B8C825587B40F"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0927A76D1A0F109D"
+				item: { count: 1, id: "apotheosis:sigil_of_malice" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 9.8d
+		}
 	]
 }

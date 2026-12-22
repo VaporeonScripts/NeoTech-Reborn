@@ -1983,9 +1983,11 @@
 									abilities: {
 										snow: {
 											stats: {
-												linger_duration: { }
+												linger_duration: {
+													initialQuality: 5
+												}
 												speed_bonus: {
-													initialQuality: 10
+													initialQuality: 7
 												}
 											}
 										}
@@ -2291,6 +2293,143 @@
 			}]
 			x: -4.0d
 			y: -4.0d
+		}
+		{
+			dependencies: ["4103A339CA4439F9"]
+			id: "43A9FD456D049E1B"
+			rewards: [
+				{
+					id: "048642233548D03A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "08727900586F8671"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2C423500F7160DF1"
+				item: { count: 1, id: "twilightforest:raven_feather" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["63EA98542E0BD49C"]
+			id: "2852762E081DA2D8"
+			rewards: [
+				{
+					id: "2108806529F83D6F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6D35EFAFC1BE0326"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "62FE3E37AB211742"
+				item: { count: 1, id: "twilightforest:reappearing_block" }
+				type: "item"
+			}]
+			x: -17.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["63EA98542E0BD49C"]
+			id: "303C394687937F93"
+			rewards: [
+				{
+					id: "1E509949C095140F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1F39DD2805A4446E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0289390957A6CF79"
+				item: { count: 1, id: "twilightforest:vanishing_block" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["63EA98542E0BD49C"]
+			id: "2942EAF9060C731B"
+			rewards: [
+				{
+					id: "1C29D22D75610D51"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "39B667BFCA5DDDD4"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0A8C9B5B063733CA"
+				item: { count: 1, id: "twilightforest:carminite_builder" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["63EA98542E0BD49C"]
+			id: "27F1243A021818FB"
+			rewards: [
+				{
+					id: "1BFDCF27BE5E0837"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "390D573CABDA557F"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "015D1AD03133E5D5"
+				item: { count: 1, id: "twilightforest:carminite_reactor" }
+				type: "item"
+			}]
+			x: -17.5d
+			y: -7.0d
+		}
+		{
+			id: "3ADA7A121ECE1208"
+			rewards: [
+				{
+					id: "62FDCE5825959052"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "728802CA2F7107F5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "03950B12C207D847"
+				item: { count: 1, id: "twilightforest:magic_beans" }
+				type: "item"
+			}]
+			x: 0.1d
+			y: -1.0d
 		}
 	]
 }
