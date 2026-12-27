@@ -1,0 +1,5 @@
+#Crafts to leave alone, by id (the log lists them at start-up), e.g. ["malum:spirit_altar"].
+#A disabled craft is not an AE2 crafting machine: pattern providers treat its block as before.
+disabled = []
+#Log every pattern a ritual refuses, and why it could not start.
+debug = false

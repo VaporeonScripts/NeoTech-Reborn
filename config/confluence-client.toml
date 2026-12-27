@@ -121,7 +121,6 @@
 	muteWardenSound = false
 	#Allowed Values: SIMULTANEOUS, SEQUENTIAL
 	destroyerShellBurstMode = "SIMULTANEOUS"
-	weaponPlayerAnimation = true
 	#Fade nearby virtual entities in first person.
 	virtualEntityFirstPersonFade = true
 
@@ -182,3 +181,7 @@
 	showWindParticles = 90
 	windSlantsRainClouds = true
 	blizzardAmbience = true
+
+[PlayerAnimation]
+	weaponPlayerAnimation = true
+	nightsEdgeAnimation = true

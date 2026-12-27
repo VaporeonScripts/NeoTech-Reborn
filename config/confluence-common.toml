@@ -11,6 +11,7 @@
 	terraStyleFireDamage = true
 	enemyDropsMoney = true
 	stopAskForSoftcore = true
+	forcePVP = false
 
 	[Gameplay.AutomaticWeaponUse]
 		autoSwingAllSwords = false
@@ -43,11 +44,6 @@
 	# Range: > 0
 	bossRespawnTimeMax = 1
 	playerDropsMoney = true
-
-[WorldGeneration]
-	wrappedCrimsonHeart = false
-	#Whether the Drunk World (seed 5162020) raises terrain height above sea level.
-	drunkWorldRaiseSurface = true
 
 	[Compatibility.ArsNouveau]
 		convertArsNouveauMana = true
@@ -106,7 +102,6 @@
 		# Default: 14
 		# Range: 1 ~ 1024
 		bloodMoonEventInvertChance = 70
-		#Allow sleeping during a blood moon. Other sleeping restrictions still apply.
 		allowSleepDuringBloodMoon = false
 
 	[GameEvent.GoblinArmy]
@@ -166,7 +161,6 @@
 
 [NPC]
 	npcInvulnerableToPlayer = true
-	#Protect villagers from player-owned damage, except damage caused by creative players.
 	villagerInvulnerableToPlayer = true
 	npcAttackBlacklist = []
 	doNPCSpawning = true
@@ -174,121 +168,90 @@
 	# Range: 20 ~ 20000
 	npcSpawnInterval = 2400
 	broadcastNpcMsg = true
-	#Allow town residents to suppress natural enemy spawning.
 	townSuppressesEnemySpawning = true
-	#Apply NPC happiness multipliers to buying and selling prices.
 	npcHappinessAffectsPrices = true
-	#Allow deceased resident professions to return automatically in their region. Does not prevent first arrivals or rescues.
 	npcAutoRespawn = true
-	#Broadcast NPC death messages independently of arrival and departure messages.
 	broadcastNpcDeathMsg = true
-	#OFF keeps the usual routine during the scheduled rest period.
-	#RETURN_HOME keeps residents at home during that period.
-	#REST_AT_HOME lets residents sleep in an available bed or rest on a chair at home.
 	#Allowed Values: OFF, RETURN_HOME, REST_AT_HOME
 	npcNightRoutine = "RETURN_HOME"
-	#Hour to start resting, using the in-game 24-hour clock.
 	# Default: 19
 	# Range: 0 ~ 23
 	npcRestStartHour = 19
 	# Default: 30
 	# Range: 0 ~ 59
 	npcRestStartMinute = 30
-	#Hour to resume normal activities. Matching start and end times disable this schedule.
 	# Default: 4
 	# Range: 0 ~ 23
 	npcRestEndHour = 4
 	# Default: 30
 	# Range: 0 ~ 59
 	npcRestEndMinute = 30
-	#Lower duration of a short chair rest, in real seconds at 20 TPS. Reversed bounds are sorted.
 	# Default: 12
 	# Range: 1 ~ 300
 	npcDaytimeRestMinSeconds = 12
-	#Upper duration of a short chair rest, in real seconds at 20 TPS.
 	# Default: 20
 	# Range: 1 ~ 300
 	npcDaytimeRestMaxSeconds = 20
 
 [Enemies]
-	#Enable the existing enemy faction friendly-fire protection. Does not change enemy targeting.
 	preventEnemyFriendlyFire = true
-	#Prevent enemies from hurting passive creatures (animals, water animals and ambient creatures). Players, villagers, NPCs, summons and environmental damage are unaffected.
 	preventEnemyHurtingPassiveMobs = false
 
 	[Enemies.Attributes]
 		allowsVanillaEntitiesToPerformStageAttributes = false
-		#Apply these multipliers to vanilla and other mods' hostile mobs as well. Otherwise only Confluence enemies are affected. Bosses, summons and friendly creatures are excluded.
 		enhanceAllMonster = false
-		#Maximum health multiplier. Does not refill wounded enemies when reloaded.
 		# Default: 1.0
 		# Range: 0.0625 ~ 100.0
 		monsterAttributesMultiplierHealth = 1.0
-		#Attack damage attribute multiplier. Projectiles derived from that attribute inherit it once; independently configured projectile damage is unchanged.
 		# Default: 1.0
 		# Range: 0.0625 ~ 100.0
 		monsterAttributesMultiplierDamage = 1.0
-		#Armor multiplier. Multiplication cannot give armor to an enemy whose armor is zero.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		monsterAttributesMultiplierArmor = 1.0
-		#Armor toughness multiplier. Zero toughness remains zero.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		monsterAttributesMultiplierArmorToughness = 1.0
-		#Movement speed attribute multiplier; does not alter AI movement implemented with fixed velocities.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		monsterAttributesMultiplierMovementSpeed = 1.0
-		#Flying speed attribute multiplier; only affects enemies that use this attribute.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		monsterAttributesMultiplierFlyingSpeed = 1.0
-		#Knockback resistance multiplier, clamped by the attribute's own allowed range.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		monsterAttributesMultiplierKnockbackResistance = 1.0
-		#Follow range attribute multiplier; existing line-of-sight and AI-specific range checks still apply.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		monsterAttributesMultiplierFollowRange = 1.0
 
 	[Boss.Attributes]
-		#Maximum health multiplier for Confluence bosses. Reloading does not heal existing bosses.
 		# Default: 1.0
 		# Range: 0.0625 ~ 10.0
 		bossAttributesMultiplierHealth = 1.0
-		#Damage multiplier for Confluence bosses, including contact attacks and projectiles attributed to the boss. Applied once before damage reduction.
 		# Default: 1.0
 		# Range: 0.0625 ~ 10.0
 		bossAttributesMultiplierDamage = 1.0
-		#Armor multiplier. Zero armor remains zero.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		bossAttributesMultiplierArmor = 1.0
-		#Armor toughness multiplier. Zero toughness remains zero.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		bossAttributesMultiplierArmorToughness = 1.0
-		#Movement speed attribute multiplier; fixed AI velocities are unchanged.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		bossAttributesMultiplierMovementSpeed = 1.0
-		#Flying speed attribute multiplier; only affects bosses that use this attribute.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		bossAttributesMultiplierFlyingSpeed = 1.0
-		#Knockback resistance multiplier, clamped by the attribute's allowed range.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		bossAttributesMultiplierKnockbackResistance = 1.0
-		#Follow range attribute multiplier; line-of-sight and AI-specific range checks still apply.
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
 		bossAttributesMultiplierFollowRange = 1.0
 
 	[Boss.Behavior]
-		#Enable additional boss behaviors from special world seeds. Does not change difficulty scaling.
 		specialSeedBossBehaviors = true
 		allowFleshBossesOutsideUnderworld = false
 		bossClearWhenNoTarget = true
@@ -298,6 +261,7 @@
 	[Boss.Spawning]
 		eyeOfCthulhuNatureSpawning = true
 		deerclopsNatureSpawning = true
+		mechNatureSpawning = true
 
 [Weather]
 	doWind = true
@@ -322,14 +286,13 @@
 		terraStyleLightningBoltNoFire = true
 
 [WorldRules]
-	#Allow explosions and terrain contamination when starting a machine with mixed solutions.
 	environmentalMachineMixedExplosion = true
 	instantlyHardmodeConversion = false
-	#Maintained square side length in chunks. Independent of the Terraformer.
 	# Default: 3
 	# Range: 1 ~ 20
 	clentaminatorRangeChunks = 3
-	#Maintained square side length in chunks. Independent of the Clentaminator.
 	# Default: 5
 	# Range: 1 ~ 20
 	terraformerRangeChunks = 5
+	wrappedCrimsonHeart = false
+	drunkWorldRaiseSurface = true

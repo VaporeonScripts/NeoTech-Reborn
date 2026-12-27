@@ -1,0 +1,106 @@
+# Answer resource lookups outside of Java packages (mixin refmaps, service files) from an index of each mod jar instead of asking every jar.
+indexed_module_resources = true
+# Undo things other mods do that slow loading down without changing the result: Silicium's linking of BooleanOp's lambdas (called for every cell of every voxel shape merge) gets the JDK's lambdas back (needs class_cache); TACZ reads every cube of its gun models with Gson instances it creates for that cube, which then work out their reflective adapters again each time (the first instances are reused); Silicium works out which of ExtraSounds' sounds are the same on the registration thread (done aside).
+mod_runtime_fixes = true
+# Read mod jars through memory-mapped, lock-free channels and skip the per-entry local header reads of the JDK zip file system.
+zip_tuning = true
+# Open the jars nested in mods ahead of time on all cores, use each one once, and close the copies of the same libraries FML does not select (it keeps all of them open, with their contents in memory).
+parallel_jar_in_jar = true
+# Wall blocks: compute the shapes of all side combinations once per set of dimensions instead of once per wall block (every wall block joins the same voxel shapes in its constructor).
+shared_block_shapes = true
+# Make Registrate (the registration library of Create and many other mods) safe to fill from several threads: its tables synchronized, and the name and creative tab a mod sets for its next entries kept per thread (also Create's own tab and tooltips). Mods are constructed in parallel, and a mod building on another one can fill that one's registrate from its own thread.
+thread_safe_registrate = true
+# Drop log messages at levels no configured log output writes (NeoForge's logging setup creates and queues every TRACE message of every mod, e.g. one per mod for every event, only to discard it on the logging thread). Nothing that would reach a log file or the console is lost.
+drop_unwritten_log_events = true
+# LibJF: answer its supertype lookups from FML's scan instead of reading and transforming every supertype of every class it patches.
+libjf_supertype_index = true
+# Read and parse language files on all cores instead of one after another on the render thread.
+parallel_language_files = true
+# Also keep classes that mixins change (only when every Mixin extension and config plugin involved is known to have no other effects).
+class_cache_mixin = true
+# Open the jars of the mods folder on all cores during mod discovery (FML opens them one after another, each inside one global lock), and hand them to FML in its own order.
+parallel_mod_discovery = true
+# When FML's early window has ended because it read FML's config while FML was loading that a second time (the game would crash when it takes the window over), set it up once more.
+early_window_repair = true
+# While the game loads, raise the amount of class data after which HotSpot looks for classes to unload (21 MB at first) to 1 GB: loading the classes of a large pack meets it a dozen times, each with pauses and a marking of the whole heap. Not done if the JVM's arguments set it, or on a JVM that does not look as expected.
+large_metaspace_threshold = true
+# Combine the property values of blocks with plain loops instead of nested streams that copy a list for every combination.
+fast_state_definitions = true
+# Join voxel shapes with plain loops over bits instead of a callback for every cell of the result (mods build their blocks' shapes while they are constructed and registered).
+fast_shape_joins = true
+# Memoize Mixin's opcode name lookup, which otherwise reflects over all of ASM's opcode constants for every instruction it processes.
+mixin_internals_patch = true
+# Read the mixin classes and their target classes on all cores while Mixin prepares its configs, instead of one after another on the main thread.
+prefetch_mixin_classes = true
+# Keep a per-jar scan cache under <gameDir>/.argentum/scan (a changed jar only rebuilds its own entry).
+scan_cache = true
+# Skip the Mixin transformer (and its global lock) for classes that no loaded mixin config targets.
+mixin_gate = true
+# Do other mods' whole-registry model work once instead of once per event or listener: ModernFix's model location index (built for two events), Puzzles Lib's set of top-level model locations.
+shared_mod_model_work = true
+# Run the per-block-state work some mods do on the main thread during the resource reload on all cores (MoreCulling 1.0.10, Sophisticated Backpacks, Resourceful Lib 3.0.x).
+parallel_mod_reload_hooks = true
+# Answer resource listings of zip resource packs from a sorted index instead of walking every zip entry for every query.
+indexed_zip_packs = true
+# Make the mip levels of an atlas's sprites on all cores instead of one sprite after another in one task.
+parallel_mip_levels = true
+# While the game loads, run the few threads everything else waits for (main, bootstrap, registration) at the operating system's highest thread priority, and threads of a low priority at the normal one (starved of processor time they hold up the JVM whenever it has to stop all threads for a moment); afterwards at their own again.
+boost_startup_threads = true
+# On the client, print log output to the console without setting up an interactive terminal (nothing reads console input on the client). When a launcher pipes the game's output, setting one up starts external processes to probe the console: about 1.5 s on the main thread. The console shows the same lines, without colors.
+plain_client_console = true
+# Keep the result of transforming each class under <gameDir>/.argentum/classes and reuse it while the class, and everything that decided its transformation, is unchanged.
+class_cache = true
+# Show the main menu as soon as startup loading is done, instead of holding the loading screen for a second and fading it out over another.
+skip_loading_fade = true
+# Build Minecraft's data fixers and preload the crash report classes on their own threads while the game bootstraps, instead of on the main thread before it.
+parallel_bootstrap_work = true
+# Skip the per-class ASM parse of NeoForge's RuntimeDistCleaner for classes known to carry no @OnlyIn annotation.
+dist_cleaner_gate = true
+# NeoForge's event bus: look listener caches up in a concurrent map instead of a copy that is rebuilt after every newly registered listener (quadratic in the number of listeners).
+event_bus_patch = true
+# Diagnostics: do not skip anything, but check every class that would have been skipped and log mismatches.
+verify = false
+# Record startup phases and class pipeline counters; written to logs/argentum-startup.txt.
+startup_timeline = true
+# Skip work of other mods that provably has no effect: DragonLib's pass over every baked model when nothing listens to it (with ModernFix's dynamic resources it bakes every model up front, one at a time); Ballistix's startup blast cache warm-up when its explosion cache is off (the results are thrown away); TACZ's backup and re-copy of a gun pack folder that still holds exactly its last copy from the same jar; JourneyMap's extraction of theme files that are already there with the same content.
+skip_noop_mod_work = true
+# Loader components of other mods: Crash Assistant starts its helper process on its own thread instead of holding up the launch; Sinytra Connector does not open every NeoForge mod again to see that it is not a Fabric mod; Jasione leaves an enum's own class alone (two threads using such an enum for the first time could wait for each other forever).
+mod_service_fixes = true
+# While the game loads, keep HotSpot from adding optimizing compiler threads, and until mods are constructed let it compile more lightly: the launch and the construction of mods run much code a little on all cores, where those threads and the bookkeeping for them cost more than they gain. Not done if the JVM's arguments choose compilers, or on a JVM that does not look as expected.
+light_jit_while_loading = true
+# With ModernFix's dynamic resources: read and parse the additional models mods register on all cores instead of one after another on the model loading thread.
+parallel_model_parsing = true
+# Read all jars once in the background at startup so that a cold start from a hard disk does not wait for thousands of seeks; stops by itself on cached or fast storage.
+prefetch_jars = true
+# Scan mod jars in one pass directly from the zip central directory instead of walking the union file system.
+fast_scan = true
+# Compute the caches of Minecraft's own block states (done once while the game bootstraps) on all cores, right after the blocks are created.
+parallel_vanilla_block_caches = true
+# Look up the access transformer entries for a class in an index instead of scanning every entry of every mod for each class.
+indexed_access_transformers = true
+# Parse mods.toml files, access transformers and the jar manifests Mixin asks for on other cores, when the jars are opened; FML and Mixin parse them one after another on the main thread (each mods.toml twice).
+parallel_mod_metadata = true
+# Do per-block-state work of other mods when its result is first read instead of for every block state at startup: MoreCulling's face culling shapes (1.0.9 and 1.0.10, with ModernFix's dynamic resources).
+deferred_mod_work = true
+# Drippy Loading Screen: use the fonts the game is already loading instead of loading them all a second time on the main thread. FancyMenu: decode all pre-loaded resources at once instead of one after another on the main thread.
+loading_screen_mod_fixes = true
+# List resources by file name ending (models, block states, textures, JSON data) on all cores, one namespace per task, and build the sorted result at once, instead of one namespace after another on one thread.
+parallel_resource_listing = true
+# Read and parse mixin configs and refmaps, and work out the members of the classes mixins target, on other cores; Mixin does it on the main thread, searching every mod for each file.
+parallel_mixin_metadata = true
+# Which revision of Argentum's defaults this file was brought up to. Do not change.
+config_revision = 1
+# Resolve the module graph of the game layer directly instead of through the JDK resolver, whose cost grows with the cube of the number of mod jars.
+fast_module_resolution = true
+# Merge each access transformer file into the entries it touches instead of copying and re-validating all entries loaded so far for every file (quadratic in the number of files).
+batched_access_transformers = true
+# Start opening the mods folder's jars and reading the class cache as soon as FML has found its service jars, while it is still creating the loading window and its services.
+early_start = true
+# Construct and set up a mod after the mods it declares as dependencies without an order (mods are loaded in parallel; some use the mods they build on in their constructor while those are still being constructed). Off by default since thread_safe_registrate covers the case that was seen (Create Aeronautics and Create); turn on if a pack loses registry entries during mod construction.
+ordered_dependents = false
+# Compute the block state caches (shapes, light, face sturdiness) of all blocks on all cores when the block registry is frozen.
+parallel_blockstate_cache = true
+# Load the classes a previous launch needed on idle cores ahead of time (without initializing them), so that the threads that need them do not wait.
+preload_classes = true
+# Answer resource listings of mods' resource packs (one per mod jar) from a list of each jar's files under assets/ and data/, instead of walking the jar's directory tree through its union file system for every listing.
+indexed_mod_packs = true

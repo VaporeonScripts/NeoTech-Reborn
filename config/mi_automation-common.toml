@@ -1,0 +1,22 @@
+[io_hatches]
+	#When true, an I/O hatch only takes the roles the multiblock position allows: on a spot that only
+	#accepts input hatches (e.g. the bottom of the Distillation Tower) it is an input hatch only, and on a
+	#spot that only accepts output hatches (Distillation Tower layers) it is an output hatch only.
+	#When false, an I/O hatch is always input AND output wherever any item/fluid hatch is allowed.
+	strictRoles = true
+
+[side_config]
+	#Enables per-side item/fluid/energy configuration and auto-eject for MI single-block machines.
+	#When disabled, every machine behaves exactly like vanilla MI (stored settings are kept).
+	enabled = true
+	#Ticks between two auto-eject attempts of a machine (1 = every tick, like MI's own auto-extract).
+	# Default: 1
+	# Range: 1 ~ 100
+	autoEjectInterval = 1
+
+[recipes]
+	#When the items in an MI machine match two recipes and one of them uses everything the other uses
+	#and more (e.g. the mixer holding stainless steel inputs, which also contain invar's iron + nickel),
+	#run the bigger recipe instead of stopping with "The inputs match more than one possible recipe".
+	#Recipes that only partly overlap still stop, exactly like MI.
+	preferMostSpecificRecipe = true

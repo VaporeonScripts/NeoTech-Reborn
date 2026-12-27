@@ -12,6 +12,8 @@
 	#Add Gaussian blur effect to GUI background when opened.
 	#Disable this if you run into a problem or are on low-end PCs
 	blurEffect = true
+	#Whether to add blur effect to GUI screens that have a background and do not originate from Modern UI.
+	additionalBlurEffect = false
 	#Whether to replace Vanilla 3-pass box blur with Modern UI Gaussian blur.
 	#This gives you better quality and performance, recommend setting this to true.
 	overrideVanillaBlur = true
@@ -22,8 +24,6 @@
 	blurRadius = 0
 	#A list of GUI screen superclasses that won't activate blur effect when opened.
 	blurBlacklist = ["net.minecraft.client.gui.screens.ChatScreen"]
-	#(Beta) Pause the game when inventory (also includes creative mode) opened.
-	inventoryPause = false
 	#Framerate limit on window inactive (out of focus or minimized), 0 = no change.
 	# Default: 30
 	# Range: 0 ~ 255
@@ -36,21 +36,20 @@
 	#Master volume multiplier on window inactive (out of focus or minimized), 1 = no change.
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	masterVolumeInactive = 0.6000000238418579
+	masterVolumeInactive = 0.6
 	#Master volume multiplier on window minimized, 1 = same as master volume inactive.
 	#This value will be no greater than master volume inactive.
 	# Default: 0.25
 	# Range: 0.0 ~ 1.0
 	masterVolumeMinimized = 0.35
-	#Whether to add blur effect to GUI screens that have a background and do not originate from Modern UI.
-	additionalBlurEffect = false
-	#Apply the inactive-window volume multiplier to the global listener, including Modern UI music.
-	globalVolumeControl = false
 
 #Tooltip Config
 [tooltip]
-	#Whether to enable Modern UI enhanced tooltip, or back to vanilla default.
-	enable = false
+	#The tooltip appearance when Modern UI enhanced tooltip is enabled.
+	#VANILLA: Vanilla appearance and rendering.
+	#MODERN: Modern UI's own look and rendering optimizations.
+	#Allowed Values: VANILLA, MODERN
+	style = "VANILLA"
 	#Whether to use rounded tooltip shapes, or to use vanilla style.
 	roundedShape = true
 	#True to center the tooltip title if rendering an item's tooltip.
@@ -65,7 +64,7 @@
 	#Can be one to four values representing top left, top right, bottom right and bottom left color.
 	#Multiple values produce a gradient effect, whereas one value produces a solid color.
 	#If less than 4 are provided, repeat the last value.
-	colorFill = ["#A6000000"]
+	colorFill = ["#E6000000"]
 	#The tooltip border color in #RRGGBB or #AARRGGBB format. Default: #F0AADCF0, #F0DAD0F4, #F0FFC3F7 and #F0DAD0F4
 	#Can be one to four values representing top left, top right, bottom right and bottom left color.
 	#Multiple values produce a gradient effect, whereas one value produces a solid color.
@@ -101,30 +100,15 @@
 
 #General Config
 [general]
-	#Play a sound effect when the game is loaded.
-	ding = false
-	#Press 'C' key (by default) to zoom 4x, the same as OptiFine's.
-	#This is auto disabled when OptiFine is installed.
-	zoom = false
-	#Control the window mode, normal mode does nothing.
-	#Allowed Values: NORMAL, FULLSCREEN, FULLSCREEN_BORDERLESS, MAXIMIZED, MAXIMIZED_BORDERLESS, WINDOWED, WINDOWED_BORDERLESS
-	windowMode = "NORMAL"
-	#Whether to replace vanilla GUI scale button to slider with tips.
-	useNewGuiScale = true
 	#Remove telemetry event of client behaviors.
 	removeTelemetry = false
 	#Allow Slack or Discord shortcodes to replace Unicode Emoji Sequences in chat.
 	emojiShortcodes = true
-	#Specify a sound event to custom the ding sound effect.
-	#The default is "minecraft:entity.experience_orb.pickup"
-	dingSound = ""
-	#Specify a volume multiplier to the ding sound effect.
-	# Default: 0.25
-	# Range: 0.0 ~ 10.0
-	dingVolume = 0.25
 
 #View Config
 [view]
+	#Global theme and overlay.
+	theme = ["modernui:style/Theme.Material3.Dark", "modernui:style/ThemeOverlay.Material3.Dark.Rust"]
 	#Force layout direction to RTL, otherwise, the current Locale setting.
 	forceRtl = false
 	#The global font scale used with sp units.
@@ -139,6 +123,10 @@
 	# Default: 4
 	# Range: 0 ~ 1024
 	touchSlop = 4
+	#Distance a hover can wander while it is still considered "stationary" in dips.
+	# Default: 4
+	# Range: 0 ~ 1024
+	hoverSlop = 4
 	#Minimum size of the touch target for a scrollbar in dips.
 	# Default: 16
 	# Range: 0 ~ 1024
@@ -151,6 +139,10 @@
 	# Default: 8000
 	# Range: 0 ~ 32767
 	maximumFlingVelocity = 8000
+	#The coefficient of friction applied to flings/scrolls.
+	# Default: 0.014999999664723873
+	# Range: 0.001 ~ 7.389
+	scrollFriction = 0.014999999664723873
 	#Max distance in dips to overscroll for edge effects.
 	# Default: 0
 	# Range: 0 ~ 1024
@@ -167,14 +159,6 @@
 	# Default: 64.0
 	# Range: 0.0 ~ 1024.0
 	horizontalScrollFactor = 64.0
-	#Distance a hover can wander while it is still considered "stationary" in dips.
-	# Default: 4
-	# Range: 0 ~ 1024
-	hoverSlop = 4
-	#The coefficient of friction applied to flings/scrolls.
-	# Default: 0.014999999664723873
-	# Range: 0.001 ~ 7.389
-	scrollFriction = 0.014999999664723873
 	#The duration in milliseconds before a hover event causes a tooltip to be shown.
 	# Default: 500
 	# Range: 0 ~ 1200
@@ -183,12 +167,11 @@
 	# Default: 30000
 	# Range: 3000 ~ 120000
 	hoverTooltipHideTimeout = 30000
-	#Global theme and overlay.
-	theme = ["modernui:style/Theme.Material3.Dark", "modernui:style/ThemeOverlay.Material3.Dark.Rust"]
 
 #Font Config
 [font]
-	#The first font family to use. See fallbackFontFamilyList
+	#The first font family to use. See fallbackFontFamilyList.
+	#The special value "minecraft:default" uses Minecraft's built-in fonts (bitmap providers and unifont).
 	firstFontFamily = "Inter Frozen Medium"
 	#A set of fallback font families to determine the typeface to use.
 	#The order is first > fallbacks. TrueType & OpenType are supported.
@@ -199,26 +182,25 @@
 	#1) OS builtin fonts.
 	#2) Font files in fontRegistrationList.
 	#3) Font files in '/resourcepacks' directory.
-	#4) Font files under 'modernui:font' in resource packs.
 	#Note that for TTC/OTC font, you should register it and select one of font families.
 	#Otherwise, only the first font family from the TrueType/OpenType Collection will be used.
 	#This is only read once when the game is loaded, you can reload via in-game GUI.
-	fallbackFontFamilyList = ["Inter Frozen Medium", "Noto Sans", "Segoe UI Variable", "Segoe UI", "San Francisco", "Open Sans", "SimHei", "STHeiti", "Segoe UI Symbol", "mui-i18n-compat"]
+	fallbackFontFamilyList = ["Inter Frozen Medium", "Noto Sans", "Segoe UI Variable", "Segoe UI", "San Francisco", "Open Sans", "SimHei", "STHeiti", "Segoe UI Symbol"]
 	#A set of additional font files (or directories) to register.
 	#For TrueType/OpenType Collections, all contained font families will be registered.
 	#Registered fonts can be referenced in Modern UI and Minecraft (Modern Text Engine).
 	#For example, "E:/Fonts" means all font files in that directory will be registered.
 	#System requires random access to these files, you should not remove them while running.
 	#This is only read once when the game is loaded, i.e. registration.
-	fontRegistrationList = []
+	fontRegistrationList = ["config/ModernUI/fonts/"]
 	#Whether to use Google Noto Color Emoji, otherwise grayscale emoji (faster).
-	#See Unicode 15.0 specification for details on how this affects text layout.
 	useColorEmoji = false
+	#Whether to allow resource packs to provide emoji through vanilla font definitions.
+	#When enabled, emoji from resource packs take priority over Modern UI's built-in emoji.
+	allowResourcePackEmoji = false
+	#Whether to allow resource packs to change fonts through vanilla font definitions.
+	#Only applies when the Minecraft font is selected as the first font.
+	allowResourcePackFont = false
 	#When enabled, text layout uses fractional metrics with no font hinting and applies sub-pixel positioning.
 	#When disabled, text layout uses integer metrics with full font hinting.
 	linearMetrics = true
-	#MiSans edition: nine weight presets from thin (100) to heavy (900).
-	#Preset numbers are not the fonts' original OS/2 weight values.
-	# Default: 400
-	# Range: 100 ~ 900
-	fontWeight = 400

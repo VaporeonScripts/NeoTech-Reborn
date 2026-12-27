@@ -1,0 +1,8 @@
+[models]
+	#Bake block/item models on all cores instead of one background thread.
+	#Disable if a mod's custom model loader is not thread-safe.
+	parallel_model_baking = true
+	#Parse block state definitions and load item models on all cores instead of one background thread.
+	parallel_model_loading = true
+	#Load the dependencies and resolve the parents of a model shared by many block states once, not once per state.
+	shared_model_work_once = true

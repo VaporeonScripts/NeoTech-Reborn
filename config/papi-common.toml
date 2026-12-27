@@ -338,6 +338,11 @@
 			#that does not keep one.
 			repointPlayerCacheOnRespawn = true
 
+		[leakFixes.mods.yungsBetterCaves]
+			#YUNG's Better Caves: cap the liquid data it caches for every generated chunk and never drops.
+			#Evicted chunks are recalculated the same way if they are needed again. Turning this off needs a restart.
+			boundLiquidCache = true
+
 	[leakTools.commands]
 		#Enable /papi leak commands for quick memory/leak diagnostics.
 		enabled = true
