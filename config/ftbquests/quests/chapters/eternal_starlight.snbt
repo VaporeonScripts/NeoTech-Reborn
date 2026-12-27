@@ -16,7 +16,7 @@
 		x: 8.0d
 		y: -10.78d
 	}]
-	order_index: 3
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -2391,6 +2391,303 @@
 			}]
 			x: 10.0d
 			y: 6.4d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:blue_starlight_crystal_shard"
+			}
+			id: "01A87F37D31238D4"
+			rewards: [{
+				id: "70F8BEDE1F496974"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "50C9A8D4D230AD3F"
+					item: { count: 1, id: "eternal_starlight:blue_starlight_crystal_shard" }
+					type: "item"
+				}
+				{
+					id: "17493C76A0AA6DBF"
+					item: { count: 1, id: "eternal_starlight:starlight_flower" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["01A87F37D31238D4"]
+			icon: {
+				id: "eternal_starlight:grimstone"
+			}
+			id: "40D24E94E7BD92E1"
+			rewards: [{
+				id: "7A9F388D2435E706"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2705A66FCBC8D3F1"
+					item: { count: 1, id: "eternal_starlight:grimstone" }
+					type: "item"
+				}
+				{
+					id: "1B9ABDC89B1FCD05"
+					item: { count: 1, id: "eternal_starlight:dimslag" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["40D24E94E7BD92E1"]
+			icon: {
+				id: "eternal_starlight:golem_steel_nugget"
+			}
+			id: "24FF68360ECC984D"
+			rewards: [{
+				id: "2441289FCFB90109"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "41097E999576D1C2"
+					item: { count: 1, id: "eternal_starlight:golem_steel_nugget" }
+					type: "item"
+				}
+				{
+					id: "023DCAFD996D21BD"
+					item: { count: 1, id: "eternal_starlight:oxidized_golem_steel_nugget" }
+					type: "item"
+				}
+				{
+					id: "27774805DE25666E"
+					item: { count: 1, id: "eternal_starlight:oxidized_golem_steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["24FF68360ECC984D"]
+			icon: {
+				id: "eternal_starlight:unrealium_ingot"
+			}
+			id: "4994C192322A70B4"
+			rewards: [
+				{
+					id: "66C20712149D95E6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5E0FA27C5698AAAF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "195E886C8E8CF182"
+					item: { count: 1, id: "eternal_starlight:unrealium_ingot" }
+					type: "item"
+				}
+				{
+					id: "04CA9BBB298AD9F0"
+					item: { count: 1, id: "eternal_starlight:unrealium_crossbow" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:dagger_of_hunger"
+			}
+			id: "4F1C48311A3EC831"
+			rewards: [{
+				id: "0B8B71F9A0589994"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2873891D538129C2"
+					item: { count: 1, id: "eternal_starlight:dagger_of_hunger" }
+					type: "item"
+				}
+				{
+					id: "70861B60F2235B6B"
+					item: { count: 1, id: "eternal_starlight:crescent_pendant" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 12.1d
+		}
+		{
+			dependencies: ["4F1C48311A3EC831"]
+			icon: {
+				id: "eternal_starlight:etheric_eye"
+			}
+			id: "0655E06B69D3DCCE"
+			rewards: [{
+				id: "1614627E50639187"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "0BC6BBCBDEDF026C"
+					item: { count: 1, id: "eternal_starlight:etheric_eye" }
+					type: "item"
+				}
+				{
+					id: "33DF42618969F297"
+					item: { count: 1, id: "eternal_starlight:soul_dew" }
+					type: "item"
+				}
+				{
+					id: "38C9D1585E56F841"
+					item: { count: 1, id: "eternal_starlight:starcore" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 12.1d
+		}
+		{
+			dependencies: ["0655E06B69D3DCCE"]
+			icon: {
+				id: "eternal_starlight:rookfish_air_sac"
+			}
+			id: "1633DE0107F16185"
+			rewards: [{
+				id: "54F87C8ACA02D7E4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "71306B05323BC762"
+					item: { count: 1, id: "eternal_starlight:rookfish_air_sac" }
+					type: "item"
+				}
+				{
+					id: "76483645ED803B37"
+					item: { count: 1, id: "eternal_starlight:saltpeter_matchbox" }
+					type: "item"
+				}
+				{
+					id: "731F0F78A7F50A89"
+					item: { count: 1, id: "eternal_starlight:frozen_tube" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 12.1d
+		}
+		{
+			dependencies: ["1633DE0107F16185"]
+			id: "00A3D5D61672D3B3"
+			rewards: [{
+				id: "3B4D951917CE3FBF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2496AF86ABBF5663"
+				item: { count: 1, id: "eternal_starlight:cooked_ratlin_meat" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 12.1d
+		}
+		{
+			icon: {
+				id: "eternal_starlight:creteor_spawn_egg"
+			}
+			id: "23E8ED2FD0AD7F71"
+			rewards: [{
+				id: "7B0336229691CFB3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "eternal_starlight:creteor"
+				id: "177B209185E5F7F0"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 13.7d
+		}
+		{
+			dependencies: ["23E8ED2FD0AD7F71"]
+			icon: {
+				id: "eternal_starlight:freeze_spawn_egg"
+			}
+			id: "051587504AAE8C1D"
+			rewards: [{
+				id: "712B1263528E8F94"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "eternal_starlight:freeze"
+				id: "6301C58212BB4917"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.5d
+			y: 13.7d
+		}
+		{
+			dependencies: ["051587504AAE8C1D"]
+			icon: {
+				id: "eternal_starlight:stranghoul_spawn_egg"
+			}
+			id: "2811571711184911"
+			rewards: [{
+				id: "70F59A3CB12458AE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "eternal_starlight:stranghoul"
+				id: "5C52A4B16D3D513F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 13.7d
+		}
+		{
+			dependencies: ["2811571711184911"]
+			icon: {
+				id: "eternal_starlight:tangled_spawn_egg"
+			}
+			id: "314DFD17E4295DA1"
+			rewards: [{
+				id: "3E4262A5BAAC36C3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "eternal_starlight:tangled"
+				id: "13A752449F357AF2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 13.7d
 		}
 	]
 }

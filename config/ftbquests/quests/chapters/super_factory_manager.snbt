@@ -1,0 +1,206 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "super_factory_manager"
+	group: "10788EC10FFABF2A"
+	icon: {
+		id: "sfm:manager"
+	}
+	id: "03D59D1E57A8C507"
+	images: [{
+		height: 7.4d
+		id: "7053CFFD28B44105"
+		image: "neotechreborn:textures/quests/super_factory_manager_title.png"
+		rotation: 0.0d
+		width: 13.8d
+		x: 2.8d
+		y: -6.8d
+	}]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "sfm:manager"
+			}
+			id: "67B5484FBF732BD0"
+			rewards: [{
+				id: "17BC0C41F7723E56"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "48FB77246DB6898E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6D9C2D58A42CA17F"
+			rewards: [{
+				id: "3FD704A7FB6F2A83"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5471060347733575"
+				item: { count: 1, id: "sfm:manager" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -1.7d
+		}
+		{
+			dependencies: ["6D9C2D58A42CA17F"]
+			id: "3AA9E34D57FD15C5"
+			rewards: [{
+				id: "2FF665828BCF5EF6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "70C5042744760F21"
+				item: { count: 1, id: "sfm:disk" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -1.7d
+		}
+		{
+			dependencies: ["3AA9E34D57FD15C5"]
+			id: "0B5E30CA17FB5028"
+			rewards: [{
+				id: "35AEDA8F15B064B5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "38F3AA9EAAC5012F"
+				item: { count: 1, id: "sfm:labelgun" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -1.7d
+		}
+		{
+			dependencies: ["0B5E30CA17FB5028"]
+			id: "7E09598AAB6BCBE7"
+			rewards: [{
+				id: "729D4C68D2C163DA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "37DF960CDB64F1B5"
+				item: { count: 1, id: "sfm:network_tool" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -1.7d
+		}
+		{
+			dependencies: ["7E09598AAB6BCBE7"]
+			id: "1AF15403009CBABF"
+			rewards: [
+				{
+					id: "79AA1BC50C495925"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0B2A651E66F04C5B"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "582D58FF4DFFD4DE"
+				item: { count: 1, id: "sfm:printing_press" }
+				type: "item"
+			}]
+			x: 8.6d
+			y: -1.7d
+		}
+		{
+			id: "6F5E74B6DE0B0A43"
+			rewards: [{
+				id: "0ED3761305819C71"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "50AF287BD11475BE"
+				item: { count: 1, id: "sfm:cable" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F5E74B6DE0B0A43"]
+			id: "7286ACF081A034D0"
+			rewards: [{
+				id: "7F5654019A6B6B50"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "65AD5221DBEE3C38"
+				item: { count: 1, id: "sfm:tough_cable" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7286ACF081A034D0"]
+			id: "7D0EE0BEC6338A2A"
+			rewards: [{
+				id: "42EC27DB855A8664"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "43307248A8A97617"
+				item: { count: 1, id: "sfm:fancy_cable" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D0EE0BEC6338A2A"]
+			id: "2D3C7A3546B6F83E"
+			rewards: [{
+				id: "382F27B3F99D91A7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "33B37D53E3C454DC"
+				item: { count: 1, id: "sfm:tunnelled_manager" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: 0.0d
+		}
+		{
+			id: "26D8B98DBD881652"
+			rewards: [{
+				id: "3B58C7FFB5238008"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1336AE8D433ACCEF"
+				item: { count: 1, id: "sfm:water_tank" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 1.7d
+		}
+	]
+}

@@ -16,7 +16,7 @@
 		x: -5.5d
 		y: -10.35d
 	}]
-	order_index: 13
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
@@ -667,6 +667,106 @@
 			]
 			x: 12.0d
 			y: 0.0d
+		}
+		{
+			id: "70E9E6A2088513A5"
+			rewards: [{
+				id: "19591C38BC15AEC3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "37FD48B76C93F462"
+				item: { count: 1, id: "create_new_age:thorium_ore" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			id: "31B8BBBE1B1B08FC"
+			rewards: [{
+				id: "2BA42FB898BF5341"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4961BCA5447AA222"
+				item: { count: 1, id: "create_new_age:blank_circuit" }
+				type: "item"
+			}]
+			x: -17.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["31B8BBBE1B1B08FC"]
+			id: "124C525E6914E444"
+			rewards: [{
+				id: "684D65747CCA9242"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "024E03652A713009"
+				item: { count: 1, id: "create_new_age:copper_circuit" }
+				type: "item"
+			}]
+			x: -19.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["28D55D1FE6506426"]
+			id: "7EFD2DF5589FE951"
+			rewards: [
+				{
+					id: "0723426392D74F06"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1352AC6CB25F2C41"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "65420AB640DA35DC"
+				item: { count: 1, id: "create_new_age:basic_motor_extension" }
+				type: "item"
+			}]
+			x: -20.5d
+			y: 1.0d
+		}
+		{
+			id: "1741A1929C9CCC84"
+			rewards: [{
+				id: "5CCFB01345EB1AE8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "47F826183625C000"
+				item: { count: 1, id: "create_new_age:reinforced_motor" }
+				type: "item"
+			}]
+			x: -22.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1741A1929C9CCC84"]
+			id: "6BF8B656D3DF84EC"
+			rewards: [{
+				id: "7E71CF7DBFF8C53B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "350755C6FAC0C473"
+				item: { count: 1, id: "create_new_age:advanced_motor_extension" }
+				type: "item"
+			}]
+			x: -24.0d
+			y: 3.0d
 		}
 	]
 }

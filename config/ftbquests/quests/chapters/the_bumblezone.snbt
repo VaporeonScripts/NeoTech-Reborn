@@ -16,7 +16,7 @@
 		x: -10.0d
 		y: -15.69d
 	}]
-	order_index: 6
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
@@ -2036,6 +2036,116 @@
 			}]
 			x: 20.0d
 			y: -14.4d
+		}
+		{
+			icon: {
+				id: "the_bumblezone:stingless_bee_helmet_1"
+			}
+			id: "76517E9E6C047620"
+			rewards: [{
+				id: "2C6DFA407EA0FD4F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "026BE527F1B592F4"
+					item: { count: 1, id: "the_bumblezone:stingless_bee_helmet_1" }
+					type: "item"
+				}
+				{
+					id: "631EE3FAAE185E35"
+					item: { count: 1, id: "the_bumblezone:stingless_bee_helmet_2" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["76517E9E6C047620"]
+			icon: {
+				id: "the_bumblezone:bumble_bee_chestplate_1"
+			}
+			id: "36D66E27BECF09CB"
+			rewards: [{
+				id: "4AB90FB5D01E426C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "415AC9C6F803ADF6"
+					item: { count: 1, id: "the_bumblezone:bumble_bee_chestplate_1" }
+					type: "item"
+				}
+				{
+					id: "0808E593B0CC0164"
+					item: { count: 1, id: "the_bumblezone:bumble_bee_chestplate_2" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["36D66E27BECF09CB"]
+			icon: {
+				id: "the_bumblezone:honey_bee_leggings_1"
+			}
+			id: "6117B82BE3FD342B"
+			rewards: [{
+				id: "0939D2B89F4E3E56"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "695C25D101A726DA"
+					item: { count: 1, id: "the_bumblezone:honey_bee_leggings_1" }
+					type: "item"
+				}
+				{
+					id: "5D71BE8603E9B399"
+					item: { count: 1, id: "the_bumblezone:honey_bee_leggings_2" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["6117B82BE3FD342B"]
+			icon: {
+				id: "the_bumblezone:carpenter_bee_boots_1"
+			}
+			id: "45B3F2D88ECFE776"
+			rewards: [
+				{
+					id: "656ECF60E01F79F0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14548858403858BD"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3351AAB041D010BF"
+					item: { count: 1, id: "the_bumblezone:carpenter_bee_boots_1" }
+					type: "item"
+				}
+				{
+					id: "40DFFC982E6349C8"
+					item: { count: 1, id: "the_bumblezone:carpenter_bee_boots_2" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 17.0d
 		}
 	]
 }

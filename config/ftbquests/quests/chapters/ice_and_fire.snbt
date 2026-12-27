@@ -16,7 +16,7 @@
 		x: 3.35d
 		y: -8.9d
 	}]
-	order_index: 2
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -3020,6 +3020,327 @@
 			]
 			x: -3.0d
 			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "3969CAAD2EECC588"
+			rewards: [{
+				id: "2D77DD9382797A78"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					entity: "iceandfire:fire_dragon"
+					id: "1855371E04BB8FFD"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:ice_dragon"
+					id: "6B001FAC78B26166"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:lightning_dragon"
+					id: "7EEB597EA3E7B709"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -2.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["3969CAAD2EECC588"]
+			icon: {
+				id: "iceandfire:dragonbone_sword"
+			}
+			id: "7192390B4E44246D"
+			rewards: [{
+				id: "578A82626DDBD869"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "278D9126E55AA98D"
+					item: { count: 1, id: "iceandfire:dragonbone_sword" }
+					type: "item"
+				}
+				{
+					id: "62D87C0659AB2FE5"
+					item: { count: 1, id: "iceandfire:dragonbone_bow" }
+					type: "item"
+				}
+				{
+					id: "46ACBEB7EAE56879"
+					item: { count: 1, id: "iceandfire:dragonbone_arrow" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7192390B4E44246D"]
+			icon: {
+				id: "iceandfire:dragon_bone_wall"
+			}
+			id: "7F0D55693A9A89A2"
+			rewards: [{
+				id: "100F31B20A150EA4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2BB4EEBDF031FC06"
+					item: { count: 1, id: "iceandfire:dragon_bone_wall" }
+					type: "item"
+				}
+				{
+					id: "55A4D446B2422256"
+					item: { count: 1, id: "iceandfire:chain" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "33EA52989CA00E9A"
+			rewards: [{
+				id: "50DCE0E917715C76"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "iceandfire:gorgon"
+				id: "199BA9AE6A7447C9"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 21.1d
+		}
+		{
+			dependencies: ["33EA52989CA00E9A"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "601052CE5403B2D5"
+			rewards: [{
+				id: "59D84C974CDBC611"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "iceandfire:cyclops"
+				id: "02906BF1D7F58EBA"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.5d
+			y: 21.1d
+		}
+		{
+			dependencies: ["601052CE5403B2D5"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "220666F12A9B1480"
+			rewards: [{
+				id: "24BA69B3C4200A0E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "iceandfire:hydra"
+				id: "76A8883C8DB8215E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 21.1d
+		}
+		{
+			dependencies: ["220666F12A9B1480"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "66BB93B44AD65F4C"
+			rewards: [{
+				id: "61209CA06ECBFFB6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					entity: "iceandfire:siren"
+					id: "666907FEDB8750B2"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "6E07B528B618FCD9"
+					item: { count: 1, id: "iceandfire:earplugs" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 21.1d
+		}
+		{
+			dependencies: ["66BB93B44AD65F4C"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "4B0C28654B6F6DFE"
+			rewards: [
+				{
+					id: "2045E3DF1A096B3C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6210F3BEC02FA1F1"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				entity: "iceandfire:sea_serpent"
+				id: "319C5003505DA8F2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 21.1d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "7E66D11434577699"
+			rewards: [{
+				id: "1FA3D23B7F5810B2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "iceandfire:deathworm"
+				id: "43A09409EA277728"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 22.7d
+		}
+		{
+			dependencies: ["7E66D11434577699"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "3749F47E9E1A94E3"
+			rewards: [{
+				id: "6EC974F8374285A6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "iceandfire:amphithere"
+				id: "1BBECF07ED8C0ABD"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.5d
+			y: 22.7d
+		}
+		{
+			dependencies: ["3749F47E9E1A94E3"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "50B58513277481C2"
+			rewards: [{
+				id: "749A13ABD34F89E5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "iceandfire:troll"
+				id: "3FE00605D4A69966"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 22.7d
+		}
+		{
+			dependencies: ["50B58513277481C2"]
+			icon: {
+				id: "iceandfire:ambrosia"
+			}
+			id: "2348A1233DBD8EDA"
+			rewards: [{
+				id: "3169DEEE9E66DBD2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "43E26F5479466996"
+					item: { count: 1, id: "iceandfire:ambrosia" }
+					type: "item"
+				}
+				{
+					id: "05104D12102DD649"
+					item: { count: 1, id: "iceandfire:silver_sword" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 22.7d
+		}
+		{
+			dependencies: ["2348A1233DBD8EDA"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "7637EF06DB8F5010"
+			rewards: [{
+				id: "19CC89ADD387DAC7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					entity: "iceandfire:dread_thrall"
+					id: "43AFA9B613F2FF76"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:dread_lich"
+					id: "51FB9E1D26B69B21"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "5175235776D3AA8F"
+					item: { count: 1, id: "iceandfire:dread_shard" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 22.7d
 		}
 	]
 }

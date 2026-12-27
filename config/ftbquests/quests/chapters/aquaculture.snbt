@@ -16,7 +16,7 @@
 		x: 2.0d
 		y: -10.1d
 	}]
-	order_index: 1
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -1687,6 +1687,28 @@
 			}]
 			x: -10.2d
 			y: 19.0d
+		}
+		{
+			id: "11A035BA997C7E51"
+			rewards: [
+				{
+					id: "4090502A0B5793B7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1096B0A815DEC03D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "129353A99664A22C"
+				item: { count: 1, id: "aquaculture:boulti" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.2d
 		}
 	]
 }

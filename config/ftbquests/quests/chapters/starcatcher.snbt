@@ -16,7 +16,7 @@
 		x: -2.0d
 		y: -4.5d
 	}]
-	order_index: 5
+	order_index: 25
 	quest_links: [ ]
 	quests: [
 		{
@@ -325,6 +325,2194 @@
 			}]
 			x: 6.0d
 			y: -1.6d
+		}
+		{
+			icon: {
+				id: "starcatcher:aquamarine_pike"
+			}
+			id: "731D2767D1BD6A49"
+			rewards: [{
+				id: "57D0A61188A5577B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "71824A0F35D8B5B5"
+				type: "checkmark"
+			}]
+			x: -12.75d
+			y: 4.5d
+		}
+		{
+			id: "294D0F3CD81ED45C"
+			rewards: [{
+				id: "7F75FCA7333D0FE9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "55DCCF079862705E"
+				item: { count: 1, id: "starcatcher:aquamarine_pike" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 6.5d
+		}
+		{
+			id: "204BC3C0C1637336"
+			rewards: [{
+				id: "14900FFC96DB1835"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "04F60F06AD87B3F7"
+				item: { count: 1, id: "starcatcher:blossomfish" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 6.5d
+		}
+		{
+			id: "15E224E1BC46A02B"
+			rewards: [{
+				id: "5D69F3F4A9705867"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7045F831D86E3018"
+				item: { count: 1, id: "starcatcher:crystalback_sturgeon" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 6.5d
+		}
+		{
+			id: "27F89C28273DA2B1"
+			rewards: [{
+				id: "4A0C34BD34E20D1F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "18A21295FF0167ED"
+				item: { count: 1, id: "starcatcher:deepjaw_herring" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 6.5d
+		}
+		{
+			id: "4778F023587E6782"
+			rewards: [{
+				id: "7C01DDC8528BCBFF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1C033C35518D36F9"
+				item: { count: 1, id: "starcatcher:driftfin" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 6.5d
+		}
+		{
+			id: "64478C8F46144DEE"
+			rewards: [{
+				id: "2BD118A78E903F66"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0F981CBBA654308C"
+				item: { count: 1, id: "starcatcher:drifting_bream" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 6.5d
+		}
+		{
+			id: "70C68F6C90B93CBF"
+			rewards: [{
+				id: "717C008B9E998583"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "27AAEE2F935CD0BE"
+				item: { count: 1, id: "starcatcher:dripfin" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 6.5d
+		}
+		{
+			id: "0AF632AE6401B43F"
+			rewards: [{
+				id: "67AF105CD1FFF0B5"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "56B3B632905A3D90"
+				item: { count: 1, id: "starcatcher:dusktail_snapper" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 6.5d
+		}
+		{
+			id: "6354CC716A42FDAF"
+			rewards: [{
+				id: "7E0EE1B832AAF05E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3473F58E306E59DE"
+				item: { count: 1, id: "starcatcher:frostgill_chub" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 8.0d
+		}
+		{
+			id: "6245E601188F93FD"
+			rewards: [{
+				id: "6A607F15161A1AB3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1AAC331F65A8E433"
+				item: { count: 1, id: "starcatcher:frostjaw_trout" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 8.0d
+		}
+		{
+			id: "1F7C30476DDE0FC1"
+			rewards: [{
+				id: "28B6817FD21C5A10"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "15F0C0CF883F7726"
+				item: { count: 1, id: "starcatcher:garnet_mackerel" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 8.0d
+		}
+		{
+			id: "26A038D252170BB8"
+			rewards: [{
+				id: "0164D6F45C673174"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "71C33295D2E11092"
+				item: { count: 1, id: "starcatcher:glimmergill" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 8.0d
+		}
+		{
+			id: "36764A0D0873378C"
+			rewards: [{
+				id: "5C2092D463A4A323"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3006609BC6F91BD4"
+				item: { count: 1, id: "starcatcher:gold_fan" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 8.0d
+		}
+		{
+			id: "2EFDEE429C1A7A17"
+			rewards: [{
+				id: "6FE99EF973FF9253"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1D3846EA5C75D46E"
+				item: { count: 1, id: "starcatcher:hollowbelly_darter" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 8.0d
+		}
+		{
+			id: "6AAE3F67921B6767"
+			rewards: [{
+				id: "5D0150D4A94FE161"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "72F79D6834139572"
+				item: { count: 1, id: "starcatcher:mistback_chub" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 8.0d
+		}
+		{
+			id: "6214D9D33DB90097"
+			rewards: [{
+				id: "267ACB48662C1FCB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6DE98D5A061B19E2"
+				item: { count: 1, id: "starcatcher:obidontiee" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 8.0d
+		}
+		{
+			id: "4F4658B57F843939"
+			rewards: [{
+				id: "2E933ED22EC53A41"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3ED4CDEB65FBB439"
+				item: { count: 1, id: "starcatcher:pale_carp" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 9.5d
+		}
+		{
+			id: "6A1BD552CB9B130E"
+			rewards: [{
+				id: "1615DA723FA90D75"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7F410155C2A81B24"
+				item: { count: 1, id: "starcatcher:peakdweller" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 9.5d
+		}
+		{
+			id: "7FE8558642F23EC4"
+			rewards: [{
+				id: "1A104F4A3175016F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "75E24209F372140D"
+				item: { count: 1, id: "starcatcher:phillipsfish" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 9.5d
+		}
+		{
+			id: "25F5637E708B777F"
+			rewards: [{
+				id: "3D425D948DC74685"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4CE3F1E10B437402"
+				item: { count: 1, id: "starcatcher:pink_koi" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 9.5d
+		}
+		{
+			id: "717FD9C7531CBDCB"
+			rewards: [{
+				id: "3100E0A58E60D62F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "184B34758A659242"
+				item: { count: 1, id: "starcatcher:rainfin" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 9.5d
+		}
+		{
+			id: "4FF8AA15F6BF5164"
+			rewards: [{
+				id: "558A424C0468579E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "598D68FB22F061E8"
+				item: { count: 1, id: "starcatcher:rockgill" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 9.5d
+		}
+		{
+			id: "6B160416E0CA4BBF"
+			rewards: [{
+				id: "2507ECF5E08B401E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6B9EF5DD9733D4D3"
+				item: { count: 1, id: "starcatcher:sandtail" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 9.5d
+		}
+		{
+			id: "330DB3F3D3044B91"
+			rewards: [{
+				id: "474F10A43B1E90D8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "550F13EA62FA37EF"
+				item: { count: 1, id: "starcatcher:scorchfish" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 9.5d
+		}
+		{
+			id: "42538CA6A4129D66"
+			rewards: [{
+				id: "6631F408514F472E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "19BE2FCBB90238A9"
+				item: { count: 1, id: "starcatcher:sea_bass" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: 11.0d
+		}
+		{
+			id: "50C7AED241E2E879"
+			rewards: [{
+				id: "04D7783ACF2DA643"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3E546A5BDC536984"
+				item: { count: 1, id: "starcatcher:valve" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 11.0d
+		}
+		{
+			id: "5C6A391B2BDDD678"
+			rewards: [{
+				id: "51A8810D2750215C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "50508D086C07C548"
+				item: { count: 1, id: "starcatcher:vivid_moss" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 11.0d
+		}
+		{
+			id: "571964B4A00B5BD5"
+			rewards: [{
+				id: "022EFDDD1CBFB29C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "631AC6CBBCC13902"
+				item: { count: 1, id: "starcatcher:whiteveil" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 11.0d
+		}
+		{
+			id: "2B97DBFF6B98F68D"
+			rewards: [{
+				id: "0815073E90CDA330"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "10BC90C793B4FEC0"
+				item: { count: 1, id: "starcatcher:embergill" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 11.0d
+		}
+		{
+			id: "54A517F88B755833"
+			rewards: [{
+				id: "5748F2D3B26B66F1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "574F7405544F0CF5"
+				item: { count: 1, id: "starcatcher:glowstone_seeker" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "starcatcher:black_eel"
+			}
+			id: "2CAEC32CE8F7E85D"
+			rewards: [{
+				id: "394814889343AE8C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "06511DA423152DB4"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 4.5d
+		}
+		{
+			id: "20D735035D466325"
+			rewards: [{
+				id: "752509B8523967EB"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "45D51344943F4074"
+				item: { count: 1, id: "starcatcher:black_eel" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 6.5d
+		}
+		{
+			id: "6A74D4E064839459"
+			rewards: [{
+				id: "7383C1B5E2CD91AD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "343572AD7C4B1204"
+				item: { count: 1, id: "starcatcher:coggill" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			id: "2FE43C0E5B0CF9AD"
+			rewards: [{
+				id: "3D7D65239B5596F0"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "4C2482CE6E90B3C1"
+				item: { count: 1, id: "starcatcher:cryospine" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.5d
+		}
+		{
+			id: "57A210C0CD9B497D"
+			rewards: [{
+				id: "7F7DBC8FD1198F9E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6374D225CFB01DFD"
+				item: { count: 1, id: "starcatcher:crystalback_minnow" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			id: "1CDE753043A1454F"
+			rewards: [{
+				id: "43ADEB2C7EF2BD47"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "186A0E52B8676167"
+				item: { count: 1, id: "starcatcher:crystalback_trout" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			id: "2837FC6AC82385C2"
+			rewards: [{
+				id: "1AFB223DB5176EC3"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "41839E3F12EE87F5"
+				item: { count: 1, id: "starcatcher:downfall_bream" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			id: "024D2A9CCA5D1B1C"
+			rewards: [{
+				id: "2617F86E9BAC9E83"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "380EA6BCC24A13AE"
+				item: { count: 1, id: "starcatcher:elderscale" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			id: "14FD282F569F159B"
+			rewards: [{
+				id: "77B1F09444FB0119"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "78B7762CB1DEDF58"
+				item: { count: 1, id: "starcatcher:ghostly_pike" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			id: "598C1926CCA9B295"
+			rewards: [{
+				id: "216EC4087B670927"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "64921B1DED6E04C5"
+				item: { count: 1, id: "starcatcher:icetooth_sturgeon" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 8.0d
+		}
+		{
+			id: "7EA515F2CC165935"
+			rewards: [{
+				id: "099102619CCFDE70"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "772732C5CDD76023"
+				item: { count: 1, id: "starcatcher:ironjaw_herring" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			id: "45C0999D6B8673EC"
+			rewards: [{
+				id: "22E92916569E8CB7"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "5DF5E8D56F973024"
+				item: { count: 1, id: "starcatcher:mechanical_snail" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			id: "38E891FC70B59BA6"
+			rewards: [{
+				id: "72465EB98BA6BBB6"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "7D378BC3B4C9E44B"
+				item: { count: 1, id: "starcatcher:mirage_carp" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "487DFDCB61E5E750"
+			rewards: [{
+				id: "177FD92EF8A579B3"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "666F89624B216E6F"
+				item: { count: 1, id: "starcatcher:morganite" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			id: "48F871C95D989475"
+			rewards: [{
+				id: "0638710D0DE6DAA7"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "45528CC03C1C7AA3"
+				item: { count: 1, id: "starcatcher:mossfin" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			id: "280D98694B7477C5"
+			rewards: [{
+				id: "05699538C2172D80"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6D8C45D20B55CB12"
+				item: { count: 1, id: "starcatcher:petaldrift_carp" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 8.0d
+		}
+		{
+			id: "1B0FA3E05FE6799E"
+			rewards: [{
+				id: "6F471E7E85D31BA5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "213B224FF7E85B87"
+				item: { count: 1, id: "starcatcher:pinfish" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			id: "53E1447A5E8C7569"
+			rewards: [{
+				id: "4305EC1F9241ED82"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "2C3253CD77744330"
+				item: { count: 1, id: "starcatcher:pyrotrout" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 9.5d
+		}
+		{
+			id: "3718CFC42E1B1E60"
+			rewards: [{
+				id: "57DCACDEE3041038"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "34A9DACDF615D4E2"
+				item: { count: 1, id: "starcatcher:redscaled_tuna" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			id: "6303F8452203F13A"
+			rewards: [{
+				id: "431E1099D66CECE0"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "31A7ED77BB7CA279"
+				item: { count: 1, id: "starcatcher:shadowfin" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 9.5d
+		}
+		{
+			id: "4DCC970FA6F70407"
+			rewards: [{
+				id: "3AFC1DD3D4C4ADBD"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "206A19F25A4D962E"
+				item: { count: 1, id: "starcatcher:silverfin_pike" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			id: "138C88C299FCCD31"
+			rewards: [{
+				id: "692BE83BBAEB8B6E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6CE39D6BE74D6BB7"
+				item: { count: 1, id: "starcatcher:silverveil_perch" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 9.5d
+		}
+		{
+			id: "2C837BD5E959E63A"
+			rewards: [{
+				id: "34BDBCEED23DDCDF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "09E965E6A9DEFF94"
+				item: { count: 1, id: "starcatcher:sludge_catfish" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			id: "62AD125198EE2EBC"
+			rewards: [{
+				id: "7003BECAE389B1DC"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "31D7DCD0A3335DB4"
+				item: { count: 1, id: "starcatcher:sunny_sturgeon" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.5d
+		}
+		{
+			id: "2C889D47EE5CB57A"
+			rewards: [{
+				id: "57743B139C6CAEC0"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0C05F143E6B6D2FE"
+				item: { count: 1, id: "starcatcher:yellowstone_fish" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.5d
+		}
+		{
+			id: "3B2B2AE94656E886"
+			rewards: [{
+				id: "24D7F2ACCFF74D2A"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "42A5027721471F0B"
+				item: { count: 1, id: "starcatcher:chorus_minnow" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 11.0d
+		}
+		{
+			id: "5B4700CCB36D8FDA"
+			rewards: [{
+				id: "48190B8045E0A5F6"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "358AA0C08E442FEB"
+				item: { count: 1, id: "starcatcher:dreamliner" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 11.0d
+		}
+		{
+			id: "71329344386E99BE"
+			rewards: [{
+				id: "76D09CA7F2C8A45E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "54FBBEB231A78681"
+				item: { count: 1, id: "starcatcher:end_glow" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 11.0d
+		}
+		{
+			id: "060544BD5A710C5F"
+			rewards: [{
+				id: "758E9F9F0F4BBB5A"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0752A7FACC8DDFAF"
+				item: { count: 1, id: "starcatcher:brassgill" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 11.0d
+		}
+		{
+			id: "17CA1A8CCD325FE0"
+			rewards: [{
+				id: "7615D7E38F07465B"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6246A7B2BA15DD40"
+				item: { count: 1, id: "starcatcher:magma_fish" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 11.0d
+		}
+		{
+			id: "5DEEB748FBA2FCBE"
+			rewards: [{
+				id: "28B6ACC0B052300D"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0DAA5512DE60B029"
+				item: { count: 1, id: "starcatcher:scalding_pike" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 11.0d
+		}
+		{
+			id: "0D1739FF9E2E0EEF"
+			rewards: [{
+				id: "3F5A4B8D22723A3E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6CAAD26D7464CDA4"
+				item: { count: 1, id: "starcatcher:willish" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "starcatcher:agave_bream"
+			}
+			id: "30151D8020B73526"
+			rewards: [{
+				id: "1A098CB2513180B0"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5074FACCD2954459"
+				type: "checkmark"
+			}]
+			x: 13.5d
+			y: 4.5d
+		}
+		{
+			id: "764A750449B7BB6F"
+			rewards: [{
+				id: "46081ACC5911071B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1BA438622019D95F"
+				item: { count: 1, id: "starcatcher:agave_bream" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			id: "0A3A3E9B59E30870"
+			rewards: [{
+				id: "4F0D745327D4986B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1B5B31050A4EDDFE"
+				item: { count: 1, id: "starcatcher:blue_crystal_fin" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 6.5d
+		}
+		{
+			id: "446440DA751EDD11"
+			rewards: [{
+				id: "659EA895F605508C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "125A9ACE15992263"
+				item: { count: 1, id: "starcatcher:blue_herring" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.5d
+		}
+		{
+			id: "6359ACE4489252B7"
+			rewards: [{
+				id: "5C288C0604F01BC9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "015783A3629BE4A7"
+				item: { count: 1, id: "starcatcher:bluegigi" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 6.5d
+		}
+		{
+			id: "392C9F804EA74890"
+			rewards: [{
+				id: "467C4B7DEEC0DCF3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0F5900902BB1E94A"
+				item: { count: 1, id: "starcatcher:cogtopus" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 6.5d
+		}
+		{
+			id: "30C1C8D516BFB1DD"
+			rewards: [{
+				id: "168F14974E38EC80"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "10DA28F8B18985E2"
+				item: { count: 1, id: "starcatcher:crystalback_boreal" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 6.5d
+		}
+		{
+			id: "02824CEACD934FB6"
+			rewards: [{
+				id: "475FFEA102886628"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6D7B13BC6779DABF"
+				item: { count: 1, id: "starcatcher:fossilized_angelfish" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.5d
+		}
+		{
+			id: "5838FC886865CD4E"
+			rewards: [{
+				id: "1DDFC5A2A14ACF33"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "098343A48C0D7BE3"
+				item: { count: 1, id: "starcatcher:glowing_dark" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			id: "49E88ED0E65CF3E8"
+			rewards: [{
+				id: "78FDE555DB2786B7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "327854470218684D"
+				item: { count: 1, id: "starcatcher:lilac_minnow" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 8.0d
+		}
+		{
+			id: "68E37E42BF7CB527"
+			rewards: [{
+				id: "4B035593306A0321"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "27976963CF626130"
+				item: { count: 1, id: "starcatcher:lily_snapper" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			id: "76C8430A7ADC3CA2"
+			rewards: [{
+				id: "108E73B808E4ABE1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4CF2A707096F72FB"
+				item: { count: 1, id: "starcatcher:mechanical_brass_snail" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 8.0d
+		}
+		{
+			id: "657A4CBC875C1F0F"
+			rewards: [{
+				id: "54499E1B8F6C886D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7EDAF56ADB0FC2CA"
+				item: { count: 1, id: "starcatcher:meka_agave_bream" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 8.0d
+		}
+		{
+			id: "5ED3F574C67921FC"
+			rewards: [{
+				id: "052F37BA3C2943E0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "27CC1890DA77FA5D"
+				item: { count: 1, id: "starcatcher:molten_shrimp" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 8.0d
+		}
+		{
+			id: "6640E52A8D79E097"
+			rewards: [{
+				id: "6367D12E03D3EC3E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4802651632C95B50"
+				item: { count: 1, id: "starcatcher:mothfish" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 8.0d
+		}
+		{
+			id: "1B689FE2B7608964"
+			rewards: [{
+				id: "43503468016013DA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "565126ADF7B76498"
+				item: { count: 1, id: "starcatcher:pale_pinfish" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 9.5d
+		}
+		{
+			id: "06F82DBE8C8E80AB"
+			rewards: [{
+				id: "175ADA506A893796"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3FCFCFBB0EAADB4C"
+				item: { count: 1, id: "starcatcher:petal_bass" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 9.5d
+		}
+		{
+			id: "4826247F3783712E"
+			rewards: [{
+				id: "527D48C1953E72DB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6EFE078AE536556E"
+				item: { count: 1, id: "starcatcher:pipehead" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			id: "1563C3E95A100E00"
+			rewards: [{
+				id: "5486111DD02F8589"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0F827D84C257F093"
+				item: { count: 1, id: "starcatcher:ripple_catfish" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 9.5d
+		}
+		{
+			id: "278F673EC06FF3DA"
+			rewards: [{
+				id: "19223B3A49FC11F4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "78FD2FAD679CE537"
+				item: { count: 1, id: "starcatcher:sporefish" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 9.5d
+		}
+		{
+			id: "7D8AA5AB60B7596D"
+			rewards: [{
+				id: "45E925797B750337"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3327F0595B679FF2"
+				item: { count: 1, id: "starcatcher:sun_seeking_carp" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 9.5d
+		}
+		{
+			id: "391283C6BDED3BF6"
+			rewards: [{
+				id: "24A8262BCBE40416"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6D1426601330E093"
+				item: { count: 1, id: "starcatcher:suneater" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 9.5d
+		}
+		{
+			id: "182160B41061C5F3"
+			rewards: [{
+				id: "25C095CD53572D95"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "17EA3660B575AF3F"
+				item: { count: 1, id: "starcatcher:sunflower_carp" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 11.0d
+		}
+		{
+			id: "475AC8107B05E219"
+			rewards: [{
+				id: "7EB1C45655C82BB5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1F34AC2A3DE76BF3"
+				item: { count: 1, id: "starcatcher:the_quarrish" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 11.0d
+		}
+		{
+			id: "4788784347734265"
+			rewards: [{
+				id: "3313BA2B2130E2FC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "621A5562409F5658"
+				item: { count: 1, id: "starcatcher:twilight_koi" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 11.0d
+		}
+		{
+			id: "46E9F5C09762A8BF"
+			rewards: [{
+				id: "7F87E55974050AEF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "79469FD882B05178"
+				item: { count: 1, id: "starcatcher:wintery_pike" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 11.0d
+		}
+		{
+			id: "3DA93333CE1B6A15"
+			rewards: [{
+				id: "18D6B05091B990E3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0BA3570EFFA8448E"
+				item: { count: 1, id: "starcatcher:charfish" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 11.0d
+		}
+		{
+			id: "2B5D5EB64136C671"
+			rewards: [{
+				id: "02A47D4F46051C59"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6C07E54F577525BE"
+				item: { count: 1, id: "starcatcher:spacejelly" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 11.0d
+		}
+		{
+			id: "563A3912CB7EEA3C"
+			rewards: [{
+				id: "4178B15E23B21565"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "363AC867649C919F"
+				item: { count: 1, id: "starcatcher:cinder_squid" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 11.0d
+		}
+		{
+			id: "4118C58FE2E53012"
+			rewards: [{
+				id: "403F502930CC8E1C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7AD0CC3353A1ED8C"
+				item: { count: 1, id: "starcatcher:drive_pike" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: 12.5d
+		}
+		{
+			id: "7782870AC2D3B3CD"
+			rewards: [{
+				id: "6F1917D0B08410C1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "48EED9EA98488E56"
+				item: { count: 1, id: "starcatcher:glowstone_pufferfish" }
+				type: "item"
+			}]
+			x: 14.25d
+			y: 12.5d
+		}
+		{
+			icon: {
+				id: "starcatcher:amethystback"
+			}
+			id: "1C77789F93EDD06A"
+			rewards: [{
+				id: "468046CA9298AD07"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1EEAA30005B7FDE1"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 15.5d
+		}
+		{
+			id: "6704284AEF8BA053"
+			rewards: [
+				{
+					id: "6D03896970D9E561"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "636B6EFC62878D71"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7D78A882318D6216"
+				item: { count: 1, id: "starcatcher:amethystback" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 17.5d
+		}
+		{
+			id: "7CCA486F9810287C"
+			rewards: [
+				{
+					id: "4ECCB797637B430A"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "3732666B04752566"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7344DB3CB01BA746"
+				item: { count: 1, id: "starcatcher:bigeye_tuna" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 17.5d
+		}
+		{
+			id: "0A80896CC12A5C06"
+			rewards: [
+				{
+					id: "089AD21916A44B43"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "70A369212D1791F0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "14E2BCB990846459"
+				item: { count: 1, id: "starcatcher:blue_ice_pike" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 17.5d
+		}
+		{
+			id: "15602894EF080DA0"
+			rewards: [
+				{
+					id: "510F03ABA544C07F"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "1E8CA6B1D0739D6D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "223B4AF1D8D888C5"
+				item: { count: 1, id: "starcatcher:boreal" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 17.5d
+		}
+		{
+			id: "47C7DB7D0AF92CB9"
+			rewards: [
+				{
+					id: "66711E22DE1663C7"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "2FB7E530A2868F91"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "245A6D28A73A57E8"
+				item: { count: 1, id: "starcatcher:bright_amethyst_snapper" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 17.5d
+		}
+		{
+			id: "29C5703A2E58570A"
+			rewards: [
+				{
+					id: "1D2A5574EADC65B2"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "1C093E7B58BFE2EC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "21318A87E511CD21"
+				item: { count: 1, id: "starcatcher:cactifish" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 17.5d
+		}
+		{
+			id: "46EFB62FA4528302"
+			rewards: [
+				{
+					id: "18BF87A7E13839FD"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "7DA05C268EE64B07"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5702F5C6BA355FE4"
+				item: { count: 1, id: "starcatcher:carpenjoe" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 17.5d
+		}
+		{
+			id: "38A8F3146443C0D6"
+			rewards: [
+				{
+					id: "33E73651297C79A4"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "106909774FFFB9BF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "78953C2B639206AC"
+				item: { count: 1, id: "starcatcher:dark_amethyst_snapper" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 19.0d
+		}
+		{
+			id: "333BC30600FE39ED"
+			rewards: [
+				{
+					id: "1341E34901AF6180"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "24C55B73A9492964"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "56410360B87EA0B2"
+				item: { count: 1, id: "starcatcher:eel_dynamo" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 19.0d
+		}
+		{
+			id: "446D2F4D89C82091"
+			rewards: [
+				{
+					id: "19DD42537F8AC393"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "0B3AC2A71B22E412"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "60BC3F8498042AC1"
+				item: { count: 1, id: "starcatcher:frostbit_jelly" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 19.0d
+		}
+		{
+			id: "0A9C5693848D1841"
+			rewards: [
+				{
+					id: "0A732665AEDA962E"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "3E8A55F444F9350D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6359F1990B9909B8"
+				item: { count: 1, id: "starcatcher:geode_eel" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 19.0d
+		}
+		{
+			id: "69342CDC34797E34"
+			rewards: [
+				{
+					id: "567DCA2A147BFB3A"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "7BB9BD68589502B3"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3D6611BB91534CF2"
+				item: { count: 1, id: "starcatcher:lightning_bass" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 19.0d
+		}
+		{
+			id: "3BCD59DB736C912E"
+			rewards: [
+				{
+					id: "79273BFE78B979BE"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "45A05F38C5888D40"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2052B743B2E88677"
+				item: { count: 1, id: "starcatcher:livid_bamboo" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 19.0d
+		}
+		{
+			id: "2043521A2247E073"
+			rewards: [
+				{
+					id: "48BF5DCD171B658A"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "1FB79D4674A2455C"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "201B151ADDEC0640"
+				item: { count: 1, id: "starcatcher:lush_pike" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 19.0d
+		}
+		{
+			id: "7D9206ED379D7404"
+			rewards: [{
+				id: "24F826C30982E23F"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "66DDD0C20E653110"
+				item: { count: 1, id: "starcatcher:molten_deepslate_crab" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 20.5d
+		}
+		{
+			id: "7693573CA527EBBB"
+			rewards: [{
+				id: "5531AEA00D79A68A"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "5DEA521D10617DA8"
+				item: { count: 1, id: "starcatcher:obsidian_crab" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 20.5d
+		}
+		{
+			id: "4198BF3ACF2F763E"
+			rewards: [{
+				id: "1844B48D1B45A16D"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "23148A75EF1ED798"
+				item: { count: 1, id: "starcatcher:rose_siamese_fish" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 20.5d
+		}
+		{
+			id: "45E733A0EE6A3933"
+			rewards: [{
+				id: "2EAD1D1A8C423677"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "0285434E93954D2A"
+				item: { count: 1, id: "starcatcher:sage_catfish" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 20.5d
+		}
+		{
+			id: "45FE3B04D5520462"
+			rewards: [{
+				id: "5184D6D94B6C0C4B"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "602C9336CA4EAFB7"
+				item: { count: 1, id: "starcatcher:sculkfish" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 20.5d
+		}
+		{
+			id: "17F85C1E33E9D89D"
+			rewards: [{
+				id: "13B33444C765FA5A"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "2FCFD41C5D9B1500"
+				item: { count: 1, id: "starcatcher:shroomfish" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 20.5d
+		}
+		{
+			id: "321148CB8EDA165F"
+			rewards: [{
+				id: "19A748255EDA28EB"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "440826D95F26DA01"
+				item: { count: 1, id: "starcatcher:thunder_bass" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 20.5d
+		}
+		{
+			id: "3CB626E50E952216"
+			rewards: [{
+				id: "4B99900AC90837AC"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "262ECAC3FEB8AB5C"
+				item: { count: 1, id: "starcatcher:willow_bream" }
+				type: "item"
+			}]
+			x: -9.75d
+			y: 22.0d
+		}
+		{
+			id: "031381831BAF23E8"
+			rewards: [{
+				id: "060983E59D94656F"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "3F41575D0A73B139"
+				item: { count: 1, id: "starcatcher:chorus_crab" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 22.0d
+		}
+		{
+			id: "7AF93E854BD36D76"
+			rewards: [{
+				id: "045A45BD5C9D779B"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "7EC91BF61D67A944"
+				item: { count: 1, id: "starcatcher:nebula_squid" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 22.0d
+		}
+		{
+			id: "19A8DDA1D654A73A"
+			rewards: [{
+				id: "63C53E1BD7638E5E"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "721B52504C1E5C15"
+				item: { count: 1, id: "starcatcher:purple_carp" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 22.0d
+		}
+		{
+			id: "61CAD0004D629896"
+			rewards: [{
+				id: "03964FBA01788416"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "61CB835E1BCD8DB0"
+				item: { count: 1, id: "starcatcher:voidfin" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 22.0d
+		}
+		{
+			id: "6C4CC416C8F23E9F"
+			rewards: [{
+				id: "44729C05C2007B77"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				id: "22A055423FE8D601"
+				item: { count: 1, id: "starcatcher:lava_crab" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 22.0d
+		}
+		{
+			icon: {
+				id: "starcatcher:aurora"
+			}
+			id: "1208E8690CB78EB2"
+			rewards: [{
+				id: "2F3227E490DBE976"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "27634182F256314C"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 15.5d
+		}
+		{
+			id: "4A0D92FB6436BF95"
+			rewards: [{
+				id: "61F95058B3692CA7"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1C1EDCCF072E582A"
+				item: { count: 1, id: "starcatcher:aurora" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 17.5d
+		}
+		{
+			id: "34A8E331D1C23AC7"
+			rewards: [{
+				id: "5AE4C5129A6CAF13"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "52F5A3ED091AC37B"
+				item: { count: 1, id: "starcatcher:azure_crystalback_minnow" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 17.5d
+		}
+		{
+			id: "1D3C7E257ECA6A57"
+			rewards: [{
+				id: "276D4B83E6690E5E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5D620C9667FA9142"
+				item: { count: 1, id: "starcatcher:cloudfin" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 17.5d
+		}
+		{
+			id: "373E6828A8A371E5"
+			rewards: [{
+				id: "120F8A9E456B5B2E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "18A69C6A99EEFAAC"
+				item: { count: 1, id: "starcatcher:deepslatefish" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 17.5d
+		}
+		{
+			id: "31CDB96FF6A6AED5"
+			rewards: [{
+				id: "7EDAC90A457C2756"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "64EA6E830F9E9014"
+				item: { count: 1, id: "starcatcher:joel" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 17.5d
+		}
+		{
+			id: "40C0969F4EA42DA3"
+			rewards: [{
+				id: "122ABEB6B3CBF18F"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "03809FCF93872C0A"
+				item: { count: 1, id: "starcatcher:king_of_the_frost" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 17.5d
+		}
+		{
+			id: "28746A9F10F02594"
+			rewards: [{
+				id: "536EF3DE0BA89360"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0DEC2FE4A43D6ED0"
+				item: { count: 1, id: "starcatcher:oasis_sturgeon" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 17.5d
+		}
+		{
+			id: "0F8A0B4BC5062F3E"
+			rewards: [{
+				id: "7FD14BDB6264C91E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4BBBC3357D5A6897"
+				item: { count: 1, id: "starcatcher:obsidian_eel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 19.0d
+		}
+		{
+			id: "3CB1A6CAA7B47A13"
+			rewards: [{
+				id: "5640A6E881243C93"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "53887F98EA56763B"
+				item: { count: 1, id: "starcatcher:pure_strain" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 19.0d
+		}
+		{
+			id: "1C9B82A49A586E0D"
+			rewards: [{
+				id: "3885EE3D6718A737"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "36DF5637C45D0B84"
+				item: { count: 1, id: "starcatcher:scorched_bloodsucker" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 19.0d
+		}
+		{
+			id: "4EC423BBF2C3E1FF"
+			rewards: [{
+				id: "35CC4FDF6AAF7BBC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1BF65E190ED2DC66"
+				item: { count: 1, id: "starcatcher:stonefish" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 19.0d
+		}
+		{
+			id: "364F2A8BD5B30317"
+			rewards: [{
+				id: "237B4AA5219F2851"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4FCCB594F679A7C5"
+				item: { count: 1, id: "starcatcher:vesani" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 19.0d
+		}
+		{
+			id: "0CD0937E65F3E17E"
+			rewards: [{
+				id: "68E8033B48A922B6"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "32C4361CA976FAD7"
+				item: { count: 1, id: "starcatcher:ward" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 19.0d
+		}
+		{
+			id: "03248B9E07094880"
+			rewards: [{
+				id: "7DFF6823C93E0568"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "23C5B7E0E3E08BF6"
+				item: { count: 1, id: "starcatcher:voidbiter" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 19.0d
+		}
+		{
+			id: "0480C09303A62791"
+			rewards: [{
+				id: "2690573864CA144C"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "49E2005B4EED67CD"
+				item: { count: 1, id: "starcatcher:cerberay" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 20.5d
 		}
 	]
 }

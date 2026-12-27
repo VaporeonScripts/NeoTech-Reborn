@@ -1,0 +1,276 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "regions_unexplored"
+	group: "3F9A7C21D5B80E46"
+	icon: {
+		id: "regions_unexplored:daisy"
+	}
+	id: "471D0E25897DE8F1"
+	images: [{
+		height: 5.6d
+		id: "51F46F9375AEB517"
+		image: "neotechreborn:textures/quests/regions_unexplored_title.png"
+		rotation: 0.0d
+		width: 17.41d
+		x: 2.8d
+		y: -6.75d
+	}]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "regions_unexplored:daisy"
+			}
+			id: "25FF3E0986D9486F"
+			rewards: [{
+				id: "227155AA7F72BB34"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "538D24FD8E0C6E5C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4044E74D9914475F"
+			rewards: [{
+				id: "3B52F855ADCDC63F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "49E8E13658BF54A2"
+				item: { count: 1, id: "regions_unexplored:chalk" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["4044E74D9914475F"]
+			id: "4AB4D6CE7F471804"
+			rewards: [{
+				id: "05650CE9EB81C0CD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "228E9DA79AAF74EF"
+				item: { count: 1, id: "regions_unexplored:polished_chalk" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -2.55d
+		}
+		{
+			dependencies: ["4AB4D6CE7F471804"]
+			id: "5E433D1637E1085E"
+			rewards: [{
+				id: "65DA4E9C2499FB9D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1EB92B608F8FF345"
+				item: { count: 1, id: "regions_unexplored:chalk_pillar" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["5E433D1637E1085E"]
+			id: "1BCA6CC993B40106"
+			rewards: [
+				{
+					id: "19103BB537AA2F06"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "35F48C4CE36E4C14"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6734B6C3830B1C12"
+				item: { count: 1, id: "regions_unexplored:chalk_grass_block" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -2.55d
+		}
+		{
+			dependencies: ["1BCA6CC993B40106"]
+			id: "0CF55CFD811BBD85"
+			rewards: [
+				{
+					id: "7A938B9C48C05C98"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "51515C7B70BF8FB0"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1EB66EC7D6C2A6F5"
+				item: { count: 1, id: "regions_unexplored:chalk_bricks" }
+				type: "item"
+			}]
+			x: 8.6d
+			y: -2.55d
+		}
+		{
+			id: "411FA87EBD6E655E"
+			rewards: [{
+				id: "0D2E3804D16A856F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7F1F6ED7E8FBF1D5"
+				item: { count: 1, id: "regions_unexplored:peat_dirt" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -0.85d
+		}
+		{
+			dependencies: ["411FA87EBD6E655E"]
+			id: "6D97F2DAEAF52508"
+			rewards: [{
+				id: "3F0B85B62A123179"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7B3908D4CCAF537C"
+				item: { count: 1, id: "regions_unexplored:silt_dirt" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -0.85d
+		}
+		{
+			id: "6BEDC478C2A7EA00"
+			rewards: [{
+				id: "160EC56C7D1E6762"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6DD30DB9C36D8E9A"
+				item: { count: 1, id: "regions_unexplored:aster" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 0.85d
+		}
+		{
+			dependencies: ["6BEDC478C2A7EA00"]
+			id: "6AF4FC1D7414780E"
+			rewards: [{
+				id: "76E52FE2BCA9BCF7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "59493537C21B613A"
+				item: { count: 1, id: "regions_unexplored:daisy" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 0.85d
+		}
+		{
+			dependencies: ["6AF4FC1D7414780E"]
+			id: "18C29E6726E9DD49"
+			rewards: [{
+				id: "5014815621678398"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3D50BEEE841F2A90"
+				item: { count: 1, id: "regions_unexplored:felicia_daisy" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 0.85d
+		}
+		{
+			dependencies: ["18C29E6726E9DD49"]
+			id: "2577AF45F585547F"
+			rewards: [{
+				id: "6C91BC48465D56CE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "143226F953097F5F"
+				item: { count: 1, id: "regions_unexplored:day_lily" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: 0.85d
+		}
+		{
+			id: "2D141957A428A563"
+			rewards: [{
+				id: "40AAF195E5ECF84A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "403C853A0500767E"
+				item: { count: 1, id: "regions_unexplored:barrel_cactus" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 2.55d
+		}
+		{
+			dependencies: ["2D141957A428A563"]
+			id: "7EECED22F8531288"
+			rewards: [{
+				id: "1D9379F8292DC511"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00B7275465CD14DD"
+				item: { count: 1, id: "regions_unexplored:hyssop" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 2.55d
+		}
+		{
+			dependencies: ["7EECED22F8531288"]
+			id: "138FB05D7779DD72"
+			rewards: [{
+				id: "76B353D27EDF3800"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1CA6D93077498413"
+				item: { count: 1, id: "regions_unexplored:glistering_bloom" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 2.55d
+		}
+	]
+}

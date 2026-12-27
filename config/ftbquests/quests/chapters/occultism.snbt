@@ -16,7 +16,7 @@
 		x: 5.0d
 		y: -11.7d
 	}]
-	order_index: 2
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
@@ -2177,6 +2177,354 @@
 			}]
 			x: -5.5d
 			y: 10.5d
+		}
+		{
+			icon: {
+				id: "occultism:chalk_brown"
+			}
+			id: "7E113DF597708871"
+			rewards: [{
+				id: "32BFE9F78F59B6D8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "01EBA95C4E002FFB"
+					item: { count: 1, id: "occultism:chalk_brown" }
+					type: "item"
+				}
+				{
+					id: "4079EB5C4BAC06B0"
+					item: { count: 1, id: "occultism:chalk_cyan" }
+					type: "item"
+				}
+				{
+					id: "2E12955D58719E83"
+					item: { count: 1, id: "occultism:chalk_green" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["7E113DF597708871"]
+			icon: {
+				id: "occultism:chalk_light_blue"
+			}
+			id: "7053DBB5AC7316EC"
+			rewards: [{
+				id: "505ACAA083D98AA2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "6801F188C60DC32B"
+					item: { count: 1, id: "occultism:chalk_light_blue" }
+					type: "item"
+				}
+				{
+					id: "174056639D86E487"
+					item: { count: 1, id: "occultism:chalk_magenta" }
+					type: "item"
+				}
+				{
+					id: "2D935EFA2AE60DE5"
+					item: { count: 1, id: "occultism:chalk_pink" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 18.5d
+		}
+		{
+			dependencies: ["7053DBB5AC7316EC"]
+			icon: {
+				id: "occultism:chalk_rainbow"
+			}
+			id: "5A4F4D0B8CD21CF8"
+			rewards: [{
+				id: "14238F815B204220"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "4964F669955021D4"
+					item: { count: 1, id: "occultism:chalk_rainbow" }
+					type: "item"
+				}
+				{
+					id: "47A1AFAEF78818BD"
+					item: { count: 1, id: "occultism:eldritch_chalice" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["5A4F4D0B8CD21CF8"]
+			id: "30BFB6ABD5A477A1"
+			rewards: [
+				{
+					id: "75BFDFB07AB1172C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2D1EA8C8E51A86DC"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7E333D849C97B626"
+				item: { count: 1, id: "occultism:otherworld_log" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 18.5d
+		}
+		{
+			id: "793A6C72E2EB56C1"
+			rewards: [{
+				id: "5C5FC5A37B2CEB05"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4A9E8DEE093989AF"
+				item: { count: 1, id: "occultism:book_of_binding_empty" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 20.1d
+		}
+		{
+			dependencies: ["793A6C72E2EB56C1"]
+			icon: {
+				id: "occultism:book_of_calling_foliot_lumberjack"
+			}
+			id: "4F250CE7F3BCA744"
+			rewards: [{
+				id: "78C8E5B95040DDEB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "48C50E7410E79294"
+					item: { count: 1, id: "occultism:book_of_calling_foliot_lumberjack" }
+					type: "item"
+				}
+				{
+					id: "011FDAC890CBAA7A"
+					item: { count: 1, id: "occultism:book_of_calling_foliot_farmer" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 20.1d
+		}
+		{
+			dependencies: ["4F250CE7F3BCA744"]
+			icon: {
+				id: "occultism:book_of_calling_foliot_cleaner"
+			}
+			id: "29C179D9E9B7C832"
+			rewards: [{
+				id: "190044A32D733B77"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "27702F3C89D3AAC1"
+					item: { count: 1, id: "occultism:book_of_calling_foliot_cleaner" }
+					type: "item"
+				}
+				{
+					id: "0091FA521DF58374"
+					item: { count: 1, id: "occultism:book_of_calling_foliot_transport_items" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 20.1d
+		}
+		{
+			dependencies: ["29C179D9E9B7C832"]
+			id: "3C1DF8A7474CC82B"
+			rewards: [{
+				id: "460FC933A89C3EAA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6B58CC788A6AEA97"
+				item: { count: 1, id: "occultism:book_of_calling_djinni_manage_machine" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 20.1d
+		}
+		{
+			icon: {
+				id: "occultism:ritual_satchel_t1"
+			}
+			id: "5E595999A095DB72"
+			rewards: [{
+				id: "41F5E929B4C510DD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7C14BD13D44DD840"
+					item: { count: 1, id: "occultism:ritual_satchel_t1" }
+					type: "item"
+				}
+				{
+					id: "26ED2A09A71BF112"
+					item: { count: 1, id: "occultism:ritual_satchel_t2" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 21.7d
+		}
+		{
+			dependencies: ["5E595999A095DB72"]
+			icon: {
+				id: "occultism:spirit_attuned_crystal"
+			}
+			id: "65C8757CA3F8532C"
+			rewards: [{
+				id: "679A28557628951A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5284D208D6F5FA55"
+					item: { count: 1, id: "occultism:spirit_attuned_crystal" }
+					type: "item"
+				}
+				{
+					id: "0944D16607F2EEDF"
+					item: { count: 1, id: "occultism:trinity_gem" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 21.7d
+		}
+		{
+			dependencies: ["65C8757CA3F8532C"]
+			icon: {
+				id: "occultism:dark_iesnium_sacrificial_bowl"
+			}
+			id: "4182037FDD01F1D7"
+			rewards: [{
+				id: "6DF28D3F6DCE101A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "6F8668AC7D0369C7"
+					item: { count: 1, id: "occultism:dark_iesnium_sacrificial_bowl" }
+					type: "item"
+				}
+				{
+					id: "26993D68E8EA3729"
+					item: { count: 1, id: "occultism:iesnium_anvil" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 21.7d
+		}
+		{
+			dependencies: ["4182037FDD01F1D7"]
+			id: "7E698ECF8879A37B"
+			rewards: [{
+				id: "0E02D07A67D48967"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "73E762DF441A240B"
+				item: { count: 1, id: "occultism:storage_stabilizer_tier5" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 21.7d
+		}
+		{
+			dependencies: ["7E698ECF8879A37B"]
+			id: "34E9EB84709DA44F"
+			rewards: [
+				{
+					id: "45322601635A7030"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6CA3CF6E1EE9B412"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "715DE7CDCD419AF6"
+				item: { count: 1, id: "occultism:magic_lamp_empty" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 21.7d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "58948D140E527D88"
+			rewards: [{
+				id: "396BAD35B51CFBAB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "occultism:possessed_skeleton"
+				id: "03E357BC4C130B11"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: 23.3d
+		}
+		{
+			dependencies: ["58948D140E527D88"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "45B4A56B8B1CB5A2"
+			rewards: [{
+				id: "229B42A1BEF9CCE6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "occultism:afrit_wild"
+				id: "78CBB2D8D9C80CCE"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: 23.3d
 		}
 	]
 }

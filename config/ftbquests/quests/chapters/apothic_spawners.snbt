@@ -1,0 +1,355 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "apothic_spawners"
+	group: "56A66C57DE55E953"
+	icon: {
+		id: "minecraft:spawner"
+	}
+	id: "51790185C9E98832"
+	images: [{
+		height: 5.6d
+		id: "5E0148D768FE784E"
+		image: "neotechreborn:textures/quests/apothic_spawners_title.png"
+		rotation: 0.0d
+		width: 15.0d
+		x: 2.05d
+		y: -7.6d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "633A2CBE3BE8CBFA"
+			rewards: [{
+				id: "3D66C0D47340B6AA"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "40DB6E2127BE9C6F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "09FDAEBA3E63F803"
+			rewards: [{
+				id: "59E326569D1503C8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "516B7EE6FFB9C867"
+				item: { count: 1, id: "minecraft:spawner" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -3.4d
+		}
+		{
+			dependencies: ["09FDAEBA3E63F803"]
+			id: "08A9CB3A43644BF0"
+			rewards: [{
+				id: "5D09CCE4DB9A20E5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "43DE38C5710D89F3"
+				item: { count: 1, id: "apotheosis:spawner_chain" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -3.4d
+		}
+		{
+			dependencies: ["08A9CB3A43644BF0"]
+			id: "49EFD8A69DFF5F1A"
+			rewards: [{
+				id: "3C76C65570B4CE12"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5B643CB32AAD83A6"
+				item: { count: 1, id: "apotheosis:spawner_rune" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -3.4d
+		}
+		{
+			dependencies: ["49EFD8A69DFF5F1A"]
+			id: "17C5674CED074F68"
+			rewards: [
+				{
+					id: "79E08DC4606A46B7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2BA33B5B82381C62"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3600C4D9CFB537BD"
+				item: { count: 1, id: "apotheosis:infused_spawner_rune" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -3.4d
+		}
+		{
+			id: "1A9FBB31D5B1831C"
+			rewards: [{
+				id: "345A9EB3E6C7CE32"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "51384EC0BC413800"
+				item: { count: 1, id: "apotheosis:frontier_spawner_upgrade_rune" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -1.7d
+		}
+		{
+			dependencies: ["1A9FBB31D5B1831C"]
+			id: "40AC04E6FBC14251"
+			rewards: [{
+				id: "5F742B755A7685B0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "504C53FE560849F2"
+				item: { count: 1, id: "apotheosis:ascent_spawner_upgrade_rune" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -1.7d
+		}
+		{
+			dependencies: ["40AC04E6FBC14251"]
+			id: "10F51016EC054366"
+			rewards: [{
+				id: "42960606245B3EC5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "35FF79A641B17FE4"
+				item: { count: 1, id: "apotheosis:summit_spawner_upgrade_rune" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -1.7d
+		}
+		{
+			dependencies: ["10F51016EC054366"]
+			id: "1FCE963103FB0E50"
+			rewards: [
+				{
+					id: "31B3861997D7188D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7FAAF7BE24FCAB53"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1DC145C49B23B3DC"
+				item: { count: 1, id: "apotheosis:pinnacle_spawner_upgrade_rune" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -1.7d
+		}
+		{
+			id: "716DF8A124161795"
+			rewards: [{
+				id: "2857EDC89D2AF358"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6D567FD0A14C9B1B"
+				item: { count: 1, id: "apotheosis:spawn_range_spawner_rune" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["716DF8A124161795"]
+			id: "3A3C479EAE8F80ED"
+			rewards: [{
+				id: "24C77EC5E76E97D3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "02DFDDCFD4B74DD0"
+				item: { count: 1, id: "apotheosis:redstone_control_spawner_rune" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A3C479EAE8F80ED"]
+			id: "4739003A07A62472"
+			rewards: [{
+				id: "71807BE9DE2BD53D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1D6E0DA080E1609F"
+				item: { count: 1, id: "apotheosis:ignore_light_spawner_rune" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4739003A07A62472"]
+			id: "01758B922224FC03"
+			rewards: [{
+				id: "26F93A30D3716844"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "514AB96D010E548D"
+				item: { count: 1, id: "apotheosis:initial_health_spawner_rune" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: 0.0d
+		}
+		{
+			id: "380D9CCC3CBDACA9"
+			rewards: [{
+				id: "6466D2550329B947"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1BF517167DF30777"
+				item: { count: 1, id: "apotheosis:silent_spawner_rune" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 1.7d
+		}
+		{
+			dependencies: ["380D9CCC3CBDACA9"]
+			id: "006BCC1E4B110626"
+			rewards: [{
+				id: "66DD8749EA42C139"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0C6F5116DCC1FD27"
+				item: { count: 1, id: "apotheosis:youthful_spawner_rune" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 1.7d
+		}
+		{
+			dependencies: ["006BCC1E4B110626"]
+			id: "3E89A1032E5C7CBA"
+			rewards: [{
+				id: "33BAAA01A1DE2FB5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "13EF2D0737C75062"
+				item: { count: 1, id: "apotheosis:burning_spawner_rune" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 1.7d
+		}
+		{
+			dependencies: ["3E89A1032E5C7CBA"]
+			id: "00C73C669BCBAF70"
+			rewards: [{
+				id: "5BFADFBB9A55900B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "57F2299FFAB9386E"
+				item: { count: 1, id: "apotheosis:echoing_spawner_rune" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: 1.7d
+		}
+		{
+			id: "4D4A2D8E8505EA4E"
+			rewards: [{
+				id: "5CD99D6C138E13BC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4DC42C9901E53C0E"
+				item: { count: 1, id: "apotheosis:ignore_conditions_spawner_rune" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 3.4d
+		}
+		{
+			dependencies: ["4D4A2D8E8505EA4E"]
+			id: "5BA570E732E40F49"
+			rewards: [{
+				id: "5B397869D9ED9DE4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "22363D76919A0AC7"
+				item: { count: 1, id: "apotheosis:ignore_players_spawner_rune" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 3.4d
+		}
+		{
+			dependencies: ["5BA570E732E40F49"]
+			id: "5EC64EA24929A657"
+			rewards: [{
+				id: "7913277CCBC83909"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6CF2F83EF8628ADF"
+				item: { count: 1, id: "apotheosis:no_ai_spawner_rune" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 3.4d
+		}
+	]
+}

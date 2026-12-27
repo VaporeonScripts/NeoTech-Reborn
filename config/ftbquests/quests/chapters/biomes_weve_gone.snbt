@@ -1,0 +1,276 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "biomes_weve_gone"
+	group: "3F9A7C21D5B80E46"
+	icon: {
+		id: "biomeswevegone:dacite"
+	}
+	id: "627F2916330AFB91"
+	images: [{
+		height: 7.4d
+		id: "092EC7DDACB3DC77"
+		image: "neotechreborn:textures/quests/biomes_weve_gone_title.png"
+		rotation: 0.0d
+		width: 12.6d
+		x: 3.55d
+		y: -7.65d
+	}]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "biomeswevegone:dacite"
+			}
+			id: "2777AE4D3D0A1A6C"
+			rewards: [{
+				id: "153500B3E6FF8F19"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "17D910E9955B3DB5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3F4DD9EE2DE54440"
+			rewards: [{
+				id: "085E8C375A648A07"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "57D18371E7D0DD04"
+				item: { count: 1, id: "biomeswevegone:dacite_cobblestone" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["3F4DD9EE2DE54440"]
+			id: "657B879FDA493AA7"
+			rewards: [{
+				id: "0D355CE875ED5AD5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1E6CFE39CE8FD684"
+				item: { count: 1, id: "biomeswevegone:dacite" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -2.55d
+		}
+		{
+			dependencies: ["657B879FDA493AA7"]
+			id: "4454B1F07A927B32"
+			rewards: [{
+				id: "76C2E2B05B3DE810"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "616CB43053FB5767"
+				item: { count: 1, id: "biomeswevegone:dacite_bricks" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["4454B1F07A927B32"]
+			id: "333CB650FD5150AD"
+			rewards: [{
+				id: "3FC114C1E8A3BBAB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1A5AEC332D53683B"
+				item: { count: 1, id: "biomeswevegone:cracked_dacite_bricks" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -2.55d
+		}
+		{
+			dependencies: ["333CB650FD5150AD"]
+			id: "234809A4FE8B189A"
+			rewards: [
+				{
+					id: "47458FAB67F90BC1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6209925F097A3E67"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3B7CD6F0E6E8103E"
+				item: { count: 1, id: "biomeswevegone:chiseled_dacite_bricks" }
+				type: "item"
+			}]
+			x: 8.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["234809A4FE8B189A"]
+			id: "26E6CC2887F4A509"
+			rewards: [
+				{
+					id: "76E7D9ADB994EBE9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5F8E0E1ABF2BD0CF"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1F5BD3E31CD565C6"
+				item: { count: 1, id: "biomeswevegone:dacite_tiles" }
+				type: "item"
+			}]
+			x: 10.1d
+			y: -2.55d
+		}
+		{
+			id: "4D0A626E7E524558"
+			rewards: [{
+				id: "53A7890A61450DBA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "191EDA6C211B0620"
+				item: { count: 1, id: "biomeswevegone:polished_red_rock" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -0.85d
+		}
+		{
+			dependencies: ["4D0A626E7E524558"]
+			id: "57299A5937BDCD0A"
+			rewards: [{
+				id: "7070D1E932880DB7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3889DA6B831346B4"
+				item: { count: 1, id: "biomeswevegone:cracked_red_rock_bricks" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -0.85d
+		}
+		{
+			dependencies: ["57299A5937BDCD0A"]
+			id: "52E5DEF8986E087D"
+			rewards: [{
+				id: "3AE28FDEB77C214C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3F1380D7494E2022"
+				item: { count: 1, id: "biomeswevegone:mossy_red_rock_bricks" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -0.85d
+		}
+		{
+			dependencies: ["52E5DEF8986E087D"]
+			id: "2FCE916FB7AACD35"
+			rewards: [{
+				id: "0B9660B8A3CD8658"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5E46D7F67CDEEBC0"
+				item: { count: 1, id: "biomeswevegone:chiseled_red_rock_bricks" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -0.85d
+		}
+		{
+			id: "4DD3AC6A2BB6EE91"
+			rewards: [{
+				id: "5C574603F4AC8BFA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0D44DBAE78C445B7"
+				item: { count: 1, id: "biomeswevegone:cracked_white_dacite_bricks" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 0.85d
+		}
+		{
+			dependencies: ["4DD3AC6A2BB6EE91"]
+			id: "0CC946D8C554A370"
+			rewards: [{
+				id: "1C2B70986620F3AD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "40A7FDB44A3D0AFA"
+				item: { count: 1, id: "biomeswevegone:chiseled_white_dacite_bricks" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 0.85d
+		}
+		{
+			id: "02D37D8366DC7C47"
+			rewards: [{
+				id: "66ACBCAB881B1272"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7988E572C87A4597"
+				item: { count: 1, id: "biomeswevegone:windswept_sandstone" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 2.55d
+		}
+		{
+			dependencies: ["02D37D8366DC7C47"]
+			id: "1D462DF7E7A46CAE"
+			rewards: [{
+				id: "25C690D412805EB2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "46BC8E2F498AE48D"
+				item: { count: 1, id: "biomeswevegone:mossy_stone" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 2.55d
+		}
+	]
+}

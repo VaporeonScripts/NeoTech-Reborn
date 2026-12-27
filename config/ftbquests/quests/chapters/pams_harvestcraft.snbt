@@ -1,0 +1,833 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pams_harvestcraft"
+	group: "5C913BC4F177E1BC"
+	icon: {
+		id: "pamhc2foodcore:potitem"
+	}
+	id: "71AB9111D90DE38F"
+	images: [{
+		height: 7.4d
+		id: "5F3430A24E57D461"
+		image: "neotechreborn:textures/quests/pams_harvestcraft_title.png"
+		rotation: 0.0d
+		width: 13.8d
+		x: 4.3d
+		y: -9.35d
+	}]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "pamhc2foodcore:potitem"
+			}
+			id: "5C701E083569862B"
+			rewards: [{
+				id: "451E88AB8E951368"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "35FBAEEE6E3E974B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "pamhc2crops:tomatoseeditem"
+			}
+			id: "5A87F3D2D9A248A9"
+			rewards: [{
+				id: "2A5C5854A973EB25"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5F781B29C524B3A6"
+					item: { count: 1, id: "pamhc2crops:tomatoseeditem" }
+					type: "item"
+				}
+				{
+					id: "1DEE91624C35F16E"
+					item: { count: 1, id: "pamhc2crops:strawberryseeditem" }
+					type: "item"
+				}
+				{
+					id: "4FFBE23B07961F78"
+					item: { count: 1, id: "pamhc2crops:onionseeditem" }
+					type: "item"
+				}
+			]
+			x: 2.6d
+			y: -4.25d
+		}
+		{
+			dependencies: ["5A87F3D2D9A248A9"]
+			id: "4A013E9A02E2BE72"
+			rewards: [{
+				id: "7431504086A59BEB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7ED320C20DBDA227"
+				item: { count: 1, id: "pamhc2crops:cornitem" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -4.25d
+		}
+		{
+			dependencies: ["4A013E9A02E2BE72"]
+			icon: {
+				id: "pamhc2crops:strawberryitem"
+			}
+			id: "62257B008A80A9C5"
+			rewards: [{
+				id: "6FF50236E3A3B8F8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7B76331290508CD4"
+					item: { count: 1, id: "pamhc2crops:strawberryitem" }
+					type: "item"
+				}
+				{
+					id: "4A3C421F58CFA38D"
+					item: { count: 1, id: "pamhc2crops:blueberryitem" }
+					type: "item"
+				}
+				{
+					id: "3D0A7BBCFB6B3157"
+					item: { count: 1, id: "pamhc2crops:raspberryitem" }
+					type: "item"
+				}
+				{
+					id: "0C03F3CC9EFEE4A7"
+					item: { count: 1, id: "pamhc2crops:oatsitem" }
+					type: "item"
+				}
+			]
+			x: 5.6d
+			y: -4.25d
+		}
+		{
+			dependencies: ["62257B008A80A9C5"]
+			icon: {
+				id: "pamhc2crops:gingeritem"
+			}
+			id: "2A4559BC3858307D"
+			rewards: [{
+				id: "28A38087B47ADEBC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "357181081B25A4F3"
+					item: { count: 1, id: "pamhc2crops:gingeritem" }
+					type: "item"
+				}
+				{
+					id: "1472D9C8B93B6560"
+					item: { count: 1, id: "pamhc2crops:garlicitem" }
+					type: "item"
+				}
+				{
+					id: "27BE23AC415F200F"
+					item: { count: 1, id: "pamhc2crops:chilipepperitem" }
+					type: "item"
+				}
+				{
+					id: "3F26A09BA604E244"
+					item: { count: 1, id: "pamhc2crops:spiceleafitem" }
+					type: "item"
+				}
+				{
+					id: "04DC2611BAB26613"
+					item: { count: 1, id: "pamhc2crops:lettuceitem" }
+					type: "item"
+				}
+				{
+					id: "7C2B05CDF43A1738"
+					item: { count: 1, id: "pamhc2crops:spinachitem" }
+					type: "item"
+				}
+			]
+			x: 7.1d
+			y: -4.25d
+		}
+		{
+			dependencies: ["2A4559BC3858307D"]
+			icon: {
+				id: "pamhc2crops:hotcoffeeitem"
+			}
+			id: "165FEEC3A4F51B1B"
+			rewards: [{
+				id: "1E4FEBFF8BAAB5CA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "4D689ABF613A03C3"
+					item: { count: 1, id: "pamhc2crops:hotcoffeeitem" }
+					type: "item"
+				}
+				{
+					id: "7546CB92246B84B2"
+					item: { count: 1, id: "pamhc2crops:hotteaitem" }
+					type: "item"
+				}
+			]
+			x: 8.6d
+			y: -4.25d
+		}
+		{
+			id: "63207AE0D3F744F9"
+			rewards: [{
+				id: "2521E07D437A6278"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3939300E7D601710"
+				item: { count: 1, id: "pamhc2trees:apple_sapling" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["63207AE0D3F744F9"]
+			icon: {
+				id: "pamhc2trees:orangeitem"
+			}
+			id: "77C4EDE1B50F5123"
+			rewards: [{
+				id: "24DFB8F90DACA1B7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "547A33FC982C14AC"
+					item: { count: 1, id: "pamhc2trees:orangeitem" }
+					type: "item"
+				}
+				{
+					id: "677F3F6B537A5B0A"
+					item: { count: 1, id: "pamhc2trees:lemonitem" }
+					type: "item"
+				}
+				{
+					id: "1D269FA5FDD1B1AB"
+					item: { count: 1, id: "pamhc2trees:limeitem" }
+					type: "item"
+				}
+			]
+			x: 4.1d
+			y: -2.55d
+		}
+		{
+			dependencies: ["77C4EDE1B50F5123"]
+			icon: {
+				id: "pamhc2trees:bananaitem"
+			}
+			id: "7B14872B8CFC9ABE"
+			rewards: [{
+				id: "29E3C94A4D13DD1B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "4E02E059B50DDBA2"
+					item: { count: 1, id: "pamhc2trees:bananaitem" }
+					type: "item"
+				}
+				{
+					id: "254A0A0BC9806520"
+					item: { count: 1, id: "pamhc2trees:mangoitem" }
+					type: "item"
+				}
+				{
+					id: "1737BC1CBDBC4C12"
+					item: { count: 1, id: "pamhc2trees:coconutitem" }
+					type: "item"
+				}
+			]
+			x: 5.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["7B14872B8CFC9ABE"]
+			icon: {
+				id: "pamhc2trees:walnutitem"
+			}
+			id: "1D2E85FC431E42AC"
+			rewards: [{
+				id: "3CBB3CFF13C737DC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "76D2C857EB4DC3DE"
+					item: { count: 1, id: "pamhc2trees:walnutitem" }
+					type: "item"
+				}
+				{
+					id: "1D2E110E6F93604A"
+					item: { count: 1, id: "pamhc2trees:almonditem" }
+					type: "item"
+				}
+				{
+					id: "66A7FD51D86B363F"
+					item: { count: 1, id: "pamhc2trees:pecanitem" }
+					type: "item"
+				}
+				{
+					id: "36B2E07352894FCE"
+					item: { count: 1, id: "pamhc2trees:roastedwalnutitem" }
+					type: "item"
+				}
+			]
+			x: 7.1d
+			y: -2.55d
+		}
+		{
+			dependencies: ["1D2E85FC431E42AC"]
+			icon: {
+				id: "pamhc2trees:cinnamonitem"
+			}
+			id: "7CE0FE3E467F37D2"
+			rewards: [{
+				id: "1161456069FDCEA6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "67F76DAE2FF55DE9"
+					item: { count: 1, id: "pamhc2trees:cinnamonitem" }
+					type: "item"
+				}
+				{
+					id: "5AFDCA1FABC09715"
+					item: { count: 1, id: "pamhc2trees:nutmegitem" }
+					type: "item"
+				}
+				{
+					id: "51E6CAC2DBA47AEE"
+					item: { count: 1, id: "pamhc2trees:vanillabeanitem" }
+					type: "item"
+				}
+				{
+					id: "128B681DFDF13BAA"
+					item: { count: 1, id: "pamhc2trees:peppercornitem" }
+					type: "item"
+				}
+			]
+			x: 8.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["7CE0FE3E467F37D2"]
+			id: "19F201EDEE1D4EBD"
+			rewards: [
+				{
+					id: "237C14A078A4B052"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "44FFEC8A0F758085"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0DF9FAA1A0D1E569"
+				item: { count: 1, id: "pamhc2trees:maple_sapling" }
+				type: "item"
+			}]
+			x: 10.1d
+			y: -2.55d
+		}
+		{
+			id: "34D17E1A7E252F7C"
+			rewards: [{
+				id: "6CBFFCEE3C86DA1C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2D19F10321461A76"
+				item: { count: 1, id: "pamhc2foodcore:cuttingboarditem" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -0.85d
+		}
+		{
+			dependencies: ["34D17E1A7E252F7C"]
+			icon: {
+				id: "pamhc2foodcore:potitem"
+			}
+			id: "02DFD012D5F95123"
+			rewards: [{
+				id: "56CD17D49BFB77EE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "01C9265BA9B92166"
+					item: { count: 1, id: "pamhc2foodcore:potitem" }
+					type: "item"
+				}
+				{
+					id: "3EE0E816F070D381"
+					item: { count: 1, id: "pamhc2foodcore:skilletitem" }
+					type: "item"
+				}
+			]
+			x: 4.1d
+			y: -0.85d
+		}
+		{
+			dependencies: ["02DFD012D5F95123"]
+			icon: {
+				id: "pamhc2foodcore:mixingbowlitem"
+			}
+			id: "60FEF0CB660EF914"
+			rewards: [{
+				id: "5705F2B708F1FBB8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2DFD434FE2B45F4E"
+					item: { count: 1, id: "pamhc2foodcore:mixingbowlitem" }
+					type: "item"
+				}
+				{
+					id: "58B0C3DEB7834A24"
+					item: { count: 1, id: "pamhc2foodcore:bakewareitem" }
+					type: "item"
+				}
+			]
+			x: 5.6d
+			y: -0.85d
+		}
+		{
+			dependencies: ["60FEF0CB660EF914"]
+			icon: {
+				id: "pamhc2foodcore:grinderitem"
+			}
+			id: "74E25F51DD4B2412"
+			rewards: [{
+				id: "25EC205FCE5CA57E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1E930F28C1886337"
+					item: { count: 1, id: "pamhc2foodcore:grinderitem" }
+					type: "item"
+				}
+				{
+					id: "137E49C77ADBFBA2"
+					item: { count: 1, id: "pamhc2foodcore:rolleritem" }
+					type: "item"
+				}
+				{
+					id: "450485559D72C81F"
+					item: { count: 1, id: "pamhc2foodcore:juiceritem" }
+					type: "item"
+				}
+			]
+			x: 7.1d
+			y: -0.85d
+		}
+		{
+			id: "61C3D5EFD3BB356C"
+			rewards: [{
+				id: "24ABB3A9DE31138A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2329FA8EA0DA5590"
+				item: { count: 1, id: "pamhc2foodcore:flouritem" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 0.85d
+		}
+		{
+			dependencies: ["61C3D5EFD3BB356C"]
+			icon: {
+				id: "pamhc2foodcore:saltitem"
+			}
+			id: "55635A8399471625"
+			rewards: [{
+				id: "690DEBAD969666F9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "797DBB0B1C1D33A9"
+					item: { count: 1, id: "pamhc2foodcore:saltitem" }
+					type: "item"
+				}
+				{
+					id: "38F4554AD6A80702"
+					item: { count: 1, id: "pamhc2foodcore:doughitem" }
+					type: "item"
+				}
+			]
+			x: 4.1d
+			y: 0.85d
+		}
+		{
+			dependencies: ["55635A8399471625"]
+			id: "2063F4C969E7AA11"
+			rewards: [{
+				id: "2C623DF1379FD539"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "434517F06FFB40E7"
+				item: { count: 1, id: "pamhc2foodcore:pastaitem" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 0.85d
+		}
+		{
+			dependencies: ["2063F4C969E7AA11"]
+			icon: {
+				id: "pamhc2foodcore:butteritem"
+			}
+			id: "29A2B4A406501FFA"
+			rewards: [{
+				id: "2F7CD5F9E50EB3E4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "660C433A61324428"
+					item: { count: 1, id: "pamhc2foodcore:butteritem" }
+					type: "item"
+				}
+				{
+					id: "5B1C12AB12E7AA8A"
+					item: { count: 1, id: "pamhc2foodcore:cheeseitem" }
+					type: "item"
+				}
+				{
+					id: "475FFBC3FAE3400E"
+					item: { count: 1, id: "pamhc2foodcore:creamitem" }
+					type: "item"
+				}
+			]
+			x: 7.1d
+			y: 0.85d
+		}
+		{
+			dependencies: ["29A2B4A406501FFA"]
+			id: "1781C89F7563A5E4"
+			rewards: [{
+				id: "1586D158F1EC810B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1F3A52DBA9D8A989"
+				item: { count: 1, id: "pamhc2foodcore:cookingoilitem" }
+				type: "item"
+			}]
+			x: 8.6d
+			y: 0.85d
+		}
+		{
+			dependencies: ["1781C89F7563A5E4"]
+			id: "443E29C03DF62CF0"
+			rewards: [{
+				id: "4FAB025C6C3EF4BF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "628A6E586A3EC391"
+				item: { count: 1, id: "pamhc2foodcore:groundbeefitem" }
+				type: "item"
+			}]
+			x: 10.1d
+			y: 0.85d
+		}
+		{
+			dependencies: ["443E29C03DF62CF0"]
+			icon: {
+				id: "pamhc2foodcore:batteritem"
+			}
+			id: "712E059B3510ECE0"
+			rewards: [
+				{
+					id: "1FB32D0BB29BD112"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "77CE5547EB9554E5"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "79B9AA407B22743C"
+					item: { count: 1, id: "pamhc2foodcore:batteritem" }
+					type: "item"
+				}
+				{
+					id: "4D106DC367BA191C"
+					item: { count: 1, id: "pamhc2foodcore:stockitem" }
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 0.85d
+		}
+		{
+			id: "796BC57BB795E126"
+			rewards: [{
+				id: "7B18125F4A20666F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "34E9FD472C8F606E"
+				item: { count: 1, id: "pamhc2foodcore:basichamburgeritem" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 2.55d
+		}
+		{
+			dependencies: ["796BC57BB795E126"]
+			icon: {
+				id: "pamhc2foodcore:basiccheeseburgeritem"
+			}
+			id: "2C7C24F9B230BF3A"
+			rewards: [{
+				id: "31ADFE0CC3ABB239"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "00A707C80AF41488"
+					item: { count: 1, id: "pamhc2foodcore:basiccheeseburgeritem" }
+					type: "item"
+				}
+				{
+					id: "7C2AB34D505076C4"
+					item: { count: 1, id: "pamhc2foodcore:baconcheeseburgeritem" }
+					type: "item"
+				}
+			]
+			x: 4.1d
+			y: 2.55d
+		}
+		{
+			dependencies: ["2C7C24F9B230BF3A"]
+			icon: {
+				id: "pamhc2foodcore:friesitem"
+			}
+			id: "5970556EEA8EE5D1"
+			rewards: [{
+				id: "6DECCE58A3DAA8A0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1A3F6CB21E90D734"
+					item: { count: 1, id: "pamhc2foodcore:friesitem" }
+					type: "item"
+				}
+				{
+					id: "16F10165802ADC50"
+					item: { count: 1, id: "pamhc2foodcore:fishandchipsitem" }
+					type: "item"
+				}
+			]
+			x: 5.6d
+			y: 2.55d
+		}
+		{
+			dependencies: ["5970556EEA8EE5D1"]
+			icon: {
+				id: "pamhc2foodcore:macncheeseitem"
+			}
+			id: "621FE6D3450CB2A4"
+			rewards: [{
+				id: "2C01068E577F8EE3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "09291796CDB69654"
+					item: { count: 1, id: "pamhc2foodcore:macncheeseitem" }
+					type: "item"
+				}
+				{
+					id: "69D000A75FEB77FB"
+					item: { count: 1, id: "pamhc2foodcore:noodlesoupitem" }
+					type: "item"
+				}
+			]
+			x: 7.1d
+			y: 2.55d
+		}
+		{
+			dependencies: ["621FE6D3450CB2A4"]
+			icon: {
+				id: "pamhc2foodcore:friedchickenitem"
+			}
+			id: "7491D7F11596BA73"
+			rewards: [{
+				id: "3C15A0913C391BD3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1D81675D7C955C39"
+					item: { count: 1, id: "pamhc2foodcore:friedchickenitem" }
+					type: "item"
+				}
+				{
+					id: "215BE1AAA006A2BB"
+					item: { count: 1, id: "pamhc2foodcore:chickenpotpieitem" }
+					type: "item"
+				}
+			]
+			x: 8.6d
+			y: 2.55d
+		}
+		{
+			dependencies: ["7491D7F11596BA73"]
+			icon: {
+				id: "pamhc2foodcore:potroastitem"
+			}
+			id: "74C38A4EA648A219"
+			rewards: [{
+				id: "6F238E0E17C55B07"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "56E26BA0778B07F9"
+					item: { count: 1, id: "pamhc2foodcore:potroastitem" }
+					type: "item"
+				}
+				{
+					id: "4CB18BF8669B1651"
+					item: { count: 1, id: "pamhc2foodcore:meatloafitem" }
+					type: "item"
+				}
+			]
+			x: 10.1d
+			y: 2.55d
+		}
+		{
+			dependencies: ["74C38A4EA648A219"]
+			icon: {
+				id: "pamhc2foodcore:carrotcakeitem"
+			}
+			id: "04D68DC8A18402EE"
+			rewards: [
+				{
+					id: "5E1FD0E8091E3A30"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2E0ADB618C3E1E06"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "05B60699992A8555"
+					item: { count: 1, id: "pamhc2foodcore:carrotcakeitem" }
+					type: "item"
+				}
+				{
+					id: "01431FAC1B5F8C39"
+					item: { count: 1, id: "pamhc2foodcore:cheesecakeitem" }
+					type: "item"
+				}
+				{
+					id: "7CAB9A48F78A4AC3"
+					item: { count: 1, id: "pamhc2foodcore:icecreamitem" }
+					type: "item"
+				}
+			]
+			x: 11.6d
+			y: 2.55d
+		}
+		{
+			id: "387784840A72C4D1"
+			rewards: [{
+				id: "466339D41D403019"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4FA8491CB98C2A24"
+				item: { count: 1, id: "pamhc2foodextended:bbqchickenpizzaitem" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 4.25d
+		}
+		{
+			dependencies: ["387784840A72C4D1"]
+			id: "738935CBC8E10E54"
+			rewards: [{
+				id: "2FA8F2A8CEE0F061"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "15F2E6CE7E067416"
+				item: { count: 1, id: "pamhc2foodextended:beefwellingtonitem" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 4.25d
+		}
+	]
+}

@@ -1,0 +1,204 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pylons"
+	group: "10788EC10FFABF2A"
+	icon: {
+		id: "pylons:infusion_pylon"
+	}
+	id: "1FEB717458F98559"
+	images: [{
+		height: 4.26d
+		id: "66B08BC0D973B5B4"
+		image: "neotechreborn:textures/quests/pylons_title.png"
+		rotation: 0.0d
+		width: 12.6d
+		x: 1.3d
+		y: -6.93d
+	}]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "pylons:infusion_pylon"
+			}
+			id: "30B7EE5004CE7761"
+			rewards: [{
+				id: "5521284126CDF7FC"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "13AD25611FC96BB5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7CA1AC758F441F52"
+			rewards: [{
+				id: "4191818EEC660293"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "24F17C27F636AFF0"
+				item: { count: 1, id: "pylons:harvester_pylon" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -3.4d
+		}
+		{
+			id: "05946E6D911792A1"
+			rewards: [{
+				id: "6354BCCC520002CD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "763E9070AD1947C8"
+				item: { count: 1, id: "pylons:infusion_pylon" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -1.7d
+		}
+		{
+			dependencies: ["05946E6D911792A1"]
+			id: "3B336C9305D2D61E"
+			rewards: [{
+				id: "7CB197EE10156F01"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5B4CD073A74143F9"
+				item: { count: 1, id: "pylons:potion_filter" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -1.7d
+		}
+		{
+			id: "459A8C75CE8FE5A6"
+			rewards: [{
+				id: "5BCB30932B82D6EA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "60B1380F5590B752"
+				item: { count: 1, id: "pylons:interdiction_pylon" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["459A8C75CE8FE5A6"]
+			id: "2C0ABBA87AB6E7AE"
+			rewards: [{
+				id: "5EE3916147EFCB2B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7EF146A6BC714632"
+				item: { count: 1, id: "pylons:mob_filter" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C0ABBA87AB6E7AE"]
+			id: "33A843027EB73971"
+			rewards: [
+				{
+					id: "6898C30276919C59"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2797BC20B708080A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "10E00C6F2CBD2BA9"
+				item: { count: 1, id: "pylons:lifeless_filter" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 0.0d
+		}
+		{
+			id: "0F0ACC31D53E7AAB"
+			rewards: [{
+				id: "5368941C0A6E01C8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "31E4DB95B429FCB3"
+				item: { count: 1, id: "pylons:expulsion_pylon" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 1.7d
+		}
+		{
+			dependencies: ["0F0ACC31D53E7AAB"]
+			id: "263F71EF0C84ED1F"
+			rewards: [{
+				id: "0CFE9DA7D4ECEBFC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3A0B320609442713"
+				item: { count: 1, id: "pylons:player_filter" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 1.7d
+		}
+		{
+			id: "6EB4A2E7C33478B0"
+			rewards: [{
+				id: "453F8044AD63C4F6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5524C06E228CBE89"
+				item: { count: 1, id: "pylons:protection_pylon" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 3.4d
+		}
+		{
+			dependencies: ["6EB4A2E7C33478B0"]
+			id: "5C8F5C67D8413A32"
+			rewards: [{
+				id: "591B5AECA2A053FB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "45A8E2150A36685A"
+				item: { count: 1, id: "pylons:block_filter" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 3.4d
+		}
+	]
+}

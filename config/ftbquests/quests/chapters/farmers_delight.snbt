@@ -16,7 +16,7 @@
 		x: 0.0d
 		y: -8.44d
 	}]
-	order_index: 0
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
@@ -978,6 +978,249 @@
 			}]
 			x: -8.0d
 			y: 5.6d
+		}
+		{
+			icon: {
+				id: "farmersdelight:tomato_seeds"
+			}
+			id: "77AFC5CAB2297344"
+			rewards: [{
+				id: "71F764C536875D5E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "4D2B3DA86B415AAA"
+					item: { count: 1, id: "farmersdelight:tomato_seeds" }
+					type: "item"
+				}
+				{
+					id: "57549E9A8287CBB7"
+					item: { count: 1, id: "farmersdelight:tomato" }
+					type: "item"
+				}
+				{
+					id: "29EFD182D709A66E"
+					item: { count: 1, id: "farmersdelight:cabbage" }
+					type: "item"
+				}
+				{
+					id: "55B213E120AC0ECB"
+					item: { count: 1, id: "farmersdelight:onion" }
+					type: "item"
+				}
+				{
+					id: "02286FF0D8AF3ECC"
+					item: { count: 1, id: "farmersdelight:rice" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["77AFC5CAB2297344"]
+			icon: {
+				id: "farmersdelight:rice_bag"
+			}
+			id: "446AC275DC41006F"
+			rewards: [{
+				id: "23BB5A26786E0F6B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5BDE57DD58BFB252"
+					item: { count: 1, id: "farmersdelight:rice_bag" }
+					type: "item"
+				}
+				{
+					id: "5DBFED877A085317"
+					item: { count: 1, id: "farmersdelight:straw" }
+					type: "item"
+				}
+				{
+					id: "1D3540C026DBBE38"
+					item: { count: 1, id: "farmersdelight:canvas" }
+					type: "item"
+				}
+				{
+					id: "57B965A29108CCB8"
+					item: { count: 1, id: "farmersdelight:rope" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["446AC275DC41006F"]
+			icon: {
+				id: "farmersdelight:organic_compost"
+			}
+			id: "04DC2901C4D2D028"
+			rewards: [{
+				id: "713D72DD73CB83F2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7843A56F67534AF4"
+					item: { count: 1, id: "farmersdelight:organic_compost" }
+					type: "item"
+				}
+				{
+					id: "702843C17014F224"
+					item: { count: 1, id: "farmersdelight:rich_soil" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["04DC2901C4D2D028"]
+			icon: {
+				id: "farmersdelight:tree_bark"
+			}
+			id: "7808F944DF137CD4"
+			rewards: [
+				{
+					id: "07F415442C19E264"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5E76131DF10C5E64"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4EF18D36792B166B"
+					item: { count: 1, id: "farmersdelight:tree_bark" }
+					type: "item"
+				}
+				{
+					id: "480EBEB7E989D59B"
+					item: { count: 1, id: "farmersdelight:wooden_basket" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:minced_beef"
+			}
+			id: "75C4E569EC2AE684"
+			rewards: [{
+				id: "797285A9BCB8F11C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "605EADD3034BBCAF"
+					item: { count: 1, id: "farmersdelight:minced_beef" }
+					type: "item"
+				}
+				{
+					id: "7F975AFC8976F076"
+					item: { count: 1, id: "farmersdelight:chicken_cuts" }
+					type: "item"
+				}
+				{
+					id: "1314D4E1677430B5"
+					item: { count: 1, id: "farmersdelight:raw_pasta" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 9.6d
+		}
+		{
+			dependencies: ["75C4E569EC2AE684"]
+			icon: {
+				id: "farmersdelight:bacon"
+			}
+			id: "6E033D417913F5DD"
+			rewards: [{
+				id: "7468BCFB5A96BE56"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1B0DF7FF0795DD6D"
+					item: { count: 1, id: "farmersdelight:bacon" }
+					type: "item"
+				}
+				{
+					id: "4E32B92DEA9CDE5E"
+					item: { count: 1, id: "farmersdelight:cooked_bacon" }
+					type: "item"
+				}
+				{
+					id: "4E1377A394790DD6"
+					item: { count: 1, id: "farmersdelight:fried_egg" }
+					type: "item"
+				}
+				{
+					id: "431106412FA01364"
+					item: { count: 1, id: "farmersdelight:smoked_ham" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 9.6d
+		}
+		{
+			dependencies: ["6E033D417913F5DD"]
+			icon: {
+				id: "farmersdelight:tomato_sauce"
+			}
+			id: "6FAC2F5472E1A8B5"
+			rewards: [{
+				id: "71FCEC909FCF95C4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "43691E7D29AEDF2B"
+					item: { count: 1, id: "farmersdelight:tomato_sauce" }
+					type: "item"
+				}
+				{
+					id: "2D93E9CD6F6DAD5B"
+					item: { count: 1, id: "farmersdelight:onion_soup" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 9.6d
+		}
+		{
+			dependencies: ["6FAC2F5472E1A8B5"]
+			id: "670695B2D4BF1353"
+			rewards: [{
+				id: "7C065489E76A00EB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4E4E2F7C0CB7B36B"
+				item: { count: 1, id: "farmersdelight:diamond_knife" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 9.6d
 		}
 	]
 }

@@ -19,7 +19,7 @@
 		x: -7.0d
 		y: -13.4d
 	}]
-	order_index: 1
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
@@ -1872,6 +1872,463 @@
 			}]
 			x: -13.0d
 			y: 13.5d
+		}
+		{
+			id: "76C95DE33A9A9376"
+			rewards: [{
+				id: "2140DDFF38E36741"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4770F1953EECB031"
+				item: { count: 1, id: "immersiveengineering:component_iron" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["76C95DE33A9A9376"]
+			icon: {
+				id: "immersiveengineering:component_electronic"
+			}
+			id: "4EF5554833F0B142"
+			rewards: [{
+				id: "4E8980B1ACCDCFAE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "3EE0BBC3570251A4"
+					item: { count: 1, id: "immersiveengineering:component_electronic" }
+					type: "item"
+				}
+				{
+					id: "6F0676456BE01ABA"
+					item: { count: 1, id: "immersiveengineering:component_electronic_adv" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4EF5554833F0B142"]
+			id: "6696F0E955464B76"
+			rewards: [{
+				id: "4FBE8C76E0F97302"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "128BBFBFA57421F4"
+				item: { count: 1, id: "immersiveengineering:coil_hv" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["6696F0E955464B76"]
+			id: "1FA3D8326A7EC185"
+			rewards: [{
+				id: "02444AEFBE5544C9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "324934BDF769B756"
+				item: { count: 1, id: "immersiveengineering:transformer_hv" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1FA3D8326A7EC185"]
+			id: "1ABF5C8C2FDBE7EF"
+			rewards: [
+				{
+					id: "5F3897CB6B7610FB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "177C7E60F222EE9A"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "13FE2A2B94F1B56C"
+				item: { count: 1, id: "immersiveengineering:generator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1ABF5C8C2FDBE7EF"]
+			id: "32268FD957D1A40B"
+			rewards: [
+				{
+					id: "5772132595E2F3AC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "020DC423BBB6C896"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "44A6F4C489B62F63"
+				item: { count: 1, id: "immersiveengineering:electromagnet" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:fluid_pipe"
+			}
+			id: "25CFCC17EE3FFE8E"
+			rewards: [{
+				id: "74DEAF3B28B942AB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "6B20B990435E9BAD"
+					item: { count: 1, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "0952AE4322CCB3C3"
+					item: { count: 1, id: "immersiveengineering:fluid_pump" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 19.6d
+		}
+		{
+			dependencies: ["25CFCC17EE3FFE8E"]
+			icon: {
+				id: "immersiveengineering:sorter"
+			}
+			id: "0E564972A0A8F7D0"
+			rewards: [{
+				id: "7F11795F543AAD20"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "651914AC41A4B62C"
+					item: { count: 1, id: "immersiveengineering:sorter" }
+					type: "item"
+				}
+				{
+					id: "46281A3E4FBA2C1D"
+					item: { count: 1, id: "immersiveengineering:item_batcher" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 19.6d
+		}
+		{
+			dependencies: ["0E564972A0A8F7D0"]
+			icon: {
+				id: "immersiveengineering:crate"
+			}
+			id: "2B005B639DBC0FFE"
+			rewards: [{
+				id: "4E18CA1F77DF3841"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "45BE0211F8EB3EC3"
+					item: { count: 1, id: "immersiveengineering:crate" }
+					type: "item"
+				}
+				{
+					id: "2E53AC371C40AAB6"
+					item: { count: 1, id: "immersiveengineering:reinforced_crate" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 19.6d
+		}
+		{
+			dependencies: ["2B005B639DBC0FFE"]
+			icon: {
+				id: "immersiveengineering:wooden_barrel"
+			}
+			id: "3E9388131CC877CE"
+			rewards: [{
+				id: "1367D654AE26A1D8"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "6B5C86C8C4E889AB"
+					item: { count: 1, id: "immersiveengineering:wooden_barrel" }
+					type: "item"
+				}
+				{
+					id: "3F18C93B3E6B3FF6"
+					item: { count: 1, id: "immersiveengineering:metal_barrel" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 19.6d
+		}
+		{
+			dependencies: ["3E9388131CC877CE"]
+			icon: {
+				id: "immersiveengineering:sawblade"
+			}
+			id: "75C62A47B714A5D2"
+			rewards: [{
+				id: "4C9EAD8B340371D9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "0928FCD7EC4A1D2E"
+					item: { count: 1, id: "immersiveengineering:sawblade" }
+					type: "item"
+				}
+				{
+					id: "30C5BE63C064B1C0"
+					item: { count: 1, id: "immersiveengineering:sawdust" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 19.6d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:sheetmetal_iron"
+			}
+			id: "51F977ECB8DCFDC2"
+			rewards: [{
+				id: "23AF923BE373B22C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "53E38B9D81E4F80E"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					id: "1D4A0A13E7CD1EFE"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_steel" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 21.2d
+		}
+		{
+			dependencies: ["51F977ECB8DCFDC2"]
+			icon: {
+				id: "immersiveengineering:slab_sheetmetal_iron"
+			}
+			id: "58DD26F5D9EA376A"
+			rewards: [{
+				id: "7DF8756E9984A51E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "667752B5A0701428"
+					item: { count: 1, id: "immersiveengineering:slab_sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					id: "2950591AEE2C6919"
+					item: { count: 1, id: "immersiveengineering:slab_sheetmetal_steel" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 21.2d
+		}
+		{
+			dependencies: ["58DD26F5D9EA376A"]
+			icon: {
+				id: "immersiveengineering:slab_treated_wood_horizontal"
+			}
+			id: "695507CB4707134D"
+			rewards: [{
+				id: "42CB86FE5389F795"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5FD10F5648AE4E3C"
+					item: { count: 1, id: "immersiveengineering:slab_treated_wood_horizontal" }
+					type: "item"
+				}
+				{
+					id: "7243B213E3D4A337"
+					item: { count: 1, id: "immersiveengineering:treated_fence" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 21.2d
+		}
+		{
+			dependencies: ["695507CB4707134D"]
+			id: "6A402A53AF724D08"
+			rewards: [{
+				id: "681719E67917D226"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "788AF0DD1819C038"
+				item: { count: 1, id: "immersiveengineering:razor_wire" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 21.2d
+		}
+		{
+			id: "50260224EB29F35E"
+			rewards: [{
+				id: "0CFDD340A17BBCDD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3E35A1A27E5E323A"
+				item: { count: 1, id: "immersiveengineering:empty_casing" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 22.8d
+		}
+		{
+			dependencies: ["50260224EB29F35E"]
+			icon: {
+				id: "immersiveengineering:chemthrower"
+			}
+			id: "2582EA5394D07713"
+			rewards: [{
+				id: "5B2F376EA137D5FC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "6FC276C61FCE92E4"
+					item: { count: 1, id: "immersiveengineering:chemthrower" }
+					type: "item"
+				}
+				{
+					id: "084E7D9D3872612B"
+					item: { count: 1, id: "immersiveengineering:railgun" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 22.8d
+		}
+		{
+			dependencies: ["2582EA5394D07713"]
+			icon: {
+				id: "immersiveengineering:powerpack"
+			}
+			id: "4B686D8169E60D4F"
+			rewards: [{
+				id: "122188D07672E030"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "28D751406AD0459F"
+					item: { count: 1, id: "immersiveengineering:powerpack" }
+					type: "item"
+				}
+				{
+					id: "093DF3C2ED8F9139"
+					item: { count: 1, id: "immersiveengineering:shield" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 22.8d
+		}
+		{
+			dependencies: ["4B686D8169E60D4F"]
+			id: "4E8D1F5FF1884345"
+			rewards: [{
+				id: "05BC6CBF283B239D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "659B3CCA19F0F5B2"
+				item: { count: 1, id: "immersiveengineering:tesla_coil" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 22.8d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:fusilier_spawn_egg"
+			}
+			id: "3889982C622EC080"
+			rewards: [{
+				id: "12D8EA1231D51875"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					entity: "immersiveengineering:fusilier"
+					id: "16AE209D94BBE863"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "immersiveengineering:commando"
+					id: "2DDC18FAB0496E11"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "immersiveengineering:bulwark"
+					id: "41193B079AF53395"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -4.0d
+			y: 24.4d
 		}
 	]
 }

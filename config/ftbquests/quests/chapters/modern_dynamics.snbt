@@ -1,0 +1,254 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "modern_dynamics"
+	group: "10788EC10FFABF2A"
+	icon: {
+		id: "moderndynamics:item_pipe"
+	}
+	id: "6D752F235155A719"
+	images: [{
+		height: 5.6d
+		id: "4D12F86620F76494"
+		image: "neotechreborn:textures/quests/modern_dynamics_title.png"
+		rotation: 0.0d
+		width: 15.0d
+		x: 2.8d
+		y: -5.9d
+	}]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "moderndynamics:item_pipe"
+			}
+			id: "144E39500486CCE7"
+			rewards: [{
+				id: "32EC24DB2560BDE7"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "6CC1A7957EF77926"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4ABC56B6CBC942FB"
+			rewards: [{
+				id: "1E288A621CB05481"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0D6677090820E286"
+				item: { count: 1, id: "moderndynamics:item_pipe" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -1.7d
+		}
+		{
+			dependencies: ["4ABC56B6CBC942FB"]
+			id: "06AE0433B42228CD"
+			rewards: [{
+				id: "0DB07C7F7DC658FC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5C169EDD15DE82AD"
+				item: { count: 1, id: "moderndynamics:extractor" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -1.7d
+		}
+		{
+			dependencies: ["06AE0433B42228CD"]
+			id: "7E0FEF88D79B81D6"
+			rewards: [{
+				id: "508A5D9AFBC1742A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3607C3488924B9FF"
+				item: { count: 1, id: "moderndynamics:filter" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -1.7d
+		}
+		{
+			dependencies: ["7E0FEF88D79B81D6"]
+			id: "61B622BE6CABDEBB"
+			rewards: [{
+				id: "212E9BDB7B3BE742"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "16D840219475ABB0"
+				item: { count: 1, id: "moderndynamics:attractor" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -1.7d
+		}
+		{
+			dependencies: ["61B622BE6CABDEBB"]
+			id: "3C1C17832156B848"
+			rewards: [
+				{
+					id: "57BF84224AE41852"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0DED4131F6734CCA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2FBF0960AC1DFFC1"
+				item: { count: 1, id: "moderndynamics:inhibitor" }
+				type: "item"
+			}]
+			x: 8.6d
+			y: -1.7d
+		}
+		{
+			id: "448AC43BCD0CB241"
+			rewards: [{
+				id: "451EC42107731811"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1F06CE5601A486B4"
+				item: { count: 1, id: "moderndynamics:fluid_pipe" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["448AC43BCD0CB241"]
+			id: "75BEE1CAF8EF0ACB"
+			rewards: [{
+				id: "72A0618C85F4182E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "30E7172016DB1B00"
+				item: { count: 1, id: "moderndynamics:wrench" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["75BEE1CAF8EF0ACB"]
+			id: "0060DBA439D94FD3"
+			rewards: [{
+				id: "631D16048658B129"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0519B1C3DED8D003"
+				item: { count: 1, id: "moderndynamics:machine_extender" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 0.0d
+		}
+		{
+			id: "025EC5AEAB91D871"
+			rewards: [{
+				id: "11F555383E46618B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5275A897F812A567"
+				item: { count: 1, id: "moderndynamics:lv_cable" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 1.7d
+		}
+		{
+			dependencies: ["025EC5AEAB91D871"]
+			id: "1898D282A064B6CD"
+			rewards: [{
+				id: "55DECC5D1BA1E046"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "08B336CF317EEDC2"
+				item: { count: 1, id: "moderndynamics:mv_cable" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 1.7d
+		}
+		{
+			dependencies: ["1898D282A064B6CD"]
+			id: "27A81375AA7B5268"
+			rewards: [{
+				id: "7F0D7F0470E19DE2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "11310D0B21823837"
+				item: { count: 1, id: "moderndynamics:hv_cable" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 1.7d
+		}
+		{
+			dependencies: ["27A81375AA7B5268"]
+			id: "16C3A3AB33585556"
+			rewards: [{
+				id: "1C5CD64B19A54769"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2538A6C1463D45AA"
+				item: { count: 1, id: "moderndynamics:ev_cable" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: 1.7d
+		}
+		{
+			dependencies: ["16C3A3AB33585556"]
+			id: "5195C5C71F1F17ED"
+			rewards: [{
+				id: "46EB20427F357E50"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "09DFE00D35EFE5D6"
+				item: { count: 1, id: "moderndynamics:superconductor_cable" }
+				type: "item"
+			}]
+			x: 8.6d
+			y: 1.7d
+		}
+	]
+}

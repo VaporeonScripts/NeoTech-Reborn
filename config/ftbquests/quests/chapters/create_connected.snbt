@@ -16,7 +16,7 @@
 		x: 3.0d
 		y: -14.25d
 	}]
-	order_index: 12
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -601,6 +601,106 @@
 				type: "item"
 			}]
 			x: 18.0d
+			y: 7.0d
+		}
+		{
+			id: "053B42980E3017ED"
+			rewards: [{
+				id: "3BA7C3DDD9B4729E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "68D26BBEBD7E9328"
+				item: { count: 1, id: "create_connected:crank_wheel" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["277C3E0EBA566121"]
+			id: "432F5F1B1DF03A07"
+			rewards: [
+				{
+					id: "75C8CD3DBF30D876"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "460BB315314EB35D"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1D16415F418F10A7"
+				item: { count: 1, id: "create_connected:fan_freezing_catalyst" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["277C3E0EBA566121"]
+			id: "369C0E3DE7202A90"
+			rewards: [{
+				id: "67FD35FF15925E4A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "024BC3BC27817E8A"
+				item: { count: 1, id: "create_connected:fan_ending_catalyst_dragon_head" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["277C3E0EBA566121"]
+			id: "6868293E2EECE2F6"
+			rewards: [{
+				id: "1A98C1ABFB79AC87"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "45C8550BFC8D7366"
+				item: { count: 1, id: "create_connected:fan_ending_catalyst_dragons_breath" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.5d
+		}
+		{
+			id: "424B7D4B2BF1C9FC"
+			rewards: [{
+				id: "7E5A304E9123A858"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7278528DC55737B1"
+				item: { count: 1, id: "create_connected:item_silo" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -9.0d
+		}
+		{
+			id: "4C12AA1F89B28F72"
+			rewards: [{
+				id: "3ABD07CD20A28CAB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "181BF1E6DC22431A"
+				item: { count: 1, id: "create_connected:redstone_link_wildcard" }
+				type: "item"
+			}]
+			x: 16.5d
 			y: 7.0d
 		}
 	]

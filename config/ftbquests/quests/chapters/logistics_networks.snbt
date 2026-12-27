@@ -1,0 +1,340 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "logistics_networks"
+	group: "10788EC10FFABF2A"
+	icon: {
+		id: "logisticsnetworks:logistics_node"
+	}
+	id: "39C1F33CA18EAD68"
+	images: [{
+		height: 5.6d
+		id: "2542367169CFAB01"
+		image: "neotechreborn:textures/quests/logistics_networks_title.png"
+		rotation: 0.0d
+		width: 16.2d
+		x: 2.8d
+		y: -6.75d
+	}]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "logisticsnetworks:logistics_node"
+			}
+			id: "43615AD1158C5C44"
+			rewards: [{
+				id: "47DBF0F64502D370"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "4793B27E6C9CAC04"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7ECEFA1160AB4FCA"
+			rewards: [{
+				id: "4392137B0548AD26"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1B2F7A77E612D5C3"
+				item: { count: 1, id: "logisticsnetworks:logistics_node" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["7ECEFA1160AB4FCA"]
+			id: "5AF2D22DE4808DF6"
+			rewards: [{
+				id: "314965FF934C3077"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4F8C70EDBEAE1BB2"
+				item: { count: 1, id: "logisticsnetworks:wrench" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -2.55d
+		}
+		{
+			dependencies: ["5AF2D22DE4808DF6"]
+			id: "75B7EDFC73D512AF"
+			rewards: [{
+				id: "7ECEF09CBCB3CF35"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4B0752E7AE7F3F20"
+				item: { count: 1, id: "logisticsnetworks:computer" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -2.55d
+		}
+		{
+			dependencies: ["75B7EDFC73D512AF"]
+			id: "17D8EBA689F4FD6C"
+			rewards: [{
+				id: "6C1FA819A1A56726"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3905024D291B4B88"
+				item: { count: 1, id: "logisticsnetworks:server_rack" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -2.55d
+		}
+		{
+			id: "6CD41AB58D3A6E07"
+			rewards: [{
+				id: "33F3BD10570D8924"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3E628F05AF0BB2DE"
+				item: { count: 1, id: "logisticsnetworks:iron_upgrade" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: -0.85d
+		}
+		{
+			dependencies: ["6CD41AB58D3A6E07"]
+			id: "7FD1B7770AD5B730"
+			rewards: [{
+				id: "458E7CDEF1641A21"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0E4E59EBB81F3854"
+				item: { count: 1, id: "logisticsnetworks:gold_upgrade" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: -0.85d
+		}
+		{
+			dependencies: ["7FD1B7770AD5B730"]
+			id: "26415E6AB26E0A32"
+			rewards: [{
+				id: "44DC33931957FC75"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "65AC3540B2286AFD"
+				item: { count: 1, id: "logisticsnetworks:diamond_upgrade" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: -0.85d
+		}
+		{
+			dependencies: ["26415E6AB26E0A32"]
+			id: "663A9A82094D78F1"
+			rewards: [{
+				id: "3AE2206ED9D5FD7E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "107A8990FBEF384B"
+				item: { count: 1, id: "logisticsnetworks:netherite_upgrade" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: -0.85d
+		}
+		{
+			dependencies: ["663A9A82094D78F1"]
+			id: "192AC7ACBC15DD10"
+			rewards: [
+				{
+					id: "5BAB2B5F05103EEE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "38132AF0E2DE0562"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0B1A1A4A3A56787F"
+				item: { count: 1, id: "logisticsnetworks:dimensional_upgrade" }
+				type: "item"
+			}]
+			x: 8.6d
+			y: -0.85d
+		}
+		{
+			id: "18A1F320B8B22941"
+			rewards: [{
+				id: "49E64FF64BB579BE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "33C2A07784C3AE01"
+				item: { count: 1, id: "logisticsnetworks:small_filter" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 0.85d
+		}
+		{
+			dependencies: ["18A1F320B8B22941"]
+			id: "6B9CCD3566482C07"
+			rewards: [{
+				id: "6BC99E7AA5C73BCE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6B6AB66465B5DBB8"
+				item: { count: 1, id: "logisticsnetworks:medium_filter" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 0.85d
+		}
+		{
+			dependencies: ["6B9CCD3566482C07"]
+			id: "1E2E5A1BB64037F7"
+			rewards: [{
+				id: "4902C0DB092661CC"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "58850D5C6020FEA2"
+				item: { count: 1, id: "logisticsnetworks:big_filter" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 0.85d
+		}
+		{
+			dependencies: ["1E2E5A1BB64037F7"]
+			id: "110C2257BD0E0DB9"
+			rewards: [{
+				id: "32C687E6C7C474E5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "447D419AA9BC5283"
+				item: { count: 1, id: "logisticsnetworks:pattern_setter" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: 0.85d
+		}
+		{
+			id: "3874BF9D18A8D0A5"
+			rewards: [{
+				id: "48F4377059F6C67D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6D2140C487AB4E86"
+				item: { count: 1, id: "logisticsnetworks:name_filter" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 2.55d
+		}
+		{
+			dependencies: ["3874BF9D18A8D0A5"]
+			id: "551CE917EBACB8F9"
+			rewards: [{
+				id: "5119B4579B6F076D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "42B19B7619D98188"
+				item: { count: 1, id: "logisticsnetworks:slot_filter" }
+				type: "item"
+			}]
+			x: 4.1d
+			y: 2.55d
+		}
+		{
+			dependencies: ["551CE917EBACB8F9"]
+			id: "3FEAA492FF4B3E28"
+			rewards: [{
+				id: "711F818C6E2C04CA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "18AABA4E8479FE3D"
+				item: { count: 1, id: "logisticsnetworks:durability_filter" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 2.55d
+		}
+		{
+			dependencies: ["3FEAA492FF4B3E28"]
+			id: "097FB634CE85C5F3"
+			rewards: [{
+				id: "12FD0D3A0A152111"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "16947CA6B6D50B81"
+				item: { count: 1, id: "logisticsnetworks:mekanism_chemical_upgrade" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: 2.55d
+		}
+		{
+			dependencies: ["097FB634CE85C5F3"]
+			id: "6EE7A4B16F693FA8"
+			rewards: [
+				{
+					id: "47448D181C636D1A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "410CA580EEE4AC52"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4FF93BFBE5825006"
+				item: { count: 1, id: "logisticsnetworks:ars_source_upgrade" }
+				type: "item"
+			}]
+			x: 8.6d
+			y: 2.55d
+		}
+	]
+}

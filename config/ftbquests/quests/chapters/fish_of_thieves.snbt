@@ -16,7 +16,7 @@
 		x: -21.7d
 		y: -11.6d
 	}]
-	order_index: 28
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
@@ -1435,6 +1435,157 @@
 			}]
 			x: -6.4d
 			y: 2.6d
+		}
+		{
+			dependencies: ["5B9E21CE21994C09"]
+			id: "281E7293B4225698"
+			rewards: [
+				{
+					id: "469F91C6A6BAA131"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "117627D745BC4908"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "74AFEEEC02954183"
+				item: { count: 1, id: "fishofthieves:ancientscale" }
+				type: "item"
+			}]
+			x: -24.5d
+			y: -2.6d
+		}
+		{
+			dependencies: ["79273461EC8AD7BF"]
+			id: "568E21988FEEB533"
+			rewards: [{
+				id: "1DD4DE2DCD5AE4CF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5D9CEB4C6C5E9B29"
+				item: { count: 1, id: "fishofthieves:battlegill" }
+				type: "item"
+			}]
+			x: -27.1d
+			y: 5.2d
+		}
+		{
+			dependencies: ["6BEE570CCA5BBBE7"]
+			id: "3EB8A8F2138A8951"
+			rewards: [{
+				id: "6EC8E103F8E5C3C2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "78CABB567ECFDDA6"
+				item: { count: 1, id: "fishofthieves:devilfish" }
+				type: "item"
+			}]
+			x: -27.1d
+			y: 2.6d
+		}
+		{
+			dependencies: ["2F9BD3CD92322B79"]
+			id: "66ADD83DEACAD51A"
+			rewards: [{
+				id: "5F32ADE37883057A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "207C948F46568255"
+				item: { count: 1, id: "fishofthieves:islehopper" }
+				type: "item"
+			}]
+			x: -20.7d
+			y: 2.6d
+		}
+		{
+			dependencies: ["1AF1EC8E6B4A84DD"]
+			id: "623581E65ADB707B"
+			rewards: [{
+				id: "19B643E6AFC055EE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "17D46B83634E0120"
+				item: { count: 1, id: "fishofthieves:plentifin" }
+				type: "item"
+			}]
+			x: -15.1d
+			y: -5.2d
+		}
+		{
+			dependencies: ["406357BB3828D3C9"]
+			id: "0751A6C9FC5FBD70"
+			rewards: [{
+				id: "5876725EA58CE480"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "34410B531221E0A4"
+				item: { count: 1, id: "fishofthieves:splashtail" }
+				type: "item"
+			}]
+			x: -11.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7499129E017071A4"]
+			id: "3516C9E283F5D3A5"
+			rewards: [{
+				id: "352CF3A6953853FF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "123E9ACF32FEE15A"
+				item: { count: 1, id: "fishofthieves:stormfish" }
+				type: "item"
+			}]
+			x: -15.1d
+			y: -7.3d
+		}
+		{
+			dependencies: ["7D9A3F40B40B070D"]
+			id: "1E06A6363C8FA87D"
+			rewards: [{
+				id: "540A3F69CFD1D9FA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "26F287B5FB83457E"
+				item: { count: 1, id: "fishofthieves:wildsplash" }
+				type: "item"
+			}]
+			x: -11.7d
+			y: 2.6d
+		}
+		{
+			dependencies: ["6EFF841D7BCFB8E0"]
+			id: "55385E94B70FC23C"
+			rewards: [{
+				id: "42E241EBF103CBBA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4E9D9A792238060F"
+				item: { count: 1, id: "fishofthieves:wrecker" }
+				type: "item"
+			}]
+			x: -15.1d
+			y: -2.6d
 		}
 	]
 }

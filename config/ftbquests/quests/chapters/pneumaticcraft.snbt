@@ -16,7 +16,7 @@
 		x: -2.0d
 		y: -10.03d
 	}]
-	order_index: 4
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{
@@ -2141,6 +2141,403 @@
 			}]
 			x: 0.0d
 			y: 10.5d
+		}
+		{
+			id: "7FA733CE1736161D"
+			rewards: [{
+				id: "61082353CE6B6F60"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "57CD8B65F6FED421"
+				item: { count: 1, id: "pneumaticcraft:compressed_iron_block" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7FA733CE1736161D"]
+			icon: {
+				id: "pneumaticcraft:drill_pipe"
+			}
+			id: "59BC1448BE987C27"
+			rewards: [{
+				id: "7E852F94A07C8B0D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "163F1EFDAB018DDD"
+					item: { count: 1, id: "pneumaticcraft:drill_pipe" }
+					type: "item"
+				}
+				{
+					id: "0D084A663D40CCD8"
+					item: { count: 1, id: "pneumaticcraft:gas_lift" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["59BC1448BE987C27"]
+			id: "7CA5A024A0A56DBD"
+			rewards: [{
+				id: "4AF852D745C0B0FB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2E25543EA731D944"
+				item: { count: 1, id: "pneumaticcraft:huge_tank" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7CA5A024A0A56DBD"]
+			id: "3614799F4F4CE4D2"
+			rewards: [{
+				id: "3287979CA08F5344"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0EA79657224EC525"
+				item: { count: 1, id: "pneumaticcraft:smart_chest" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["3614799F4F4CE4D2"]
+			id: "0ECC9E89B3A0807E"
+			rewards: [
+				{
+					id: "2FBBC4E84E9C3E87"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7014816B856595E2"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4B9D3486E0C05103"
+				item: { count: 1, id: "pneumaticcraft:thermal_lagging" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 15.0d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:armor_upgrade"
+			}
+			id: "5883857E2D06981C"
+			rewards: [{
+				id: "2E8823BCA04C373B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "478AB06F121CF3AC"
+					item: { count: 1, id: "pneumaticcraft:armor_upgrade" }
+					type: "item"
+				}
+				{
+					id: "3E5B4A9FFB23A51A"
+					item: { count: 1, id: "pneumaticcraft:security_upgrade" }
+					type: "item"
+				}
+				{
+					id: "1AF96DFBD44795D3"
+					item: { count: 1, id: "pneumaticcraft:magnet_upgrade" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 16.6d
+		}
+		{
+			dependencies: ["5883857E2D06981C"]
+			icon: {
+				id: "pneumaticcraft:search_upgrade"
+			}
+			id: "2121E0E73006EC4B"
+			rewards: [{
+				id: "17B7E99EF6D7E84D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "21A003D408DA5B73"
+					item: { count: 1, id: "pneumaticcraft:search_upgrade" }
+					type: "item"
+				}
+				{
+					id: "09089EE781157602"
+					item: { count: 1, id: "pneumaticcraft:night_vision_upgrade" }
+					type: "item"
+				}
+				{
+					id: "3F8BDB63B1ED71A2"
+					item: { count: 1, id: "pneumaticcraft:scuba_upgrade" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 16.6d
+		}
+		{
+			dependencies: ["2121E0E73006EC4B"]
+			icon: {
+				id: "pneumaticcraft:block_tracker_upgrade"
+			}
+			id: "0A8C3A8EA45DD120"
+			rewards: [{
+				id: "6D7CEE8E82085D6B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7C1E33488F49D0B5"
+					item: { count: 1, id: "pneumaticcraft:block_tracker_upgrade" }
+					type: "item"
+				}
+				{
+					id: "4A5BB90045607315"
+					item: { count: 1, id: "pneumaticcraft:entity_tracker_upgrade" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.6d
+		}
+		{
+			dependencies: ["0A8C3A8EA45DD120"]
+			icon: {
+				id: "pneumaticcraft:jumping_upgrade_4"
+			}
+			id: "3961030C84DE4D20"
+			rewards: [{
+				id: "1D0A93B177038ACD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "484C4A5C50440600"
+					item: { count: 1, id: "pneumaticcraft:jumping_upgrade_4" }
+					type: "item"
+				}
+				{
+					id: "2F9D30A28A506648"
+					item: { count: 1, id: "pneumaticcraft:upgrade_matrix" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 16.6d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:jet_boots_upgrade_2"
+			}
+			id: "4C4A60E2498BFF06"
+			rewards: [{
+				id: "65CC89F72B045A2E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "638C2789C9E88E83"
+					item: { count: 1, id: "pneumaticcraft:jet_boots_upgrade_2" }
+					type: "item"
+				}
+				{
+					id: "142FB278D44323E5"
+					item: { count: 1, id: "pneumaticcraft:jet_boots_upgrade_3" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 18.2d
+		}
+		{
+			dependencies: ["4C4A60E2498BFF06"]
+			icon: {
+				id: "pneumaticcraft:jet_boots_upgrade_4"
+			}
+			id: "2E5B44AAC21C5F4D"
+			rewards: [{
+				id: "6911797B221CC259"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5689EF9CA4EBA890"
+					item: { count: 1, id: "pneumaticcraft:jet_boots_upgrade_4" }
+					type: "item"
+				}
+				{
+					id: "2408B5709AEE144B"
+					item: { count: 1, id: "pneumaticcraft:jet_boots_upgrade_5" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 18.2d
+		}
+		{
+			dependencies: ["2E5B44AAC21C5F4D"]
+			icon: {
+				id: "pneumaticcraft:jackhammer"
+			}
+			id: "36BA1AA53006CEDC"
+			rewards: [{
+				id: "4678AE60A024BE0D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "57A4B0A6DE0EF59E"
+					item: { count: 1, id: "pneumaticcraft:jackhammer" }
+					type: "item"
+				}
+				{
+					id: "2F16A202C16EFC85"
+					item: { count: 1, id: "pneumaticcraft:drill_bit_netherite" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.2d
+		}
+		{
+			id: "36392AC49F241804"
+			rewards: [{
+				id: "73E479A9B08389E9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "1977DB903D33CAC3"
+				item: { count: 1, id: "pneumaticcraft:security_station" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 19.8d
+		}
+		{
+			dependencies: ["36392AC49F241804"]
+			icon: {
+				id: "pneumaticcraft:universal_sensor"
+			}
+			id: "2438EBDAE80BBA3D"
+			rewards: [{
+				id: "131DBD99E8199988"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "6CE89605054B8024"
+					item: { count: 1, id: "pneumaticcraft:universal_sensor" }
+					type: "item"
+				}
+				{
+					id: "1A72632B751D17F3"
+					item: { count: 1, id: "pneumaticcraft:seismic_sensor" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 19.8d
+		}
+		{
+			dependencies: ["2438EBDAE80BBA3D"]
+			id: "3245CDD3D6AA2CDF"
+			rewards: [{
+				id: "60DE5880EFBB3232"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4D1C50FA9EDB3415"
+				item: { count: 1, id: "pneumaticcraft:logistics_core" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 19.8d
+		}
+		{
+			dependencies: ["3245CDD3D6AA2CDF"]
+			id: "02BC49DA3F86C86B"
+			rewards: [{
+				id: "23D3CF3EF8C317E6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "40BCE611DF8E1CEB"
+				item: { count: 1, id: "pneumaticcraft:lubricant_bucket" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 19.8d
+		}
+		{
+			dependencies: ["02BC49DA3F86C86B"]
+			icon: {
+				id: "pneumaticcraft:aphorism_tile"
+			}
+			id: "50F854310BDA9CAC"
+			rewards: [
+				{
+					id: "3A44C94E6EFDC0E5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "656C3E300275C3A8"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "1217A2DA56A34B27"
+					item: { count: 1, id: "pneumaticcraft:aphorism_tile" }
+					type: "item"
+				}
+				{
+					id: "29C4F43687441FA7"
+					item: { count: 1, id: "pneumaticcraft:kerosene_lamp" }
+					type: "item"
+				}
+				{
+					id: "4F4D03984FCE3E8D"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_door_base" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 19.8d
 		}
 	]
 }

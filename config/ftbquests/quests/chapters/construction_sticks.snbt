@@ -1,0 +1,186 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "construction_sticks"
+	group: "7E64D61002F15440"
+	icon: {
+		id: "constructionstick:diamond_stick"
+	}
+	id: "786DD37393454B20"
+	images: [{
+		height: 5.6d
+		id: "489F88278B15B17D"
+		image: "neotechreborn:textures/quests/construction_sticks_title.png"
+		rotation: 0.0d
+		width: 19.81d
+		x: 2.2d
+		y: -4.2d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "746C29FDE0103B4B"
+			rewards: [{
+				id: "5B6CFE78CAB4BC00"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3F8E48FF72C39DF6"
+				item: { count: 1, id: "constructionstick:wooden_stick" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["746C29FDE0103B4B"]
+			id: "3E018E326C07969C"
+			rewards: [{
+				id: "6C5496B02460D33F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "48997DDC4A5B416B"
+				item: { count: 1, id: "constructionstick:copper_stick" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E018E326C07969C"]
+			id: "10557BA1AF21D9C9"
+			rewards: [{
+				id: "60656B5EEC18B3FD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0024F3A89D57D8B8"
+				item: { count: 1, id: "constructionstick:iron_stick" }
+				type: "item"
+			}]
+			x: 3.8d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10557BA1AF21D9C9"]
+			id: "6C8F13E4AE4AB856"
+			rewards: [{
+				id: "50DA272C0EF47742"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7F29CE5794BC9E83"
+				item: { count: 1, id: "constructionstick:diamond_stick" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C8F13E4AE4AB856"]
+			id: "30490FF1BC8A6894"
+			rewards: [
+				{
+					id: "0FDC960F59467D2B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2A8053A9B60C0E4E"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "66575EE9C8BAB40E"
+				item: { count: 1, id: "constructionstick:netherite_stick" }
+				type: "item"
+			}]
+			x: 7.4d
+			y: 0.0d
+		}
+		{
+			id: "701D39061A489143"
+			rewards: [{
+				id: "09B2152C81977D5C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3E57F3DD3E7CB1D7"
+				item: { count: 1, id: "constructionstick:template_angel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.6d
+		}
+		{
+			id: "5389CB633453855F"
+			rewards: [{
+				id: "136C106A054321AF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "70D5844EA4992A6C"
+				item: { count: 1, id: "constructionstick:template_battery" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: 2.6d
+		}
+		{
+			id: "320A72A36DAD4254"
+			rewards: [{
+				id: "52F8687BCAA6BE7E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3F5E5C75118A0053"
+				item: { count: 1, id: "constructionstick:template_destruction" }
+				type: "item"
+			}]
+			x: 3.6d
+			y: 2.6d
+		}
+		{
+			id: "4AC278D863ECD57E"
+			rewards: [{
+				id: "09915D86C38C0621"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4E097F48E8228B57"
+				item: { count: 1, id: "constructionstick:template_replacement" }
+				type: "item"
+			}]
+			x: 5.4d
+			y: 2.6d
+		}
+		{
+			id: "50915C6D9F80E27B"
+			rewards: [{
+				id: "0B86FA62E404624D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2E6A1118208D00AF"
+				item: { count: 1, id: "constructionstick:template_unbreakable" }
+				type: "item"
+			}]
+			x: 7.2d
+			y: 2.6d
+		}
+	]
+}

@@ -16,7 +16,7 @@
 		x: 6.0d
 		y: -9.4d
 	}]
-	order_index: 1
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
@@ -87,7 +87,7 @@
 				id: "79F6ED5F4680C58E"
 				type: "advancement"
 			}]
-			x: 2.0d
+			x: 0.0d
 			y: 0.8d
 		}
 		{
@@ -627,6 +627,7 @@
 			y: -4.5d
 		}
 		{
+			dependencies: ["43A9FD456D049E1B"]
 			id: "4103A339CA4439F9"
 			rewards: [{
 				id: "72A80FBB13BD175F"
@@ -1984,10 +1985,10 @@
 										snow: {
 											stats: {
 												linger_duration: {
-													initialQuality: 5
+													initialQuality: 3
 												}
 												speed_bonus: {
-													initialQuality: 7
+													initialQuality: 8
 												}
 											}
 										}
@@ -2295,7 +2296,6 @@
 			y: -4.0d
 		}
 		{
-			dependencies: ["4103A339CA4439F9"]
 			id: "43A9FD456D049E1B"
 			rewards: [
 				{
@@ -2314,7 +2314,7 @@
 				item: { count: 1, id: "twilightforest:raven_feather" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 2.0d
 			y: 0.8d
 		}
 		{
@@ -2430,6 +2430,260 @@
 			}]
 			x: 0.1d
 			y: -1.0d
+		}
+		{
+			icon: {
+				id: "twilightforest:naga_trophy"
+			}
+			id: "08CAF49851981ED5"
+			rewards: [{
+				id: "7C6A065232CBF553"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "3CF2ED98739587AD"
+					item: { count: 1, id: "twilightforest:naga_trophy" }
+					type: "item"
+				}
+				{
+					id: "0BF7E30E044DCABC"
+					item: { count: 1, id: "twilightforest:lich_trophy" }
+					type: "item"
+				}
+				{
+					id: "362A13D8B1B93459"
+					item: { count: 1, id: "twilightforest:minoshroom_trophy" }
+					type: "item"
+				}
+				{
+					id: "64D15FA61EEBEE3C"
+					item: { count: 1, id: "twilightforest:hydra_trophy" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["08CAF49851981ED5"]
+			icon: {
+				id: "twilightforest:knight_phantom_trophy"
+			}
+			id: "6C8119973F6EFB3F"
+			rewards: [{
+				id: "3F438FEB6F0AE122"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "35217BFBF3CD778F"
+					item: { count: 1, id: "twilightforest:knight_phantom_trophy" }
+					type: "item"
+				}
+				{
+					id: "4F7068DDF3D1CA1F"
+					item: { count: 1, id: "twilightforest:ur_ghast_trophy" }
+					type: "item"
+				}
+				{
+					id: "72F3A83EC812DE4F"
+					item: { count: 1, id: "twilightforest:alpha_yeti_trophy" }
+					type: "item"
+				}
+				{
+					id: "0A044036E174AD72"
+					item: { count: 1, id: "twilightforest:snow_queen_trophy" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6C8119973F6EFB3F"]
+			id: "17BD56FDE8E8D76D"
+			rewards: [{
+				id: "4FDEE29ADB7C7A36"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5C29DF23612E0302"
+				item: { count: 1, id: "twilightforest:quest_ram_trophy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "twilightforest:liveroot"
+			}
+			id: "682A1E85B0E12E3D"
+			rewards: [{
+				id: "1D634C69D1338EFA"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7191066984305BFE"
+					item: { count: 1, id: "twilightforest:liveroot" }
+					type: "item"
+				}
+				{
+					id: "2746B75AD9F0908D"
+					item: { count: 1, id: "twilightforest:raw_ironwood" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 9.6d
+		}
+		{
+			dependencies: ["682A1E85B0E12E3D"]
+			icon: {
+				id: "twilightforest:giant_miner_spawn_egg"
+			}
+			id: "4B4A1C8436FFC288"
+			rewards: [{
+				id: "2D3567BE85203C46"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "twilightforest:giant_miner"
+				id: "57BC1A3EB35E7720"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: 9.6d
+		}
+		{
+			dependencies: ["4B4A1C8436FFC288"]
+			icon: {
+				id: "twilightforest:troll_spawn_egg"
+			}
+			id: "424FF94D11772502"
+			rewards: [{
+				id: "144BAB6D0E3E0251"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				entity: "twilightforest:troll"
+				id: "394DF81B283036E1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 9.6d
+		}
+		{
+			dependencies: ["424FF94D11772502"]
+			id: "76CD9057B65B55E2"
+			rewards: [{
+				id: "619A2D354AB73BCE"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2E0F2ACFE7B79320"
+				item: { count: 1, id: "twilightforest:maze_map_focus" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 9.6d
+		}
+		{
+			dependencies: ["76CD9057B65B55E2"]
+			id: "02BF9DA573D5216F"
+			rewards: [
+				{
+					id: "77FD2DA946AD8CAC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "666C1E5DAC99ACCA"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "65298D2436F4114E"
+				item: { count: 1, id: "twilightforest:lamp_of_cinders" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.6d
+		}
+		{
+			id: "77D22F996E7B7978"
+			rewards: [{
+				id: "12047B12D2CA8E3E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3337C8EA80A77EE8"
+				item: { count: 1, id: "twilightforest:sorting_sapling" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["77D22F996E7B7978"]
+			id: "5B57E7EE6832CEA8"
+			rewards: [{
+				id: "4E732293E9F974C7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "45EBC249F7827E44"
+				item: { count: 1, id: "twilightforest:mining_sapling" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 11.2d
+		}
+		{
+			dependencies: ["5B57E7EE6832CEA8"]
+			id: "0ECFF64CE42217A5"
+			rewards: [{
+				id: "55F9946AE9B7A650"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "78E6EE07D455EC52"
+				item: { count: 1, id: "twilightforest:transformation_sapling" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.2d
+		}
+		{
+			dependencies: ["0ECFF64CE42217A5"]
+			id: "16D577B556721254"
+			rewards: [{
+				id: "52773A04EF256732"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7E2AC9162394561A"
+				item: { count: 1, id: "twilightforest:time_sapling" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 11.2d
 		}
 	]
 }

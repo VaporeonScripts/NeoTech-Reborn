@@ -16,7 +16,7 @@
 		x: -13.0d
 		y: -22.1d
 	}]
-	order_index: 0
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
@@ -1713,6 +1713,105 @@
 			}]
 			x: -2.0d
 			y: 1.6d
+		}
+		{
+			id: "741E3288DE9A0E1A"
+			rewards: [{
+				id: "1086114AF783B7D9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "36AF1705A95EC40D"
+				item: { count: 1, id: "cataclysm:gauntlet_of_guard" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -9.7d
+		}
+		{
+			id: "673BA43CA0E0C808"
+			rewards: [{
+				id: "27666632F31B2E73"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "42AF57E1EF776A6F"
+				item: { count: 1, id: "cataclysm:infernal_forge" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "5637E97E6CC20253"
+			rewards: [{
+				id: "536D0AC64102A76C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "273A32BCD75FE4A1"
+				item: { count: 1, id: "cataclysm:monstrous_helm" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["673BA43CA0E0C808"]
+			id: "1920F41FCB32D73C"
+			rewards: [{
+				id: "6C54C06D3723183A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "038975F10C05C2FE"
+				item: { count: 1, id: "cataclysm:void_forge" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2D9ECE4FFDD55C5C"]
+			id: "748E8B1080C82E0F"
+			rewards: [
+				{
+					id: "4DFE727D544A013E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A79354C36D86897"
+					table_id: 5394927797007602772L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "03B482210104FF29"
+				item: { count: 1, id: "cataclysm:void_assault_shoulder_weapon" }
+				type: "item"
+			}]
+			x: -22.5d
+			y: 20.8d
+		}
+		{
+			id: "419DEE12D7DB3C32"
+			rewards: [{
+				id: "358AB087900419C1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "316CC641A024F017"
+				item: { count: 1, id: "cataclysm:void_scatter_arrow" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.6d
 		}
 	]
 }
