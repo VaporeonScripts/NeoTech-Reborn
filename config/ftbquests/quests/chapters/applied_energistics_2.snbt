@@ -10,9 +10,9 @@
 	images: [{
 		height: 5.38d
 		id: "2BE7D221F90981D5"
-		image: "neotechreborn:textures/quests/applied_energistics_2_title.png"
+		image: "neotechreborn:textures/quests/applied_energistics_2_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 16.85d
 		x: 13.0d
 		y: -7.24d
 	}]
@@ -20,6 +20,9 @@
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				id: "ae2:controller"
+			}
 			id: "1FD78504D48D3F65"
 			tasks: [{
 				id: "1562E21A3DD9FD83"

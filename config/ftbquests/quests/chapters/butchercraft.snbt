@@ -8,18 +8,21 @@
 	}
 	id: "77BF9D8A26EC6EAC"
 	images: [{
-		height: 3.8d
+		height: 3.0d
 		id: "6BD585BFFCDFC82A"
-		image: "neotechreborn:textures/quests/butchercraft_title.png"
+		image: "neotechreborn:textures/quests/butchercraft_logo_title.png"
 		rotation: 0.0d
-		width: 18.4d
-		x: -0.36d
-		y: -6.9d
+		width: 20.0d
+		x: 0.78d
+		y: -6.5d
 	}]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				id: "butchercraft:butcher_knife"
+			}
 			id: "622B6D8CF178A000"
 			tasks: [{
 				id: "72EF590E32A8A178"
@@ -252,7 +255,7 @@
 					type: "item"
 				}
 				{
-					id: "08E97F889526E59B"
+					id: "375D8837E8939338"
 					item: { count: 1, id: "butchercraft:pig_skull_head_item" }
 					type: "item"
 				}

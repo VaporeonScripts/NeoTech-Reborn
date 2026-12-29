@@ -10,11 +10,11 @@
 	images: [{
 		height: 5.6d
 		id: "24D4A6FDF0DA015B"
-		image: "neotechreborn:textures/quests/wilder_nature_title.png"
+		image: "neotechreborn:textures/quests/wilder_nature_logo_title.png"
 		rotation: 0.0d
-		width: 12.8d
+		width: 10.98d
 		x: 5.6d
-		y: -3.8d
+		y: -6.3d
 	}]
 	order_index: 3
 	quest_links: [ ]
@@ -1081,6 +1081,25 @@
 			}]
 			x: 0.0d
 			y: 8.0d
+		}
+		{
+			icon: {
+				id: "wildernature:bounty_board"
+			}
+			id: "471202558A3BCBA2"
+			rewards: [{
+				id: "2E0C6C653150F486"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "3134B54DF0CC519C"
+				type: "checkmark"
+			}]
+			x: 5.6d
+			y: -2.2d
 		}
 	]
 }

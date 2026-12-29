@@ -8,13 +8,13 @@
 	}
 	id: "6815F2D81F43680F"
 	images: [{
-		height: 3.17d
+		height: 4.5d
 		id: "509243C43E0DD2BA"
-		image: "neotechreborn:textures/quests/cultural_delights_title.png"
+		image: "neotechreborn:textures/quests/cultural_delights_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 15.46d
 		x: 0.0d
-		y: -12.38d
+		y: -15.36d
 	}]
 	order_index: 6
 	quest_links: [ ]
@@ -1713,6 +1713,25 @@
 			}]
 			x: 4.0d
 			y: 9.6d
+		}
+		{
+			icon: {
+				id: "culturaldelights:eggplant"
+			}
+			id: "35F8133A2CA763D4"
+			rewards: [{
+				id: "220673F59CB844DB"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "10DBC50B1EFF5EA8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -11.8d
 		}
 	]
 }

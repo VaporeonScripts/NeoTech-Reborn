@@ -8,13 +8,13 @@
 	}
 	id: "7A7E28CC7C7AE5BB"
 	images: [{
-		height: 3.73d
+		height: 4.0d
 		id: "48CBCBC90B121DB8"
-		image: "neotechreborn:textures/quests/rustic_delight_title.png"
+		image: "neotechreborn:textures/quests/rustic_delight_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 15.47d
 		x: 0.0d
-		y: -13.29d
+		y: -15.9d
 	}]
 	order_index: 24
 	quest_links: [ ]
@@ -1848,6 +1848,25 @@
 			}]
 			x: 4.0d
 			y: 10.4d
+		}
+		{
+			icon: {
+				id: "rusticdelight:bell_pepper_red"
+			}
+			id: "2636D2A12B3E59C9"
+			rewards: [{
+				id: "0963AE56844CCE76"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "7DA111DDD4485071"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -12.6d
 		}
 	]
 }

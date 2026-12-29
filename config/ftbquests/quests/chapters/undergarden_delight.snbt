@@ -8,13 +8,13 @@
 	}
 	id: "36949E86079F8B3A"
 	images: [{
-		height: 5.6d
+		height: 5.44d
 		id: "38B16FE1C9D57EFD"
-		image: "neotechreborn:textures/quests/undergarden_delight_title.png"
+		image: "neotechreborn:textures/quests/undergarden_delight_logo_title.png"
 		rotation: 0.0d
-		width: 18.8d
+		width: 20.0d
 		x: 0.0d
-		y: -10.2d
+		y: -12.62d
 	}]
 	order_index: 30
 	quest_links: [ ]
@@ -1113,6 +1113,25 @@
 			}]
 			x: -8.0d
 			y: 6.4d
+		}
+		{
+			icon: {
+				id: "undergardendelight:forgotten_knife"
+			}
+			id: "1016F1DEAFCCB09E"
+			rewards: [{
+				id: "53099C73C5E676A5"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "2C86DBC5C2EB04A2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -8.6d
 		}
 	]
 }

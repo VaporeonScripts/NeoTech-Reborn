@@ -10,9 +10,9 @@
 	images: [{
 		height: 3.28d
 		id: "081924577CF8B310"
-		image: "neotechreborn:textures/quests/dungeons_delight_title.png"
+		image: "neotechreborn:textures/quests/dungeons_delight_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 15.09d
 		x: 0.0d
 		y: -15.6d
 	}]
@@ -2298,6 +2298,25 @@
 			}]
 			x: 7.0d
 			y: 12.8d
+		}
+		{
+			icon: {
+				id: "dungeonsdelight:monster_pot"
+			}
+			id: "07564D9A9A8E4B4F"
+			rewards: [{
+				id: "257B92E37B4BCDAF"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "114419DAAFC765B0"
+				type: "checkmark"
+			}]
+			x: -10.0d
+			y: -12.46d
 		}
 	]
 }

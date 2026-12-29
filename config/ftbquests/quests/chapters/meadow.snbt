@@ -8,13 +8,13 @@
 	}
 	id: "34CD7734C5B82A38"
 	images: [{
-		height: 3.8d
+		height: 4.0d
 		id: "683BCB78AC61205F"
-		image: "neotechreborn:textures/quests/meadow_title.png"
+		image: "neotechreborn:textures/quests/meadow_logo_title.png"
 		rotation: 0.0d
-		width: 11.2d
+		width: 15.33d
 		x: 5.6d
-		y: -2.9d
+		y: -5.5d
 	}]
 	order_index: 2
 	quest_links: [ ]
@@ -2247,6 +2247,25 @@
 			}]
 			x: 0.0d
 			y: 17.6d
+		}
+		{
+			icon: {
+				id: "meadow:cheese_wheel"
+			}
+			id: "34339F5C5884D77A"
+			rewards: [{
+				id: "1CF6643DC9373A6F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "1314B3AD80E8E819"
+				type: "checkmark"
+			}]
+			x: 5.6d
+			y: -2.2d
 		}
 	]
 }

@@ -8,13 +8,13 @@
 	}
 	id: "64022F8EA2B13ED3"
 	images: [{
-		height: 3.65d
+		height: 5.5d
 		id: "0B0E6BAD50684BC9"
-		image: "neotechreborn:textures/quests/enders_delight_title.png"
+		image: "neotechreborn:textures/quests/enders_delight_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 14.75d
 		x: 0.0d
-		y: -5.27d
+		y: -8.65d
 	}]
 	order_index: 9
 	quest_links: [ ]
@@ -468,6 +468,25 @@
 			}]
 			x: 2.0d
 			y: 2.4d
+		}
+		{
+			icon: {
+				id: "endersdelight:stuffed_shulker_bowl"
+			}
+			id: "645DF40011840B8D"
+			rewards: [{
+				id: "7C50FC3CBDE8077C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "1AED40809C70D11C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.6d
 		}
 	]
 }

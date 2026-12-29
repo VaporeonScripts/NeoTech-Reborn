@@ -8,13 +8,13 @@
 	}
 	id: "6684B6D494AEE6A6"
 	images: [{
-		height: 5.6d
+		height: 0.89d
 		id: "763DE04C3F6CF13F"
-		image: "neotechreborn:textures/quests/starcatcher_delight_title.png"
+		image: "neotechreborn:textures/quests/starcatcher_delight_logo_title.png"
 		rotation: 0.0d
-		width: 18.8d
+		width: 20.0d
 		x: 0.0d
-		y: -8.6d
+		y: -8.75d
 	}]
 	order_index: 26
 	quest_links: [ ]
@@ -843,6 +843,25 @@
 			}]
 			x: -8.0d
 			y: 4.8d
+		}
+		{
+			icon: {
+				id: "starcatcher_delight:starcaught_fillet_legendary"
+			}
+			id: "44A57434FF482CF8"
+			rewards: [{
+				id: "7ED9B2212CC63BEF"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "22F89AF20A0F04B5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -7.0d
 		}
 	]
 }

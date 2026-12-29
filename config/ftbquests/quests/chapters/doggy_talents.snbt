@@ -8,18 +8,21 @@
 	}
 	id: "1444E827DE809BE6"
 	images: [{
-		height: 3.8d
+		height: 6.0d
 		id: "1B0AFA8C463B9DA8"
-		image: "neotechreborn:textures/quests/doggy_talents_title.png"
+		image: "neotechreborn:textures/quests/doggy_talents_logo_title.png"
 		rotation: 0.0d
-		width: 19.2d
-		x: -0.36d
-		y: -5.3d
+		width: 13.14d
+		x: 0.0d
+		y: -6.4d
 	}]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				id: "doggytalents:training_treat"
+			}
 			id: "223B00D5D106F75E"
 			tasks: [{
 				id: "537F4D8EDD2466F3"
@@ -2086,7 +2089,7 @@
 			y: 28.8d
 		}
 		{
-			id: "715DF35127789D16"
+			id: "6B58C6308D70387C"
 			rewards: [{
 				id: "6E74F0B83CB98F3E"
 				type: "xp"

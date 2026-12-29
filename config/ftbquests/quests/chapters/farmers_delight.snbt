@@ -8,13 +8,13 @@
 	}
 	id: "45980A04C426910D"
 	images: [{
-		height: 3.45d
+		height: 4.0d
 		id: "53DF24EEF1129067"
-		image: "neotechreborn:textures/quests/farmers_delight_title.png"
+		image: "neotechreborn:textures/quests/farmers_delight_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 17.03d
 		x: 0.0d
-		y: -8.44d
+		y: -11.1d
 	}]
 	order_index: 11
 	quest_links: [ ]
@@ -987,7 +987,7 @@
 			rewards: [{
 				id: "71F764C536875D5E"
 				type: "xp"
-				xp: 25
+				xp: 10
 			}]
 			tasks: [
 				{
@@ -1028,7 +1028,7 @@
 			rewards: [{
 				id: "23BB5A26786E0F6B"
 				type: "xp"
-				xp: 25
+				xp: 14
 			}]
 			tasks: [
 				{
@@ -1064,7 +1064,7 @@
 			rewards: [{
 				id: "713D72DD73CB83F2"
 				type: "xp"
-				xp: 25
+				xp: 23
 			}]
 			tasks: [
 				{
@@ -1091,7 +1091,7 @@
 				{
 					id: "07F415442C19E264"
 					type: "xp"
-					xp: 25
+					xp: 23
 				}
 				{
 					id: "5E76131DF10C5E64"
@@ -1122,7 +1122,7 @@
 			rewards: [{
 				id: "797285A9BCB8F11C"
 				type: "xp"
-				xp: 25
+				xp: 11
 			}]
 			tasks: [
 				{
@@ -1153,7 +1153,7 @@
 			rewards: [{
 				id: "7468BCFB5A96BE56"
 				type: "xp"
-				xp: 25
+				xp: 10
 			}]
 			tasks: [
 				{
@@ -1189,7 +1189,7 @@
 			rewards: [{
 				id: "71FCEC909FCF95C4"
 				type: "xp"
-				xp: 25
+				xp: 16
 			}]
 			tasks: [
 				{
@@ -1212,7 +1212,7 @@
 			rewards: [{
 				id: "7C065489E76A00EB"
 				type: "xp"
-				xp: 25
+				xp: 10
 			}]
 			tasks: [{
 				id: "4E4E2F7C0CB7B36B"
@@ -1221,6 +1221,25 @@
 			}]
 			x: 2.5d
 			y: 9.6d
+		}
+		{
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "14AB593EABE64BC6"
+			rewards: [{
+				id: "0B491D8493B168D4"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "66C49EF002F63629"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -7.8d
 		}
 	]
 }

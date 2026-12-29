@@ -15,10 +15,10 @@
 	images: [{
 		height: 3.8d
 		id: "68D8102CC5EB1ADC"
-		image: "neotechreborn:textures/quests/mekanism_title.png"
+		image: "neotechreborn:textures/quests/mekanism_logo_title.png"
 		rotation: 0.0d
-		width: 13.6d
-		x: -18.0d
+		width: 12.57d
+		x: -10.0d
 		y: -28.5d
 	}]
 	order_index: 13
@@ -6469,6 +6469,25 @@
 			}]
 			x: -28.0d
 			y: -1.2d
+		}
+		{
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			id: "67A772211B01AE72"
+			rewards: [{
+				id: "597D3AF15C21940E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "7BBF71B6C13CA286"
+				type: "checkmark"
+			}]
+			x: -18.0d
+			y: -25.1d
 		}
 	]
 }

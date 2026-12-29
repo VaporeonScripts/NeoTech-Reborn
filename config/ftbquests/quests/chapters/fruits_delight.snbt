@@ -8,13 +8,13 @@
 	}
 	id: "0B4C63843EB3AA12"
 	images: [{
-		height: 3.65d
+		height: 4.0d
 		id: "7D870296CC0E54E3"
-		image: "neotechreborn:textures/quests/fruits_delight_title.png"
+		image: "neotechreborn:textures/quests/fruits_delight_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 17.6d
 		x: 0.0d
-		y: -14.07d
+		y: -16.7d
 	}]
 	order_index: 14
 	quest_links: [ ]
@@ -1968,6 +1968,25 @@
 			}]
 			x: 3.0d
 			y: 11.2d
+		}
+		{
+			icon: {
+				id: "fruitsdelight:blueberry"
+			}
+			id: "11617FF235F8BB17"
+			rewards: [{
+				id: "4BF2DB4DC4791393"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "6B02165198D2DE19"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -13.4d
 		}
 	]
 }

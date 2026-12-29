@@ -8,13 +8,13 @@
 	}
 	id: "29008893DC17BD14"
 	images: [{
-		height: 5.6d
+		height: 3.99d
 		id: "5E9723CA5C5880AD"
-		image: "neotechreborn:textures/quests/aquaculture_delight_title.png"
+		image: "neotechreborn:textures/quests/aquaculture_delight_logo_title.png"
 		rotation: 0.0d
-		width: 18.8d
+		width: 20.0d
 		x: 0.0d
-		y: -5.4d
+		y: -7.1d
 	}]
 	order_index: 1
 	quest_links: [ ]
@@ -363,6 +363,25 @@
 			}]
 			x: 4.0d
 			y: 1.6d
+		}
+		{
+			icon: {
+				id: "aquaculturedelight:fish_and_chips"
+			}
+			id: "30E36C89F79EFFA7"
+			rewards: [{
+				id: "22533BC0CCC03122"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "7EE3F5883EC43280"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.8d
 		}
 	]
 }

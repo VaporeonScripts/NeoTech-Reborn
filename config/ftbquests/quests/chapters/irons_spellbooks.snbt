@@ -10,10 +10,10 @@
 	images: [{
 		height: 5.38d
 		id: "2B854B417D752C5C"
-		image: "neotechreborn:textures/quests/irons_spellbooks_title.png"
+		image: "neotechreborn:textures/quests/irons_spellbooks_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
-		x: -4.0d
+		width: 15.82d
+		x: 0.0d
 		y: -17.34d
 	}]
 	order_index: 4
@@ -3374,6 +3374,33 @@
 			}]
 			x: 12.0d
 			y: 10.4d
+		}
+		{
+			icon: {
+				components: {
+					"irons_spellbooks:spell_container": {
+						data: [ ]
+						maxSpells: 6
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:iron_spell_book"
+			}
+			id: "600570E5FB9219F6"
+			rewards: [{
+				id: "6E3754508728AE77"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "3A882682F689AE3D"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -13.15d
 		}
 	]
 }

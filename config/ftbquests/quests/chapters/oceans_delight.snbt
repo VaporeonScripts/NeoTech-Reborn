@@ -8,13 +8,13 @@
 	}
 	id: "5EB8EE57EA5B7D21"
 	images: [{
-		height: 3.65d
+		height: 4.0d
 		id: "2E89D893F58C8E7A"
-		image: "neotechreborn:textures/quests/oceans_delight_title.png"
+		image: "neotechreborn:textures/quests/oceans_delight_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 16.13d
 		x: 0.0d
-		y: -4.47d
+		y: -7.1d
 	}]
 	order_index: 20
 	quest_links: [ ]
@@ -378,6 +378,25 @@
 			}]
 			x: 5.0d
 			y: 1.6d
+		}
+		{
+			icon: {
+				id: "oceansdelight:bowl_of_guardian_soup"
+			}
+			id: "2455B4B2E52626CD"
+			rewards: [{
+				id: "23A1764F808C1AC6"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "297AD3059AE103B1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.8d
 		}
 	]
 }

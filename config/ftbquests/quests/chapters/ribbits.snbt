@@ -8,13 +8,13 @@
 	}
 	id: "638B2D5F91281524"
 	images: [{
-		height: 3.8d
+		height: 4.0d
 		id: "788361753E900AB7"
-		image: "neotechreborn:textures/quests/ribbits_title.png"
+		image: "neotechreborn:textures/quests/ribbits_logo_title.png"
 		rotation: 0.0d
-		width: 12.4d
-		x: -2.0d
-		y: -3.7d
+		width: 14.65d
+		x: -1.0d
+		y: -6.3d
 	}]
 	order_index: 8
 	quest_links: [ ]
@@ -284,6 +284,25 @@
 			}]
 			x: 4.0d
 			y: 0.8d
+		}
+		{
+			icon: {
+				id: "ribbits:swamp_lantern"
+			}
+			id: "10F4E0A200238962"
+			rewards: [{
+				id: "3ADB319828C388CA"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "53A217ADB8E8BC49"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -3.0d
 		}
 	]
 }

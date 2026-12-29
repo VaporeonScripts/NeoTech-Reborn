@@ -27,7 +27,7 @@
 	chapter.18CC7EC3F748AEFF.title: "Monster Plus"
 	chapter.1A302E5F7A2CF262.title: "DivineRPG"
 	chapter.1A716956C4DF7F48.title: "Crystalcraft: Endgame Gear"
-	chapter.1C75FBF6B72AC3EA.title: "NetherEx and Eternal Nether"
+	chapter.1C75FBF6B72AC3EA.title: "NetherEx"
 	chapter.1DD06CDAAE292F70.title: "Sophisticated Storage"
 	chapter.1FEB717458F98559.title: "Pylons"
 	chapter.201469C1F9115E14.title: "Botany Pots"
@@ -65,7 +65,6 @@
 	chapter.3F48FCC3AEA8FB8B.title: "Functional Storage"
 	chapter.3FD2CE58197FEEC5.title: "The Aether"
 	chapter.40826EE5D922A5EE.title: "[Let's Do] Wilder Nature"
-	chapter.415BC8852C4BE771.title: "Eternal Nether"
 	chapter.428B132EFE593441.title: "Actually Additions"
 	chapter.4299A3AE3A2741E6.title: "Nether Depths Upgrade"
 	chapter.4326472CA9669FD8.title: "Dumpling's Delight"
@@ -168,6 +167,7 @@
 	chapter_group.5C913BC4F177E1BC.title: "&#9BE564Farming and Food"
 	chapter_group.6B63167E1B82FEE2.title: "&#FF6B6BCombat, Mobs, and Bosses"
 	chapter_group.7E64D61002F15440.title: "&#F2F6FABuilding and QoL"
+	file.0000000000000001.title: "&#FFD966&lNeoTech Reborn"
 	quest.000390A9EC30E123.quest_desc: [
 		"The &#00D9FFFire Upgrade Orb&r is an upgrade material in &#FFA500Iron's Spells 'n Spellbooks&r. Applied at the &#00D9FFArcane Anvil&r, it gives &#00D9AA+5%&r &#00D9FFFire Spell Power&r."
 		"Craft it from 1 &#00D9FFEmpty Upgrade Orb&r and 8 &#00D9FFFire Runes&r. An applicable item can normally receive up to 3 upgrades."
@@ -888,6 +888,12 @@
 		"Crafted from &#00D9FFAndesite Casing&r, &#00D9FFShaft&r, &#00D9FFIron Sheet&r and &#00D9FFCogwheel&r."
 	]
 	quest.042B525DC076D824.title: "Freewheel Clutch"
+	quest.042C2EA5ED882D84.quest_desc: [
+		"Collect all &#00D9AA3&r music discs added by &#FFA500Luminous Nether&r and play them in a jukebox."
+		"Discs: &#00D9FFSunset At Glengorm&r, &#00D9FFA Day In the Nether&r, &#00D9FFRitual&r."
+	]
+	quest.042C2EA5ED882D84.quest_subtitle: "Collect all 3 discs"
+	quest.042C2EA5ED882D84.title: "Luminous Nether Discs"
 	quest.042E1D71D486A576.quest_desc: [
 		"The &#00D9FFStarlit Diamond Pickaxe&r is a late-game mining tool made from &#00D9FFStarlit Diamond&r materials."
 		"It mines much more efficiently than &#00D9FFGlacite and Springstone&r tools and is the last step before celestial weapon progression."
@@ -912,6 +918,11 @@
 	quest.04546DD184DA76B1.quest_desc: ["The &#00D9FFElite Fluid Tank&r is an upgraded version of the &#00D9FFAdvanced Fluid Tank&r that can hold &#00D9AA56000 mB&r of liquid. You can toggle its &#00D9FFBucket Mode&r on and off by shift-right clicking while holding it. When &#00D9FFBucket Mode&r is on it can collect water and lava like a bucket. When &#00D9FFBucket Mode&r is off it can be placed like a block so you can attach &#00D9FFMechanical Pipe&r to it."]
 	quest.04546DD184DA76B1.quest_subtitle: "Obtain Elite Fluid Tank"
 	quest.04566A25EA988A5A.quest_desc: ["The classic roofed beach chair of the northern coasts. Right click to sit down."]
+	quest.045EE28359F96842.quest_desc: [
+		"&#FFA500Naturalist&r adds new wildlife to the Overworld, each with its own behavior."
+		"Start by observing the animals around you, and craft a &#00D9FFCapture Net&r if you want to move one."
+	]
+	quest.045EE28359F96842.title: "&#FFD966Naturalist&r"
 	quest.04680DFFB36F4C48.quest_desc: ["Tier 2 glyph. Craft it at the &#00D9FFScribe's Table&r."]
 	quest.04680DFFB36F4C48.quest_subtitle: "Obtain Glyph Dampen"
 	quest.04698F91CC64DC2E.quest_desc: [
@@ -1150,6 +1161,12 @@
 	quest.05EBE3A14B24ACDF.title: "Brooding Obsidian"
 	quest.05ED85843DEE1F69.quest_desc: ["Not consumed when eaten."]
 	quest.05ED85843DEE1F69.quest_subtitle: "Obtain Eternal Steak"
+	quest.05F428563AF4795A.quest_desc: [
+		"The &#00D9FFEnd Stone Pickaxe&r is used for mining, crafted from &#00D9FFEnd Stone&r and &#00D9FFSticks&r."
+		"Its stats match &#00D9FFStone&r tools."
+	]
+	quest.05F428563AF4795A.quest_subtitle: "Obtain End Stone Pickaxe"
+	quest.05F428563AF4795A.title: "End Stone Pickaxe"
 	quest.05F9C11582D88995.quest_desc: ["This unit attracts drops to you. It is stackable up to 4."]
 	quest.05F9C11582D88995.quest_subtitle: "Obtain Module Magnetic Attraction Unit"
 	quest.05FB39328B47F225.quest_desc: ["Bring Scroll into your inventory."]
@@ -1252,8 +1269,6 @@
 	quest.067482EBD1396F5D.quest_subtitle: "Obtain Pasta With Mutton Chop"
 	quest.06751CD05FB11156.quest_desc: ["Held, it brings a crow along, and hits can inflict bleed and add more crows, up to 5, making the bleed stronger and longer. The active ability sends all crows to swarm and blind one target while healing you from part of the damage, after which the crows vanish until the cooldown ends."]
 	quest.06751CD05FB11156.quest_subtitle: "Crow swarm weapon"
-	quest.06785AAD4C8D398B.quest_desc: ["Find the &#00D9FFPocket Factory&r music disc from &#FFA500Ars Technica&r and play it in a jukebox."]
-	quest.06785AAD4C8D398B.quest_subtitle: "Obtain Pocket Factory"
 	quest.067E7F88129D7903.quest_desc: ["The last piece of the &#00D9FFTorridite&r armor set. Craft the chestplate and leggings first, then finish it off with the &#00D9FFTorridite Helmet&r."]
 	quest.067E7F88129D7903.quest_subtitle: "Obtain Torridite Helmet"
 	quest.067E7F88129D7903.title: "Torridite Gear"
@@ -1384,6 +1399,11 @@
 	quest.07540AFB82511BD0.quest_subtitle: "Obtain Fireward Ring"
 	quest.07552BBF72E2831F.quest_desc: ["Collect &#00D9FFRaw Yeti Meat&r."]
 	quest.07552BBF72E2831F.quest_subtitle: "Worth collecting"
+	quest.07564D9A9A8E4B4F.quest_desc: [
+		"&#FFA500Dungeon's Delight&r is an add-on for &#FFA500Farmer's Delight&r that turns monsters and dungeon ingredients into food."
+		"Start with the &#00D9FFMonster Pot&r to cook them."
+	]
+	quest.07564D9A9A8E4B4F.title: "&#FFD966Dungeon's Delight&r"
 	quest.075E928BF17CFB99.quest_desc: [
 		"&#00D9FFTenacious Petals&r are plants found across &#FFA500Eternal Starlight&r."
 		"They are mainly used in recipes involving natural resources and progression items from the mod."
@@ -1470,12 +1490,6 @@
 	quest.07F0E5F57BA7A176.quest_subtitle: "Obtain Configurable Honeycomb"
 	quest.07F160582D132F6E.quest_desc: ["This quest asks for &#00D9FFLimited Diamond Barrel&r 4."]
 	quest.07F160582D132F6E.quest_subtitle: "Obtain Limited Diamond Barrel 4"
-	quest.07F2360ED6FC1614.quest_desc: [
-		"Hunt Warped Endermen roaming throughout Warped Forests and Nether Citadels to harvest &#00D9FFWarped Ender Pearls&r."
-		""
-		"If you approach carefully, you can shear the twisting vines off a &#00D9FFWarped Enderman&r before combat to collect bonus flora."
-	]
-	quest.07F2360ED6FC1614.title: "Warped Endermen"
 	quest.07FEAA525CE8BCB2.quest_desc: ["&#00D9FFKoji&r is a mold used to ferment soybeans and rice."]
 	quest.07FEAA525CE8BCB2.quest_subtitle: "Ingredients"
 	quest.0803F488F9A8EAB8.quest_desc: ["Used in the creation of some glyphs."]
@@ -1673,12 +1687,6 @@
 	quest.0914A0697C92659E.quest_subtitle: "Obtain Copper Beech Sapling"
 	quest.0914D3823CC8211C.quest_desc: ["Mine &#00D9FFEpidote Crystal&r from its ore to collect it."]
 	quest.0914D3823CC8211C.quest_subtitle: "Gem ore"
-	quest.09155C1081DFC1B9.quest_desc: [
-		"Collect all &#00D9AA9&r music discs added by &#FFA500Quark&r and play them in a jukebox."
-		"Discs: &#00D9FFEndermosh&r, &#00D9FFDrips&r, &#00D9FFOcean&r, &#00D9FFRain&r, &#00D9FFWind&r, &#00D9FFFire&r, &#00D9FFClock&r, &#00D9FFCrickets&r, &#00D9FFChatter&r."
-	]
-	quest.09155C1081DFC1B9.quest_subtitle: "Collect all 9 discs"
-	quest.09155C1081DFC1B9.title: "Quark Discs"
 	quest.0918779E93D37CD1.quest_desc: ["&#00D9FFMaster Treats&r carry a trained dog even closer to its limit."]
 	quest.0918779E93D37CD1.quest_subtitle: "Treats"
 	quest.0918ED0F9DD8A282.quest_desc: ["This quest asks for &#00D9FFThermo Generator Nitro&r."]
@@ -1737,6 +1745,11 @@
 		"Set the enchantment with its filter, supply the required &#00D9FFLiquid Experience&r, and it enchants compatible items for you. It is a core machine for automated enchanting."
 	]
 	quest.0979C3068C40FCF3.quest_subtitle: "Obtain Blaze Enchanter"
+	quest.097E3202F5E0B8E8.quest_desc: [
+		"&#FFA500Expanded Delight&r is a &#FFA500Farmer's Delight&r add-on with new crops, drinks and dishes."
+		"Try making &#00D9FFCheese&r and fresh &#00D9FFjuices&r."
+	]
+	quest.097E3202F5E0B8E8.title: "&#FFD966Expanded Delight&r"
 	quest.097FB634CE85C5F3.quest_desc: ["&#00D9FFMekanism Chemical Upgrade&r: Lets nodes move Mekanism chemicals."]
 	quest.0991A158078981DA.quest_desc: ["This quest asks for &#00D9FFFirecracker Sapling&r."]
 	quest.0991A158078981DA.quest_subtitle: "Obtain Firecracker Sapling"
@@ -1852,12 +1865,6 @@
 	quest.0A2B06A778D64612.quest_subtitle: "Obtain Soul Dust"
 	quest.0A2B96B614834D32.quest_desc: ["Craft it from 4x any &#00D9FFbread&r and any &#00D9FFcheese&r in a crafting grid (makes 8)."]
 	quest.0A3A3E9B59E30870.quest_desc: ["Found in water in cold rivers, above Y &#00D9AA50&r during the day."]
-	quest.0A3E824E2D6A769E.quest_desc: [
-		"Loot a &#00D9FFCutlass&r from fortress weapon racks or by killing Piglin officers."
-		""
-		"The &#00D9FFCutlass&r has a fast swing speed, making it a good option for close quarters combat in narrow corridors where heavy slow weapons leave you vulnerable."
-	]
-	quest.0A3E824E2D6A769E.title: "Nether Cutlass"
 	quest.0A40A667BCA84840.quest_desc: ["The Bat allows you to see in the dark."]
 	quest.0A40A667BCA84840.quest_subtitle: "Complete the advancement Familiar Bat"
 	quest.0A440E3F6DC59F86.quest_desc: [
@@ -1871,12 +1878,6 @@
 	quest.0A4600B1656C8E50.title: "Inferium Tools and Weaponry"
 	quest.0A48FA6784CEF6EA.quest_desc: ["Slice &#00D9FFWither Berry Cheesecake&r on a &#00D9FFCutting Board&r and you get Slice &#00D9FFof Wither Berry Cheesecake&r."]
 	quest.0A48FA6784CEF6EA.quest_subtitle: "Knife work"
-	quest.0A4D7641CF348C1C.quest_desc: [
-		"Collect all &#00D9AA2&r music discs added by &#FFA500Born in Chaos&r and play them in a jukebox."
-		"Discs: &#00D9FFSerpumpkinhead M&r, &#00D9FFAnluka Doors&r."
-	]
-	quest.0A4D7641CF348C1C.quest_subtitle: "Collect all 2 discs"
-	quest.0A4D7641CF348C1C.title: "Born in Chaos Discs"
 	quest.0A533AED133E1E5F.quest_desc: ["Factories are advanced forms of the basic machines aimed to assist in large scale resource processing."]
 	quest.0A533AED133E1E5F.quest_subtitle: "Obtain Elite Sawing Factory"
 	quest.0A5549C40C018F7A.quest_desc: ["In a crafting grid, combine &#00D9AA2x&r &#00D9FFWheat&r, any lemon, and any milk to make &#00D9FFLemon Cookie&r."]
@@ -2638,6 +2639,11 @@
 	quest.0F58E19440A090F0.quest_subtitle: "Obtain Fusion Reactor, 203x Highly Advanced Machine Hull and 40x Fusion Chamber"
 	quest.0F58E19440A090F0.title: "Fusion Reactor"
 	quest.0F5A0A978EEFF9FD.quest_desc: ["Found in water in the Overworld, inside Trial Chambers."]
+	quest.0F60657AC621FD5D.quest_desc: [
+		"&#FFA500Let's Do: Beachparty&r brings summer to the beach."
+		"Plant &#00D9FFPalm Sprouts&r and get your party ready."
+	]
+	quest.0F60657AC621FD5D.title: "&#FFD966Let's Do: Beachparty&r"
 	quest.0F61D8DD636618CB.quest_desc: ["&#00D9FFRunes and Stellarite&r: Rare materials for strong recipes."]
 	quest.0F61D8DD636618CB.title: "Runes and Stellarite"
 	quest.0F688C411855127D.quest_desc: ["Crafted from &#00D9FFShadow Steel Gearbox&r."]
@@ -2729,6 +2735,11 @@
 	quest.100CB407A7CDEA75.quest_subtitle: "Vat brew"
 	quest.1016E0CB31EB4B73.quest_desc: ["This quest asks for &#00D9FFEnergy Cell Basic&r."]
 	quest.1016E0CB31EB4B73.quest_subtitle: "Obtain Energy Cell Basic"
+	quest.1016F1DEAFCCB09E.quest_desc: [
+		"&#FFA500Undergarden Delight&r brings &#FFA500Farmer's Delight&r cooking to &#FFA500The Undergarden&r."
+		"Turn its plants and creatures into meals."
+	]
+	quest.1016F1DEAFCCB09E.title: "&#FFD966Undergarden Delight&r"
 	quest.1018D1A7B7055215.quest_desc: ["Mine &#00D9FFSilver&r from its ore to collect it. It can be turned into a full set of tools, armor, a shield, and a storage block."]
 	quest.1018D1A7B7055215.quest_subtitle: "Metal ore"
 	quest.101C9CB83F5C67A0.quest_desc: [
@@ -2830,8 +2841,6 @@
 	quest.10B634C299A4F208.quest_subtitle: "Obtain Advanced Hopper Upgrade"
 	quest.10B9B0C1C44977E6.quest_desc: ["Make &#00D9FFBrown Diamond&r at a smithing table using &#00D9FFFusion Template&r, &#00D9FFSmoky Quartz&r, and &#00D9FFDiamond&r. It can be turned into a full set of tools, armor, a shield, and a storage block."]
 	quest.10B9B0C1C44977E6.quest_subtitle: "Gem recipe"
-	quest.10BB4A0661C3FCB9.quest_desc: ["Find the &#00D9FFSwings&r music disc from &#FFA500Better Archeology&r and play it in a jukebox."]
-	quest.10BB4A0661C3FCB9.quest_subtitle: "Obtain Swings"
 	quest.10C10E2989C4C5FF.quest_desc: ["This quest asks for &#00D9FFEnergy Hopper Starter&r."]
 	quest.10C10E2989C4C5FF.quest_subtitle: "Obtain Energy Hopper Starter"
 	quest.10C6A3782B44C4E4.quest_desc: [
@@ -2867,6 +2876,11 @@
 	quest.10E4D936326EB38E.title: "Crafting Processors"
 	quest.10EBBE853D8B2195.quest_desc: ["Collect &#00D9FFPoisonous Ube&r."]
 	quest.10EBBE853D8B2195.quest_subtitle: "Worth collecting"
+	quest.10F4E0A200238962.quest_desc: [
+		"&#FFA500Ribbits&r adds friendly frog folk and their villages."
+		"Explore &#00D9FFswamps&r to meet them."
+	]
+	quest.10F4E0A200238962.title: "&#FFD966Ribbits&r"
 	quest.10F51016EC054366.quest_desc: ["&#00D9FFMountaineer's Spawner Upgrade Rune&r: The third upgrade, a big step up."]
 	quest.10F66A5C545BEBEF.quest_desc: [
 		"&#00D9FFImpure Blue Chalk&r: &#00D9FFImpure White Chalk&r, &#00D9FFMarid Essence&r, &#00D9FFLapis Dust&r and &#00D9FFTube Coral&r (or a &#00D9FFTube Coral Fan&r). Purify it in &#00D9FFSpiritfire&r."
@@ -2981,6 +2995,11 @@
 	quest.115A265FB10204B1.title: "Overstress Clutch"
 	quest.115B4B757C8A3E56.quest_desc: ["Bees in advanced beehives produce resource combs, which a centrifuge turns into resources. Combs can also be compressed into comb blocks for easier storage."]
 	quest.115B4B757C8A3E56.quest_subtitle: "Obtain Honeycomb"
+	quest.11617FF235F8BB17.quest_desc: [
+		"&#FFA500Fruit's Delight&r is a &#FFA500Farmer's Delight&r add-on with many fruits."
+		"Find fruit bushes and &#00D9FFsaplings&r, then turn the harvest into food."
+	]
+	quest.11617FF235F8BB17.title: "&#FFD966Fruit's Delight&r"
 	quest.11623ED176490ABB.quest_desc: ["Bring &#00D9FFSolar Panel Spirited&r into your inventory."]
 	quest.11623ED176490ABB.quest_subtitle: "Obtain Solar Panel Spirited"
 	quest.11686E5051042A55.quest_desc: [
@@ -3325,8 +3344,6 @@
 	quest.139A551F142AC5B6.title: "Rubber Rings"
 	quest.139F56D548244906.quest_desc: ["This quest asks for &#00D9FFList Filter&r."]
 	quest.139F56D548244906.quest_subtitle: "Obtain List Filter"
-	quest.13A798E46910E7C4.quest_desc: ["Find the &#00D9FFCoconut&r music disc from &#FFA500Ecologics&r and play it in a jukebox."]
-	quest.13A798E46910E7C4.quest_subtitle: "Obtain Coconut"
 	quest.13A90265419D9D26.quest_desc: [
 		"Obtain a &#00D9FFList Filter&r and a &#00D9FFNozzle&r from &#FFA500Create&r. The &#00D9FFList Filter&r lets you build a custom list of items that a filtered component should allow or deny."
 		"The &#00D9FFNozzle&r works with &#FFA500Create&r's item transport to direct item movement, and both help with precise factory logistics."
@@ -3542,6 +3559,11 @@
 	quest.14A87EFA130E4688.quest_subtitle: "Obtain Aethersent Hood"
 	quest.14AB1B53308ADADD.quest_desc: ["The &#00D9FFBasket&r from &#FFA500Farmer's Delight&r stores and carries food and cooking ingredients. It is a convenient addition to any farm or kitchen."]
 	quest.14AB1B53308ADADD.quest_subtitle: "Obtain Bamboo Basket"
+	quest.14AB593EABE64BC6.quest_desc: [
+		"&#FFA500Farmer's Delight&r expands farming and cooking."
+		"Start with a &#00D9FFCutting Board&r, a &#00D9FFSkillet&r and a &#00D9FFCooking Pot&r."
+	]
+	quest.14AB593EABE64BC6.title: "&#FFD966Farmer's Delight&r"
 	quest.14B9D1356F52B2BF.quest_desc: ["Defeat 5 &#00D9FFCindaria&r from &#FFA500Cataclysm&r."]
 	quest.14B9D1356F52B2BF.quest_subtitle: "Defeat 5 Cindarias"
 	quest.14B9D1356F52B2BF.title: "Cindaria"
@@ -3667,6 +3689,11 @@
 		"More common around Y &#00D9AA100&r."
 	]
 	quest.1563C3E95A100E00.quest_desc: ["Found in water in lakes and ponds, above Y &#00D9AA50&r while it rains."]
+	quest.156783B03075AC51.quest_desc: [
+		"&#FFA500DivineRPG&r adds new dimensions, bosses, mobs and gear."
+		"Start by mining &#00D9FFRealmite&r and work your way through the other worlds."
+	]
+	quest.156783B03075AC51.title: "&#FFD966DivineRPG&r"
 	quest.1567CDF7502F573F.quest_desc: ["Use it to add a nether socket to a unique weapon that lacks one."]
 	quest.1567CDF7502F573F.quest_subtitle: "Socket crafting tool"
 	quest.1568FB6249C47E1A.quest_desc: ["Put a &#00D9FFBirthday Hat&r on your dog for the party."]
@@ -3746,6 +3773,11 @@
 	quest.15C8DBDF264F87AE.quest_subtitle: "Obtain Blaze Forger"
 	quest.15D1EBC09A6C236F.quest_desc: ["The &#00D9FFSkoglin Trophy&r is a decorative block from &#FFA500My Nether's Delight&r. It adds a &#00D9FFNether&r-themed accent to your base."]
 	quest.15D1EBC09A6C236F.quest_subtitle: "Obtain Skoglin Trophy"
+	quest.15D43C3A87A4380D.quest_desc: [
+		"&#FFA500BetterEnd&r overhauls the End with new biomes, plants and materials."
+		"Work your way through &#00D9FFThallasium&r, &#00D9FFTerminite&r and &#00D9FFAeternium&r."
+	]
+	quest.15D43C3A87A4380D.title: "&#FFD966BetterEnd&r"
 	quest.15D71004975A0E99.quest_desc: ["Complete the advancement &#00D9FFBlue Aercloud&r."]
 	quest.15D71004975A0E99.quest_subtitle: "Complete the advancement Blue Aercloud"
 	quest.15DCF575E2D41F63.quest_desc: [
@@ -4046,12 +4078,6 @@
 	quest.17D450F7B8EA1882.quest_desc: ["Tier 3 glyph. Craft it at the &#00D9FFScribe's Table&r."]
 	quest.17D450F7B8EA1882.quest_subtitle: "Obtain Glyph Linger"
 	quest.17D8EBA689F4FD6C.quest_desc: ["&#00D9FFLogistics Server&r: Lets separate networks exchange resources."]
-	quest.17DA1C7B7B139177.quest_desc: [
-		"Collect all &#00D9AA2&r music discs added by &#FFA500Oh The Biomes We've Gone&r and play them in a jukebox."
-		"Discs: &#00D9FFBetter Days&r, &#00D9FFPixie Club&r."
-	]
-	quest.17DA1C7B7B139177.quest_subtitle: "Collect all 2 discs"
-	quest.17DA1C7B7B139177.title: "Oh The Biomes We've Gone Discs"
 	quest.17E2857D41989448.quest_desc: ["Add &#00D9FFPeach Sapling&r to your inventory."]
 	quest.17E2857D41989448.quest_subtitle: "Pantry staple"
 	quest.17E64FA2127F3656.quest_desc: [
@@ -4240,6 +4266,12 @@
 	quest.18E1DB3F8E6B99F2.title: "Any Engineer's Blueprint"
 	quest.18E4DC026F73EAA1.quest_desc: ["The &#00D9FFBaBee&r upgrade will give a small chance for the bees living inside the hive to breed and produce new offsprings without your involvement."]
 	quest.18E4DC026F73EAA1.quest_subtitle: "Obtain Upgrade Child"
+	quest.18E72DEDAABF3CB6.quest_desc: [
+		"The &#00D9FFEnd Stone Shovel&r is used for digging, crafted from &#00D9FFEnd Stone&r and &#00D9FFSticks&r."
+		"Its stats match &#00D9FFStone&r tools."
+	]
+	quest.18E72DEDAABF3CB6.quest_subtitle: "Obtain End Stone Shovel"
+	quest.18E72DEDAABF3CB6.title: "End Stone Shovel"
 	quest.18E813DEC361F52B.quest_desc: ["&#00D9FFLowest Tier Storage Cell&r in normal AE2, which can contain 4,096 bytes of storage. 4,096 bytes of storage can hold 508 &#00D9FFStacks&r of a single item. or 260 &#00D9FFStacks&r,while holding 63 &#00D9FFDifferent&r items."]
 	quest.18E813DEC361F52B.quest_subtitle: "Obtain Item Storage Cell 4k"
 	quest.18EA77D4FE2A7ED8.quest_desc: ["This quest asks for &#00D9FFVisibility Ring&r."]
@@ -4312,6 +4344,12 @@
 	quest.1924CB640D98A934.quest_subtitle: "Obtain Ring of Blades"
 	quest.1925B086078F013E.quest_desc: ["Put &#00D9FFAncient Egg&r, &#00D9FFChicken&r, any fleshes, &#00D9FFRotten Tomato&r, and any cabbage into a &#00D9FFMonster Pot&r to cook &#00D9FFChicken Jockey Sandwich&r."]
 	quest.1925B086078F013E.quest_subtitle: "Monster Pot dish"
+	quest.1925F91BBE09B9E0.quest_desc: [
+		"Collect all &#00D9AA3&r music discs added by &#FFA500Ars Nouveau&r and play them in a jukebox."
+		"Discs: &#00D9FFAria Biblio&r, &#00D9FFFirel the Wild Hunt&r, &#00D9FFThistle the Sound of Glass&r."
+	]
+	quest.1925F91BBE09B9E0.quest_subtitle: "Collect all 3 discs"
+	quest.1925F91BBE09B9E0.title: "Ars Nouveau Discs"
 	quest.192A2FB53D5A730B.quest_desc: [
 		"The blue trees provide leaves, flowering leaves and saplings."
 		"&#00D9FFSilk Touch&r is required for either leaf type, while saplings drop without it."
@@ -4483,6 +4521,11 @@
 	quest.1A179D45B182496A.quest_subtitle: "Upgrade item"
 	quest.1A1FFED2BE56EDF4.quest_desc: ["You find &#00D9FFGrandidierite&r by mining its ore. It can be turned into a full set of tools, armor, a shield, and a storage block."]
 	quest.1A1FFED2BE56EDF4.quest_subtitle: "Gem ore"
+	quest.1A269C45AB1323CF.quest_desc: [
+		"&#FFA500The Undergarden&r adds a dark dimension deep below the world."
+		"Craft the &#00D9FFCatalyst&r to open the way."
+	]
+	quest.1A269C45AB1323CF.title: "&#FFD966The Undergarden&r"
 	quest.1A2C070D78FDC0B9.quest_desc: ["Place &#00D9AAfour&r &#00D9FFDisplay Stands&r around the &#00D9FFEmpowerer&r, then put the base item in the middle and the ingredients on the stands."]
 	quest.1A2C070D78FDC0B9.title: "The Empowerer"
 	quest.1A3C28DC5C592207.quest_desc: ["The recipe for &#00D9FFAurora Snowflake Cheese Sandwich&r needs &#00D9AA2x&r any aurora blocks, &#00D9FFFragile Snowflake&r, &#00D9FFSnow Block&r, and &#00D9AA2x&r any milk."]
@@ -4725,6 +4768,11 @@
 	quest.1B6C5D2012EA15A4.quest_subtitle: "Obtain Advanced Alchemy Upgrade"
 	quest.1B6D8DC930F8EF54.quest_desc: ["With a &#00D9FFStarcatcher Rod&r, found in water in jungles, above Y &#00D9AA50&r while it rains."]
 	quest.1B6D8DC930F8EF54.quest_subtitle: "Obtain Arapaima"
+	quest.1B7153905A79AFAE.quest_desc: [
+		"&#FFA500Ube's Delight&r is a &#FFA500Farmer's Delight&r add-on with Filipino food."
+		"Grow &#00D9FFUbe&r and cook traditional dishes."
+	]
+	quest.1B7153905A79AFAE.title: "&#FFD966Ube's Delight&r"
 	quest.1B74161ED3F30AE3.quest_desc: ["&#00D9FFBaked Sweet Potato&r is what you get from cooking &#00D9FFSweet Potato&r."]
 	quest.1B74161ED3F30AE3.quest_subtitle: "Heated"
 	quest.1B7466F91B76FA7D.quest_desc: ["Smelts 48 items."]
@@ -4790,6 +4838,11 @@
 	quest.1BCA6CC993B40106.quest_desc: ["&#00D9FFChalk Grass Block&r: Crafted from &#00D9FFChalk&r."]
 	quest.1BCE5C87B32AA7D3.quest_desc: ["&#00D9FFWilden Meat Slice&r comes from working &#00D9FFWilden Meat&r with a knife on a &#00D9FFCutting Board&r."]
 	quest.1BCE5C87B32AA7D3.quest_subtitle: "Prepared"
+	quest.1BCEF7B56267A042.quest_desc: [
+		"&#FFA500Sophisticated Storage&r adds better chests, barrels and shulker boxes."
+		"Raise their tier and add &#00D9FFupgrades&r to make them do more."
+	]
+	quest.1BCEF7B56267A042.title: "&#FFD966Sophisticated Storage&r"
 	quest.1BD05376B7749A3D.quest_desc: ["Toys for fetch and play."]
 	quest.1BD05376B7749A3D.title: "Toys"
 	quest.1BD97B2643DE2DFD.quest_desc: ["Its huge eye watches everything around it. Chaotic or corrupted waters of the &#00D9FFNether&r are where it usually turns up."]
@@ -5243,12 +5296,6 @@
 	]
 	quest.1E86061C29212C13.quest_subtitle: "Defeat a Alpha Yeti"
 	quest.1E86061C29212C13.title: "AlphaYeti"
-	quest.1E89CB2D0BC1E548.quest_desc: [
-		"Collect all &#00D9AA2&r music discs added by &#FFA500Integrated Stronghold&r and play them in a jukebox."
-		"Discs: &#00D9FFSight&r, &#00D9FFForlorn&r."
-	]
-	quest.1E89CB2D0BC1E548.quest_subtitle: "Collect all 2 discs"
-	quest.1E89CB2D0BC1E548.title: "Integrated Stronghold Discs"
 	quest.1E8FD73A62415312.quest_desc: [
 		"The &#00D9FFBlood Upgrade Orb&r is an upgrade material in &#FFA500Iron's Spells 'n Spellbooks&r. Applied at the &#00D9FFArcane Anvil&r, it gives &#00D9AA+5%&r &#00D9FFBlood Spell Power&r."
 		"Craft it from 1 &#00D9FFEmpty Upgrade Orb&r and 8 &#00D9FFBlood Runes&r. Upgrade Orbs can be applied to compatible equipment to raise its magical power."
@@ -5491,8 +5538,6 @@
 	]
 	quest.203DA9BF80552E06.quest_subtitle: "Obtain 10x Lunar Log"
 	quest.203DA9BF80552E06.title: "Lunar Wood"
-	quest.20407B9AFD424A64.quest_desc: ["&#FFA500Eternal Nether&r adds further content and exploration to the &#00D9FFNether&r. Look for its distinctive additions as you travel through the dimension."]
-	quest.20407B9AFD424A64.title: "Getting Started"
 	quest.20422B211FBA852C.quest_desc: ["A &#00D9FFChef Hat&r for a dog with big culinary plans."]
 	quest.20422B211FBA852C.quest_subtitle: "Hats"
 	quest.2043521A2247E073.quest_desc: [
@@ -5540,6 +5585,11 @@
 	quest.2084F8119FFF70C7.quest_desc: ["Cook &#00D9FFSquid&r or &#00D9FFGlow Squid&r in a furnace, smoker or campfire to get &#00D9FFBaked Squid&r."]
 	quest.2084F8119FFF70C7.quest_subtitle: "Cooked"
 	quest.20863CE88A221875.quest_desc: ["Made by deploying &#00D9FFRefined Radiance Sheet&r onto Depots."]
+	quest.20889F25679F73EE.quest_desc: [
+		"&#FFA500Critters and Companions&r adds new animals to the world."
+		"Some can be tamed, like the &#00D9FFFerret&r and the &#00D9FFDragonfly&r."
+	]
+	quest.20889F25679F73EE.title: "&#FFD966Critters and Companions&r"
 	quest.208FA30927DF2CA9.quest_desc: [
 		"Glares are small, grumpy flying bushes that live in the &#00D9FFLush Caves&r."
 		"Feed one &#00D9FFGlow Berries&r: each berry has a 1 in 3 chance to tame it. A tamed &#00D9FFGlare&r follows you and gets grumpy over dark spots nearby, which helps you find corners you forgot to light."
@@ -5688,6 +5738,11 @@
 		"Found growing naturally in the &#00D9FFLarch Forest&r, &#00D9FFOld Growth Spruce Taiga&r, &#00D9FFOld Growth Pine Taiga&r and &#00D9FFTaiga&r."
 		"It can be crushed into &#00D9FFGreen Dye&r."
 	]
+	quest.218F714509E0ED10.quest_desc: [
+		"&#FFA500Twilight Delight&r brings &#FFA500Farmer's Delight&r cooking to &#FFA500The Twilight Forest&r."
+		"Turn what you hunt and gather there into meals."
+	]
+	quest.218F714509E0ED10.title: "&#FFD966Twilight Delight&r"
 	quest.2190D84667319DDF.quest_desc: [
 		"Freezing&r"
 		"- &#00D9FFThe Mini Fridge&r has one input and one output slot. Whatever you put in slowly freezes."
@@ -5904,6 +5959,9 @@
 	quest.228CBEB3232F4613.quest_subtitle: "Crafting table recipe"
 	quest.228EE77ACB2B9F4B.quest_desc: ["Use a knife on &#00D9FFGlitterkelp Roll&r at a &#00D9FFCutting Board&r to get &#00D9FFGlitterkelp Roll Slice&r."]
 	quest.228EE77ACB2B9F4B.quest_subtitle: "Cutting Board"
+	quest.228F5F79E3E8F1B2.quest_desc: ["Crush &#00D9FFEnder Pearls&r or &#00D9FFEnder Shards&r with a &#00D9FFEnd Stone Hammer&r on an anvil of level &#00D9AA2&r or higher to get &#00D9FFEnder Dust&r."]
+	quest.228F5F79E3E8F1B2.quest_subtitle: "Obtain Ender Dust"
+	quest.228F5F79E3E8F1B2.title: "Ender Dust"
 	quest.22A31024A138B0F7.quest_desc: ["Meka-&#00D9FFTool&r can be upgraded with &#00D9FFModules&r that are installed with the &#00D9FFModification Station&r."]
 	quest.22A31024A138B0F7.quest_subtitle: "Obtain Meka Tool"
 	quest.22A4BDA91482F77E.quest_desc: ["The chestplate of the &#00D9FFPrudentium&r armor set. Together with the leggings, it unlocks the helmet."]
@@ -6179,8 +6237,11 @@
 	quest.2419EB915AF9BDC7.quest_desc: [
 		"Several quest chapters are based on quests from &#FFA500Fathomless&r by &#FFD966govau&r, rearranged and rephrased with permission."
 		""
+		"Most chapter title logos come from the original mods' files and pages, and belong to their respective authors."
+		""
 		"{\"text\":\"Visit Fathomless on CurseForge\",\"color\":\"#00D9FF\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.curseforge.com/minecraft/modpacks/fathomless\"}}"
 	]
+	quest.2419EB915AF9BDC7.quest_subtitle: "Where some of these quests come from."
 	quest.2419EB915AF9BDC7.title: "Credits"
 	quest.241A984254DF5706.quest_desc: ["Using these &#00D9FFMaterials&r you'll be able to construct you first &#00D9FFPressure Chamber&r."]
 	quest.241A984254DF5706.quest_subtitle: "Obtain 21x Pressure Chamber Wall, Pressure Chamber Valve, 2x Pressure Chamber Interface and 2x Pressure Chamber Glass"
@@ -6230,6 +6291,11 @@
 	quest.244CD83573C73850.quest_desc: ["There are 4 stages of growth, just like &#00D9FFCertus Quartz Clusters&r. While in the first three stages you will get &#00D9FFEntro Dust&r, But in the fourth stage you can get &#00D9FFEntroized Crystals&r."]
 	quest.244CD83573C73850.quest_subtitle: "Obtain Entro Dust"
 	quest.2450DC5C11C7E6F3.quest_desc: ["Dye a &#00D9FFFluix ME Dense Smart Cable&r in the crafting grid to change its color (&#00D9AA8&r at a time)."]
+	quest.2455B4B2E52626CD.quest_desc: [
+		"&#FFA500Ocean's Delight&r is a &#FFA500Farmer's Delight&r add-on with seafood."
+		"Cook &#00D9FFSquid&r, &#00D9FFGuardian&r and other catches."
+	]
+	quest.2455B4B2E52626CD.title: "&#FFD966Ocean's Delight&r"
 	quest.2458C41AF8488607.quest_desc: [
 		"A stronger sender that reaches inventories you pick:"
 		""
@@ -6622,6 +6688,11 @@
 	quest.26353BF4381FFDB0.quest_subtitle: "Gem ore"
 	quest.263674C310D18958.quest_desc: ["&#00D9FFBring Arcanist Hood&r, &#00D9FFArcanist Robes&r, &#00D9FFArcanist Leggings&r and &#00D9FFArcanist Boots&r into your inventory."]
 	quest.263674C310D18958.quest_subtitle: "Obtain Arcanist Hood, Arcanist Robes, Arcanist Leggings and Arcanist Boots"
+	quest.2636D2A12B3E59C9.quest_desc: [
+		"&#FFA500Rustic Delight&r is a &#FFA500Farmer's Delight&r add-on with new crops and homestyle dishes."
+		"Grow &#00D9FFBell Peppers&r and more for your kitchen."
+	]
+	quest.2636D2A12B3E59C9.title: "&#FFD966Rustic Delight&r"
 	quest.2638A6DB41CD559F.quest_desc: ["Made by cutting &#00D9FFOvercharged Golden Sheet&r on a &#00D9FFSaw&r."]
 	quest.263F71EF0C84ED1F.quest_desc: ["&#00D9FFPlayer Filter&r: Right click a player to store them, then use it as a whitelist."]
 	quest.26415E6AB26E0A32.quest_desc: ["&#00D9FFDiamond Upgrade&r: For your busy lines."]
@@ -6630,6 +6701,12 @@
 	quest.264BD93FA1CD8399.quest_desc: ["Grows on trees in the &#00D9FFJungle River&r, &#00D9FFJungle&r and &#00D9FFSparse Jungle&r."]
 	quest.264D4CDC6A0D788B.quest_desc: ["Like &#00D9FFthe Pump Upgrade&r, but it also works with fluid containers in your hand and fluid blocks in the world. You can filter which fluid gets pumped."]
 	quest.264D4CDC6A0D788B.quest_subtitle: "Obtain Advanced Pump Upgrade"
+	quest.264E6FA4D0232F38.quest_desc: [
+		"Collect all &#00D9AA9&r music discs added by &#FFA500The Twilight Forest&r and play them in a jukebox."
+		"Discs: &#00D9FFRadiance&r, &#00D9FFSteps&r, &#00D9FFSuperstitious&r, &#00D9FFHome&r, &#00D9FFWayfarer&r, &#00D9FFFindings&r, &#00D9FFMaker&r, &#00D9FFThread&r, &#00D9FFMotion&r."
+	]
+	quest.264E6FA4D0232F38.quest_subtitle: "Collect all 9 discs"
+	quest.264E6FA4D0232F38.title: "The Twilight Forest Discs"
 	quest.265190C39B930E70.quest_desc: ["Measure how much energy, in the form of &#00D9FFStress Units&r, your contraptions are generating and consuming, or how fast they are working."]
 	quest.265190C39B930E70.quest_subtitle: "Obtain Stressometer and Speedometer"
 	quest.26546192A8EB52F1.quest_desc: ["Tier 1 glyph. Craft it at the &#00D9FFScribe's Table&r."]
@@ -6645,12 +6722,6 @@
 	quest.266D75ED4FC36874.quest_desc: ["&#00D9FFDrawers&r on the same frequency share their contents."]
 	quest.26741DDE3633523F.quest_desc: ["The &#00D9FFBreeding Bone&r gets two dogs in the mood to breed."]
 	quest.26741DDE3633523F.quest_subtitle: "Tools"
-	quest.26787A4B19914DC1.quest_desc: [
-		"Explore a &#00D9FFPiglin Manor&r, an fortified estate filled with &#00D9FFPiglin Hunters&r."
-		""
-		"Reaching the central hall allows you to get the &#00D9FFNetherite Bell&r, or free imprisoned Piglins held captive in the manor's lower cells."
-	]
-	quest.26787A4B19914DC1.title: "Netherite Bell"
 	quest.267DFE7C0265782B.quest_desc: ["Collect &#00D9FFTwilight Rich Soil&r."]
 	quest.267DFE7C0265782B.quest_subtitle: "Worth collecting"
 	quest.267EF67CCDE6D2C6.quest_desc: ["The &#00D9FFCoke Oven&r works slowly, so build two or three early to keep your &#00D9FFCoal Coke&r stocked. One piece of coal yields &#00D9AA500 mB&r of &#00D9FFCreosote Oil&r, while a log yields only &#00D9AA250 mB&r."]
@@ -7264,6 +7335,11 @@
 	quest.2A189E6F771A7FC5.quest_subtitle: "Witherite weapon"
 	quest.2A1DE7DDC9F28A8A.quest_desc: ["This scroll helps with automation."]
 	quest.2A1DE7DDC9F28A8A.quest_subtitle: "Obtain Mimic Scroll"
+	quest.2A26578B029E58AD.quest_desc: [
+		"&#FFA500The Twilight Forest&r is a dimension of eerie twilight, full of dungeons and powerful bosses."
+		"To get there, make a small &#00D9FF2x2 pool&r, surround it with flowers and throw in a &#00D9FFDiamond&r."
+	]
+	quest.2A26578B029E58AD.title: "&#FFD966The Twilight Forest&r"
 	quest.2A2B1C7AA042DD8C.quest_desc: ["This quest asks for &#00D9FFSpellbreaker&r."]
 	quest.2A2B1C7AA042DD8C.quest_subtitle: "Obtain Spellbreaker"
 	quest.2A2CC9D9899AF84A.quest_desc: [
@@ -7468,6 +7544,11 @@
 	quest.2B7B18645BCAAC87.quest_subtitle: "Obtain Starlit Diamond"
 	quest.2B7B18645BCAAC87.title: "Starlit Diamond"
 	quest.2B7FAEC775E2D927.quest_desc: ["&#00D9FFPalm Trees&r grow on beaches. Collect &#00D9FFPalm Sprouts&r to plant your own, and use &#00D9FFBone Meal&r on the leaves for coconuts."]
+	quest.2B823117A8BFA80F.quest_desc: [
+		"&#FFA500Relics&r adds unique items with their own abilities."
+		"Find relics while exploring and level them up to make their abilities stronger."
+	]
+	quest.2B823117A8BFA80F.title: "&#FFD966Relics&r"
 	quest.2B83398F96F04C78.quest_desc: [
 		"&#00D9FFBlack Moas&r, the rarest, manage eight jumps in the air, compared with four for white and three for blue."
 		"Eggs come from wild &#00D9FFMoas&r laying them naturally, and from &#00D9FFSilver Dungeon&r chests."
@@ -7602,12 +7683,6 @@
 	quest.2C2D797FC0489A00.title: "Ethically Questionable"
 	quest.2C3882541DC61D09.quest_desc: ["Bring &#00D9FFMagmator Basic&r into your inventory."]
 	quest.2C3882541DC61D09.quest_subtitle: "Obtain Magmator Basic"
-	quest.2C394C93713D965B.quest_desc: [
-		"Collect all &#00D9AA14&r music discs added by &#FFA500The Bumblezone&r and play them in a jukebox."
-		"Discs: &#00D9FFHoney Bee Rat Faced Boy&r, &#00D9FFRivers of Honey Moserao&r, &#00D9FFHive Speed Beepop&r, &#00D9FFPerzzona Hive&r, &#00D9FFString Like A Bee&r, &#00D9FFLa Bee Da Loca&r, &#00D9FFBee Laxing With the Hom Bees&r, &#00D9FFBee Ware of the Temple&r, &#00D9FFKnowing Renren&r, &#00D9FFRadiance Renren&r, &#00D9FFLife Renren&r, &#00D9FFA Last First Last&r, &#00D9FFDrowning In Despair&r, &#00D9FFBeenna Box&r."
-	]
-	quest.2C394C93713D965B.quest_subtitle: "Collect all 14 discs"
-	quest.2C394C93713D965B.title: "The Bumblezone Discs"
 	quest.2C45BFF5C0057F93.quest_desc: ["The last piece of the &#00D9FFChainmail&r armor set. Craft the chestplate and leggings first, then finish it off with the &#00D9FFChainmail Helmet&r."]
 	quest.2C45BFF5C0057F93.quest_subtitle: "Obtain Chainmail Helmet"
 	quest.2C45BFF5C0057F93.title: "Chainmail Armor"
@@ -7677,6 +7752,12 @@
 	quest.2C8EA170F7E0B229.quest_subtitle: "Cursium weapon"
 	quest.2C98C57012256FC3.quest_desc: ["Bring &#00D9FFConfigurable Honeycomb&r into your inventory."]
 	quest.2C98C57012256FC3.quest_subtitle: "Obtain Configurable Honeycomb"
+	quest.2CA13B62FF4BC98E.quest_desc: [
+		"The &#00D9FFEnd Stone Sword&r is your first weapon, crafted from &#00D9FFEnd Stone&r and &#00D9FFSticks&r."
+		"Its stats match &#00D9FFStone&r tools."
+	]
+	quest.2CA13B62FF4BC98E.quest_subtitle: "Obtain End Stone Sword"
+	quest.2CA13B62FF4BC98E.title: "End Stone Sword"
 	quest.2CAA6FCA3E74BD9D.quest_desc: ["&#00D9FFLychee Cherry Tea&r is a &#00D9FFCooking Pot&r recipe built from &#00D9FFSugar&r, &#00D9FFCherry Leaves&r, and &#00D9AA4x&r any lychee."]
 	quest.2CAA6FCA3E74BD9D.quest_subtitle: "Cooking Pot meal"
 	quest.2CAEC32CE8F7E85D.quest_desc: ["Cast with a &#00D9FFStarcatcher Rod&r and check the &#00D9FFStarcatcher's Guide&r to see what bites where you stand."]
@@ -7808,6 +7889,11 @@
 	quest.2D52722717950481.quest_subtitle: "Obtain Connector Lv Relay, Connector Mv Relay and Connector Hv Relay"
 	quest.2D56054439A7F592.quest_desc: ["This quest asks for &#00D9FFHoney Bottle&r."]
 	quest.2D56054439A7F592.quest_subtitle: "Obtain Honey Bottle"
+	quest.2D602EEB4A6DB9F8.quest_desc: [
+		"&#FFA500Artifacts&r adds rare wearable items with special abilities."
+		"Search chests while exploring, and watch out for &#00D9FFMimics&r."
+	]
+	quest.2D602EEB4A6DB9F8.title: "&#FFD966Artifacts&r"
 	quest.2D61722043555825.quest_desc: [
 		"Scylla is a major &#FFA500Cataclysm&r boss who rules the &#00D9FFAcropolis&r and uses powerful storm attacks."
 		"Defeating &#00D9FFthe Storm Empress&r is a serious challenge."
@@ -8192,6 +8278,12 @@
 	]
 	quest.2F62A706BD64D864.quest_desc: ["Generates power from coal at &#00D9AA80 FE&r/t."]
 	quest.2F62A706BD64D864.quest_subtitle: "Obtain Furnator Basic"
+	quest.2F66224DA5F92F7F.quest_desc: [
+		"Collect all &#00D9AA14&r music discs added by &#FFA500The Bumblezone&r and play them in a jukebox."
+		"Discs: &#00D9FFHoney Bee Rat Faced Boy&r, &#00D9FFRivers of Honey Moserao&r, &#00D9FFHive Speed Beepop&r, &#00D9FFPerzzona Hive&r, &#00D9FFString Like A Bee&r, &#00D9FFLa Bee Da Loca&r, &#00D9FFBee Laxing With the Hom Bees&r, &#00D9FFBee Ware of the Temple&r, &#00D9FFKnowing Renren&r, &#00D9FFRadiance Renren&r, &#00D9FFLife Renren&r, &#00D9FFA Last First Last&r, &#00D9FFDrowning In Despair&r, &#00D9FFBeenna Box&r."
+	]
+	quest.2F66224DA5F92F7F.quest_subtitle: "Collect all 14 discs"
+	quest.2F66224DA5F92F7F.title: "The Bumblezone Discs"
 	quest.2F6A5150A6659166.quest_desc: ["Get hold of &#00D9FFWild Cherry Sapling&r."]
 	quest.2F6A5150A6659166.quest_subtitle: "Obtain Wild Cherry Sapling"
 	quest.2F6D3F23A386C4A7.quest_desc: ["Bookwyrms can come to life by using your charm on a lectern. Bookwyrms can be dyed."]
@@ -8332,6 +8424,12 @@
 		""
 		"Great for a group of &#00D9FFExtruder&r routers that should extend and retract in unison."
 	]
+	quest.3051F916EEC15763.quest_desc: [
+		"Collect all &#00D9AA9&r music discs added by &#FFA500Quark&r and play them in a jukebox."
+		"Discs: &#00D9FFEndermosh&r, &#00D9FFDrips&r, &#00D9FFOcean&r, &#00D9FFRain&r, &#00D9FFWind&r, &#00D9FFFire&r, &#00D9FFClock&r, &#00D9FFCrickets&r, &#00D9FFChatter&r."
+	]
+	quest.3051F916EEC15763.quest_subtitle: "Collect all 9 discs"
+	quest.3051F916EEC15763.title: "Quark Discs"
 	quest.305698D91ED0F51B.quest_desc: ["Get hold of &#00D9FFPlayer Transmitter Starter&r."]
 	quest.305698D91ED0F51B.quest_subtitle: "Obtain Player Transmitter Starter"
 	quest.3059DF6EE0EC0DEA.quest_desc: ["&#00D9FFPatches of Utherium Growth&r sit between huge &#00D9FFPuff Mushrooms&r."]
@@ -8450,6 +8548,11 @@
 	quest.30DB1AB65A76F0CB.quest_subtitle: "Obtain Sculk Bone"
 	quest.30DBA3E583B2424C.quest_desc: ["In a crafting grid, combine &#00D9FFBlisterberry&r, &#00D9FFDroopvine Item&r, &#00D9FFDitchbulb&r, and &#00D9FFBowl&r to make &#00D9FFDepth Berry Salad&r."]
 	quest.30DBA3E583B2424C.quest_subtitle: "Crafting table recipe"
+	quest.30E36C89F79EFFA7.quest_desc: [
+		"&#FFA500Aquaculture Delight&r turns &#FFA500Aquaculture&r catches into &#FFA500Farmer's Delight&r dishes."
+		"Go fishing, then get cooking."
+	]
+	quest.30E36C89F79EFFA7.title: "&#FFD966Aquaculture Delight&r"
 	quest.30E377E1346D2C28.quest_desc: ["This quest asks for &#00D9FFFerricore Sword&r."]
 	quest.30E377E1346D2C28.quest_subtitle: "Obtain Ferricore Sword"
 	quest.30EB50E793C7DA29.quest_desc: ["You find &#00D9FFRhodonite&r by mining its ore. It can be turned into tools, a shield, and a storage block."]
@@ -9071,6 +9174,11 @@
 	quest.339105E2E5888132.quest_subtitle: "Fishing gear"
 	quest.33927409CD82B688.quest_desc: ["This quest asks for &#00D9FFEclipsealloy Sword&r."]
 	quest.33927409CD82B688.quest_subtitle: "Obtain Eclipsealloy Sword"
+	quest.3392BFE019560D5A.quest_desc: [
+		"&#FFA500Deeper and Darker&r expands the Deep Dark and opens a way to the Otherside."
+		"Start by finding an &#00D9FFAncient City&r."
+	]
+	quest.3392BFE019560D5A.title: "&#FFD966Deeper and Darker&r"
 	quest.3396217ECFE61D43.quest_desc: ["Put &#00D9FFSeagrass&r plus &#00D9FFTropical Fish&r into a &#00D9FFCooking Pot&r and a turtle scute to serve it and wait for &#00D9FFTurtle Stew&r to finish."]
 	quest.3396217ECFE61D43.quest_subtitle: "Cooking Pot dish"
 	quest.33A0588081BC1733.quest_desc: ["Put any raw pork, any raw chicken, any onion, any garlic, and &#00D9FFFish Sauce Bottle&r into a &#00D9FFCooking Pot&r and wait for &#00D9FFSisig&r to finish."]
@@ -9078,6 +9186,11 @@
 	quest.33A5962111C097B8.quest_desc: ["&#00D9FFOrange Slice&r comes from working any orange with a knife on a &#00D9FFCutting Board&r."]
 	quest.33A5962111C097B8.quest_subtitle: "Prepared"
 	quest.33A843027EB73971.quest_desc: ["A broad filter for the &#00D9FFInterdiction Pylon&r."]
+	quest.33ADE876C37CD010.quest_desc: [
+		"&#FFA500Handcrafted&r and &#FFA500Refurbished Furniture&r add pieces to decorate your builds."
+		"Pick a room and make it yours."
+	]
+	quest.33ADE876C37CD010.title: "&#FFD966Furniture&r"
 	quest.33B427CF0575849B.quest_desc: ["Use a knife on &#00D9FFRoasted Green Bell Pepper&r at a &#00D9FFCutting Board&r to get &#00D9FFRoasted Green Bell Pepper Slice&r."]
 	quest.33B427CF0575849B.quest_subtitle: "Cutting Board"
 	quest.33B436FF8B860782.quest_desc: ["Get hold of &#00D9FFGlowstone Seeds&r."]
@@ -9108,12 +9221,6 @@
 		"Keep &#00D9FFthe Key&r in your inventory to open what it locks. Sneak and right-click with the Key to remove the lock again."
 	]
 	quest.33CDA49F68AD2361.title: "Key"
-	quest.33CEBC459B89B8D2.quest_desc: [
-		"Collect all &#00D9AA9&r music discs added by &#FFA500The Twilight Forest&r and play them in a jukebox."
-		"Discs: &#00D9FFRadiance&r, &#00D9FFSteps&r, &#00D9FFSuperstitious&r, &#00D9FFHome&r, &#00D9FFWayfarer&r, &#00D9FFFindings&r, &#00D9FFMaker&r, &#00D9FFThread&r, &#00D9FFMotion&r."
-	]
-	quest.33CEBC459B89B8D2.quest_subtitle: "Collect all 9 discs"
-	quest.33CEBC459B89B8D2.title: "The Twilight Forest Discs"
 	quest.33DD82B023939E9B.quest_desc: ["Shows upcoming weather."]
 	quest.33E096F228450088.quest_desc: ["&#00D9FFFeathers&r, &#00D9FFBooks&r, and &#00D9FFBlack Dye&r can be transformed in &#00D9FFSpiritfire&r to obtain versions more receptive to working with &#00D9FFSpirits&r."]
 	quest.33E096F228450088.quest_subtitle: "Obtain Taboo Book, Purified Ink and Awakened Feather"
@@ -9161,6 +9268,11 @@
 	quest.34199BE9217C384D.quest_subtitle: "Obtain Enchanters Mirror"
 	quest.341C26F46C358AF4.quest_desc: ["Collect &#00D9FFWither Berry Ring Candy&r."]
 	quest.341C26F46C358AF4.quest_subtitle: "Worth collecting"
+	quest.34339F5C5884D77A.quest_desc: [
+		"&#FFA500Meadow&r adds flowery mountain meadows and the art of cheesemaking."
+		"Gather &#00D9FFmilk&r and make your first &#00D9FFcheese&r."
+	]
+	quest.34339F5C5884D77A.title: "&#FFD966Meadow&r"
 	quest.3434C71991F7A56C.quest_desc: ["Cook &#00D9FFClam Chowder&r with &#00D9FFCooked Clam Meat&r, &#00D9FFOnion&r, &#00D9FFPotato&r, and any milk over a heat source."]
 	quest.3434C71991F7A56C.quest_subtitle: "Simmered dish"
 	quest.3441B1B867AFBED3.quest_desc: ["Get hold of &#00D9FFSpirited Crystal Seeds&r."]
@@ -9579,6 +9691,11 @@
 	quest.35ECC08167F30F94.title: "Bloodgem"
 	quest.35F56B17B9748808.quest_desc: ["&#00D9FFBrown Sugar&r is a &#00D9FFCooking Pot&r recipe built from &#00D9FFSugar&r."]
 	quest.35F56B17B9748808.quest_subtitle: "Cooking Pot meal"
+	quest.35F8133A2CA763D4.quest_desc: [
+		"&#FFA500Cultural Delights&r is a &#FFA500Farmer's Delight&r add-on with food from around the world."
+		"Gather &#00D9FFEggplants&r, &#00D9FFAvocados&r and more to cook new dishes."
+	]
+	quest.35F8133A2CA763D4.title: "&#FFD966Cultural Delights&r"
 	quest.35F8D1F1409D1F9C.quest_desc: [
 		"Right-click a villager that has a job to see its trades, then pay with emeralds or items."
 		"Every trade gives the villager experience, and it unlocks better trades as it levels up. &#FFA500Villagers&r without a job and nitwits in green robes never trade."
@@ -9690,6 +9807,12 @@
 	quest.3661DD2831835D1D.quest_subtitle: "Deep and ruined"
 	quest.36636A26C51FC5C9.quest_desc: ["Crafted from &#00D9FFSapphire Dragon Scales&r."]
 	quest.36636A26C51FC5C9.title: "Sapphire Dragon Scale Armor Set"
+	quest.366C25C85C59D8A7.quest_desc: [
+		"Make the &#00D9FFCrystalite Hoe&r with an &#00D9FFInfusion Ritual&r using a &#00D9FFTerminite Hoe Head&r as the base."
+		"Around the &#00D9FFInfusion Pedestal&r place &#00D9FFtwo Crystal Shards&r, &#00D9FFan Amber Gem&r and a &#00D9FFStick&r."
+	]
+	quest.366C25C85C59D8A7.quest_subtitle: "Obtain Crystalite Hoe"
+	quest.366C25C85C59D8A7.title: "Crystalite Hoe"
 	quest.36706E648F8D2809.quest_desc: ["A &#00D9FFCursium Longsword&r from &#FFA500Simply Swords: Cataclysm&r. Its special attack works like this: it makes a sweeping slash that knocks enemies back and hits harder against groups."]
 	quest.36706E648F8D2809.quest_subtitle: "Cursium weapon"
 	quest.3673A2D313EC4109.quest_desc: ["&#00D9FFPolterghast Pizza&r is a &#00D9FFMonster Pot&r recipe made from &#00D9FFRotten Tomato&r, &#00D9FFWardenzola&r, &#00D9FFCabbage Leaf&r, &#00D9AA2x&r &#00D9FFRotbulb&r, and any raw ghast."]
@@ -9763,6 +9886,11 @@
 	quest.36AFA712BEA87C60.title: "A Fruit Diet"
 	quest.36B231BC87B41E01.quest_desc: ["This quest asks for &#00D9FFBacon Wrapped Sausage&r on a &#00D9FFStick&r."]
 	quest.36B231BC87B41E01.quest_subtitle: "Obtain Bacon Wrapped Sausage on a Stick"
+	quest.36B290595936815A.quest_desc: [
+		"&#FFA500Ars Delight&r mixes &#FFA500Ars Nouveau&r with &#FFA500Farmer's Delight&r cooking."
+		"Cut and cook magical ingredients, starting at the &#00D9FFCutting Board&r."
+	]
+	quest.36B290595936815A.title: "&#FFD966Ars Delight&r"
 	quest.36B8E20AA5ABD5BF.quest_desc: [
 		"The &#00D9FFStinger Spear&r must deliver the kill on the &#00D9FFWither&r."
 		"Take stacks of spears, &#00D9FFFlint&r to repair them, and cover to hide behind."
@@ -9848,12 +9976,6 @@
 		"In newer versions, lightning can transform &#00D9FFExperience Blocks&r as part of that progression."
 	]
 	quest.371BE75622BA661A.quest_subtitle: "Obtain Experience Block"
-	quest.371C21BDEFE14855.quest_desc: [
-		"Collect all &#00D9AA6&r music discs added by &#FFA500Beachparty&r and play them in a jukebox."
-		"Discs: &#00D9FFOvergrown Disc&r, &#00D9FFBeachparty&r, &#00D9FFCaribbean Beach&r, &#00D9FFPridelands&r, &#00D9FFVocalista&r, &#00D9FFWild Veins&r."
-	]
-	quest.371C21BDEFE14855.quest_subtitle: "Collect all 6 discs"
-	quest.371C21BDEFE14855.title: "Beachparty Discs"
 	quest.37218C32B84526AF.quest_desc: ["Crafted from &#00D9AA4x&r &#00D9FFPrudentium Essence&r, &#00D9AA4x&r Stone and a &#00D9FFPrudentium Gemstone&r (makes &#00D9AA3&r)."]
 	quest.3724C37A6F9F7F01.quest_desc: ["The &#00D9FFBlack Upright Piano&r is a more compact option."]
 	quest.3724C37A6F9F7F01.quest_subtitle: "Specials"
@@ -9957,6 +10079,11 @@
 	quest.37CD416BB4E27E85.title: "Gathering Souls"
 	quest.37CD4FBC2B9DA674.quest_desc: ["&#00D9FFUbe Cake Slice&r comes from working &#00D9FFUbe Cake&r with a knife on a &#00D9FFCutting Board&r."]
 	quest.37CD4FBC2B9DA674.quest_subtitle: "Prepared"
+	quest.37D23B411F500C3D.quest_desc: [
+		"&#FFA500The Aether&r adds a dimension of floating islands in the sky."
+		"Build a &#00D9FFGlowstone&r portal and fill it with water to get there."
+	]
+	quest.37D23B411F500C3D.title: "&#FFD966The Aether&r"
 	quest.37D6D1F09A735898.quest_desc: ["Collect &#00D9FFEnchanter's Knife&r."]
 	quest.37D6D1F09A735898.quest_subtitle: "Worth collecting"
 	quest.37D7EEAA175010F3.quest_desc: [
@@ -10117,13 +10244,6 @@
 		"Find it in some &#00D9FFIllusioner Towers&r, the &#00D9FFLabyrinth&r and raids. It drops &#00D9FFGunpowder and Glass Bottles&r."
 	]
 	quest.38C0549EE9F26A2C.title: "Alchemist"
-	quest.38C11E1F7C8F6018.quest_desc: [
-		"Collect &#00D9FFWithered Bones&r by defeating Wither Skeleton Knights, Wraithers, and Corpors in fortress halls and crypts."
-		""
-		"Withered bones can be crushed into potent bone meal or compressed into decorative building blocks."
-	]
-	quest.38C11E1F7C8F6018.quest_subtitle: "Bone meal and skeletal compacting"
-	quest.38C11E1F7C8F6018.title: "Withered Bones"
 	quest.38C394317A14C6EB.quest_desc: ["Crafted from &#00D9FFIndustrial Iron Gearbox&r."]
 	quest.38C3B0E3023E725B.quest_desc: ["&#FFA500Confluence Otherworld&r adds a separate world of exploration and content. Look for its route into the dimension and discover its unique environments and resources."]
 	quest.38C3B0E3023E725B.title: "Getting Started"
@@ -10146,6 +10266,11 @@
 	quest.38CDC415197910DB.quest_subtitle: "Obtain Thallasium Axe"
 	quest.38D32A649EC7FBBA.quest_desc: ["Put &#00D9AA2x&r &#00D9FFSkyberry&r, &#00D9AA2x&r &#00D9FFSlime Ball&r, and &#00D9FFSugar&r into a &#00D9FFCooking Pot&r with a bowl as the container and wait for &#00D9FFSkyberry Jelly&r to finish."]
 	quest.38D32A649EC7FBBA.quest_subtitle: "Cooking Pot dish"
+	quest.38D3474BF0BB2734.quest_desc: [
+		"&#FFA500Simply Swords&r adds a wide variety of new weapon types."
+		"Look for &#00D9FFunique weapons&r while exploring, as they come with their own abilities."
+	]
+	quest.38D3474BF0BB2734.title: "&#FFD966Simply Swords&r"
 	quest.38D40ED29722A6AD.quest_desc: [
 		"Squirrels pick hazelnuts from bushes and hide them in &#00D9FFHollow Caches&r. Offer them seeds, sticks, saplings or hazelnuts: if they accept, they trust you a bit more. Trusted squirrels bring you little gifts."
 		"- &#00D9FFPlains&r, forests and taigas."
@@ -10395,6 +10520,11 @@
 	quest.3A8867FDA77C2ECB.quest_subtitle: "Obtain Battery Blazing"
 	quest.3A91290802F3428D.quest_desc: ["Craft &#00D9FFTackle Box&r from &#00D9FFChest&r plus &#00D9AA5x&r &#00D9FFIron Ingot&r."]
 	quest.3A91290802F3428D.quest_subtitle: "Crafted"
+	quest.3A92E5D3F2370B88.quest_desc: [
+		"&#FFA500Crystalcraft Unlimited&r adds &#00D9AA226&r ores across all three dimensions, with new weapons, tools, armor and blocks."
+		"Check the &#00D9FFCrystalopedia&r to learn about them. Some ores can be fused into new ones."
+	]
+	quest.3A92E5D3F2370B88.title: "&#FFD966Crystalcraft Unlimited&r"
 	quest.3A9A280E0A3EF818.quest_desc: ["Bring &#00D9FFTwisted Blade&r into your inventory."]
 	quest.3A9A280E0A3EF818.quest_subtitle: "Obtain Twisted Blade"
 	quest.3A9B2D1C967CBDB5.quest_desc: ["Cook &#00D9FFTaiyaki&r? with &#00D9FFWillish&r, any dough, and any starcaught fishable fish over a heat source."]
@@ -10597,6 +10727,11 @@
 	quest.3BD25483DB5F53BE.title: "To Pack Or Not To Pack"
 	quest.3BD49A1D58DB4C86.quest_desc: ["In a crafting grid, combine &#00D9AA3x&r &#00D9FFWorm&r plus &#00D9FFDirt&r to make &#00D9FFWormy Dirt&r."]
 	quest.3BD49A1D58DB4C86.quest_subtitle: "Crafting table recipe"
+	quest.3BD8E0B0052F8983.quest_desc: [
+		"&#FFA500Bells and Whistles&r is a &#FFA500Create&r add-on with decorative parts for trains."
+		"Add &#00D9FFpilots&r, &#00D9FFbogie steps&r and &#00D9FFgrab rails&r to your builds."
+	]
+	quest.3BD8E0B0052F8983.title: "&#FFD966Create: Bells and Whistles&r"
 	quest.3BDA9B48D57C3D08.quest_desc: [
 		"Found growing naturally in the &#00D9FFLarch Forest&r, &#00D9FFMarshland&r, &#00D9FFSwamp&r and &#00D9FFDark Forest&r."
 		"It can be crushed into &#00D9FFPink Dye&r."
@@ -10762,6 +10897,12 @@
 	quest.3CE23E8826A42970.quest_desc: ["&#00D9FFSlimeball Soup&r is a &#00D9FFCooking Pot&r recipe built from &#00D9AA2x&r &#00D9FFSlime Ball&r plus any vegetable."]
 	quest.3CE23E8826A42970.quest_subtitle: "Cooking Pot meal"
 	quest.3CE3F069A6D03910.quest_desc: ["Another access point for the same &#00D9FFcontroller&r."]
+	quest.3CEE9A4E237E48AA.quest_desc: [
+		"Make the &#00D9FFCrystalite Axe&r with an &#00D9FFInfusion Ritual&r using a &#00D9FFTerminite Axe Head&r as the base."
+		"Around the &#00D9FFInfusion Pedestal&r place &#00D9FFtwo Crystal Shards&r, &#00D9FFan Amber Gem&r and a &#00D9FFStick&r."
+	]
+	quest.3CEE9A4E237E48AA.quest_subtitle: "Obtain Crystalite Axe"
+	quest.3CEE9A4E237E48AA.title: "Crystalite Axe"
 	quest.3CEEF2121031B11E.quest_desc: ["Bake Bowl, any cheese wedges, and &#00D9AA2x&r &#00D9FFTortilla Chips&r in an &#00D9FFOven&r to make &#00D9FFChips&r with &#00D9FFCheese&r."]
 	quest.3CEEF2121031B11E.quest_subtitle: "Oven bake"
 	quest.3CEF188D9C59CF25.quest_desc: [
@@ -11335,6 +11476,11 @@
 	quest.4021343E733642A5.quest_desc: ["Made by deploying &#00D9FFIndustrial Iron Sheet&r onto Chain Conveyors."]
 	quest.4026D3EC9728CD99.quest_desc: ["The &#00D9FFQuantum Entangloporter&r is a machine that allows liquids/items/energy/gas to be sent from one &#00D9FFQuantum Entangloporter&r to another through a channel."]
 	quest.4026D3EC9728CD99.quest_subtitle: "Obtain Quantum Entangloporter"
+	quest.402773CF7D6EE527.quest_desc: [
+		"&#FFA500Fright's Delight&r is a &#FFA500Farmer's Delight&r add-on with sweets made from monster drops."
+		"Use the molds to make &#00D9FFlollipops&r and &#00D9FFring candies&r."
+	]
+	quest.402773CF7D6EE527.title: "&#FFD966Fright's Delight&r"
 	quest.4028177E437736A7.quest_desc: ["Get hold of &#00D9FFEnder Cell Starter&r."]
 	quest.4028177E437736A7.quest_subtitle: "Obtain Ender Cell Starter"
 	quest.402FC61E9AC4868A.quest_desc: ["Made by deploying &#00D9FFAndesite Alloy Sheet&r onto Configurable Gearboxes."]
@@ -11892,6 +12038,12 @@
 	quest.4313C74A109377D7.quest_subtitle: "Obtain Unbreakable Skull"
 	quest.43149151A5354233.quest_desc: ["Bring &#00D9FFBlazegold Boots&r into your inventory."]
 	quest.43149151A5354233.quest_subtitle: "Obtain Blazegold Boots"
+	quest.43156B4256A13725.quest_desc: [
+		"Collect all &#00D9AA5&r music discs added by &#FFA500The Undergarden&r and play them in a jukebox."
+		"Discs: &#00D9FFMammoth&r, &#00D9FFLimax Maximus&r, &#00D9FFRelict&r, &#00D9FFGloomper Anthem&r, &#00D9FFGloomper Secret&r."
+	]
+	quest.43156B4256A13725.quest_subtitle: "Collect all 5 discs"
+	quest.43156B4256A13725.title: "The Undergarden Discs"
 	quest.43164F0211E131B8.quest_desc: ["&#00D9FFCopycat Byte&r: A small cube, &#00D9AAone eighth&r of a block."]
 	quest.431726AB35F1031B.quest_desc: ["Get hold of &#00D9FFChocolate Pie Slice&r."]
 	quest.431726AB35F1031B.quest_subtitle: "Obtain Chocolate Pie Slice"
@@ -12009,12 +12161,6 @@
 	quest.43EEF5D639F99D84.quest_subtitle: "Crafted"
 	quest.43EEF80D207F0557.quest_desc: ["Get hold of &#00D9FFRunefused Gem&r."]
 	quest.43EEF80D207F0557.quest_subtitle: "Obtain Runefused Gem"
-	quest.43F2C36DB7989ECC.quest_desc: [
-		"Collect all &#00D9AA3&r music discs added by &#FFA500Luminous Nether&r and play them in a jukebox."
-		"Discs: &#00D9FFSunset At Glengorm&r, &#00D9FFA Day In the Nether&r, &#00D9FFRitual&r."
-	]
-	quest.43F2C36DB7989ECC.quest_subtitle: "Collect all 3 discs"
-	quest.43F2C36DB7989ECC.title: "Luminous Nether Discs"
 	quest.43F357C6BD8BA246.quest_desc: [
 		"Craft &#00D9FFthe Sink&r from a &#00D9FFWater Bucket&r, 5 &#00D9FFTerracotta&r and 3 &#00D9FFIron Ingots&r."
 		"In the kitchen it gives recipes all the water they need, and it never runs dry."
@@ -12156,6 +12302,11 @@
 	quest.449AC4149447C26B.quest_subtitle: "Obtain Flame Pendant"
 	quest.44A369D4CFF1C0EF.quest_desc: ["Roll &#00D9AA4x&r &#00D9FFRaw Polvorone&r out on a baking mat with a rolling pin, then cook the raw result to finish &#00D9FFPolvorone&r."]
 	quest.44A369D4CFF1C0EF.quest_subtitle: "Baking mat treat"
+	quest.44A57434FF482CF8.quest_desc: [
+		"&#FFA500Starcatcher's Delight&r is a &#FFA500Farmer's Delight&r add-on with food made from &#FFA500Starcatcher&r fish."
+		"Turn your catches into &#00D9FFfillets&r and cook them."
+	]
+	quest.44A57434FF482CF8.title: "&#FFD966Starcatcher's Delight&r"
 	quest.44ADE9005757637C.quest_desc: ["The &#FFA500Cooking for Blockheads&r II book lets you craft food using the ingredients in your inventory."]
 	quest.44ADE9005757637C.quest_subtitle: "Cook straight from your inventory"
 	quest.44B19073A89899D1.quest_desc: ["Fill a &#00D9FFCheese Press&r with &#00D9FFWooden Bucket of Amethyst Milk&r and add &#00D9FFRennet&r."]
@@ -12203,6 +12354,11 @@
 	quest.44FDEA7A3D24BC77.title: "Totem of Growth"
 	quest.45051BB3EEA08C1A.quest_desc: ["&#FFA500NetherEx&r expands &#00D9FFNether&r exploration with additional environments and content. Discover its features while traveling through the &#00D9FFNether&r."]
 	quest.45051BB3EEA08C1A.title: "Getting Started"
+	quest.450F2D949322B508.quest_desc: [
+		"&#FFA500Immersive Engineering&r is a tech mod built around large multiblock machines, wires and old-school industry."
+		"Start with the &#00D9FFEngineer's Manual&r to see how each machine is built, and the &#00D9FFEngineer's Hammer&r to form them."
+	]
+	quest.450F2D949322B508.title: "&#FFD966Immersive Engineering&r"
 	quest.451476202E38D0ED.quest_desc: ["The &#00D9FFSoul Sucker&r is an eerie glowing fish that swims in lava. Find it in the &#00D9FFSoul Sand Valley&r."]
 	quest.451476202E38D0ED.quest_subtitle: "Ghostly fish of Soul Sand Valley"
 	quest.451476202E38D0ED.title: "Soul Sucker Sighting"
@@ -12300,6 +12456,12 @@
 	quest.4590F5422A848829.quest_subtitle: "Obtain Glyph Gust"
 	quest.45922831D24638C0.quest_desc: ["This quest asks for &#00D9FFTwisted Ghasta&r."]
 	quest.45922831D24638C0.quest_subtitle: "Obtain Twisted Ghasta"
+	quest.4593DC5F5D42CB2D.quest_desc: [
+		"Collect all &#00D9AA2&r music discs added by &#FFA500Born in Chaos&r and play them in a jukebox."
+		"Discs: &#00D9FFSerpumpkinhead M&r, &#00D9FFAnluka Doors&r."
+	]
+	quest.4593DC5F5D42CB2D.quest_subtitle: "Collect all 2 discs"
+	quest.4593DC5F5D42CB2D.title: "Born in Chaos Discs"
 	quest.4594A8C1E81F7D37.quest_desc: ["The &#00D9FFEldritch Manuscript&r is made with &#00D9FFEight Knowledge Fragments&r and one &#00D9FFEcho Shard&r. These are both found while looting &#00D9FFAncient Cities&r. Upon use it will give you the power of one &#00D9FFEldritch Scroll&r that you choose. You may unlock more but, a new &#00D9FFManuscript&r is needed per scroll."]
 	quest.4594A8C1E81F7D37.quest_subtitle: "Obtain Eldritch Manuscript"
 	quest.4595A795B8A15083.quest_desc: [
@@ -12623,6 +12785,11 @@
 		"Abilities: &#00D9FFRetaliation&r."
 	]
 	quest.470D9FDD6617D4F6.quest_subtitle: "Obtain Shield of Retaliation"
+	quest.471202558A3BCBA2.quest_desc: [
+		"&#FFA500Wilder Nature&r adds more wildlife to the world."
+		"Take contracts at the &#00D9FFBounty Board&r to earn rewards."
+	]
+	quest.471202558A3BCBA2.title: "&#FFD966Wilder Nature&r"
 	quest.471836B4F8B8E289.quest_desc: [
 		"Killed fish from this mod drop a &#00D9FFFish Bone&r &#00D9AA2.5%&r of the time (more with &#00D9FFLooting&r). Cod, salmon and tropical fish can drop it too."
 		"&#00D9FFFish Bones&r also lie on the floor of oceans, rivers and swamps. One &#00D9FFFish Bone&r crafts into 4 &#00D9FFBone Meal&r."
@@ -13094,6 +13261,11 @@
 	quest.49A446665B037956.quest_subtitle: "Crafting table recipe"
 	quest.49AD5BF5AA91F934.quest_desc: ["This quest asks for &#00D9FFEnd Stone Nest&r."]
 	quest.49AD5BF5AA91F934.quest_subtitle: "Obtain End Stone Nest"
+	quest.49B1927BF3986E0C.quest_desc: [
+		"&#FFA500Occultism&r is a magic mod where occult rituals summon spirits from the &#FFD966Other Side&r to work for you."
+		"Start by finding &#00D9FFDemon's Dream Seeds&r, then craft the &#00D9FFDictionary of Spirits&r, your guide to every ritual."
+	]
+	quest.49B1927BF3986E0C.title: "&#FFD966Occultism&r"
 	quest.49BC902DD51AA886.quest_desc: ["Found in water in oceans, above Y &#00D9AA50&r."]
 	quest.49BD0F8DEAEB1236.quest_desc: ["The recipe for &#00D9FFDark Bell Pepper Seeds&r needs &#00D9FFBlack Bell Pepper Slice&r."]
 	quest.49BD0F8DEAEB1236.quest_subtitle: "Handmade"
@@ -13161,8 +13333,6 @@
 	]
 	quest.49EE141C4FD46F8F.quest_subtitle: "Obtain Thermal Springstone Pickaxe"
 	quest.49EFD8A69DFF5F1A.quest_desc: ["&#00D9FFSpawner Rune&r: The base of every other rune."]
-	quest.49F4CF1045F33BB2.quest_desc: ["Find the &#00D9FFWither Waltz&r music disc from &#FFA500Eternal Nether&r and play it in a jukebox."]
-	quest.49F4CF1045F33BB2.quest_subtitle: "Obtain Wither Waltz"
 	quest.49F7FC0AFE539A35.quest_desc: ["&#00D9FFBattery Box&r: Holds batteries as an energy buffer."]
 	quest.49FC9C6C179B4628.quest_desc: ["Craft &#00D9FFthe Neptunium Hoe&r from &#FFA500Aquaculture&r 2. It is made from &#00D9FFNeptunium&r, a rare fishing treasure material, and has high durability. It also completes the &#00D9FFNeptunium&r tool set."]
 	quest.49FC9C6C179B4628.quest_subtitle: "Obtain Neptunium Hoe"
@@ -13245,12 +13415,6 @@
 		"It is used to craft early-game tools and weapons."
 	]
 	quest.4A66221F79042336.quest_subtitle: "Obtain Malarite"
-	quest.4A67C4472CE350C2.quest_desc: [
-		"Collect all &#00D9AA5&r music discs added by &#FFA500The Undergarden&r and play them in a jukebox."
-		"Discs: &#00D9FFMammoth&r, &#00D9FFLimax Maximus&r, &#00D9FFRelict&r, &#00D9FFGloomper Anthem&r, &#00D9FFGloomper Secret&r."
-	]
-	quest.4A67C4472CE350C2.quest_subtitle: "Collect all 5 discs"
-	quest.4A67C4472CE350C2.title: "The Undergarden Discs"
 	quest.4A6DF57AB87B9565.quest_desc: [
 		"The &#00D9FFAethersent Bottoms&r is crafted from &#00D9FFAethersent Ingots&r in &#FFA500Eternal Starlight&r."
 		"It is part of the &#00D9FFAethersent&r armor set, tied to meteors and celestial materials found in the dimension."
@@ -13262,6 +13426,12 @@
 	quest.4A828CCE62DFEC66.quest_subtitle: "The fourth Bank tier"
 	quest.4A87B7CF8FFE9590.quest_desc: ["The &#00D9FFMarket&r sells things like saplings, seeds and bone meal. Emeralds are the currency."]
 	quest.4A87B7CF8FFE9590.quest_subtitle: "Buy seeds and more with emeralds"
+	quest.4A88FFB5EE481E41.quest_desc: [
+		"The &#00D9FFEnd Stone Hammer&r is the tool for crushing materials on an anvil, crafted from &#00D9FFEnd Stone&r and &#00D9FFSticks&r."
+		"Its stats match &#00D9FFStone&r tools."
+	]
+	quest.4A88FFB5EE481E41.quest_subtitle: "Obtain End Stone Hammer"
+	quest.4A88FFB5EE481E41.title: "End Stone Hammer"
 	quest.4A89C1C145646884.quest_desc: ["With a &#00D9FFStarcatcher Rod&r, found in inland waters, above Y &#00D9AA50&r at night in clear weather."]
 	quest.4A89C1C145646884.quest_subtitle: "Obtain Brown Trout"
 	quest.4A8EEEAB70D603BB.quest_desc: ["Crafted from a &#00D9FFUtherium Crystal&r and &#00D9AA2x&r Stick."]
@@ -13351,6 +13521,11 @@
 	quest.4ADE4AF108BCF961.quest_subtitle: "Crafting table recipe"
 	quest.4AE6FFA9F0833787.quest_desc: ["Bring &#00D9FFConfigurable Honeycomb&r into your inventory."]
 	quest.4AE6FFA9F0833787.quest_subtitle: "Obtain Configurable Honeycomb"
+	quest.4AEB98A8C2D51993.quest_desc: [
+		"&#FFA500Apotheosis&r adds &#FFD966Affixes&r, &#FFD966Gems&r and &#FFD966World Tiers&r, letting your gear and your enemies grow stronger."
+		"There are &#00D9AA5&r World Tiers, starting from &#FFD966Haven&r. Higher ones bring better loot and tougher mobs."
+	]
+	quest.4AEB98A8C2D51993.title: "&#FFD966Apotheosis&r"
 	quest.4AEC4824F706542F.quest_desc: [
 		"An illager archer with a Bow. It also cheers on the illagers near it, giving them &#00D9FFStrength and Speed&r."
 		"Kill it first so the rest of the group stays weaker. Provokers guard &#00D9FFIllager Forts&r, &#00D9FFIllusioner Towers&r, the &#00D9FFLabyrinth and Woodland Mansions&r, and join raids."
@@ -13395,6 +13570,12 @@
 	]
 	quest.4B1F39C886762A45.quest_subtitle: "Sticky helpers"
 	quest.4B1F39C886762A45.title: "The Power of Sticky"
+	quest.4B20E20EC5C3DE18.quest_desc: [
+		"The &#00D9FFEnd Stone Hoe&r is used for farming, crafted from &#00D9FFEnd Stone&r and &#00D9FFSticks&r."
+		"Its stats match &#00D9FFStone&r tools."
+	]
+	quest.4B20E20EC5C3DE18.quest_subtitle: "Obtain End Stone Hoe"
+	quest.4B20E20EC5C3DE18.title: "End Stone Hoe"
 	quest.4B232DF6258697A6.quest_desc: ["Ancient &#00D9FFKnowledge Fragments&r can be found rarely in bookshelf loot, more commonly found in &#00D9FFAncient Cities&r or by trading with a &#00D9FFWandering Trader&r. These are used to Craft an &#00D9FFEldritch Manuscript&r which is key in unlocking &#00D9FFAncient Knowledge&r that was lost long, long ago and is now only seen used by &#00D9FFWardens&r and the few who dare to go looking for this old school of magic."]
 	quest.4B232DF6258697A6.quest_subtitle: "Obtain Ancient Knowledge Fragment"
 	quest.4B23784649F94B08.quest_desc: ["Get hold of &#00D9FFSocotra Dragon Sapling&r."]
@@ -13816,6 +13997,11 @@
 		""
 		"Be careful with lava. A wrong setting will pour it on you. Pipes from other mods can connect to a router with a container in the buffer, with no fluid module needed."
 	]
+	quest.4DDBE93EE0685952.quest_desc: [
+		"&#FFA500The Bumblezone&r adds a dimension inside a giant beehive."
+		"Throw an &#00D9FFEnder Pearl&r at a &#00D9FFBee Nest&r to get in."
+	]
+	quest.4DDBE93EE0685952.title: "&#FFD966The Bumblezone&r"
 	quest.4DE42312B34F6F7B.quest_desc: ["Bring &#00D9FFThread Wixie&r into your inventory."]
 	quest.4DE42312B34F6F7B.quest_subtitle: "Obtain Thread Wixie"
 	quest.4DE4FCBBB4E1A695.quest_desc: ["Put &#00D9AA2x&r any naga raw, &#00D9FFCarrot&r, &#00D9FFDried Kelp&r, and any rice into a &#00D9FFCooking Pot&r with a bowl as the container and wait for &#00D9FFNaga Meatball Congee&r to finish."]
@@ -14089,6 +14275,11 @@
 		"Cook the leg into a &#00D9FFCooked Crab Leg&r or use it in cooking recipes (press U on it in EMI). The shell is a brewing ingredient: check EMI."
 	]
 	quest.4F4BD2F627134A80.title: "Crab Shell and Legs"
+	quest.4F4F7CC645B72B5C.quest_desc: [
+		"&#FFA500My Nether's Delight&r is a &#FFA500Farmer's Delight&r add-on with Nether food."
+		"Set up a &#00D9FFNether Bricks Stove&r and cook what you find there."
+	]
+	quest.4F4F7CC645B72B5C.title: "&#FFD966My Nether's Delight&r"
 	quest.4F546FCB25227C3C.quest_desc: [
 		"&#00D9FFGhosts&r are wrathful spirits that haunt their burial places at night and relentlessly harass interlopers."
 		""
@@ -14504,8 +14695,6 @@
 	quest.5181194EE635D762.quest_subtitle: "Obtain Deposit Upgrade"
 	quest.51907871D2479750.quest_desc: ["Craft &#00D9FFLacrime Anchor Knife&r from &#00D9FFStick&r plus &#00D9AA2x&r &#00D9FFLacrima&r."]
 	quest.51907871D2479750.quest_subtitle: "Crafted"
-	quest.51911A23933289EC.quest_desc: ["Excavate &#00D9FFSoul Stone&r from the rib structures of underground Nether Catacombs."]
-	quest.51911A23933289EC.title: "Soul Stone"
 	quest.5191E8052AF1D08B.quest_desc: ["&#00D9FFCured Cod Roe&r is a &#00D9FFCooking Pot&r recipe built from &#00D9FFSalt&r plus &#00D9FFCod Roe&r."]
 	quest.5191E8052AF1D08B.quest_subtitle: "Cooking Pot meal"
 	quest.51923E16358CAEA6.quest_desc: ["Use &#00D9FFthe Charger&r to charge &#00D9FFCertus Quartz&r. &#00D9FFCharged Certus&r is an important ingredient for &#00D9FFFluix&r and other AE2 components."]
@@ -14590,6 +14779,11 @@
 	quest.520777F7DCF5091B.quest_subtitle: "Simmered dish"
 	quest.520DC59E286485A5.quest_desc: ["The &#00D9FFCthulhu&r allows you to breathe underwater."]
 	quest.520DC59E286485A5.quest_subtitle: "Complete the advancement Familiar Cthulhu"
+	quest.520F17055BFE9E1A.quest_desc: [
+		"&#FFA500Create: Dreams n' Desires&r adds new machines, parts and treats to &#FFA500Create&r."
+		"Try the &#00D9FFOmni Gearbox&r or make some &#00D9FFMilkshakes&r."
+	]
+	quest.520F17055BFE9E1A.title: "&#FFD966Create: Dreams n' Desires&r"
 	quest.5211110B50732D75.title: "Lich"
 	quest.52142E1B6B3D139A.quest_desc: [
 		"Found growing naturally in the &#00D9FFHighland Woods&r, &#00D9FFCold Grassland&r, &#00D9FFOld Growth Spruce Taiga&r, &#00D9FFOld Growth Pine Taiga&r and &#00D9FFTaiga&r."
@@ -14925,12 +15119,6 @@
 		"You also craft it with a &#00D9FFBook of Binding&r to write a spirit name into the book. The &#00D9FFDictionary&r is not used up."
 	]
 	quest.5401907AF0E1204A.title: "Dictionary of Spirits"
-	quest.5402565177FEDE02.quest_desc: [
-		"Collect all &#00D9AA9&r music discs added by &#FFA500Luminous World&r and play them in a jukebox."
-		"Discs: &#00D9FFFizz&r, &#00D9FFSunrise&r, &#00D9FFFirebugs&r, &#00D9FFAerie&r, &#00D9FFSubmerged&r, &#00D9FFBlizzard&r, &#00D9FFMedieval Sands&r, &#00D9FFAmethyst&r, &#00D9FFOs Piano&r."
-	]
-	quest.5402565177FEDE02.quest_subtitle: "Collect all 9 discs"
-	quest.5402565177FEDE02.title: "Luminous World Discs"
 	quest.540349C5DD47CC0D.quest_desc: ["Made by deploying Copper Sheet onto Saws."]
 	quest.5408C3AD40037219.quest_desc: ["The &#00D9FFPortal Gun&r creates portals you can travel through. Left-click makes a blue portal and right-click makes an orange one. It uses power."]
 	quest.5408C3AD40037219.quest_subtitle: "Obtain Portalgun"
@@ -14946,6 +15134,11 @@
 	quest.5415CD93CCA0E011.quest_subtitle: "Cutting Board"
 	quest.5421E71B1906B3BF.quest_desc: ["Add &#00D9FFPlate of Fiery Snakes&r to your inventory."]
 	quest.5421E71B1906B3BF.quest_subtitle: "Pantry staple"
+	quest.5440264DF90C57B8.quest_desc: [
+		"&#FFA500PneumaticCraft&r is a tech mod that runs its machines on compressed air and includes programmable drones."
+		"Start with &#00D9FFCompressed Iron&r, which most of its machines are built from."
+	]
+	quest.5440264DF90C57B8.title: "&#FFD966PneumaticCraft: Repressurized&r"
 	quest.5449E29DCE637FB5.quest_desc: [
 		"A defensive big cat of the savanna that eats meat. Males are lions and females are lionesses, but it is the same mob, so spotting either one counts."
 		""
@@ -15057,6 +15250,11 @@
 	]
 	quest.54B3B1932A0F8D5E.quest_subtitle: "Wear a blindfold to survive the Gorgon's gaze"
 	quest.54B3B1932A0F8D5E.title: "The Gorgon's Temple"
+	quest.54BADF92B53846CA.quest_desc: [
+		"&#FFA500More Delight&r is a &#FFA500Farmer's Delight&r add-on with extra foods."
+		"Make new knives, toasts and &#00D9FFHamburgers&r with it."
+	]
+	quest.54BADF92B53846CA.title: "&#FFD966More Delight&r"
 	quest.54BF59B4CB20A872.quest_desc: ["Cook &#00D9FFBastion Pork&r with &#00D9FFBastion Pod&r, &#00D9FFActivated Bastion Jam&r, any raw pork, any tomato, and &#00D9FFWilden Sauce&r over a heat source."]
 	quest.54BF59B4CB20A872.quest_subtitle: "Simmered dish"
 	quest.54BF85573C80C1D4.quest_desc: ["Collect &#00D9FFPlate of Delicious In Maze&r."]
@@ -15533,6 +15731,11 @@
 		"2 oak logs and 2 oak slabs make 12 &#00D9FFOak Platform&r, so a few crafts cover a big landing."
 	]
 	quest.57553EE69EC5B70F.title: "Platforms"
+	quest.5758544ED52E7BA9.quest_desc: [
+		"&#FFA500Sophisticated Backpacks&r adds backpacks that can be improved in tiers."
+		"Add &#00D9FFupgrades&r to make them pick up, filter, craft and more."
+	]
+	quest.5758544ED52E7BA9.title: "&#FFD966Sophisticated Backpacks&r"
 	quest.575AD9037E34EB86.quest_desc: ["&#00D9FFNear Nether&r fortresses is where this fish usually lives, and it ranks among the harder ones to catch."]
 	quest.575AD9037E34EB86.quest_subtitle: "Hard to land"
 	quest.575AD9037E34EB86.title: "Catch a Blazefish"
@@ -16212,6 +16415,12 @@
 	quest.5B836FFF1D589FB8.quest_desc: ["&#00D9FFQuartz Fiber&r separates power between connected ME networks while still allowing data to pass. It is also used in wireless components."]
 	quest.5B85A26D5CD68FB2.quest_desc: ["&#00D9FFReactor Parts&r: Control the reaction and build the reactor."]
 	quest.5B85A26D5CD68FB2.title: "Reactor Parts"
+	quest.5B86BA42C36032E8.quest_desc: [
+		"Collect all &#00D9AA9&r music discs added by &#FFA500Luminous World&r and play them in a jukebox."
+		"Discs: &#00D9FFFizz&r, &#00D9FFSunrise&r, &#00D9FFFirebugs&r, &#00D9FFAerie&r, &#00D9FFSubmerged&r, &#00D9FFBlizzard&r, &#00D9FFMedieval Sands&r, &#00D9FFAmethyst&r, &#00D9FFOs Piano&r."
+	]
+	quest.5B86BA42C36032E8.quest_subtitle: "Collect all 9 discs"
+	quest.5B86BA42C36032E8.title: "Luminous World Discs"
 	quest.5B872D76FD72BB6B.quest_desc: ["Condensed lightning magic. Craft it by placing a &#00D9FFDivine Soulshard&r in the middle of the crafting grid with four lightning foci around it."]
 	quest.5B872D76FD72BB6B.quest_subtitle: "Obtain Voltite Shard"
 	quest.5B8A0C86FB908780.quest_desc: ["Put &#00D9AA4x&r &#00D9FFRotgourd Slice&r into a &#00D9FFMonster Pot&r to cook &#00D9FFRotpop&r."]
@@ -16289,6 +16498,11 @@
 	]
 	quest.5BF1E219A0CCFB64.quest_subtitle: "Obtain 8x Purpur Pedestal"
 	quest.5BF1E219A0CCFB64.title: "Purpur Pedestal"
+	quest.5BF5EE9A30D1A5EB.quest_desc: [
+		"&#FFA500Forbidden and Arcanus&r adds magic rituals, new materials and mystical gear."
+		"Gather &#00D9FFDeorum&r and prepare the &#00D9FFHephaestus Forge&r."
+	]
+	quest.5BF5EE9A30D1A5EB.title: "&#FFD966Forbidden and Arcanus&r"
 	quest.5BF94136B28A2316.quest_desc: ["Put &#00D9AA2x&r &#00D9FFMendosteen Pod&r, &#00D9FFCascading Bark&r, &#00D9FFBlue Archwood Leaves&r, and &#00D9FFSourceberry Bush&r into a &#00D9FFCooking Pot&r and a glass bottle to serve it and wait for &#00D9FFMendosteen Tea&r to finish."]
 	quest.5BF94136B28A2316.quest_subtitle: "Cooking Pot dish"
 	quest.5BFBBB1442CA38A3.quest_desc: [
@@ -16461,6 +16675,12 @@
 	quest.5D043F46D43DBE4B.quest_subtitle: "Obtain Everlasting Beef"
 	quest.5D06106901C42D0F.quest_desc: ["Heat &#00D9FFBlue Bell Pepper&r in a smoker for the fastest result, or use a campfire for &#00D9FFRoasted Blue Bell Pepper&r."]
 	quest.5D06106901C42D0F.quest_subtitle: "Furnace or campfire"
+	quest.5D06EAE4E9210B72.quest_desc: [
+		"Collect all &#00D9AA6&r music discs added by &#FFA500Beachparty&r and play them in a jukebox."
+		"Discs: &#00D9FFOvergrown Disc&r, &#00D9FFBeachparty&r, &#00D9FFCaribbean Beach&r, &#00D9FFPridelands&r, &#00D9FFVocalista&r, &#00D9FFWild Veins&r."
+	]
+	quest.5D06EAE4E9210B72.quest_subtitle: "Collect all 6 discs"
+	quest.5D06EAE4E9210B72.title: "Beachparty Discs"
 	quest.5D1465E83ED7955B.quest_desc: [
 		"Scoop up &#00D9FFAsh&r from ash layers found around basalt fumaroles and volcanic fissures."
 		""
@@ -16992,6 +17212,11 @@
 		"Their high speed makes them agile flying opponents; grounding them with arrows or heavy artillery is a must."
 	]
 	quest.60048ED7688488B6.title: "Lightning Dragons"
+	quest.600570E5FB9219F6.quest_desc: [
+		"&#FFA500Iron's Spells 'n Spellbooks&r adds spellcasting with mana, spellbooks, scrolls and staves."
+		"Craft a &#00D9FFScroll Forge&r to make scrolls, and equip a &#00D9FFSpellbook&r to keep your spells."
+	]
+	quest.600570E5FB9219F6.title: "&#FFD966Iron's Spells 'n Spellbooks&r"
 	quest.600E0D78084EB626.quest_desc: ["Put any water, &#00D9FFSugar&r, and &#00D9FFBrown Mushroom&r into a &#00D9FFVat&r to make &#00D9FFVinegar&r."]
 	quest.600E0D78084EB626.quest_subtitle: "Vat brew"
 	quest.600E2ACA57353D2A.quest_desc: ["This quest asks for &#00D9FFConfigurable Honeycomb&r."]
@@ -17103,6 +17328,12 @@
 	quest.607A86ECBB3ED7DD.quest_subtitle: "Knife work"
 	quest.6080BB6D642F98D6.quest_desc: ["Get hold of &#00D9FFSolar Wafer&r."]
 	quest.6080BB6D642F98D6.quest_subtitle: "Obtain Solar Wafer"
+	quest.608703818DDD4DA7.quest_desc: [
+		"Collect all &#00D9AA6&r music discs added by &#FFA500Better End&r and play them in a jukebox."
+		"Discs: &#00D9FFEnder Hollow&r, &#00D9FFEndseeker&r, &#00D9FFEo Dracona&r, &#00D9FFGrasping At Stars&r, &#00D9FFMoonlit Undercurrents&r, &#00D9FFStrange And Alien&r."
+	]
+	quest.608703818DDD4DA7.quest_subtitle: "Collect all 6 discs"
+	quest.608703818DDD4DA7.title: "Better End Discs"
 	quest.608A2E3B5C762AD7.quest_desc: ["Factories are advanced forms of the basic machines aimed to assist in large scale resource processing."]
 	quest.608A2E3B5C762AD7.quest_subtitle: "Obtain Elite Enriching Factory"
 	quest.608BB92174D909E9.quest_desc: [
@@ -17219,6 +17450,12 @@
 	quest.6125C73CE0DA081B.quest_subtitle: "Obtain Dielectric Casing"
 	quest.6127D2440E6C7F9B.quest_desc: ["A &#00D9FFBlack Steel Cutlass&r from &#FFA500Simply Swords: Cataclysm&r. Its special attack works like this: it makes a sweeping slash that pulls enemies in and cuts through shields."]
 	quest.6127D2440E6C7F9B.quest_subtitle: "Black Steel weapon"
+	quest.612829C683E3C15E.quest_desc: [
+		"Make the &#00D9FFCrystalite Pickaxe&r with an &#00D9FFInfusion Ritual&r using a &#00D9FFTerminite Pickaxe Head&r as the base."
+		"Around the &#00D9FFInfusion Pedestal&r place &#00D9FFtwo Crystal Shards&r, &#00D9FFan Amber Gem&r and a &#00D9FFStick&r."
+	]
+	quest.612829C683E3C15E.quest_subtitle: "Obtain Crystalite Pickaxe"
+	quest.612829C683E3C15E.title: "Crystalite Pickaxe"
 	quest.613199B31DEB412D.quest_desc: ["Crafted from &#00D9FFWhite Dragon Scales&r."]
 	quest.613199B31DEB412D.title: "White Dragon Scale Armor Set"
 	quest.613713E70CC4A5DA.quest_desc: ["You can find it in the chests of &#00D9FFshipwrecks&r, &#00D9FFburied treasure&r and &#00D9FFunderwater ruins&r."]
@@ -17608,6 +17845,12 @@
 	quest.6361E5F850E3E831.quest_desc: ["&#00D9FFCopycat Stacked Half Layer&r: Two half layers at different heights."]
 	quest.637D9440A5EE4453.quest_desc: ["In a crafting grid, combine &#00D9AA4x&r &#00D9FFCocoa Beans&r, &#00D9AA2x&r Ice, and &#00D9FFStick&r to make &#00D9FFChocolate Popsicle&r."]
 	quest.637D9440A5EE4453.quest_subtitle: "Crafting table recipe"
+	quest.637F09EA82CF6376.quest_desc: [
+		"The &#00D9FFEnd Stone Axe&r is used for woodcutting, crafted from &#00D9FFEnd Stone&r and &#00D9FFSticks&r."
+		"Its stats match &#00D9FFStone&r tools."
+	]
+	quest.637F09EA82CF6376.quest_subtitle: "Obtain End Stone Axe"
+	quest.637F09EA82CF6376.title: "End Stone Axe"
 	quest.637F8800A2C134B4.quest_desc: ["Slice &#00D9FFBrined Flesh&r on a &#00D9FFCutting Board&r and you get &#00D9FFRotten Tripe&r."]
 	quest.637F8800A2C134B4.quest_subtitle: "Knife work"
 	quest.637FED6BB025A220.quest_desc: ["&#00D9FFAquatic Pellets&r are dropped by &#00D9FFKing Crabs&r, and the same hunt can yield a &#00D9FFCrab Claw&r."]
@@ -17667,6 +17910,8 @@
 	quest.63E3125D0E8CC67A.title: "Deep Blue Tide Guardian Armor Set"
 	quest.63E4BEB3B88F6540.quest_desc: ["&#00D9FFThermodynamic Conductors&r are a way of transporting heat. Insulation: 400."]
 	quest.63E4BEB3B88F6540.quest_subtitle: "Obtain Advanced Thermodynamic Conductor"
+	quest.63E7DAF3DFF23291.quest_desc: ["Find the &#00D9FFPocket Factory&r music disc from &#FFA500Ars Technica&r and play it in a jukebox."]
+	quest.63E7DAF3DFF23291.quest_subtitle: "Obtain Pocket Factory"
 	quest.63EA98542E0BD49C.quest_desc: [
 		"&#00D9FFCarminite&r is a magical material found in the &#00D9FFDark Tower&r. It powers many of the tower's machines and mechanical creatures."
 		"It is a rare resource needed to craft advanced devices and equipment unique to the &#FFA500Twilight Forest&r."
@@ -17754,6 +17999,11 @@
 	quest.645B8062828C2DCB.title: "Framed Odds and Ends"
 	quest.645C4798DB7ABBDD.quest_desc: ["In a crafting grid, combine &#00D9FFPhantom Bone&r, any bread, &#00D9FFCocoa Beans&r, and &#00D9FFLiveroot&r to make &#00D9FFPhantom Energy Bar&r."]
 	quest.645C4798DB7ABBDD.quest_subtitle: "Crafting table recipe"
+	quest.645DF40011840B8D.quest_desc: [
+		"&#FFA500Ender's Delight&r is a &#FFA500Farmer's Delight&r add-on with food from the End."
+		"Cook dishes with &#00D9FFShulker&r meat, &#00D9FFChorus&r and Ender ingredients."
+	]
+	quest.645DF40011840B8D.title: "&#FFD966Ender's Delight&r"
 	quest.645F07B6E96448B3.quest_desc: ["Put &#00D9FFStarcaught Fillet&r plus &#00D9AA2x&r &#00D9FFPotato&r into a &#00D9FFCooking Pot&r and wait for &#00D9FFFish and Chips&r to finish."]
 	quest.645F07B6E96448B3.quest_subtitle: "Cooking Pot dish"
 	quest.6461D4F6C50DEA4C.quest_desc: ["Swaps blocks and entities between paired &#00D9FFSwappers&r, so you can transport blocks between worlds."]
@@ -18296,6 +18546,12 @@
 	quest.6750E9B5E0641414.title: "Tumulus"
 	quest.675291ECEC4EAE0B.quest_desc: ["Find a city in the &#00D9FFNether&r."]
 	quest.675291ECEC4EAE0B.quest_subtitle: "Enter a Nether City"
+	quest.675A5F5677E8E9A0.quest_desc: [
+		"Make the &#00D9FFCrystalite Hammer&r with an &#00D9FFInfusion Ritual&r using a &#00D9FFTerminite Hammer&r as the base."
+		"Around the &#00D9FFInfusion Pedestal&r place &#00D9FFtwo Crystal Shards&r, &#00D9FFan Amber Gem&r and a &#00D9FFStick&r."
+	]
+	quest.675A5F5677E8E9A0.quest_subtitle: "Obtain Crystalite Hammer"
+	quest.675A5F5677E8E9A0.title: "Crystalite Hammer"
 	quest.675CBEB4D18573CD.quest_desc: [
 		"Obtain a &#00D9FFPulse Extender&r from &#FFA500Create&r. It lengthens a &#00D9FFRedstone&r pulse by a configurable time so short signals can control machines and automation."
 		"The duration ranges from &#00D9AA2 ticks&r to &#00D9AA60 minutes&r. It can also be inverted to stay powered by default and give a temporary shutdown pulse."
@@ -18334,6 +18590,11 @@
 		"A warm, useful spot for your fire dog in the base."
 	]
 	quest.67A6912B7DB0859A.title: "Let Flaming Dogs Lie"
+	quest.67A772211B01AE72.quest_desc: [
+		"&#FFA500Mekanism&r adds high-tech machinery used to build powerful tools, armor and weapons."
+		"Start with &#00D9FFSteel Casing&r and the &#00D9FFMetallurgic Infuser&r, which the rest of the tech tree builds on."
+	]
+	quest.67A772211B01AE72.title: "&#FFD966Mekanism&r"
 	quest.67AA14CCD8A98355.quest_desc: ["This quest asks for &#00D9FFDark Steel Seeds&r."]
 	quest.67AA14CCD8A98355.quest_subtitle: "Obtain Dark Steel Seeds"
 	quest.67AD39248D42E442.quest_desc: ["You find &#00D9FFRainbow Fluorite&r by mining its ore. It can be turned into a full set of tools, armor, a shield, and a storage block."]
@@ -18595,6 +18856,11 @@
 	quest.696C94857E0D5791.quest_desc: ["&#00D9FFSugar Water&r sources turn lava into &#00D9FFSugar Infused Stone&r, and flowing &#00D9FFSugar Water&r turns it into the cobblestone type. Both cannons can be fixed with either."]
 	quest.696C94857E0D5791.quest_subtitle: "Syrup and lava"
 	quest.696C94857E0D5791.title: "Sugarology"
+	quest.69761A0719D7A541.quest_desc: [
+		"&#FFA500NetherEx&r expands the Nether with new things to find, hunt and craft."
+		"Build &#00D9FFThe Kiln&r and look for &#00D9FFShroomfruits&r in the fungal forests."
+	]
+	quest.69761A0719D7A541.title: "&#FFD966NetherEx&r"
 	quest.6976C4C1772EAFF2.quest_desc: [
 		"The &#00D9FFGlacite Chestplate&r is crafted from &#00D9FFGlacite&r materials in &#FFA500Eternal Starlight&r."
 		"Glacite armor protects against freezing environments and slows enemies that attack you."
@@ -18631,6 +18897,8 @@
 	quest.699D1AC6EA5EDE1B.quest_subtitle: "Obtain Terminite Hoe"
 	quest.699D829E06D89F9C.quest_desc: ["&#00D9FFFried Potato&r is a &#00D9FFCooking Pot&r recipe built from any cooking oil, any potato, and any salt."]
 	quest.699D829E06D89F9C.quest_subtitle: "Cooking Pot meal"
+	quest.699EA124292EA741.quest_desc: ["Find the &#00D9FFSwings&r music disc from &#FFA500Better Archeology&r and play it in a jukebox."]
+	quest.699EA124292EA741.quest_subtitle: "Obtain Swings"
 	quest.69A5B5A215565610.quest_desc: ["&#00D9FFHalite Greatshield&r comes from the &#00D9FFExperienced Cori&r, while &#00D9FFMortum&r bosses provide the other &#00D9FFHalite&r pieces."]
 	quest.69A5B5A215565610.quest_subtitle: "Halite continues"
 	quest.69A5B5A215565610.title: "Halite from Experienced Cori"
@@ -18980,6 +19248,8 @@
 	quest.6B9CCD3566482C07.quest_desc: ["&#00D9FFMedium Filter&r: More filter slots."]
 	quest.6B9E34653D582016.quest_desc: ["The &#00D9FFEclipse Gate Wand&r has &#00D9FFLava Repair&r, &#00D9FFAir Burst&r up to strength 8, &#00D9FFVoid Shift&r up to &#00D9AA30 blocks&r and &#00D9FFEclipse Gate&r, which opens a portable hole. All blocks except tile entities vanish temporarily, and after a short time the hole collapses and the blocks return."]
 	quest.6B9E34653D582016.quest_subtitle: "Obtain Eclipsegate Wand"
+	quest.6BA203245D1B7D3A.quest_desc: ["Find the &#00D9FFCoconut&r music disc from &#FFA500Ecologics&r and play it in a jukebox."]
+	quest.6BA203245D1B7D3A.quest_subtitle: "Obtain Coconut"
 	quest.6BA4B719E5A64CAC.quest_desc: ["Complete the advancement &#00D9FFMount Phyg&r."]
 	quest.6BA4B719E5A64CAC.quest_subtitle: "Complete the advancement Mount Phyg"
 	quest.6BA4E8DA6AF6C6A0.quest_desc: ["Bring &#00D9FFFluix Seeds&r into your inventory."]
@@ -19053,6 +19323,12 @@
 		"Craft it from 1 &#00D9FFEmpty Upgrade Orb&r and 8 &#00D9FFProtective Runes&r. By default, compatible equipment accepts up to 3 upgrades."
 	]
 	quest.6C142604C565F1E5.quest_subtitle: "Obtain Protection Upgrade Orb"
+	quest.6C2BB3DFD6054D6E.quest_desc: [
+		"Collect all &#00D9AA2&r music discs added by &#FFA500Integrated Stronghold&r and play them in a jukebox."
+		"Discs: &#00D9FFSight&r, &#00D9FFForlorn&r."
+	]
+	quest.6C2BB3DFD6054D6E.quest_subtitle: "Collect all 2 discs"
+	quest.6C2BB3DFD6054D6E.title: "Integrated Stronghold Discs"
 	quest.6C308A4B5A887DE4.quest_desc: [
 		"Twenty additional &#00D9FFSkyjade&r attempts per chunk occur here, reaching up to Y 128."
 		"There is no &#00D9FFZanite&r, but the &#00D9FFCombiner Corridor&r, the totems and the dripstone are found only in this biome."
@@ -19080,12 +19356,6 @@
 	]
 	quest.6C5352B98C9BAFF4.quest_subtitle: "Obtain Thermal Springstone Axe"
 	quest.6C5729829DB3D863.title: "Ur-Ghast"
-	quest.6C57AB5CEA78C73A.quest_desc: [
-		"Collect all &#00D9AA6&r music discs added by &#FFA500Better End&r and play them in a jukebox."
-		"Discs: &#00D9FFEnder Hollow&r, &#00D9FFEndseeker&r, &#00D9FFEo Dracona&r, &#00D9FFGrasping At Stars&r, &#00D9FFMoonlit Undercurrents&r, &#00D9FFStrange And Alien&r."
-	]
-	quest.6C57AB5CEA78C73A.quest_subtitle: "Collect all 6 discs"
-	quest.6C57AB5CEA78C73A.title: "Better End Discs"
 	quest.6C5889B6CFE66D67.quest_desc: ["Get hold of &#00D9FFEnergy Cell Spirited&r."]
 	quest.6C5889B6CFE66D67.quest_subtitle: "Obtain Energy Cell Spirited"
 	quest.6C5A6C92D9D3255D.quest_desc: ["This quest asks for &#00D9FFChicken Sandwich&r."]
@@ -19767,6 +20037,12 @@
 	quest.7037E44B49F9B43A.title: "Muffle Noisy Sounds"
 	quest.7038774DC9D5DC50.quest_desc: ["Cook &#00D9FFGold Berry Jelly&r with &#00D9AA2x&r &#00D9FFGold Berry&r, &#00D9AA2x&r &#00D9FFSlime Ball&r, and &#00D9FFSugar&r over a heat source."]
 	quest.7038774DC9D5DC50.quest_subtitle: "Simmered dish"
+	quest.703BF3D20825EF87.quest_desc: [
+		"Make the &#00D9FFCrystalite Sword&r with an &#00D9FFInfusion Ritual&r using a &#00D9FFTerminite Sword Blade&r as the base."
+		"Around the &#00D9FFInfusion Pedestal&r place &#00D9FFtwo Crystal Shards&r, &#00D9FFan Amber Gem&r and a &#00D9FFStick&r."
+	]
+	quest.703BF3D20825EF87.quest_subtitle: "Obtain Crystalite Sword"
+	quest.703BF3D20825EF87.title: "Crystalite Sword"
 	quest.703F02582C38970B.quest_desc: [
 		"Craft 1 torch with 1 arrow. Shoot it and it places a torch where it lands."
 		"Light up a cave, a ravine or a dark corner of your base from a safe distance."
@@ -19938,19 +20214,17 @@
 	quest.711FEB679CACAF7F.title: "Globe"
 	quest.712331CFE1AA1774.quest_desc: ["The &#00D9FFMatter Condenser&r will allow you to make &#00D9FFMatter Balls&r for the &#00D9FFPaint Gun&r, and make &#00D9FFSingularities&r at the cost of item entities."]
 	quest.712331CFE1AA1774.quest_subtitle: "Obtain Condenser"
-	quest.7123DAF5D2EB0A07.quest_desc: [
-		"Find a Warped Citadel, a fortress built from &#00D9FFChiseled Warped Nether Bricks&r."
-		""
-		"These citadels have &#00D9FFWarped Endermen&r and contain loot vaults holding diamonds, ancient debris fragments, and enchanted gear."
-	]
-	quest.7123DAF5D2EB0A07.quest_subtitle: "Fortified keeps of warped brick"
-	quest.7123DAF5D2EB0A07.title: "Warped Citadel"
 	quest.7127CF11ABA2F241.quest_desc: [
 		"Trees in the Torreya Forest of &#FFA500Eternal Starlight&r drop &#00D9FFTorreya Logs&r."
 		"You can use them for crafting and building in the dimension."
 	]
 	quest.7127CF11ABA2F241.quest_subtitle: "Obtain 10x Torreya Log"
 	quest.7127CF11ABA2F241.title: "Torreya Wood"
+	quest.7129BE7B65208F61.quest_desc: [
+		"&#FFA500Blooming Nature&r overhauls the wild with new biomes and plants."
+		"Look for new woods like &#00D9FFLarch&r, &#00D9FFBaobab&r and &#00D9FFAspen&r."
+	]
+	quest.7129BE7B65208F61.title: "&#FFD966Blooming Nature&r"
 	quest.712A0C78685507A1.quest_desc: ["Add &#00D9FFGritty Flesh&r to your inventory."]
 	quest.712A0C78685507A1.quest_subtitle: "Pantry staple"
 	quest.712DC413A1DABC9F.quest_desc: ["Get hold of &#00D9FFPomegranate Sapling&r."]
@@ -20253,6 +20527,12 @@
 	]
 	quest.72BA6D63F55229FE.quest_subtitle: "Deep ocean dweller"
 	quest.72BA6D63F55229FE.title: "Dumbo Octopus"
+	quest.72C189D7C60EAFC9.quest_desc: [
+		"Collect all &#00D9AA2&r music discs added by &#FFA500Oh The Biomes We've Gone&r and play them in a jukebox."
+		"Discs: &#00D9FFBetter Days&r, &#00D9FFPixie Club&r."
+	]
+	quest.72C189D7C60EAFC9.quest_subtitle: "Collect all 2 discs"
+	quest.72C189D7C60EAFC9.title: "Oh The Biomes We've Gone Discs"
 	quest.72C54536C81BB476.quest_desc: ["&#00D9FFYellow Cake&r is obtained by putting &#00D9FFUranium Ingots&r in the &#00D9FFEnrichment Chamber&r. &#00D9FFYellow Cake&r will be needed to make &#00D9FFFissile Fuel&r for the &#00D9FFFission Reactor&r."]
 	quest.72C54536C81BB476.quest_subtitle: "Obtain Yellow Cake Uranium"
 	quest.72CA51C3D98E21EF.quest_desc: ["&#00D9FFDeer Antlers&r give your dog a woodland look."]
@@ -20304,12 +20584,6 @@
 	quest.72F47E08EC9820A4.quest_subtitle: "Obtain Thermoelectric Plate"
 	quest.72F4D17AAB9039B0.quest_desc: ["This device spawns mobs using pressure, bypassing light-level restrictions and enabling redstone control. It requires a &#00D9FFSpawner Core&r to function. Be aware that a partially empty &#00D9FFSpawner Core&r will result in reduced efficiency."]
 	quest.72F4D17AAB9039B0.quest_subtitle: "Obtain Pressurized Spawner"
-	quest.73015E4D9D11D7C2.quest_desc: [
-		"Collect all &#00D9AA3&r music discs added by &#FFA500Ars Nouveau&r and play them in a jukebox."
-		"Discs: &#00D9FFAria Biblio&r, &#00D9FFFirel the Wild Hunt&r, &#00D9FFThistle the Sound of Glass&r."
-	]
-	quest.73015E4D9D11D7C2.quest_subtitle: "Collect all 3 discs"
-	quest.73015E4D9D11D7C2.title: "Ars Nouveau Discs"
 	quest.7303434B3D27B787.quest_desc: ["Track down &#00D9FFGarlic Chive Seeds&r. It comes from the world or from other recipes."]
 	quest.7303434B3D27B787.quest_subtitle: "Field find"
 	quest.7304300D8F74FB87.quest_desc: ["Track down &#00D9FFCaramelized Marshmallow&r on a &#00D9FFStick&r. It comes from the world or from other recipes."]
@@ -20375,6 +20649,11 @@
 	]
 	quest.7347B1AE41032946.quest_subtitle: "Your first food"
 	quest.7347B1AE41032946.title: "Berry Bushes"
+	quest.73512A97EA73AC28.quest_desc: [
+		"&#FFA500Mystical Agriculture&r lets you grow resources as crops."
+		"Collect &#00D9FFInferium Essence&r and use the &#00D9FFInfusion Altar&r to make new seeds."
+	]
+	quest.73512A97EA73AC28.title: "&#FFD966Mystical Agriculture&r"
 	quest.73546F6807AC6167.quest_desc: ["Made by deploying Obsidian Sheet onto Encased Fans."]
 	quest.7354A7D1C6A7CC27.quest_desc: ["Expect &#00D9AA500 hearts&r and a melee strike worth thirty damage. The crystal is made with one &#00D9FFSoul&r each from &#00D9FFSkythern&r, &#00D9FFWildwood&r, &#00D9FFMortum&r and &#00D9FFApalachia&r."]
 	quest.7354A7D1C6A7CC27.quest_subtitle: "Many heads"
@@ -20518,8 +20797,6 @@
 	quest.743FDCBBED4BB738.quest_desc: ["&#00D9FFArcane Crystal Ore&r generates between Y &#00D9AA-40&r and &#00D9AA-14&r, most commonly around Y &#00D9AA-13&r. It glows faintly, so it is easy to spot in dark caves."]
 	quest.743FDCBBED4BB738.quest_subtitle: "Ore that shines in the deep"
 	quest.743FDCBBED4BB738.title: "The Glowing Vein"
-	quest.74444BCCFF3FFC4D.quest_desc: ["Find the &#00D9FFBobling&r music disc from &#FFA500More Sniffer Flowers&r and play it in a jukebox."]
-	quest.74444BCCFF3FFC4D.quest_subtitle: "Obtain Bobling"
 	quest.744A46E122AAB6FE.quest_desc: ["Tier 1 glyph. Craft it at the &#00D9FFScribe's Table&r."]
 	quest.744A46E122AAB6FE.quest_subtitle: "Obtain Glyph Harvest"
 	quest.744BA04736CC3AA9.quest_desc: ["Get hold of &#00D9FFRose Gum Sapling&r."]
@@ -20543,6 +20820,8 @@
 	quest.745BF52B10A54F77.title: "Minoshroom"
 	quest.745C8130B75C03F6.quest_desc: ["Can by &#00D9FFDyed and Trimmed&r! &#00D9FFToggle Creative Flight&r by pressing N."]
 	quest.745C8130B75C03F6.quest_subtitle: "Obtain Nano Gravichestplate"
+	quest.745F093AE668F9D0.quest_desc: ["Find the &#00D9FFBobling&r music disc from &#FFA500More Sniffer Flowers&r and play it in a jukebox."]
+	quest.745F093AE668F9D0.quest_subtitle: "Obtain Bobling"
 	quest.745F6CC3917528C6.quest_desc: [
 		"This is the best-known forest of Deep &#FFA500Aether&r, with &#00D9FFRoseroot&r trees, glowing flowers and fallen logs."
 		"The huge &#00D9FFLightcap&r mushroom grows in only one other biome."
@@ -20768,6 +21047,11 @@
 	]
 	quest.75B8503311860572.title: "Dark Matter"
 	quest.75BEE1CAF8EF0ACB.quest_desc: ["&#00D9FFWrench&r: Configures pipe connections."]
+	quest.75C3ACF221C4E4AD.quest_desc: [
+		"&#FFA500Starcatcher&r is a fishing mod with a minigame and many fish to collect."
+		"Grab the &#00D9FFStarcatcher Rod&r and start fishing."
+	]
+	quest.75C3ACF221C4E4AD.title: "&#FFD966Starcatcher&r"
 	quest.75C49DDB3442B18C.quest_desc: [
 		"These plants appear only in this biome: Aercloud grass blocks, roots, and blue and pink mushrooms."
 		"&#00D9FFSilk Touch&r gets you the grass block."
@@ -21101,6 +21385,12 @@
 	quest.77A9AB166FA8A789.quest_subtitle: "Obtain 2x Boiler Valve, 32x Boiler Casing, 2x Reactor Glass and 2 more items"
 	quest.77AAD06B550C7615.quest_desc: ["Craft &#00D9FFCoffee Cookie&r from any coffee ingredients plus &#00D9AA2x&r &#00D9FFWheat&r."]
 	quest.77AAD06B550C7615.quest_subtitle: "Crafted"
+	quest.77ACCF7C738FA74B.quest_desc: [
+		"Make the &#00D9FFCrystalite Shovel&r with an &#00D9FFInfusion Ritual&r using a &#00D9FFTerminite Shovel Head&r as the base."
+		"Around the &#00D9FFInfusion Pedestal&r place &#00D9FFtwo Crystal Shards&r, &#00D9FFan Amber Gem&r and a &#00D9FFStick&r."
+	]
+	quest.77ACCF7C738FA74B.quest_subtitle: "Obtain Crystalite Shovel"
+	quest.77ACCF7C738FA74B.title: "Crystalite Shovel"
 	quest.77AFB6E1C7AAC800.quest_desc: [
 		"Silences the sounds and particles of item routers, useful when a noisy module runs near where you spend time."
 		""
@@ -22404,6 +22694,11 @@
 	quest.7E578D628F1DEBCB.quest_subtitle: "Obtain Elite Chemical Tank"
 	quest.7E5C0FC530AD62CB.quest_desc: ["&#00D9FFTakoyaki&r is a &#00D9FFMonster Pot&r recipe made from &#00D9AA2x&r any raw ghast, &#00D9FFSculk Mayo&r, and &#00D9FFRotgourd Slice&r."]
 	quest.7E5C0FC530AD62CB.quest_subtitle: "Monster Pot meal"
+	quest.7E60586DA09AE518.quest_desc: [
+		"&#FFA500Ars Nouveau&r is a magic mod where you build your own spells."
+		"Start with the &#00D9FFWorn Notebook&r and a &#00D9FFNovice Spell Book&r."
+	]
+	quest.7E60586DA09AE518.title: "&#FFD966Ars Nouveau&r"
 	quest.7E61F7E45907DA65.quest_desc: ["Put &#00D9FFRaw Snifferwurst&r, &#00D9AA2x&r any ancient flora, &#00D9FFTomato&r, and &#00D9FFMoss Block&r into a &#00D9FFCooking Pot&r and a bread to serve it and wait for &#00D9FFSnuffledog&r to finish."]
 	quest.7E61F7E45907DA65.quest_subtitle: "Cooking Pot dish"
 	quest.7E61FA4B13EA4DFD.quest_desc: [
@@ -23288,7 +23583,6 @@
 	task.60190A5A98EB5F59.title: "Spider Overhaul"
 	task.6052F03C78E9C8E5.title: "Any Concrete Roof"
 	task.6059697824787683.title: "Any Bricks"
-	task.607BEE9F8AEBCDFC.title: "Eternal Nether"
 	task.60991F0516ED4C62.title: "Eating 115 Everyday, 115 Years, Forever"
 	task.60C087B8E258BC46.title: "Find the Swamp Hut"
 	task.60C456C6DD5B3CAF.title: "Observe Ferret"

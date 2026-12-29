@@ -1296,5 +1296,27 @@
 			x: 2.5d
 			y: 9.8d
 		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "neotechreborn:textures/quests/logos/apotheosis.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4AEB98A8C2D51993"
+			rewards: [{
+				id: "32F7A48705EBAAD4"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "6BB4BB39474122A7"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -7.5d
+		}
 	]
 }

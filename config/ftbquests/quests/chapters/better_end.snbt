@@ -8,13 +8,13 @@
 	}
 	id: "65519AAA74BAC30A"
 	images: [{
-		height: 3.8d
+		height: 4.0d
 		id: "52B60E3ADC00A2B8"
-		image: "neotechreborn:textures/quests/better_end_title.png"
+		image: "neotechreborn:textures/quests/better_end_logo_title.png"
 		rotation: 0.0d
-		width: 15.6d
-		x: 2.0d
-		y: -14.1d
+		width: 9.83d
+		x: 0.0d
+		y: -13.5d
 	}]
 	order_index: 0
 	quest_links: [ ]
@@ -1217,6 +1217,234 @@
 			}]
 			x: 2.0d
 			y: -3.2d
+		}
+		{
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "15D43C3A87A4380D"
+			rewards: [{
+				id: "53A9DE92145D17F5"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "453DA0DC201D4775"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -10.2d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "2CA13B62FF4BC98E"
+			rewards: [{
+				id: "0F5CCA2BF87938E9"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "61DC5A72BF10EAC0"
+				item: { count: 1, id: "betterend:end_stone_sword" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "05F428563AF4795A"
+			rewards: [{
+				id: "2F3999EDE2D79656"
+				type: "xp"
+				xp: 16
+			}]
+			tasks: [{
+				id: "2D84C1FB159463A1"
+				item: { count: 1, id: "betterend:end_stone_pickaxe" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.2d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "637F09EA82CF6376"
+			rewards: [{
+				id: "3DBC45E64C4DA388"
+				type: "xp"
+				xp: 12
+			}]
+			tasks: [{
+				id: "14597D7450C2276F"
+				item: { count: 1, id: "betterend:end_stone_axe" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.2d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "18E72DEDAABF3CB6"
+			rewards: [{
+				id: "20BFCF06101E3DD0"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "0FCCCF442014795C"
+				item: { count: 1, id: "betterend:end_stone_shovel" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.2d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "4B20E20EC5C3DE18"
+			rewards: [{
+				id: "43D204D12FAE36DA"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "099A6DB9CFB023DE"
+				item: { count: 1, id: "betterend:end_stone_hoe" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.2d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "4A88FFB5EE481E41"
+			rewards: [{
+				id: "7C93A1227B78CD98"
+				type: "xp"
+				xp: 18
+			}]
+			tasks: [{
+				id: "4B87527E154B9587"
+				item: { count: 1, id: "betterend:end_stone_hammer" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["4A88FFB5EE481E41"]
+			hide_until_deps_complete: true
+			id: "228F5F79E3E8F1B2"
+			rewards: [{
+				id: "6AFE04A1B76F51E5"
+				type: "xp"
+				xp: 18
+			}]
+			tasks: [{
+				id: "0EF868DB9CB256E4"
+				item: { count: 1, id: "betterend:ender_dust" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.2d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "703BF3D20825EF87"
+			rewards: [{
+				id: "449D1E967072D81E"
+				type: "xp"
+				xp: 14
+			}]
+			tasks: [{
+				id: "15D1A1552C8E87AA"
+				item: { count: 1, id: "betterend:crystalite_sword" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "612829C683E3C15E"
+			rewards: [{
+				id: "4F63F3344FCE80E2"
+				type: "xp"
+				xp: 18
+			}]
+			tasks: [{
+				id: "34AE33621D6EC681"
+				item: { count: 1, id: "betterend:crystalite_pickaxe" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.8d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "3CEE9A4E237E48AA"
+			rewards: [{
+				id: "2046E0AB05788AF2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4CCAE65EA7FF80E0"
+				item: { count: 1, id: "betterend:crystalite_axe" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.8d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "77ACCF7C738FA74B"
+			rewards: [{
+				id: "2197607A146EFF07"
+				type: "xp"
+				xp: 11
+			}]
+			tasks: [{
+				id: "3B4F86C8F11A0C71"
+				item: { count: 1, id: "betterend:crystalite_shovel" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.8d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "366C25C85C59D8A7"
+			rewards: [{
+				id: "4EA2F1CDF9678930"
+				type: "xp"
+				xp: 18
+			}]
+			tasks: [{
+				id: "1EB60FCDF6952A9E"
+				item: { count: 1, id: "betterend:crystalite_hoe" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.8d
+		}
+		{
+			hide_until_deps_complete: true
+			id: "675A5F5677E8E9A0"
+			rewards: [{
+				id: "76FE1CBB3906A104"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "2A1F7F85DC91DEC2"
+				item: { count: 1, id: "betterend:crystalite_hammer" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.8d
 		}
 	]
 }

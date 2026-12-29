@@ -10,11 +10,11 @@
 	images: [{
 		height: 5.6d
 		id: "63BC1FFC73BE1DFD"
-		image: "neotechreborn:textures/quests/critters_and_companions_title.png"
+		image: "neotechreborn:textures/quests/critters_and_companions_logo_title.png"
 		rotation: 0.0d
-		width: 19.6d
+		width: 15.33d
 		x: 0.0d
-		y: -5.4d
+		y: -7.9d
 	}]
 	order_index: 1
 	quest_links: [ ]
@@ -523,6 +523,25 @@
 			}]
 			x: 6.0d
 			y: 1.6d
+		}
+		{
+			icon: {
+				id: "crittersandcompanions:koi_fish"
+			}
+			id: "20889F25679F73EE"
+			rewards: [{
+				id: "4F3FC0746544B24A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "3D5BD5E53385474B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.8d
 		}
 	]
 }

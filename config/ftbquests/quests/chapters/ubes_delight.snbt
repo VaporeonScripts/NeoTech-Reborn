@@ -8,13 +8,13 @@
 	}
 	id: "7E8341CAAE0A8634"
 	images: [{
-		height: 3.8d
+		height: 4.0d
 		id: "3A8364648F2554D5"
-		image: "neotechreborn:textures/quests/ubes_delight_title.png"
+		image: "neotechreborn:textures/quests/ubes_delight_logo_title.png"
 		rotation: 0.0d
-		width: 18.4d
+		width: 14.38d
 		x: 0.0d
-		y: -6.9d
+		y: -9.5d
 	}]
 	order_index: 29
 	quest_links: [ ]
@@ -753,6 +753,25 @@
 			}]
 			x: 3.0d
 			y: 4.0d
+		}
+		{
+			icon: {
+				id: "ubesdelight:ube"
+			}
+			id: "1B7153905A79AFAE"
+			rewards: [{
+				id: "7A8FA1B6F86BEB7D"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "29E923448FA97BC4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -6.2d
 		}
 	]
 }

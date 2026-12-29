@@ -14,11 +14,11 @@
 	images: [{
 		height: 5.28d
 		id: "3E1F687E4A950073"
-		image: "neotechreborn:textures/quests/sophisticated_backpacks_title.png"
+		image: "neotechreborn:textures/quests/sophisticated_backpacks_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
-		x: -12.0d
-		y: -14.11d
+		width: 16.04d
+		x: -5.0d
+		y: -9.14d
 	}]
 	order_index: 5
 	quest_links: [ ]
@@ -989,6 +989,25 @@
 			}]
 			x: -15.6d
 			y: 4.0d
+		}
+		{
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "5758544ED52E7BA9"
+			rewards: [{
+				id: "7F4E06A53200E6FB"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "465A746217E58FB5"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -5.2d
 		}
 	]
 }

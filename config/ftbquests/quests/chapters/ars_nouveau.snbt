@@ -8,13 +8,13 @@
 	}
 	id: "2EB9F6203D4EE929"
 	images: [{
-		height: 3.8d
+		height: 3.65d
 		id: "6CC5E6FAED33E290"
-		image: "neotechreborn:textures/quests/ars_nouveau_title.png"
+		image: "neotechreborn:textures/quests/ars_nouveau_logo_title.png"
 		rotation: 0.0d
-		width: 16.8d
-		x: 0.0d
-		y: -22.1d
+		width: 20.0d
+		x: 3.0d
+		y: -20.32d
 	}]
 	order_index: 1
 	quest_links: [ ]
@@ -6830,6 +6830,25 @@
 			]
 			x: 1.0d
 			y: 9.0d
+		}
+		{
+			icon: {
+				id: "ars_nouveau:worn_notebook"
+			}
+			id: "7E60586DA09AE518"
+			rewards: [{
+				id: "3C251F2C279895C6"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "6B171C013B851FC9"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -17.2d
 		}
 	]
 }

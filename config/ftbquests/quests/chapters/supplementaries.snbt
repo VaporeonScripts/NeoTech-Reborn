@@ -8,18 +8,21 @@
 	}
 	id: "392EFA4D33389E90"
 	images: [{
-		height: 3.45d
+		height: 2.38d
 		id: "08FC45442B5D0093"
-		image: "neotechreborn:textures/quests/supplementaries_title.png"
+		image: "neotechreborn:textures/quests/supplementaries_logo_title.png"
 		rotation: 0.0d
 		width: 20.0d
 		x: -14.8d
-		y: -10.64d
+		y: -10.11d
 	}]
 	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				id: "supplementaries:globe"
+			}
 			id: "50A3F9949C01B42F"
 			rewards: [{
 				id: "479316845C8C30EE"

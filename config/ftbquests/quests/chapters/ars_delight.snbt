@@ -10,11 +10,11 @@
 	images: [{
 		height: 4.44d
 		id: "7B7E4041E9FCECC7"
-		image: "neotechreborn:textures/quests/ars_delight_title.png"
+		image: "neotechreborn:textures/quests/ars_delight_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 19.54d
 		x: 0.0d
-		y: -9.07d
+		y: -11.32d
 	}]
 	order_index: 2
 	quest_links: [ ]
@@ -1098,6 +1098,25 @@
 			}]
 			x: 8.0d
 			y: 5.6d
+		}
+		{
+			icon: {
+				id: "arsdelight:source_berry_cookie"
+			}
+			id: "36B290595936815A"
+			rewards: [{
+				id: "343EBECFADF8DC1B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "74149B3B37A95E91"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -7.8d
 		}
 	]
 }

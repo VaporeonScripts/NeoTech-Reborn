@@ -10,11 +10,11 @@
 	images: [{
 		height: 3.8d
 		id: "7B67DC42E673E875"
-		image: "neotechreborn:textures/quests/simply_swords_title.png"
+		image: "neotechreborn:textures/quests/simply_swords_logo_title.png"
 		rotation: 0.0d
-		width: 19.2d
+		width: 19.79d
 		x: 0.0d
-		y: -6.9d
+		y: -9.4d
 	}]
 	order_index: 9
 	quest_links: [ ]
@@ -2827,6 +2827,25 @@
 			}]
 			x: -8.0d
 			y: 7.2d
+		}
+		{
+			icon: {
+				id: "simplyswords:emberblade"
+			}
+			id: "38D3474BF0BB2734"
+			rewards: [{
+				id: "079738772160A188"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "4FAE79ABE7FFADA1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -6.2d
 		}
 	]
 }

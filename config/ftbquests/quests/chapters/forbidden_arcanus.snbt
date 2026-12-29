@@ -10,11 +10,11 @@
 	images: [{
 		height: 5.6d
 		id: "49A7E6B7B7038D4A"
-		image: "neotechreborn:textures/quests/forbidden_arcanus_title.png"
+		image: "neotechreborn:textures/quests/forbidden_arcanus_logo_title.png"
 		rotation: 0.0d
-		width: 16.4d
-		x: -9.0d
-		y: -8.6d
+		width: 16.96d
+		x: 0.0d
+		y: -8.5d
 	}]
 	order_index: 3
 	quest_links: [ ]
@@ -822,7 +822,7 @@
 			rewards: [{
 				id: "7DA3AE2E3BD48F53"
 				type: "xp"
-				xp: 25
+				xp: 18
 			}]
 			tasks: [
 				{
@@ -848,7 +848,7 @@
 			rewards: [{
 				id: "2684500321441F55"
 				type: "xp"
-				xp: 25
+				xp: 12
 			}]
 			tasks: [
 				{
@@ -879,7 +879,7 @@
 			rewards: [{
 				id: "7D218E6DC9D34644"
 				type: "xp"
-				xp: 25
+				xp: 17
 			}]
 			tasks: [
 				{
@@ -911,7 +911,7 @@
 				{
 					id: "64D643FB48039ECF"
 					type: "xp"
-					xp: 25
+					xp: 12
 				}
 				{
 					id: "36CBE48B628B3E26"
@@ -942,7 +942,7 @@
 			rewards: [{
 				id: "3DB35931A3D3553B"
 				type: "xp"
-				xp: 25
+				xp: 18
 			}]
 			tasks: [
 				{
@@ -970,7 +970,7 @@
 			rewards: [{
 				id: "30A6B562551848F7"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [{
 				id: "4F6794F5432E8245"
@@ -1015,7 +1015,7 @@
 			rewards: [{
 				id: "406C865186597146"
 				type: "xp"
-				xp: 25
+				xp: 22
 			}]
 			tasks: [
 				{
@@ -1040,7 +1040,7 @@
 			rewards: [{
 				id: "07A1BACDF3EF0B82"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [
 				{
@@ -1066,7 +1066,7 @@
 			rewards: [{
 				id: "20529235DD3C1955"
 				type: "xp"
-				xp: 25
+				xp: 14
 			}]
 			tasks: [
 				{
@@ -1089,7 +1089,7 @@
 			rewards: [{
 				id: "5602FD1BCDE2AD39"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [{
 				id: "4F7F9CD2F5D2F2F1"
@@ -1108,7 +1108,7 @@
 			rewards: [{
 				id: "4B94146ED5EBF33C"
 				type: "xp"
-				xp: 25
+				xp: 23
 			}]
 			tasks: [
 				{
@@ -1129,6 +1129,25 @@
 			]
 			x: 2.5d
 			y: 18.7d
+		}
+		{
+			icon: {
+				id: "forbidden_arcanus:deorum_ingot"
+			}
+			id: "5BF5EE9A30D1A5EB"
+			rewards: [{
+				id: "42F83C37BC0913B2"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "5F6EF4305CC7ED95"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.4d
 		}
 	]
 }

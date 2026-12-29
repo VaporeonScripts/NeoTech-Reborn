@@ -8,13 +8,13 @@
 	}
 	id: "2AB6B39C197BC285"
 	images: [{
-		height: 5.6d
+		height: 3.2d
 		id: "6EDC6D7F3F96BB2F"
-		image: "neotechreborn:textures/quests/twilight_forest_title.png"
+		image: "neotechreborn:textures/quests/twilight_forest_logo_title.png"
 		rotation: 0.0d
-		width: 19.6d
-		x: 6.0d
-		y: -9.4d
+		width: 20.0d
+		x: 0.25d
+		y: -8.2d
 	}]
 	order_index: 8
 	quest_links: [ ]
@@ -1985,10 +1985,10 @@
 										snow: {
 											stats: {
 												linger_duration: {
-													initialQuality: 3
+													initialQuality: 6
 												}
 												speed_bonus: {
-													initialQuality: 8
+													initialQuality: 4
 												}
 											}
 										}
@@ -2439,7 +2439,7 @@
 			rewards: [{
 				id: "7C6A065232CBF553"
 				type: "xp"
-				xp: 25
+				xp: 13
 			}]
 			tasks: [
 				{
@@ -2475,7 +2475,7 @@
 			rewards: [{
 				id: "3F438FEB6F0AE122"
 				type: "xp"
-				xp: 25
+				xp: 19
 			}]
 			tasks: [
 				{
@@ -2508,7 +2508,7 @@
 			rewards: [{
 				id: "4FDEE29ADB7C7A36"
 				type: "xp"
-				xp: 25
+				xp: 15
 			}]
 			tasks: [{
 				id: "5C29DF23612E0302"
@@ -2526,7 +2526,7 @@
 			rewards: [{
 				id: "1D634C69D1338EFA"
 				type: "xp"
-				xp: 25
+				xp: 10
 			}]
 			tasks: [
 				{
@@ -2552,7 +2552,7 @@
 			rewards: [{
 				id: "2D3567BE85203C46"
 				type: "xp"
-				xp: 25
+				xp: 11
 			}]
 			tasks: [{
 				entity: "twilightforest:giant_miner"
@@ -2572,7 +2572,7 @@
 			rewards: [{
 				id: "144BAB6D0E3E0251"
 				type: "xp"
-				xp: 25
+				xp: 12
 			}]
 			tasks: [{
 				entity: "twilightforest:troll"
@@ -2589,7 +2589,7 @@
 			rewards: [{
 				id: "619A2D354AB73BCE"
 				type: "xp"
-				xp: 25
+				xp: 17
 			}]
 			tasks: [{
 				id: "2E0F2ACFE7B79320"
@@ -2606,7 +2606,7 @@
 				{
 					id: "77FD2DA946AD8CAC"
 					type: "xp"
-					xp: 25
+					xp: 16
 				}
 				{
 					id: "666C1E5DAC99ACCA"
@@ -2627,7 +2627,7 @@
 			rewards: [{
 				id: "12047B12D2CA8E3E"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [{
 				id: "3337C8EA80A77EE8"
@@ -2643,7 +2643,7 @@
 			rewards: [{
 				id: "4E732293E9F974C7"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [{
 				id: "45EBC249F7827E44"
@@ -2659,7 +2659,7 @@
 			rewards: [{
 				id: "55F9946AE9B7A650"
 				type: "xp"
-				xp: 25
+				xp: 12
 			}]
 			tasks: [{
 				id: "78E6EE07D455EC52"
@@ -2675,7 +2675,7 @@
 			rewards: [{
 				id: "52773A04EF256732"
 				type: "xp"
-				xp: 25
+				xp: 11
 			}]
 			tasks: [{
 				id: "7E2AC9162394561A"
@@ -2684,6 +2684,25 @@
 			}]
 			x: 1.5d
 			y: 11.2d
+		}
+		{
+			icon: {
+				id: "twilightforest:naga_trophy"
+			}
+			id: "2A26578B029E58AD"
+			rewards: [{
+				id: "71B0829AB66148DF"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "2AEDD2FC898A0A9E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.1000000000000005d
 		}
 	]
 }

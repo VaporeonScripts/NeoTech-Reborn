@@ -8,13 +8,13 @@
 	}
 	id: "7DEB25F143D101CC"
 	images: [{
-		height: 5.0d
+		height: 4.58d
 		id: "377C53F746024F4D"
-		image: "neotechreborn:textures/quests/pneumaticcraft_title.png"
+		image: "neotechreborn:textures/quests/pneumaticcraft_logo_title.png"
 		rotation: 0.0d
 		width: 20.0d
-		x: -2.0d
-		y: -10.03d
+		x: 0.0d
+		y: -9.82d
 	}]
 	order_index: 17
 	quest_links: [ ]
@@ -2147,7 +2147,7 @@
 			rewards: [{
 				id: "61082353CE6B6F60"
 				type: "xp"
-				xp: 25
+				xp: 18
 			}]
 			tasks: [{
 				id: "57CD8B65F6FED421"
@@ -2166,7 +2166,7 @@
 			rewards: [{
 				id: "7E852F94A07C8B0D"
 				type: "xp"
-				xp: 25
+				xp: 15
 			}]
 			tasks: [
 				{
@@ -2189,7 +2189,7 @@
 			rewards: [{
 				id: "4AF852D745C0B0FB"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [{
 				id: "2E25543EA731D944"
@@ -2205,7 +2205,7 @@
 			rewards: [{
 				id: "3287979CA08F5344"
 				type: "xp"
-				xp: 25
+				xp: 10
 			}]
 			tasks: [{
 				id: "0EA79657224EC525"
@@ -2222,7 +2222,7 @@
 				{
 					id: "2FBBC4E84E9C3E87"
 					type: "xp"
-					xp: 25
+					xp: 23
 				}
 				{
 					id: "7014816B856595E2"
@@ -2246,7 +2246,7 @@
 			rewards: [{
 				id: "2E8823BCA04C373B"
 				type: "xp"
-				xp: 25
+				xp: 21
 			}]
 			tasks: [
 				{
@@ -2277,7 +2277,7 @@
 			rewards: [{
 				id: "17B7E99EF6D7E84D"
 				type: "xp"
-				xp: 25
+				xp: 21
 			}]
 			tasks: [
 				{
@@ -2308,7 +2308,7 @@
 			rewards: [{
 				id: "6D7CEE8E82085D6B"
 				type: "xp"
-				xp: 25
+				xp: 18
 			}]
 			tasks: [
 				{
@@ -2334,7 +2334,7 @@
 			rewards: [{
 				id: "1D0A93B177038ACD"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [
 				{
@@ -2359,7 +2359,7 @@
 			rewards: [{
 				id: "65CC89F72B045A2E"
 				type: "xp"
-				xp: 25
+				xp: 20
 			}]
 			tasks: [
 				{
@@ -2385,7 +2385,7 @@
 			rewards: [{
 				id: "6911797B221CC259"
 				type: "xp"
-				xp: 25
+				xp: 10
 			}]
 			tasks: [
 				{
@@ -2411,7 +2411,7 @@
 			rewards: [{
 				id: "4678AE60A024BE0D"
 				type: "xp"
-				xp: 25
+				xp: 19
 			}]
 			tasks: [
 				{
@@ -2433,7 +2433,7 @@
 			rewards: [{
 				id: "73E479A9B08389E9"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [{
 				id: "1977DB903D33CAC3"
@@ -2452,7 +2452,7 @@
 			rewards: [{
 				id: "131DBD99E8199988"
 				type: "xp"
-				xp: 25
+				xp: 21
 			}]
 			tasks: [
 				{
@@ -2475,7 +2475,7 @@
 			rewards: [{
 				id: "60DE5880EFBB3232"
 				type: "xp"
-				xp: 25
+				xp: 19
 			}]
 			tasks: [{
 				id: "4D1C50FA9EDB3415"
@@ -2491,7 +2491,7 @@
 			rewards: [{
 				id: "23D3CF3EF8C317E6"
 				type: "xp"
-				xp: 25
+				xp: 18
 			}]
 			tasks: [{
 				id: "40BCE611DF8E1CEB"
@@ -2511,7 +2511,7 @@
 				{
 					id: "3A44C94E6EFDC0E5"
 					type: "xp"
-					xp: 25
+					xp: 20
 				}
 				{
 					id: "656C3E300275C3A8"
@@ -2538,6 +2538,25 @@
 			]
 			x: 3.0d
 			y: 19.8d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:pneumatic_wrench"
+			}
+			id: "5440264DF90C57B8"
+			rewards: [{
+				id: "7FA8DE0582B2D777"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "11CB05DEB603D1E7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -6.03d
 		}
 	]
 }

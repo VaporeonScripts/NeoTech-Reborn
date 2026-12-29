@@ -10,11 +10,11 @@
 	images: [{
 		height: 3.8d
 		id: "3C131C1BA9AAF61D"
-		image: "neotechreborn:textures/quests/more_delight_title.png"
+		image: "neotechreborn:textures/quests/more_delight_logo_title.png"
 		rotation: 0.0d
-		width: 18.0d
+		width: 16.18d
 		x: 0.0d
-		y: -5.3d
+		y: -7.8d
 	}]
 	order_index: 18
 	quest_links: [ ]
@@ -558,6 +558,25 @@
 			}]
 			x: 8.0d
 			y: 2.4d
+		}
+		{
+			icon: {
+				id: "moredelight:simple_hamburger"
+			}
+			id: "54BADF92B53846CA"
+			rewards: [{
+				id: "078DA7530929370E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "52A161C481C8C7C4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.6d
 		}
 	]
 }

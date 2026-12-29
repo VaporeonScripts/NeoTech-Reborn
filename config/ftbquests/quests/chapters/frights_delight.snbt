@@ -8,13 +8,13 @@
 	}
 	id: "258702323BBAEE01"
 	images: [{
-		height: 3.45d
+		height: 4.0d
 		id: "4AE25409E325612A"
-		image: "neotechreborn:textures/quests/frights_delight_title.png"
+		image: "neotechreborn:textures/quests/frights_delight_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 16.8d
 		x: 0.0d
-		y: -10.04d
+		y: -12.7d
 	}]
 	order_index: 13
 	quest_links: [ ]
@@ -1323,6 +1323,25 @@
 			}]
 			x: 5.0d
 			y: 7.2d
+		}
+		{
+			icon: {
+				id: "frightsdelight:lollipop_mold"
+			}
+			id: "402773CF7D6EE527"
+			rewards: [{
+				id: "280657685BDDC31A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "0090E7B25DD375E6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -9.4d
 		}
 	]
 }

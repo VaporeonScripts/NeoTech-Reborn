@@ -8,18 +8,21 @@
 	}
 	id: "2D94FF7F79FDC6ED"
 	images: [{
-		height: 5.6d
+		height: 3.06d
 		id: "6785129F50CFAC1F"
-		image: "neotechreborn:textures/quests/ars_elemental_title.png"
+		image: "neotechreborn:textures/quests/ars_elemental_logo_title.png"
 		rotation: 0.0d
-		width: 16.4d
-		x: -1.36d
-		y: -6.8d
+		width: 20.0d
+		x: 0.0d
+		y: -5.53d
 	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				id: "ars_elemental:fire_boots"
+			}
 			id: "580C6D3193AFC77C"
 			tasks: [{
 				id: "0FB691971B3634C2"

@@ -14,7 +14,7 @@
 									initialQuality: 10
 								}
 								recovery_time: {
-									initialQuality: 4
+									initialQuality: 2
 								}
 								speed_penalty: {
 									initialQuality: 5
@@ -32,13 +32,13 @@
 	}
 	id: "69C97E90F04B71C9"
 	images: [{
-		height: 3.8d
+		height: 3.94d
 		id: "385E6ECF373C105C"
-		image: "neotechreborn:textures/quests/artifacts_title.png"
+		image: "neotechreborn:textures/quests/artifacts_logo_title.png"
 		rotation: 0.0d
-		width: 14.8d
+		width: 20.0d
 		x: 0.0d
-		y: -6.9d
+		y: -9.47d
 	}]
 	order_index: 2
 	quest_links: [ ]
@@ -1476,6 +1476,58 @@
 			}]
 			x: 0.0d
 			y: -4.0d
+		}
+		{
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								heart: {
+									stats: {
+										bonus_health: {
+											initialQuality: 8
+										}
+										cooldown: {
+											initialQuality: 2
+										}
+										full_health_resistance: {
+											initialQuality: 4
+										}
+										heavy_hit_threshold: {
+											initialQuality: 8
+										}
+										immortality_duration: {
+											initialQuality: 4
+										}
+										low_health_heal_bonus: {
+											initialQuality: 6
+										}
+									}
+								}
+							}
+							synergies: { }
+						}
+						leveling: { }
+						statistic: { }
+					}
+				}
+				id: "artifacts:crystal_heart"
+			}
+			id: "2D602EEB4A6DB9F8"
+			rewards: [{
+				id: "3377318EE9E6B558"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "1ED0D4D3F33645E6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -6.2d
 		}
 	]
 }

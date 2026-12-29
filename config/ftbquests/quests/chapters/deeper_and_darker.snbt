@@ -8,13 +8,13 @@
 	}
 	id: "51526067E97E7546"
 	images: [{
-		height: 3.22d
+		height: 4.0d
 		id: "293BBA25FD8E77B7"
-		image: "neotechreborn:textures/quests/deeper_and_darker_title.png"
+		image: "neotechreborn:textures/quests/deeper_and_darker_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 9.76d
 		x: -2.0d
-		y: -16.39d
+		y: -19.1d
 	}]
 	order_index: 1
 	quest_links: [ ]
@@ -918,6 +918,25 @@
 			]
 			x: 8.0d
 			y: -8.8d
+		}
+		{
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "3392BFE019560D5A"
+			rewards: [{
+				id: "27EE53A5B5BA3609"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "52DE5DC528E22BE5"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -15.8d
 		}
 	]
 }

@@ -13,9 +13,9 @@
 	images: [{
 		height: 5.28d
 		id: "4DDD7EC8EF219A6D"
-		image: "neotechreborn:textures/quests/sophisticated_storage_title.png"
+		image: "neotechreborn:textures/quests/sophisticated_storage_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
+		width: 18.91d
 		x: 6.0d
 		y: -11.71d
 	}]
@@ -1595,6 +1595,25 @@
 			]
 			x: 6.0d
 			y: 4.8d
+		}
+		{
+			icon: {
+				id: "sophisticatedstorage:chest"
+			}
+			id: "1BCEF7B56267A042"
+			rewards: [{
+				id: "2801FC5049750447"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "312CBE1AF017F909"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -7.77d
 		}
 	]
 }

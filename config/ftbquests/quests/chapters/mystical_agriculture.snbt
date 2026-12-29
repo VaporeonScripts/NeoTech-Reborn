@@ -8,13 +8,13 @@
 	}
 	id: "6B5C21031327AECC"
 	images: [{
-		height: 5.6d
+		height: 3.76d
 		id: "2F9AF42E67DF238C"
-		image: "neotechreborn:textures/quests/mystical_agriculture_title.png"
+		image: "neotechreborn:textures/quests/mystical_agriculture_logo_title.png"
 		rotation: 0.0d
-		width: 18.8d
-		x: -5.0d
-		y: -10.2d
+		width: 20.0d
+		x: -14.0d
+		y: -5.38d
 	}]
 	order_index: 5
 	quest_links: [ ]
@@ -4302,6 +4302,25 @@
 				type: "item"
 			}]
 			x: 9.0d
+			y: -2.2d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:inferium_essence"
+			}
+			id: "73512A97EA73AC28"
+			rewards: [{
+				id: "4845B60192E2E148"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "024296D9ABD4810A"
+				type: "checkmark"
+			}]
+			x: -14.0d
 			y: -2.2d
 		}
 	]

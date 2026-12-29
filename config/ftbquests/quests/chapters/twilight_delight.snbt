@@ -10,11 +10,11 @@
 	images: [{
 		height: 5.6d
 		id: "162BF79EF7952F93"
-		image: "neotechreborn:textures/quests/twilight_delight_title.png"
+		image: "neotechreborn:textures/quests/twilight_delight_logo_title.png"
 		rotation: 0.0d
-		width: 15.2d
+		width: 19.59d
 		x: 0.0d
-		y: -15.8d
+		y: -18.3d
 	}]
 	order_index: 28
 	quest_links: [ ]
@@ -2118,6 +2118,25 @@
 			}]
 			x: 4.0d
 			y: 12.0d
+		}
+		{
+			icon: {
+				id: "twilightdelight:cooked_venison_rib"
+			}
+			id: "218F714509E0ED10"
+			rewards: [{
+				id: "506C5CB9D52787EE"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "622175A375BB5AD2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -14.2d
 		}
 	]
 }

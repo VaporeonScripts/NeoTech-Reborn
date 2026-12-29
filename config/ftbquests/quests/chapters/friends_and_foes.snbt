@@ -10,16 +10,19 @@
 	images: [{
 		height: 5.6d
 		id: "3E745C36616CE39E"
-		image: "neotechreborn:textures/quests/friends_and_foes_title.png"
+		image: "neotechreborn:textures/quests/friends_and_foes_logo_title.png"
 		rotation: 0.0d
-		width: 18.4d
-		x: -9.0d
+		width: 7.02d
+		x: -11.5d
 		y: -11.6d
 	}]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				id: "friendsandfoes:wildfire_crown"
+			}
 			id: "534AE5B0516155E5"
 			rewards: [{
 				id: "7AFF49B943506150"

@@ -8,13 +8,13 @@
 	}
 	id: "0860E83E0DB5A704"
 	images: [{
-		height: 5.6d
+		height: 5.01d
 		id: "4FE75720FCE309B7"
-		image: "neotechreborn:textures/quests/crystalcraft_title.png"
+		image: "neotechreborn:textures/quests/crystalcraft_logo_title.png"
 		rotation: 0.0d
 		width: 20.0d
 		x: 0.0d
-		y: -11.8d
+		y: -14.0d
 	}]
 	order_index: 3
 	quest_links: [ ]
@@ -1428,6 +1428,25 @@
 			}]
 			x: -2.0d
 			y: 8.0d
+		}
+		{
+			icon: {
+				id: "crystalcraft_unlimited_java:crystalopedia"
+			}
+			id: "3A92E5D3F2370B88"
+			rewards: [{
+				id: "696A5391C3544DE7"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "042F00B80FB86B24"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -10.2d
 		}
 	]
 }

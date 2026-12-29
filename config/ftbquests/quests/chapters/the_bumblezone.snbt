@@ -8,13 +8,13 @@
 	}
 	id: "10A1299492BC9AF3"
 	images: [{
-		height: 3.73d
+		height: 2.25d
 		id: "5F8E22EEFB920365"
-		image: "neotechreborn:textures/quests/the_bumblezone_title.png"
+		image: "neotechreborn:textures/quests/the_bumblezone_logo_title.png"
 		rotation: 0.0d
-		width: 20.0d
-		x: -10.0d
-		y: -15.69d
+		width: 24.0d
+		x: -6.25d
+		y: 0.37d
 	}]
 	order_index: 7
 	quest_links: [ ]
@@ -2045,7 +2045,7 @@
 			rewards: [{
 				id: "2C6DFA407EA0FD4F"
 				type: "xp"
-				xp: 25
+				xp: 16
 			}]
 			tasks: [
 				{
@@ -2071,7 +2071,7 @@
 			rewards: [{
 				id: "4AB90FB5D01E426C"
 				type: "xp"
-				xp: 25
+				xp: 23
 			}]
 			tasks: [
 				{
@@ -2097,7 +2097,7 @@
 			rewards: [{
 				id: "0939D2B89F4E3E56"
 				type: "xp"
-				xp: 25
+				xp: 19
 			}]
 			tasks: [
 				{
@@ -2146,6 +2146,25 @@
 			]
 			x: 2.5d
 			y: 17.0d
+		}
+		{
+			icon: {
+				id: "minecraft:bee_nest"
+			}
+			id: "4DDBE93EE0685952"
+			rewards: [{
+				id: "575714CA1839D186"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "3D272DFE9CDE8AD1"
+				type: "checkmark"
+			}]
+			x: -6.25d
+			y: 2.8d
 		}
 	]
 }

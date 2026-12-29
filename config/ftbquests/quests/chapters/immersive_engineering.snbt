@@ -13,10 +13,10 @@
 	images: [{
 		height: 5.6d
 		id: "7A682561DEC4049C"
-		image: "neotechreborn:textures/quests/immersive_engineering_title.png"
+		image: "neotechreborn:textures/quests/immersive_engineering_logo_title.png"
 		rotation: 0.0d
-		width: 18.8d
-		x: -7.0d
+		width: 7.0d
+		x: 0.0d
 		y: -13.4d
 	}]
 	order_index: 9
@@ -1878,7 +1878,7 @@
 			rewards: [{
 				id: "2140DDFF38E36741"
 				type: "xp"
-				xp: 25
+				xp: 14
 			}]
 			tasks: [{
 				id: "4770F1953EECB031"
@@ -1897,7 +1897,7 @@
 			rewards: [{
 				id: "4E8980B1ACCDCFAE"
 				type: "xp"
-				xp: 25
+				xp: 10
 			}]
 			tasks: [
 				{
@@ -1920,7 +1920,7 @@
 			rewards: [{
 				id: "4FBE8C76E0F97302"
 				type: "xp"
-				xp: 25
+				xp: 20
 			}]
 			tasks: [{
 				id: "128BBFBFA57421F4"
@@ -1936,7 +1936,7 @@
 			rewards: [{
 				id: "02444AEFBE5544C9"
 				type: "xp"
-				xp: 25
+				xp: 15
 			}]
 			tasks: [{
 				id: "324934BDF769B756"
@@ -1953,7 +1953,7 @@
 				{
 					id: "5F3897CB6B7610FB"
 					type: "xp"
-					xp: 25
+					xp: 24
 				}
 				{
 					id: "177C7E60F222EE9A"
@@ -1976,7 +1976,7 @@
 				{
 					id: "5772132595E2F3AC"
 					type: "xp"
-					xp: 25
+					xp: 21
 				}
 				{
 					id: "020DC423BBB6C896"
@@ -2000,7 +2000,7 @@
 			rewards: [{
 				id: "74DEAF3B28B942AB"
 				type: "xp"
-				xp: 25
+				xp: 21
 			}]
 			tasks: [
 				{
@@ -2026,7 +2026,7 @@
 			rewards: [{
 				id: "7F11795F543AAD20"
 				type: "xp"
-				xp: 25
+				xp: 14
 			}]
 			tasks: [
 				{
@@ -2052,7 +2052,7 @@
 			rewards: [{
 				id: "4E18CA1F77DF3841"
 				type: "xp"
-				xp: 25
+				xp: 12
 			}]
 			tasks: [
 				{
@@ -2078,7 +2078,7 @@
 			rewards: [{
 				id: "1367D654AE26A1D8"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [
 				{
@@ -2104,7 +2104,7 @@
 			rewards: [{
 				id: "4C9EAD8B340371D9"
 				type: "xp"
-				xp: 25
+				xp: 19
 			}]
 			tasks: [
 				{
@@ -2129,7 +2129,7 @@
 			rewards: [{
 				id: "23AF923BE373B22C"
 				type: "xp"
-				xp: 25
+				xp: 12
 			}]
 			tasks: [
 				{
@@ -2155,7 +2155,7 @@
 			rewards: [{
 				id: "7DF8756E9984A51E"
 				type: "xp"
-				xp: 25
+				xp: 21
 			}]
 			tasks: [
 				{
@@ -2181,7 +2181,7 @@
 			rewards: [{
 				id: "42CB86FE5389F795"
 				type: "xp"
-				xp: 25
+				xp: 14
 			}]
 			tasks: [
 				{
@@ -2204,7 +2204,7 @@
 			rewards: [{
 				id: "681719E67917D226"
 				type: "xp"
-				xp: 25
+				xp: 13
 			}]
 			tasks: [{
 				id: "788AF0DD1819C038"
@@ -2219,7 +2219,7 @@
 			rewards: [{
 				id: "0CFDD340A17BBCDD"
 				type: "xp"
-				xp: 25
+				xp: 10
 			}]
 			tasks: [{
 				id: "3E35A1A27E5E323A"
@@ -2264,7 +2264,7 @@
 			rewards: [{
 				id: "122188D07672E030"
 				type: "xp"
-				xp: 25
+				xp: 21
 			}]
 			tasks: [
 				{
@@ -2287,7 +2287,7 @@
 			rewards: [{
 				id: "05BC6CBF283B239D"
 				type: "xp"
-				xp: 25
+				xp: 24
 			}]
 			tasks: [{
 				id: "659B3CCA19F0F5B2"
@@ -2305,7 +2305,7 @@
 			rewards: [{
 				id: "12D8EA1231D51875"
 				type: "xp"
-				xp: 25
+				xp: 17
 			}]
 			tasks: [
 				{
@@ -2329,6 +2329,25 @@
 			]
 			x: -4.0d
 			y: 24.4d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:hammer"
+			}
+			id: "450F2D949322B508"
+			rewards: [{
+				id: "31E40CA56852AEA9"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "379E4FBA25F3F932"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -9.1d
 		}
 	]
 }

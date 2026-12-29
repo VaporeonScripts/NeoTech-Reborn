@@ -8,13 +8,13 @@
 	}
 	id: "030E97B14D70A5D3"
 	images: [{
-		height: 5.6d
+		height: 2.79d
 		id: "212C50994EBFBFC2"
-		image: "neotechreborn:textures/quests/create_bells_and_whistles_title.png"
+		image: "neotechreborn:textures/quests/create_bells_and_whistles_logo_title.png"
 		rotation: 0.0d
-		width: 19.6d
-		x: 1.0d
-		y: -3.8d
+		width: 14.0d
+		x: 0.0d
+		y: -4.89d
 	}]
 	order_index: 3
 	quest_links: [ ]
@@ -117,6 +117,25 @@
 			]
 			x: 3.0d
 			y: 0.0d
+		}
+		{
+			icon: {
+				id: "bellsandwhistles:andesite_pilot"
+			}
+			id: "3BD8E0B0052F8983"
+			rewards: [{
+				id: "6E0FAA602C894212"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "6E11E61A7755995E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.2d
 		}
 	]
 }

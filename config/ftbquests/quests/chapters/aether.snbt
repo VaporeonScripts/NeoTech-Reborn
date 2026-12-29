@@ -8,13 +8,13 @@
 	}
 	id: "3FD2CE58197FEEC5"
 	images: [{
-		height: 3.8d
+		height: 4.0d
 		id: "4DCA36B8D755A729"
-		image: "neotechreborn:textures/quests/aether_title.png"
+		image: "neotechreborn:textures/quests/aether_logo_title.png"
 		rotation: 0.0d
-		width: 15.6d
-		x: -10.0d
-		y: -14.9d
+		width: 18.31d
+		x: -8.5d
+		y: -17.5d
 	}]
 	order_index: 6
 	quest_links: [ ]
@@ -4838,6 +4838,25 @@
 			}]
 			x: 14.0d
 			y: -12.0d
+		}
+		{
+			icon: {
+				id: "aether:ambrosium_shard"
+			}
+			id: "37D23B411F500C3D"
+			rewards: [{
+				id: "3AE87082030B7027"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "1A59867407969501"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: -14.2d
 		}
 	]
 }

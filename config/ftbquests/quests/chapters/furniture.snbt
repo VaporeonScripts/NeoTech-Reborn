@@ -8,13 +8,13 @@
 	}
 	id: "4BDDE735DC9A02A2"
 	images: [{
-		height: 3.8d
+		height: 3.98d
 		id: "692EA7FE06C6B721"
-		image: "neotechreborn:textures/quests/furniture_title.png"
+		image: "neotechreborn:textures/quests/furniture_logo_title.png"
 		rotation: 0.0d
-		width: 14.8d
-		x: -19.2d
-		y: -8.1d
+		width: 19.05d
+		x: -21.6d
+		y: -8.09d
 	}]
 	order_index: 4
 	quest_links: [ ]
@@ -620,6 +620,25 @@
 			}]
 			x: -21.8d
 			y: 2.6d
+		}
+		{
+			icon: {
+				id: "refurbished_furniture:oak_chair"
+			}
+			id: "33ADE876C37CD010"
+			rewards: [{
+				id: "47545859CE0270BE"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "5EB9BB6BBADC7C87"
+				type: "checkmark"
+			}]
+			x: -21.6d
+			y: -4.8d
 		}
 	]
 }

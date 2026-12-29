@@ -8,13 +8,13 @@
 	}
 	id: "1A302E5F7A2CF262"
 	images: [{
-		height: 3.8d
+		height: 5.95d
 		id: "5E134A19B38B9722"
-		image: "neotechreborn:textures/quests/divinerpg_title.png"
+		image: "neotechreborn:textures/quests/divinerpg_logo_title.png"
 		rotation: 0.0d
-		width: 14.8d
-		x: -9.0d
-		y: -13.3d
+		width: 26.0d
+		x: -0.5d
+		y: -14.28d
 	}]
 	order_index: 2
 	quest_links: [ ]
@@ -8296,6 +8296,25 @@
 			]
 			x: 51.0d
 			y: 8.8d
+		}
+		{
+			icon: {
+				id: "divinerpg:realmite_ingot"
+			}
+			id: "156783B03075AC51"
+			rewards: [{
+				id: "313C0D60A2E3C92F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "21F37A0363A05BE3"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -10.0d
 		}
 	]
 }
