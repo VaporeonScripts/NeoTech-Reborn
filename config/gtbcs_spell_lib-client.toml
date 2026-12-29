@@ -1,6 +1,22 @@
 [shaders]
 	#Enable impact frame post shader | Disable if sensitive to light | Default: true
+	#Disabling shaders may make stuff look not as intended as they should be
 	enableImpactFrame = true
+	#Enable heat haze post shader | Default: true
+	#Disabling shaders may make stuff look not as intended as they should be
+	enableHeatHaze = true
+	#Enable water distortion post shader | Default: true
+	#Disabling shaders may make stuff look not as intended as they should be
+	enableWaterDistortion = true
+	#Enable chromatic aberration post shader | Default: true
+	#Disabling shaders may make stuff look not as intended as they should be
+	enableChromaticAberration = true
+	#Enable CRT screen overlay shader | Default: true
+	#Disabling shaders may make stuff look not as intended as they should be
+	enableCrtScreen = true
+	#Enable challenge complete overlay | Default: true
+	#Disabling shaders may make stuff look not as intended as they should be
+	enableChallengeCompleteBanner = true
 
 [dialogue]
 	#Align in-combat dialogue popups to the right side of the screen | Default: false

@@ -1,0 +1,51 @@
+# Config of Papyrus Config Library (papyrus).
+# Only used by the game on this computer; servers don't see it.
+# Edit it in game with the Mod configs button in the pause menu, or the Config button in the mod list.
+
+# Whether changes to config files apply while the game runs.
+# Default: true
+watchFiles = true
+
+# The config screens.
+[screen]
+    # Whether the pause menu shows a button that lists every mod's configs.
+    # Default: true
+    pauseMenuButton = true
+
+    # Where the pause menu's config button goes.
+    # Options: next_to_mods, top_left, top_right, bottom_left, bottom_right
+    # Default: next_to_mods
+    pauseMenuButtonPosition = "next_to_mods"
+
+    # Whether the list of configs also shows mods that have their own config screen.
+    # Default: true
+    showOtherMods = true
+
+    # Whether closing a config screen says which saved changes need a restart or a rejoin.
+    # Default: true
+    exitMessage = true
+
+    # How much the config screens animate.
+    # Options: on, reduced, off
+    # Default: on
+    animations = "on"
+
+    # Whether other mods' menus, such as Create's, get a button that opens the configs.
+    # Default: true
+    menuIntegrations = true
+
+    # The colours of the config screens. Changes show right away.
+    [screen.colours]
+        # The colour of switches, sliders and everything selected.
+        # Format: #RRGGBB
+        # Default: #45C4A0
+        accent = "#45C4A0"
+
+        # The colour of the window. Light colours are darkened, so the text stays readable.
+        # Format: #RRGGBB
+        # Default: #1A2033
+        background = "#1A2033"
+
+        # Whether icons and sections have their own colours.
+        # Default: true
+        colouredIcons = true

@@ -21,21 +21,21 @@ header-footer:
     default:
       display-condition: '%world%!=disabledworld'
       header:
-      - '&b&m                                                '
-      - '&b&lNeoTech Reborn &f&l1.6.9.0'
+      - '&#00D9FF&m                                                '
+      - '&#FFD966&lNeoTech Reborn &f&l1.7.1.0'
       - ''
-      - '&b&l» &f%animation:Welcome%, &b%player%&f! &b&l«'
-      - '&fOnline Players: &b%online%'
+      - '&#00D9FF&l» &f%animation:Welcome%, &#00D9FF%player%&f! &#00D9FF&l«'
+      - '&fOnline Players: &#00D9FF%online%'
       - ''
       footer:
       - ''
       - '%animation:time%'
-      - '&fPing: &b%ping%&fms'
+      - '&fPing: &#00D9FF%ping%&fms'
       - ''
-      - '&fUsed memory: &b%memory-used% MB / &b%memory-max% MB'
+      - '&fUsed memory: &#00D9FF%memory-used% MB / &#00D9FF%memory-max% MB'
       - ''
-      - '&bJoin our Discord! %animation:web%'
-      - '&b&m                                                '
+      - '&#00D9FFJoin our Discord! %animation:web%'
+      - '&#00D9FF&m                                                '
 tablist-name-formatting:
   enabled: true
   disable-condition: '%world%=disabledworld'
@@ -53,7 +53,7 @@ scoreboard-teams:
 playerlist-objective:
   enabled: true
   value: '%ping%'
-  fancy-value: '&b%ping%'
+  fancy-value: '&#00D9FF%ping%'
   title: TAB
   render-type: INTEGER
   disable-condition: '%world%=disabledworld'
@@ -91,32 +91,32 @@ scoreboard:
       - '&7%date%'
       - ''
       - <#00BFFF>&l&nServer Info&r
-      - ' &b• &fOnline: <#00BFFF>%online%'
-      - ' &b• &fWorld Online: <#00BFFF>%worldonline%'
-      - ' &b• &fStaff: <#00BFFF>%staffonline%'
+      - ' &#00D9FF• &fOnline: <#00BFFF>%online%'
+      - ' &#00D9FF• &fWorld Online: <#00BFFF>%worldonline%'
+      - ' &#00D9FF• &fStaff: <#00BFFF>%staffonline%'
       - ''
       - <#00BFFF>&l&nPlayer Info&r
-      - ' &b• &fRank: <#00BFFF>%group%'
-      - ' &b• &fPing: <#00BFFF>%ping%ms'
-      - ' &b• &fWorld: <#00BFFF>%world%'
+      - ' &#00D9FF• &fRank: <#00BFFF>%group%'
+      - ' &#00D9FF• &fPing: <#00BFFF>%ping%ms'
+      - ' &#00D9FF• &fWorld: <#00BFFF>%world%'
       - ''
       - <#00BFFF>&omyserver.net
     scoreboard:
-      title: '&b&lNeoTech Reborn'
+      title: '&#00D9FF&lNeoTech Reborn'
       lines:
       - '&7%date%'
       - ''
-      - '&b&l&nServer Info&r'
-      - ' &3• &fOnline: &b%online%'
-      - ' &3• &fWorld Online: &b%worldonline%'
-      - ' &3• &fStaff: &b%staffonline%'
+      - '&#00D9FF&l&nServer Info&r'
+      - ' &3• &fOnline: &#00D9FF%online%'
+      - ' &3• &fWorld Online: &#00D9FF%worldonline%'
+      - ' &3• &fStaff: &#00D9FF%staffonline%'
       - ''
-      - '&b&l&nPlayer Info&r'
-      - ' &3• &fRank: &b%group%'
-      - ' &3• &fPing: &b%ping%ms'
-      - ' &3• &fWorld: &b%world%'
+      - '&#00D9FF&l&nPlayer Info&r'
+      - ' &3• &fRank: &#00D9FF%group%'
+      - ' &3• &fPing: &#00D9FF%ping%ms'
+      - ' &3• &fWorld: &#00D9FF%world%'
       - ''
-      - '&b&omyserver.net'
+      - '&#00D9FF&omyserver.net'
 layout:
   enabled: false
   direction: COLUMNS
@@ -128,21 +128,21 @@ layout:
     default:
       fixed-slots:
       - '1|&3Website&f:'
-      - 2|&bmyserver.net
+      - 2|&#00D9FFmyserver.net
       - '3|&8&m                       '
       - '4|&3Name&f:'
-      - 5|&b%player%
+      - 5|&#00D9FF%player%
       - '7|&3Rank&f:'
       - '8|Rank: %group%'
       - '10|&3World&f:'
-      - 11|&b%world%
+      - 11|&#00D9FF%world%
       - '13|&3Time&f:'
-      - 14|&b%time%
+      - 14|&#00D9FF%time%
       - '21|&3Teamspeak&f:'
-      - 22|&bts.myserver.net
+      - 22|&#00D9FFts.myserver.net
       - '23|&8&m                       '
       - '41|&3Store&f:'
-      - 42|&bshop.myserver.net
+      - 42|&#00D9FFshop.myserver.net
       - '43|&8&m                       '
       groups:
         staff:

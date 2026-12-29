@@ -106,7 +106,7 @@
 	pets_follow_teleports = true
 
 	[misc.container_pickup]
-		#Makes oicked up items go straight into a container held in your offhand (like bundle or shulker). Tag amendments:held_pickup_blacklist
+		#Makes picked up items go straight into a container held in your offhand (like bundle or shulker). Tag amendments:held_pickup_blacklist
 		#Allowed Values: OFF, OFFHAND, BOTH, MAIN_HAND
 		held_container_pickup = "OFFHAND"
 		pickup_sound = true
@@ -154,7 +154,7 @@
 	dragon_charge = true
 	#Makes fire & dragon charges have gravity
 	gravity = true
-	#Makes fire charges deflectable by punching
+	#Makes blaze fireballs deflectable by punching like ghast ones
 	deflectable = false
 	#Allows throwing fire & dragon charges
 	fire_charges_throwable = true
